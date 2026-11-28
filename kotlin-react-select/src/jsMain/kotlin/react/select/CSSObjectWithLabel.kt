@@ -1,12 +1,9 @@
 package react.select
 
-import csstype.Rules
-import react.CSSProperties
+import emotion.serialize.CSSObject
 
-// should be CSSObject from '@emotion/react'
 external interface CSSObjectWithLabel :
-    CSSProperties,
-    Rules {
+    CSSObject {
 
     var label: String?
 }
