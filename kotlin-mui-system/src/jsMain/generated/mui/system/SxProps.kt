@@ -2,7 +2,5 @@
 
 package mui.system
 
-import react.CSSProperties
-
 @Suppress("UNUSED_TYPEALIAS_PARAMETER")
-typealias SxProps<T> = CSSProperties
+typealias SxProps<T> = SystemStyleObject<Theme>
