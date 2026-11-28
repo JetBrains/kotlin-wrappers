@@ -25,7 +25,7 @@ internal fun convertAdvancedPseudo(
     sequenceOf(SELECTOR, "String")
         .joinToString("\n\n") { type ->
             """
-            context(_: $RULE_BUILDER<T>)
+            context(_: Rules<T>)
             inline fun <T : Any> `$selector`(
                 selector: $type,
                 block: T.() -> Unit,
