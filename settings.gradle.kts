@@ -119,6 +119,9 @@ include("kotlin-emotion-css")
 // Kotlin/JS: Emotion React wrappers
 include("kotlin-emotion-react")
 
+// Kotlin/JS: Emotion Serialize wrappers
+include("kotlin-emotion-serialize")
+
 // Kotlin/JS: Emotion Styled wrappers
 include("kotlin-emotion-styled")
 
