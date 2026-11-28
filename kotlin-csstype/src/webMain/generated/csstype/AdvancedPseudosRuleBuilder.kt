@@ -5,7 +5,7 @@ package csstype
 import web.cssom.Selector
 
 context(_: Rules<T>)
-inline fun <T : Any> `::cue`(
+inline fun <T : JsAny> `::cue`(
     selector: Selector,
     block: T.() -> Unit,
 ) {
@@ -13,7 +13,7 @@ inline fun <T : Any> `::cue`(
 }
 
 context(_: Rules<T>)
-inline fun <T : Any> `::cue`(
+inline fun <T : JsAny> `::cue`(
     selector: String,
     block: T.() -> Unit,
 ) {
@@ -21,7 +21,7 @@ inline fun <T : Any> `::cue`(
 }
 
 context(_: Rules<T>)
-inline fun <T : Any> `::cue-region`(
+inline fun <T : JsAny> `::cue-region`(
     selector: Selector,
     block: T.() -> Unit,
 ) {
@@ -29,7 +29,7 @@ inline fun <T : Any> `::cue-region`(
 }
 
 context(_: Rules<T>)
-inline fun <T : Any> `::cue-region`(
+inline fun <T : JsAny> `::cue-region`(
     selector: String,
     block: T.() -> Unit,
 ) {
@@ -37,7 +37,7 @@ inline fun <T : Any> `::cue-region`(
 }
 
 context(_: Rules<T>)
-inline fun <T : Any> `::highlight`(
+inline fun <T : JsAny> `::highlight`(
     selector: Selector,
     block: T.() -> Unit,
 ) {
@@ -45,7 +45,7 @@ inline fun <T : Any> `::highlight`(
 }
 
 context(_: Rules<T>)
-inline fun <T : Any> `::highlight`(
+inline fun <T : JsAny> `::highlight`(
     selector: String,
     block: T.() -> Unit,
 ) {
@@ -53,7 +53,7 @@ inline fun <T : Any> `::highlight`(
 }
 
 context(_: Rules<T>)
-inline fun <T : Any> `::part`(
+inline fun <T : JsAny> `::part`(
     selector: Selector,
     block: T.() -> Unit,
 ) {
@@ -61,7 +61,7 @@ inline fun <T : Any> `::part`(
 }
 
 context(_: Rules<T>)
-inline fun <T : Any> `::part`(
+inline fun <T : JsAny> `::part`(
     selector: String,
     block: T.() -> Unit,
 ) {
@@ -69,7 +69,7 @@ inline fun <T : Any> `::part`(
 }
 
 context(_: Rules<T>)
-inline fun <T : Any> `::picker`(
+inline fun <T : JsAny> `::picker`(
     selector: Selector,
     block: T.() -> Unit,
 ) {
@@ -77,7 +77,7 @@ inline fun <T : Any> `::picker`(
 }
 
 context(_: Rules<T>)
-inline fun <T : Any> `::picker`(
+inline fun <T : JsAny> `::picker`(
     selector: String,
     block: T.() -> Unit,
 ) {
@@ -85,7 +85,7 @@ inline fun <T : Any> `::picker`(
 }
 
 context(_: Rules<T>)
-inline fun <T : Any> `::slotted`(
+inline fun <T : JsAny> `::slotted`(
     selector: Selector,
     block: T.() -> Unit,
 ) {
@@ -93,7 +93,7 @@ inline fun <T : Any> `::slotted`(
 }
 
 context(_: Rules<T>)
-inline fun <T : Any> `::slotted`(
+inline fun <T : JsAny> `::slotted`(
     selector: String,
     block: T.() -> Unit,
 ) {
@@ -101,7 +101,7 @@ inline fun <T : Any> `::slotted`(
 }
 
 context(_: Rules<T>)
-inline fun <T : Any> `::view-transition-group`(
+inline fun <T : JsAny> `::view-transition-group`(
     selector: Selector,
     block: T.() -> Unit,
 ) {
@@ -109,7 +109,7 @@ inline fun <T : Any> `::view-transition-group`(
 }
 
 context(_: Rules<T>)
-inline fun <T : Any> `::view-transition-group`(
+inline fun <T : JsAny> `::view-transition-group`(
     selector: String,
     block: T.() -> Unit,
 ) {
@@ -117,7 +117,7 @@ inline fun <T : Any> `::view-transition-group`(
 }
 
 context(_: Rules<T>)
-inline fun <T : Any> `::view-transition-image-pair`(
+inline fun <T : JsAny> `::view-transition-image-pair`(
     selector: Selector,
     block: T.() -> Unit,
 ) {
@@ -125,7 +125,7 @@ inline fun <T : Any> `::view-transition-image-pair`(
 }
 
 context(_: Rules<T>)
-inline fun <T : Any> `::view-transition-image-pair`(
+inline fun <T : JsAny> `::view-transition-image-pair`(
     selector: String,
     block: T.() -> Unit,
 ) {
@@ -133,7 +133,7 @@ inline fun <T : Any> `::view-transition-image-pair`(
 }
 
 context(_: Rules<T>)
-inline fun <T : Any> `::view-transition-new`(
+inline fun <T : JsAny> `::view-transition-new`(
     selector: Selector,
     block: T.() -> Unit,
 ) {
@@ -141,7 +141,7 @@ inline fun <T : Any> `::view-transition-new`(
 }
 
 context(_: Rules<T>)
-inline fun <T : Any> `::view-transition-new`(
+inline fun <T : JsAny> `::view-transition-new`(
     selector: String,
     block: T.() -> Unit,
 ) {
@@ -149,7 +149,7 @@ inline fun <T : Any> `::view-transition-new`(
 }
 
 context(_: Rules<T>)
-inline fun <T : Any> `::view-transition-old`(
+inline fun <T : JsAny> `::view-transition-old`(
     selector: Selector,
     block: T.() -> Unit,
 ) {
@@ -157,7 +157,7 @@ inline fun <T : Any> `::view-transition-old`(
 }
 
 context(_: Rules<T>)
-inline fun <T : Any> `::view-transition-old`(
+inline fun <T : JsAny> `::view-transition-old`(
     selector: String,
     block: T.() -> Unit,
 ) {
@@ -165,7 +165,7 @@ inline fun <T : Any> `::view-transition-old`(
 }
 
 context(_: Rules<T>)
-inline fun <T : Any> `:active-view-transition-type`(
+inline fun <T : JsAny> `:active-view-transition-type`(
     selector: Selector,
     block: T.() -> Unit,
 ) {
@@ -173,7 +173,7 @@ inline fun <T : Any> `:active-view-transition-type`(
 }
 
 context(_: Rules<T>)
-inline fun <T : Any> `:active-view-transition-type`(
+inline fun <T : JsAny> `:active-view-transition-type`(
     selector: String,
     block: T.() -> Unit,
 ) {
@@ -181,7 +181,7 @@ inline fun <T : Any> `:active-view-transition-type`(
 }
 
 context(_: Rules<T>)
-inline fun <T : Any> `:dir`(
+inline fun <T : JsAny> `:dir`(
     selector: Selector,
     block: T.() -> Unit,
 ) {
@@ -189,7 +189,7 @@ inline fun <T : Any> `:dir`(
 }
 
 context(_: Rules<T>)
-inline fun <T : Any> `:dir`(
+inline fun <T : JsAny> `:dir`(
     selector: String,
     block: T.() -> Unit,
 ) {
@@ -197,7 +197,7 @@ inline fun <T : Any> `:dir`(
 }
 
 context(_: Rules<T>)
-inline fun <T : Any> `:has`(
+inline fun <T : JsAny> `:has`(
     selector: Selector,
     block: T.() -> Unit,
 ) {
@@ -205,7 +205,7 @@ inline fun <T : Any> `:has`(
 }
 
 context(_: Rules<T>)
-inline fun <T : Any> `:has`(
+inline fun <T : JsAny> `:has`(
     selector: String,
     block: T.() -> Unit,
 ) {
@@ -213,7 +213,7 @@ inline fun <T : Any> `:has`(
 }
 
 context(_: Rules<T>)
-inline fun <T : Any> `:host`(
+inline fun <T : JsAny> `:host`(
     selector: Selector,
     block: T.() -> Unit,
 ) {
@@ -221,7 +221,7 @@ inline fun <T : Any> `:host`(
 }
 
 context(_: Rules<T>)
-inline fun <T : Any> `:host`(
+inline fun <T : JsAny> `:host`(
     selector: String,
     block: T.() -> Unit,
 ) {
@@ -229,7 +229,7 @@ inline fun <T : Any> `:host`(
 }
 
 context(_: Rules<T>)
-inline fun <T : Any> `:host-context`(
+inline fun <T : JsAny> `:host-context`(
     selector: Selector,
     block: T.() -> Unit,
 ) {
@@ -237,7 +237,7 @@ inline fun <T : Any> `:host-context`(
 }
 
 context(_: Rules<T>)
-inline fun <T : Any> `:host-context`(
+inline fun <T : JsAny> `:host-context`(
     selector: String,
     block: T.() -> Unit,
 ) {
@@ -245,7 +245,7 @@ inline fun <T : Any> `:host-context`(
 }
 
 context(_: Rules<T>)
-inline fun <T : Any> `:is`(
+inline fun <T : JsAny> `:is`(
     selector: Selector,
     block: T.() -> Unit,
 ) {
@@ -253,7 +253,7 @@ inline fun <T : Any> `:is`(
 }
 
 context(_: Rules<T>)
-inline fun <T : Any> `:is`(
+inline fun <T : JsAny> `:is`(
     selector: String,
     block: T.() -> Unit,
 ) {
@@ -261,7 +261,7 @@ inline fun <T : Any> `:is`(
 }
 
 context(_: Rules<T>)
-inline fun <T : Any> `:lang`(
+inline fun <T : JsAny> `:lang`(
     selector: Selector,
     block: T.() -> Unit,
 ) {
@@ -269,7 +269,7 @@ inline fun <T : Any> `:lang`(
 }
 
 context(_: Rules<T>)
-inline fun <T : Any> `:lang`(
+inline fun <T : JsAny> `:lang`(
     selector: String,
     block: T.() -> Unit,
 ) {
@@ -277,7 +277,7 @@ inline fun <T : Any> `:lang`(
 }
 
 context(_: Rules<T>)
-inline fun <T : Any> `:not`(
+inline fun <T : JsAny> `:not`(
     selector: Selector,
     block: T.() -> Unit,
 ) {
@@ -285,7 +285,7 @@ inline fun <T : Any> `:not`(
 }
 
 context(_: Rules<T>)
-inline fun <T : Any> `:not`(
+inline fun <T : JsAny> `:not`(
     selector: String,
     block: T.() -> Unit,
 ) {
@@ -293,7 +293,7 @@ inline fun <T : Any> `:not`(
 }
 
 context(_: Rules<T>)
-inline fun <T : Any> `:nth-child`(
+inline fun <T : JsAny> `:nth-child`(
     selector: Selector,
     block: T.() -> Unit,
 ) {
@@ -301,7 +301,7 @@ inline fun <T : Any> `:nth-child`(
 }
 
 context(_: Rules<T>)
-inline fun <T : Any> `:nth-child`(
+inline fun <T : JsAny> `:nth-child`(
     selector: String,
     block: T.() -> Unit,
 ) {
@@ -309,7 +309,7 @@ inline fun <T : Any> `:nth-child`(
 }
 
 context(_: Rules<T>)
-inline fun <T : Any> `:nth-last-child`(
+inline fun <T : JsAny> `:nth-last-child`(
     selector: Selector,
     block: T.() -> Unit,
 ) {
@@ -317,7 +317,7 @@ inline fun <T : Any> `:nth-last-child`(
 }
 
 context(_: Rules<T>)
-inline fun <T : Any> `:nth-last-child`(
+inline fun <T : JsAny> `:nth-last-child`(
     selector: String,
     block: T.() -> Unit,
 ) {
@@ -325,7 +325,7 @@ inline fun <T : Any> `:nth-last-child`(
 }
 
 context(_: Rules<T>)
-inline fun <T : Any> `:nth-last-of-type`(
+inline fun <T : JsAny> `:nth-last-of-type`(
     selector: Selector,
     block: T.() -> Unit,
 ) {
@@ -333,7 +333,7 @@ inline fun <T : Any> `:nth-last-of-type`(
 }
 
 context(_: Rules<T>)
-inline fun <T : Any> `:nth-last-of-type`(
+inline fun <T : JsAny> `:nth-last-of-type`(
     selector: String,
     block: T.() -> Unit,
 ) {
@@ -341,7 +341,7 @@ inline fun <T : Any> `:nth-last-of-type`(
 }
 
 context(_: Rules<T>)
-inline fun <T : Any> `:nth-of-type`(
+inline fun <T : JsAny> `:nth-of-type`(
     selector: Selector,
     block: T.() -> Unit,
 ) {
@@ -349,7 +349,7 @@ inline fun <T : Any> `:nth-of-type`(
 }
 
 context(_: Rules<T>)
-inline fun <T : Any> `:nth-of-type`(
+inline fun <T : JsAny> `:nth-of-type`(
     selector: String,
     block: T.() -> Unit,
 ) {
@@ -357,7 +357,7 @@ inline fun <T : Any> `:nth-of-type`(
 }
 
 context(_: Rules<T>)
-inline fun <T : Any> `:state`(
+inline fun <T : JsAny> `:state`(
     selector: Selector,
     block: T.() -> Unit,
 ) {
@@ -365,7 +365,7 @@ inline fun <T : Any> `:state`(
 }
 
 context(_: Rules<T>)
-inline fun <T : Any> `:state`(
+inline fun <T : JsAny> `:state`(
     selector: String,
     block: T.() -> Unit,
 ) {
@@ -373,7 +373,7 @@ inline fun <T : Any> `:state`(
 }
 
 context(_: Rules<T>)
-inline fun <T : Any> `:where`(
+inline fun <T : JsAny> `:where`(
     selector: Selector,
     block: T.() -> Unit,
 ) {
@@ -381,7 +381,7 @@ inline fun <T : Any> `:where`(
 }
 
 context(_: Rules<T>)
-inline fun <T : Any> `:where`(
+inline fun <T : JsAny> `:where`(
     selector: String,
     block: T.() -> Unit,
 ) {

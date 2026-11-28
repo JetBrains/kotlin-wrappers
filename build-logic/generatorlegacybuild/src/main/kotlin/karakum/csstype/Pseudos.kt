@@ -26,7 +26,7 @@ internal fun convertAdvancedPseudo(
         .joinToString("\n\n") { type ->
             """
             context(_: Rules<T>)
-            inline fun <T : Any> `$selector`(
+            inline fun <T : JsAny> `$selector`(
                 selector: $type,
                 block: T.() -> Unit,
             ) {
