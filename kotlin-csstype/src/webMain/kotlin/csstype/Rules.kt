@@ -7,6 +7,11 @@ import web.cssom.*
 external interface Rules<T : Any> :
     Record<Selector, Any>
 
+inline fun <T : Any> Rules(
+    block: Rules<T>.() -> Unit,
+): Rules<T> =
+    unsafeJso(block)
+
 typealias RuleBuilder<T> = Rules<T>
 
 context(builder: RuleBuilder<T>)
