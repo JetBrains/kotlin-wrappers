@@ -12,8 +12,6 @@ inline fun <T : Any> Rules(
 ): Rules<T> =
     unsafeJso(block)
 
-typealias RuleBuilder<T> = Rules<T>
-
 context(rules: Rules<T>)
 inline fun <T : Any> `@container`(
     query: ContainerQuery,

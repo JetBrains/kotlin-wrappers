@@ -2,9 +2,9 @@
 
 package mui.system
 
-import csstype.RuleBuilder
+import csstype.Rules
 import react.CSSProperties
 
 external interface SystemStyleObject<T : Theme> :
     CSSProperties,
-    RuleBuilder<SystemStyleObject<T>>
+    Rules<SystemStyleObject<T>>
