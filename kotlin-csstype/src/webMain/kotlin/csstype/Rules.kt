@@ -14,21 +14,21 @@ inline fun <T : Any> Rules(
 
 typealias RuleBuilder<T> = Rules<T>
 
-context(builder: RuleBuilder<T>)
+context(rules: Rules<T>)
 inline fun <T : Any> `@container`(
     query: ContainerQuery,
     block: T.() -> Unit,
 ) {
-    builder[Selector("@container $query")] = unsafeJso(block)
+    rules[Selector("@container $query")] = unsafeJso(block)
 }
 
-context(builder: RuleBuilder<T>)
+context(rules: Rules<T>)
 inline fun <T : Any> `@container`(
     containerName: ContainerName,
     query: ContainerQuery,
     block: T.() -> Unit,
 ) {
-    builder[Selector("@container $containerName $query")] = unsafeJso(block)
+    rules[Selector("@container $containerName $query")] = unsafeJso(block)
 }
 
 context(rules: Rules<*>)
@@ -38,43 +38,43 @@ inline fun `@font-face`(
     rules[Selector("@font-face")] = unsafeJso(block)
 }
 
-context(builder: RuleBuilder<T>)
+context(rules: Rules<T>)
 inline fun <T : Any> `@media`(
     query: MediaQuery,
     block: T.() -> Unit,
 ) {
-    builder[Selector("@media $query")] = unsafeJso(block)
+    rules[Selector("@media $query")] = unsafeJso(block)
 }
 
-context(builder: RuleBuilder<T>)
+context(rules: Rules<T>)
 inline fun <T : Any> `@view-transition`(
     block: ViewTransition.() -> Unit,
 ) {
-    builder[Selector("@view-transition")] = unsafeJso(block)
+    rules[Selector("@view-transition")] = unsafeJso(block)
 }
 
-context(builder: RuleBuilder<T>)
+context(rules: Rules<T>)
 inline operator fun <T : Any> Selector.invoke(
     block: T.() -> Unit,
 ) {
-    builder[this] = unsafeJso(block)
+    rules[this] = unsafeJso(block)
 }
 
-context(builder: RuleBuilder<T>)
+context(_: Rules<T>)
 inline operator fun <T : Any> ClassName.invoke(
     block: T.() -> Unit,
 ) {
     Selector(".$this")(block)
 }
 
-context(builder: RuleBuilder<T>)
+context(_: Rules<T>)
 inline operator fun <T : Any> String.invoke(
     block: T.() -> Unit,
 ) {
     Selector(this)(block)
 }
 
-context(_: RuleBuilder<T>)
+context(_: Rules<T>)
 inline fun <T : Any> and(
     className: ClassName,
     block: T.() -> Unit,
