@@ -1,10 +1,6 @@
 // Automatically generated - do not modify!
 
-package csstype
-
-import web.cssom.Rules
-import web.cssom.Selector
-import web.cssom.invoke
+package web.cssom
 
 context(_: Rules<T>)
 inline fun <T : JsAny> `::cue`(

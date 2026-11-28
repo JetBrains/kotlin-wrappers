@@ -9,9 +9,7 @@ import karakum.common.writeCode
 import java.io.File
 
 private val CSSTYPE_TYPES = setOf(
-    "AdvancedPseudos",
     "Properties",
-    "PseudosRuleBuilder",
 )
 
 private val CSSTYPE_IMPORTS = """
