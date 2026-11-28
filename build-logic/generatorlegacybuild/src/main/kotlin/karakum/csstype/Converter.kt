@@ -4,7 +4,6 @@ import karakum.common.ConversionResult
 import java.io.File
 
 internal const val SELECTOR: String = "Selector"
-internal const val CUSTOM_PROPERTIES: String = "CustomProperties"
 
 internal fun convertDefinitions(
     definitionsFile: File,
@@ -520,9 +519,6 @@ private fun convertInterface(
             .splitToSequence(",")
             .map { it.trim() }
             .filter { "Vendor" !in it && "Obsolete" !in it && "Svg" !in it }
-
-        if (name == "Properties")
-            parents += CUSTOM_PROPERTIES
 
         val parentTypes = parents.joinToString(",\n")
 
