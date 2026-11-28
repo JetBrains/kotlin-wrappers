@@ -4,16 +4,16 @@ import js.objects.Record
 import js.objects.unsafeJso
 import web.cssom.*
 
-external interface Rules<T : Any> :
+external interface Rules<T : JsAny> :
     Record<Selector, Any>
 
-inline fun <T : Any> Rules(
+inline fun <T : JsAny> Rules(
     block: Rules<T>.() -> Unit,
 ): Rules<T> =
     unsafeJso(block)
 
 context(rules: Rules<T>)
-inline fun <T : Any> `@container`(
+inline fun <T : JsAny> `@container`(
     query: ContainerQuery,
     block: T.() -> Unit,
 ) {
@@ -21,7 +21,7 @@ inline fun <T : Any> `@container`(
 }
 
 context(rules: Rules<T>)
-inline fun <T : Any> `@container`(
+inline fun <T : JsAny> `@container`(
     containerName: ContainerName,
     query: ContainerQuery,
     block: T.() -> Unit,
@@ -37,7 +37,7 @@ inline fun `@font-face`(
 }
 
 context(rules: Rules<T>)
-inline fun <T : Any> `@media`(
+inline fun <T : JsAny> `@media`(
     query: MediaQuery,
     block: T.() -> Unit,
 ) {
@@ -45,35 +45,35 @@ inline fun <T : Any> `@media`(
 }
 
 context(rules: Rules<T>)
-inline fun <T : Any> `@view-transition`(
+inline fun <T : JsAny> `@view-transition`(
     block: ViewTransition.() -> Unit,
 ) {
     rules[Selector("@view-transition")] = unsafeJso(block)
 }
 
 context(rules: Rules<T>)
-inline operator fun <T : Any> Selector.invoke(
+inline operator fun <T : JsAny> Selector.invoke(
     block: T.() -> Unit,
 ) {
     rules[this] = unsafeJso(block)
 }
 
 context(_: Rules<T>)
-inline operator fun <T : Any> ClassName.invoke(
+inline operator fun <T : JsAny> ClassName.invoke(
     block: T.() -> Unit,
 ) {
     Selector(".$this")(block)
 }
 
 context(_: Rules<T>)
-inline operator fun <T : Any> String.invoke(
+inline operator fun <T : JsAny> String.invoke(
     block: T.() -> Unit,
 ) {
     Selector(this)(block)
 }
 
 context(_: Rules<T>)
-inline fun <T : Any> and(
+inline fun <T : JsAny> and(
     className: ClassName,
     block: T.() -> Unit,
 ) {
