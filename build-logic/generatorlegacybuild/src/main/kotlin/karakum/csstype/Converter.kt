@@ -513,7 +513,7 @@ private fun convertInterface(
 
     if (extends.isNotEmpty()) {
         val annotations = when (name) {
-            "Properties" -> "@CssDsl\n"
+            "StandardProperties" -> "@CssDsl\n"
             else -> ""
         }
 
