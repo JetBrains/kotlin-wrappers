@@ -1,3 +1,30 @@
+## 2026.11.5
+
+**BREAKING CHANGE**
+
+All CSSOM pseudo class selectors now use original names (`hover` -> `:hover`).
+Selectors declared on top level in package `web.cssom` (required for WasmJS support).
+Previous solution (without additional imports) wasn't compatible with WasmJS.
+Now with [context parameters](https://kotlinlang.org/docs/context-parameters.html) valid and more flexible support is
+possible.
+
+```kotlin
+import web.cssom.*
+
+div {
+    css {
+        // before
+        hover { /* ... */ }
+
+        // after
+        `:hover` { /* ... */ }
+
+        // after fix for #2933
+        `&:hover` { /* ... */ }
+    }
+}
+```
+
 ## 2026.9.3
 
 **BREAKING CHANGE**
