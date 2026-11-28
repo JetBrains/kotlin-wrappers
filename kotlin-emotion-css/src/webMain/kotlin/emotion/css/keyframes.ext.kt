@@ -1,11 +1,11 @@
 package emotion.css
 
-import csstype.CssDsl
 import csstype.Properties
 import js.objects.Record
 import js.objects.recordOf
 import js.objects.unsafeJso
 import web.cssom.AnimationName
+import web.cssom.CssDsl
 import web.cssom.Percentage
 import web.cssom.pct
 

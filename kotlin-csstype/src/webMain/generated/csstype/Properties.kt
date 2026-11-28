@@ -2,6 +2,7 @@
 
 package csstype
 
+import web.cssom.CssDsl
 import web.cssom.CustomProperties
 import web.cssom.StandardProperties
 

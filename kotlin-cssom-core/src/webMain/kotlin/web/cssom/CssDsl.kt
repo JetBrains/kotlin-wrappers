@@ -1,4 +1,4 @@
-package csstype
+package web.cssom
 
 import js.objects.JsoDsl
 
