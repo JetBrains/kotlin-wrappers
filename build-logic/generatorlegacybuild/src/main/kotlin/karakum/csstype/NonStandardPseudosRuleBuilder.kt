@@ -42,8 +42,6 @@ private val NON_STANDARD_PSEUDO_SIMPLE_ELEMENTS = listOf(
 
 // language=Kotlin
 private val BODY = """
-import csstype.$RULE_BUILDER
-
 ${
     NON_STANDARD_PSEUDO_SIMPLE_ELEMENTS.joinToString("\n\n") { name ->
         """

@@ -8,7 +8,7 @@ internal fun convertPseudos(
 ): ConversionResult =
     when (name) {
         "SimplePseudos" -> convertPseudos("SimplePseudoClasses", source, ::convertSimplePseudo)
-        "AdvancedPseudos" -> convertPseudos("$name$RULE_BUILDER", source, ::convertAdvancedPseudo)
+        "AdvancedPseudos" -> convertPseudos("${name}RuleBuilder", source, ::convertAdvancedPseudo)
         else -> TODO("Method for `$name`")
     }
 
