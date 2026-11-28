@@ -4,8 +4,8 @@ plugins {
 
 kotlin {
     sourceSets.webMain.dependencies {
+        api(projects.kotlinCssomCore)
         api(projects.kotlinCsstype)
-        api(projects.kotlinBrowser)
         api(projects.kotlinEmotionCss)
         api(projects.kotlinEmotionUtils)
         api(projects.kotlinReact)
