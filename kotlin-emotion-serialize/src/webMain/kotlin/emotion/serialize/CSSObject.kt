@@ -1,7 +1,7 @@
 package emotion.serialize
 
 import csstype.Properties
-import csstype.Rules
+import web.cssom.Rules
 
 external interface CSSObject :
     Properties,

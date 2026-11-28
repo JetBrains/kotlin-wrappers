@@ -2,8 +2,8 @@
 
 package mui.system
 
-import csstype.Rules
 import react.CSSProperties
+import web.cssom.Rules
 
 external interface SystemStyleObject<T : Theme> :
     CSSProperties,

@@ -2,10 +2,10 @@
 
 package emotion.react
 
-import csstype.Rules
 import emotion.serialize.CSSObject
 import react.FC
 import react.Props
+import web.cssom.Rules
 
 external interface GlobalProps : Props {
     var styles: Rules<CSSObject>

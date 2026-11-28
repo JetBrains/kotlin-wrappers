@@ -1,6 +1,5 @@
 package example.table
 
-import csstype.invoke
 import emotion.styled.styled
 import example.entities.Photo
 import example.table.base.TableBase

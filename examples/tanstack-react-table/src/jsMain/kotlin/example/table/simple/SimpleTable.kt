@@ -1,6 +1,5 @@
 package example.table.simple
 
-import csstype.invoke
 import emotion.react.css
 import example.table.base.TableInstance
 import example.theme.Theme

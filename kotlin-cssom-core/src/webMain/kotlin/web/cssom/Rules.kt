@@ -1,11 +1,10 @@
-package csstype
+package web.cssom
 
 import js.objects.Record
 import js.objects.unsafeJso
-import web.cssom.*
 
 external interface Rules<T : JsAny> :
-    Record<Selector, Any>
+    Record<Selector, JsAny>
 
 inline fun <T : JsAny> Rules(
     block: Rules<T>.() -> Unit,

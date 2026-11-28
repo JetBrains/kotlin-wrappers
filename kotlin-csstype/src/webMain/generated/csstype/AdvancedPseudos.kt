@@ -2,7 +2,9 @@
 
 package csstype
 
+import web.cssom.Rules
 import web.cssom.Selector
+import web.cssom.invoke
 
 context(_: Rules<T>)
 inline fun <T : JsAny> `::cue`(
