@@ -2,8 +2,8 @@
 
 package muix.tree.view
 
-import web.cssom.CustomPropertyName
 import web.cssom.Length
+import web.cssom.PropertyName
 
 /**
  * The CSS custom properties the Tree View sets at runtime, for styles that need to read them: the root carries
@@ -14,20 +14,20 @@ object TreeViewCssVars {
     /**
      * `--TreeView-itemChildrenIndentation`: the `itemChildrenIndentation` prop as a length (`24` becomes `24px`).
      */
-    val itemChildrenIndentation: CustomPropertyName<Length> =
-        CustomPropertyName("--TreeView-itemChildrenIndentation")
+    val itemChildrenIndentation: PropertyName<Length> =
+        PropertyName("--TreeView-itemChildrenIndentation")
 
     /**
      * `--TreeView-itemDepth`: the zero-based depth of the item, a plain number.
      */
-    val itemDepth: CustomPropertyName<Double> =
-        CustomPropertyName("--TreeView-itemDepth")
+    val itemDepth: PropertyName<Double> =
+        PropertyName("--TreeView-itemDepth")
 
     /**
      * `--TreeView-itemHeight`: the `itemHeight` prop as a length; only set when the prop is.
      */
-    val itemHeight: CustomPropertyName<Length> =
-        CustomPropertyName("--TreeView-itemHeight")
+    val itemHeight: PropertyName<Length> =
+        PropertyName("--TreeView-itemHeight")
 }
 
 /**

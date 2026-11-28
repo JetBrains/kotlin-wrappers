@@ -1,10 +1,3 @@
 package web.cssom
 
-import js.reflect.unsafeCast
-
-sealed external interface CustomPropertyName<T : JsAny>
-
-inline fun <T : JsAny> CustomPropertyName(
-    value: String,
-): CustomPropertyName<T> =
-    unsafeCast(value)
+typealias CustomPropertyName<T> = PropertyName<T>
