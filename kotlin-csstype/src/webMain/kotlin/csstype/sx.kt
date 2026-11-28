@@ -7,7 +7,7 @@ inline val ElementCSSInlineStyle.sx: Properties
     get() = unsafeCast(style)
 
 inline fun ElementCSSInlineStyle.sx(
-    block: @CssDsl Properties.() -> Unit,
+    block: Properties.() -> Unit,
 ) {
     block(sx)
 }
