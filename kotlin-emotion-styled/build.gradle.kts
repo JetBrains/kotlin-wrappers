@@ -4,8 +4,8 @@ plugins {
 
 kotlin {
     sourceSets.webMain.dependencies {
-        api(projects.kotlinCsstype)
         api(projects.kotlinEmotionReact)
+        api(projects.kotlinEmotionSerialize)
         api(projects.kotlinReact)
 
         npm(jspkg.emotion.styled)

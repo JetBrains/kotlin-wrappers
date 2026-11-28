@@ -4,6 +4,7 @@ plugins {
 
 kotlin {
     sourceSets.webMain.dependencies {
+        api(projects.kotlinCssomCore)
         api(projects.kotlinCsstype)
 
         npm(jspkg.emotion.serialize)
