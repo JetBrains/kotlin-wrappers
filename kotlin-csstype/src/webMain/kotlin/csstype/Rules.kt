@@ -4,10 +4,10 @@ import js.objects.Record
 import js.objects.unsafeJso
 import web.cssom.*
 
-typealias Rules = Record<Selector, Any>
+external interface Rules<T : Any> :
+    Record<Selector, Any>
 
-external interface RuleBuilder<T : Any> :
-    Rules
+typealias RuleBuilder<T> = Rules<T>
 
 context(builder: RuleBuilder<T>)
 inline fun <T : Any> `@container`(
@@ -26,7 +26,7 @@ inline fun <T : Any> `@container`(
     builder[Selector("@container $containerName $query")] = unsafeJso(block)
 }
 
-context(rules: Rules)
+context(rules: Rules<*>)
 inline fun `@font-face`(
     block: FontFace.() -> Unit,
 ) {
