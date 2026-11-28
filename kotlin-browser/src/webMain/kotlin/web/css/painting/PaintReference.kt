@@ -3,13 +3,14 @@ package web.css.painting
 import js.array.ReadonlyArray
 import js.reflect.JsClass
 import js.reflect.unsafeCast
+import web.cssom.PropertyName
 import web.experimental.ExperimentalWebApi
 
 @ExperimentalWebApi
 open class PaintReference
 protected constructor(
     val value: JsClass<Paint>,
-    inputProperties: ReadonlyArray<JsAny /* PropertyName<*> | CustomPropertyName<*> */>? = null,
+    inputProperties: ReadonlyArray<PropertyName<*>>? = null,
     inputArguments: ReadonlyArray<JsString>? = null,
     contextOptions: PaintRenderingContext2DSettings? = null,
 ) {
