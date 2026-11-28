@@ -2,10 +2,10 @@ package csstype
 
 import js.reflect.unsafeCast
 import web.cssom.CSSStyleDeclaration
-import web.cssom.CustomPropertyName
+import web.cssom.PropertyName
 
 operator fun <T : Any> CSSStyleDeclaration.get(
-    name: CustomPropertyName<T>,
+    name: PropertyName<T>,
 ): T? {
     val value = getPropertyValue(
         property = unsafeCast(name),
@@ -17,7 +17,7 @@ operator fun <T : Any> CSSStyleDeclaration.get(
 }
 
 inline operator fun <T : Any> CSSStyleDeclaration.set(
-    name: CustomPropertyName<T>,
+    name: PropertyName<T>,
     value: T?,
 ) {
     setProperty(
