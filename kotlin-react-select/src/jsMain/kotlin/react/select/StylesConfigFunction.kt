@@ -1,6 +1,6 @@
 package react.select
 
-import csstype.PropertiesBuilder
+import emotion.serialize.CSSObject
 import js.objects.Object
 import js.objects.unsafeJso
 import js.reflect.unsafeCast
@@ -12,7 +12,7 @@ typealias StylesConfigFunction<P /* Props */> = (
 ) -> CSSObjectWithLabel
 
 fun <P : Props> Styles(
-    block: /* CSSObjectWithLabel */ PropertiesBuilder.(props: P) -> Unit,
+    block: /* CSSObjectWithLabel */ CSSObject.(props: P) -> Unit,
 ): StylesConfigFunction<P> {
     return { base, props ->
         val result = Object.assign(unsafeJso(), base)

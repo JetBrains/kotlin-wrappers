@@ -4,6 +4,7 @@ plugins {
 
 kotlin {
     sourceSets.webMain.dependencies {
+        api(projects.kotlinEmotionSerialize)
         api(projects.kotlinReact)
         api(projects.kotlinReactDom)
 

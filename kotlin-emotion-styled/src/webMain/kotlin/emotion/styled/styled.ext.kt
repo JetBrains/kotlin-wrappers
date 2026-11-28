@@ -1,7 +1,7 @@
 package emotion.styled
 
-import csstype.PropertiesBuilder
 import emotion.react.Theme
+import emotion.serialize.CSSObject
 import js.objects.Object
 import js.objects.unsafeJso
 import react.ElementType
@@ -13,10 +13,10 @@ private inline fun <T : Theme> Props.getTheme(): T =
 
 fun <P : PropsWithClassName, T : Theme> ElementType<P>.styledWithTheme(
     options: StyledOptions?,
-    block: PropertiesBuilder.(P, T) -> Unit,
+    block: CSSObject.(P, T) -> Unit,
 ): StyledComponent<P> {
     val style = { props: P ->
-        val builder: PropertiesBuilder = unsafeJso()
+        val builder: CSSObject = unsafeJso()
         block(builder, props, props.getTheme())
         builder
     }
@@ -31,18 +31,18 @@ fun <P : PropsWithClassName, T : Theme> ElementType<P>.styledWithTheme(
 }
 
 fun <P : PropsWithClassName, T : Theme> ElementType<P>.styledWithTheme(
-    block: PropertiesBuilder.(P, T) -> Unit,
+    block: CSSObject.(P, T) -> Unit,
 ): StyledComponent<P> =
     styledWithTheme(null, block)
 
 fun <P : PropsWithClassName> ElementType<P>.styled(
     options: StyledOptions?,
-    block: PropertiesBuilder.(P) -> Unit,
+    block: CSSObject.(P) -> Unit,
 ): StyledComponent<P> =
     styledWithTheme(options) { props, _: Theme -> block(props) }
 
 fun <P : PropsWithClassName> ElementType<P>.styled(
-    block: PropertiesBuilder.(P) -> Unit,
+    block: CSSObject.(P) -> Unit,
 ): StyledComponent<P> =
     styled(null, block)
 
