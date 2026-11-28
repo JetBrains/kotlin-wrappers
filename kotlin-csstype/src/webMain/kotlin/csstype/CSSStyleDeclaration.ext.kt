@@ -1,27 +1,21 @@
 package csstype
 
-import js.reflect.unsafeCast
+import js.reflect.upcast
 import web.cssom.CSSStyleDeclaration
 import web.cssom.PropertyName
 
 operator fun <T : Any> CSSStyleDeclaration.get(
     name: PropertyName<T>,
-): T? {
-    val value = getPropertyValue(
-        property = unsafeCast(name),
-    )
-
-    return if (value.isNotEmpty()) {
-        unsafeCast(value)
-    } else null
-}
+): T? =
+    getPropertyValue(name)
+        .takeIf { upcast<Any>() != "" }
 
 inline operator fun <T : Any> CSSStyleDeclaration.set(
     name: PropertyName<T>,
     value: T?,
 ) {
     setProperty(
-        property = unsafeCast(name),
-        value = unsafeCast(value),
+        property = name,
+        value = value,
     )
 }
