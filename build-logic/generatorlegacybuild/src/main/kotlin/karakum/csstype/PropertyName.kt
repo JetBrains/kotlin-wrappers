@@ -5,7 +5,7 @@ import karakum.common.JsUnionConverter.unionBodyByConstants
 import karakum.common.UnionConstant
 import karakum.common.kebabToCamel
 
-private const val PROPERTY_NAME = "PropertyName"
+internal const val PROPERTY_NAME = "PropertyName"
 
 internal fun PropertyName(
     contentMap: Map<String, String>,

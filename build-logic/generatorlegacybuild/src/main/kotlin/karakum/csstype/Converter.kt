@@ -4,7 +4,6 @@ import karakum.common.ConversionResult
 import java.io.File
 
 internal const val SELECTOR: String = "Selector"
-internal const val CUSTOM_PROPERTY_NAME: String = "CustomPropertyName"
 internal const val CUSTOM_PROPERTIES: String = "CustomProperties"
 
 internal fun convertDefinitions(

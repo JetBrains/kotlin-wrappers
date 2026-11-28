@@ -26,12 +26,12 @@ inline fun url(
     unsafeCast("url($value)")
 
 inline fun <T : JsAny> `var`(
-    name: CustomPropertyName<T>,
+    name: PropertyName<T>,
 ): T =
     unsafeCast("var($name)")
 
 inline fun <T : JsAny> `var`(
-    name: CustomPropertyName<T>,
+    name: PropertyName<T>,
     fallback: T,
 ): T =
     unsafeCast("var($name,$fallback)")
