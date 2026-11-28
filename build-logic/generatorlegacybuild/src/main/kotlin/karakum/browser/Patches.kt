@@ -560,6 +560,28 @@ private fun String.applyPerformanceFixes(): String =
                 "    type?: PerformanceEntryType<*>;",
             )
         }
+        .patchInterface("CSSStyleDeclarationBase") {
+            it.replace(
+                "\n    getPropertyPriority(property: string): string;",
+                "\n    getPropertyPriority(property: PropertyName<*>): string;" +
+                        "\n    getPropertyPriority(property: string): string;",
+            )
+                .replace(
+                    "\n    getPropertyValue(property: string): string;",
+                    "\n    getPropertyValue<T extends JsAny>(property: PropertyName<T>): T;" +
+                            "\n    getPropertyValue(property: string): string;",
+                )
+                .replace(
+                    "\n    removeProperty(property: string): string;",
+                    "\n    removeProperty<T extends JsAny>(property: PropertyName<T>): T;" +
+                            "\n    removeProperty(property: string): string;",
+                )
+                .replace(
+                    "\n    setProperty(property: string, value: string | null, priority?: string): void;",
+                    "\n    setProperty<T extends JsAny>(property: PropertyName<T>, value: T | null, priority?: string): void;" +
+                            "\n    setProperty(property: string, value: string | null, priority?: string): void;",
+                )
+        }
 
 internal val DOM_GEOMETRY_ALIASES = listOf(
     "DOMQuadInit" to "DOMQuad",

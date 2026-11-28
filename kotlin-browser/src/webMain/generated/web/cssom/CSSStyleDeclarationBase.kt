@@ -42,6 +42,7 @@ external interface CSSStyleDeclarationBase :
      *
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSStyleDeclaration/getPropertyPriority)
      */
+    fun getPropertyPriority(property: PropertyName<*>): String
     fun getPropertyPriority(property: String): String
 
     /**
@@ -49,6 +50,7 @@ external interface CSSStyleDeclarationBase :
      *
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSStyleDeclaration/getPropertyValue)
      */
+    fun <T : JsAny> getPropertyValue(property: PropertyName<T>): T
     fun getPropertyValue(property: String): String
 
     /**
@@ -64,6 +66,9 @@ external interface CSSStyleDeclarationBase :
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSStyleDeclaration/removeProperty)
      */
     @JsThrows(NoModificationAllowedError::class)
+    fun <T : JsAny> removeProperty(property: PropertyName<T>): T
+
+    @JsThrows(NoModificationAllowedError::class)
     fun removeProperty(property: String): String
 
     /**
@@ -71,6 +76,13 @@ external interface CSSStyleDeclarationBase :
      *
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSStyleDeclaration/setProperty)
      */
+    @JsThrows(NoModificationAllowedError::class)
+    fun <T : JsAny> setProperty(
+        property: PropertyName<T>,
+        value: T?,
+        priority: String = definedExternally,
+    )
+
     @JsThrows(NoModificationAllowedError::class)
     fun setProperty(
         property: String,

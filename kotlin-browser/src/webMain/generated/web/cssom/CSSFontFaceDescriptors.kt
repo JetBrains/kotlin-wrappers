@@ -35,10 +35,19 @@ private constructor() :
     override var cssText: String
     override val length: Int
     override val parentRule: CSSRule?
+    override fun getPropertyPriority(property: PropertyName<*>): String
     override fun getPropertyPriority(property: String): String
+    override fun <T : JsAny> getPropertyValue(property: PropertyName<T>): T
     override fun getPropertyValue(property: String): String
     override fun item(index: Int): String
+    override fun <T : JsAny> removeProperty(property: PropertyName<T>): T
     override fun removeProperty(property: String): String
+    override fun <T : JsAny> setProperty(
+        property: PropertyName<T>,
+        value: T?,
+        priority: String,
+    )
+
     override fun setProperty(
         property: String,
         value: String?,
