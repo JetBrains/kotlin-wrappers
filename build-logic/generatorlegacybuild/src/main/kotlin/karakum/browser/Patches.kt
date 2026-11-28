@@ -582,6 +582,12 @@ private fun String.applyPerformanceFixes(): String =
                             "\n    setProperty(property: string, value: string | null, priority?: string): void;",
                 )
         }
+        // preparing for renaming `GPUCanvasToneMapping` -> `CanvasToneMapping`
+        // https://github.com/w3c/webref/commit/7e2fb086cc39a31d00e2c445a7091768644c70dc
+        .let {
+            it.replace("GPUCanvasToneMapping", "CanvasToneMapping")
+                .also { result -> require(result != it) { "`GPUCanvasToneMapping` isn't detected!" } }
+        }
 
 internal val DOM_GEOMETRY_ALIASES = listOf(
     "DOMQuadInit" to "DOMQuad",

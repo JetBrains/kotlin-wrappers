@@ -4,6 +4,7 @@ package web.gpu
 
 import js.array.ReadonlyArray
 import kotlinx.js.JsPlainObject
+import web.canvas.CanvasToneMapping
 import web.images.PredefinedColorSpace
 
 /**
@@ -34,7 +35,7 @@ external interface GPUCanvasConfiguration {
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/GPUCanvasContext/configure#tonemapping)
      */
-    var toneMapping: GPUCanvasToneMapping?
+    var toneMapping: CanvasToneMapping?
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/GPUCanvasContext/configure#usage)

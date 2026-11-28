@@ -116,6 +116,7 @@ private val DEFAULT_IMPORTS = Imports(
     "web.buffer.BinaryType",
     "web.canvas.CanvasImageSource",
     "web.canvas.CanvasRenderingContext2D",
+    "web.canvas.CanvasToneMapping",
     "web.canvas.OffscreenCanvas",
     "web.canvas.OffscreenCanvasRenderingContext2D",
     "web.codecs.EncodedVideoChunkType",

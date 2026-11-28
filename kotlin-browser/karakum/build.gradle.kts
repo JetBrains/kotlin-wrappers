@@ -63,6 +63,10 @@ object Includes {
         "web/streams",
         "web/url",
 
+        // for WebGPU
+        "web/canvas/CanvasToneMapping.kt",
+        "web/canvas/CanvasToneMappingMode.kt",
+
         // markers
         "web/canvas/CanvasImageSource.kt",
         "web/gl/TexImageSource.kt",
