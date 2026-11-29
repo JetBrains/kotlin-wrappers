@@ -2,6 +2,9 @@
 
 package web.cssom
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::cue)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `&::cue`(
     selector: Selector,
@@ -10,6 +13,9 @@ inline fun <T : JsAny> `&::cue`(
     "&::cue($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::cue)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `&::cue`(
     selector: String,
@@ -18,6 +24,9 @@ inline fun <T : JsAny> `&::cue`(
     "&::cue($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::cue)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `::cue`(
     selector: Selector,
@@ -26,6 +35,9 @@ inline fun <T : JsAny> `::cue`(
     "::cue($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::cue)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `::cue`(
     selector: String,
@@ -34,6 +46,9 @@ inline fun <T : JsAny> `::cue`(
     "::cue($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::cue-region)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `&::cue-region`(
     selector: Selector,
@@ -42,6 +57,9 @@ inline fun <T : JsAny> `&::cue-region`(
     "&::cue-region($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::cue-region)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `&::cue-region`(
     selector: String,
@@ -50,6 +68,9 @@ inline fun <T : JsAny> `&::cue-region`(
     "&::cue-region($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::cue-region)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `::cue-region`(
     selector: Selector,
@@ -58,6 +79,9 @@ inline fun <T : JsAny> `::cue-region`(
     "::cue-region($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::cue-region)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `::cue-region`(
     selector: String,
@@ -66,6 +90,9 @@ inline fun <T : JsAny> `::cue-region`(
     "::cue-region($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::highlight)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `&::highlight`(
     selector: Selector,
@@ -74,6 +101,9 @@ inline fun <T : JsAny> `&::highlight`(
     "&::highlight($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::highlight)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `&::highlight`(
     selector: String,
@@ -82,6 +112,9 @@ inline fun <T : JsAny> `&::highlight`(
     "&::highlight($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::highlight)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `::highlight`(
     selector: Selector,
@@ -90,6 +123,9 @@ inline fun <T : JsAny> `::highlight`(
     "::highlight($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::highlight)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `::highlight`(
     selector: String,
@@ -98,6 +134,9 @@ inline fun <T : JsAny> `::highlight`(
     "::highlight($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::part)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `&::part`(
     selector: Selector,
@@ -106,6 +145,9 @@ inline fun <T : JsAny> `&::part`(
     "&::part($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::part)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `&::part`(
     selector: String,
@@ -114,6 +156,9 @@ inline fun <T : JsAny> `&::part`(
     "&::part($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::part)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `::part`(
     selector: Selector,
@@ -122,6 +167,9 @@ inline fun <T : JsAny> `::part`(
     "::part($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::part)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `::part`(
     selector: String,
@@ -130,6 +178,9 @@ inline fun <T : JsAny> `::part`(
     "::part($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::picker)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `&::picker`(
     selector: Selector,
@@ -138,6 +189,9 @@ inline fun <T : JsAny> `&::picker`(
     "&::picker($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::picker)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `&::picker`(
     selector: String,
@@ -146,6 +200,9 @@ inline fun <T : JsAny> `&::picker`(
     "&::picker($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::picker)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `::picker`(
     selector: Selector,
@@ -154,6 +211,9 @@ inline fun <T : JsAny> `::picker`(
     "::picker($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::picker)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `::picker`(
     selector: String,
@@ -162,6 +222,9 @@ inline fun <T : JsAny> `::picker`(
     "::picker($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::slotted)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `&::slotted`(
     selector: Selector,
@@ -170,6 +233,9 @@ inline fun <T : JsAny> `&::slotted`(
     "&::slotted($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::slotted)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `&::slotted`(
     selector: String,
@@ -178,6 +244,9 @@ inline fun <T : JsAny> `&::slotted`(
     "&::slotted($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::slotted)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `::slotted`(
     selector: Selector,
@@ -186,6 +255,9 @@ inline fun <T : JsAny> `::slotted`(
     "::slotted($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::slotted)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `::slotted`(
     selector: String,
@@ -194,6 +266,9 @@ inline fun <T : JsAny> `::slotted`(
     "::slotted($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::view-transition-group)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `&::view-transition-group`(
     selector: Selector,
@@ -202,6 +277,9 @@ inline fun <T : JsAny> `&::view-transition-group`(
     "&::view-transition-group($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::view-transition-group)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `&::view-transition-group`(
     selector: String,
@@ -210,6 +288,9 @@ inline fun <T : JsAny> `&::view-transition-group`(
     "&::view-transition-group($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::view-transition-group)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `::view-transition-group`(
     selector: Selector,
@@ -218,6 +299,9 @@ inline fun <T : JsAny> `::view-transition-group`(
     "::view-transition-group($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::view-transition-group)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `::view-transition-group`(
     selector: String,
@@ -226,6 +310,9 @@ inline fun <T : JsAny> `::view-transition-group`(
     "::view-transition-group($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::view-transition-image-pair)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `&::view-transition-image-pair`(
     selector: Selector,
@@ -234,6 +321,9 @@ inline fun <T : JsAny> `&::view-transition-image-pair`(
     "&::view-transition-image-pair($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::view-transition-image-pair)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `&::view-transition-image-pair`(
     selector: String,
@@ -242,6 +332,9 @@ inline fun <T : JsAny> `&::view-transition-image-pair`(
     "&::view-transition-image-pair($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::view-transition-image-pair)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `::view-transition-image-pair`(
     selector: Selector,
@@ -250,6 +343,9 @@ inline fun <T : JsAny> `::view-transition-image-pair`(
     "::view-transition-image-pair($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::view-transition-image-pair)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `::view-transition-image-pair`(
     selector: String,
@@ -258,6 +354,9 @@ inline fun <T : JsAny> `::view-transition-image-pair`(
     "::view-transition-image-pair($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::view-transition-new)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `&::view-transition-new`(
     selector: Selector,
@@ -266,6 +365,9 @@ inline fun <T : JsAny> `&::view-transition-new`(
     "&::view-transition-new($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::view-transition-new)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `&::view-transition-new`(
     selector: String,
@@ -274,6 +376,9 @@ inline fun <T : JsAny> `&::view-transition-new`(
     "&::view-transition-new($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::view-transition-new)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `::view-transition-new`(
     selector: Selector,
@@ -282,6 +387,9 @@ inline fun <T : JsAny> `::view-transition-new`(
     "::view-transition-new($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::view-transition-new)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `::view-transition-new`(
     selector: String,
@@ -290,6 +398,9 @@ inline fun <T : JsAny> `::view-transition-new`(
     "::view-transition-new($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::view-transition-old)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `&::view-transition-old`(
     selector: Selector,
@@ -298,6 +409,9 @@ inline fun <T : JsAny> `&::view-transition-old`(
     "&::view-transition-old($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::view-transition-old)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `&::view-transition-old`(
     selector: String,
@@ -306,6 +420,9 @@ inline fun <T : JsAny> `&::view-transition-old`(
     "&::view-transition-old($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::view-transition-old)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `::view-transition-old`(
     selector: Selector,
@@ -314,6 +431,9 @@ inline fun <T : JsAny> `::view-transition-old`(
     "::view-transition-old($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::view-transition-old)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `::view-transition-old`(
     selector: String,
@@ -322,6 +442,9 @@ inline fun <T : JsAny> `::view-transition-old`(
     "::view-transition-old($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:active-view-transition-type)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `&:active-view-transition-type`(
     selector: Selector,
@@ -330,6 +453,9 @@ inline fun <T : JsAny> `&:active-view-transition-type`(
     "&:active-view-transition-type($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:active-view-transition-type)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `&:active-view-transition-type`(
     selector: String,
@@ -338,6 +464,9 @@ inline fun <T : JsAny> `&:active-view-transition-type`(
     "&:active-view-transition-type($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:active-view-transition-type)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `:active-view-transition-type`(
     selector: Selector,
@@ -346,6 +475,9 @@ inline fun <T : JsAny> `:active-view-transition-type`(
     ":active-view-transition-type($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:active-view-transition-type)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `:active-view-transition-type`(
     selector: String,
@@ -354,6 +486,9 @@ inline fun <T : JsAny> `:active-view-transition-type`(
     ":active-view-transition-type($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:dir)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `&:dir`(
     selector: Selector,
@@ -362,6 +497,9 @@ inline fun <T : JsAny> `&:dir`(
     "&:dir($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:dir)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `&:dir`(
     selector: String,
@@ -370,6 +508,9 @@ inline fun <T : JsAny> `&:dir`(
     "&:dir($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:dir)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `:dir`(
     selector: Selector,
@@ -378,6 +519,9 @@ inline fun <T : JsAny> `:dir`(
     ":dir($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:dir)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `:dir`(
     selector: String,
@@ -386,6 +530,9 @@ inline fun <T : JsAny> `:dir`(
     ":dir($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:has)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `&:has`(
     selector: Selector,
@@ -394,6 +541,9 @@ inline fun <T : JsAny> `&:has`(
     "&:has($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:has)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `&:has`(
     selector: String,
@@ -402,6 +552,9 @@ inline fun <T : JsAny> `&:has`(
     "&:has($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:has)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `:has`(
     selector: Selector,
@@ -410,6 +563,9 @@ inline fun <T : JsAny> `:has`(
     ":has($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:has)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `:has`(
     selector: String,
@@ -418,6 +574,9 @@ inline fun <T : JsAny> `:has`(
     ":has($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:host)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `&:host`(
     selector: Selector,
@@ -426,6 +585,9 @@ inline fun <T : JsAny> `&:host`(
     "&:host($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:host)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `&:host`(
     selector: String,
@@ -434,6 +596,9 @@ inline fun <T : JsAny> `&:host`(
     "&:host($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:host)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `:host`(
     selector: Selector,
@@ -442,6 +607,9 @@ inline fun <T : JsAny> `:host`(
     ":host($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:host)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `:host`(
     selector: String,
@@ -450,6 +618,9 @@ inline fun <T : JsAny> `:host`(
     ":host($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:host-context)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `&:host-context`(
     selector: Selector,
@@ -458,6 +629,9 @@ inline fun <T : JsAny> `&:host-context`(
     "&:host-context($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:host-context)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `&:host-context`(
     selector: String,
@@ -466,6 +640,9 @@ inline fun <T : JsAny> `&:host-context`(
     "&:host-context($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:host-context)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `:host-context`(
     selector: Selector,
@@ -474,6 +651,9 @@ inline fun <T : JsAny> `:host-context`(
     ":host-context($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:host-context)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `:host-context`(
     selector: String,
@@ -482,6 +662,9 @@ inline fun <T : JsAny> `:host-context`(
     ":host-context($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:is)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `&:is`(
     selector: Selector,
@@ -490,6 +673,9 @@ inline fun <T : JsAny> `&:is`(
     "&:is($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:is)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `&:is`(
     selector: String,
@@ -498,6 +684,9 @@ inline fun <T : JsAny> `&:is`(
     "&:is($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:is)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `:is`(
     selector: Selector,
@@ -506,6 +695,9 @@ inline fun <T : JsAny> `:is`(
     ":is($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:is)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `:is`(
     selector: String,
@@ -514,6 +706,9 @@ inline fun <T : JsAny> `:is`(
     ":is($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:lang)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `&:lang`(
     selector: Selector,
@@ -522,6 +717,9 @@ inline fun <T : JsAny> `&:lang`(
     "&:lang($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:lang)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `&:lang`(
     selector: String,
@@ -530,6 +728,9 @@ inline fun <T : JsAny> `&:lang`(
     "&:lang($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:lang)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `:lang`(
     selector: Selector,
@@ -538,6 +739,9 @@ inline fun <T : JsAny> `:lang`(
     ":lang($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:lang)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `:lang`(
     selector: String,
@@ -546,6 +750,9 @@ inline fun <T : JsAny> `:lang`(
     ":lang($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:not)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `&:not`(
     selector: Selector,
@@ -554,6 +761,9 @@ inline fun <T : JsAny> `&:not`(
     "&:not($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:not)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `&:not`(
     selector: String,
@@ -562,6 +772,9 @@ inline fun <T : JsAny> `&:not`(
     "&:not($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:not)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `:not`(
     selector: Selector,
@@ -570,6 +783,9 @@ inline fun <T : JsAny> `:not`(
     ":not($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:not)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `:not`(
     selector: String,
@@ -578,6 +794,9 @@ inline fun <T : JsAny> `:not`(
     ":not($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:nth-child)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `&:nth-child`(
     selector: Selector,
@@ -586,6 +805,9 @@ inline fun <T : JsAny> `&:nth-child`(
     "&:nth-child($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:nth-child)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `&:nth-child`(
     selector: String,
@@ -594,6 +816,9 @@ inline fun <T : JsAny> `&:nth-child`(
     "&:nth-child($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:nth-child)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `:nth-child`(
     selector: Selector,
@@ -602,6 +827,9 @@ inline fun <T : JsAny> `:nth-child`(
     ":nth-child($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:nth-child)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `:nth-child`(
     selector: String,
@@ -610,6 +838,9 @@ inline fun <T : JsAny> `:nth-child`(
     ":nth-child($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:nth-last-child)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `&:nth-last-child`(
     selector: Selector,
@@ -618,6 +849,9 @@ inline fun <T : JsAny> `&:nth-last-child`(
     "&:nth-last-child($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:nth-last-child)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `&:nth-last-child`(
     selector: String,
@@ -626,6 +860,9 @@ inline fun <T : JsAny> `&:nth-last-child`(
     "&:nth-last-child($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:nth-last-child)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `:nth-last-child`(
     selector: Selector,
@@ -634,6 +871,9 @@ inline fun <T : JsAny> `:nth-last-child`(
     ":nth-last-child($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:nth-last-child)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `:nth-last-child`(
     selector: String,
@@ -642,6 +882,9 @@ inline fun <T : JsAny> `:nth-last-child`(
     ":nth-last-child($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:nth-last-of-type)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `&:nth-last-of-type`(
     selector: Selector,
@@ -650,6 +893,9 @@ inline fun <T : JsAny> `&:nth-last-of-type`(
     "&:nth-last-of-type($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:nth-last-of-type)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `&:nth-last-of-type`(
     selector: String,
@@ -658,6 +904,9 @@ inline fun <T : JsAny> `&:nth-last-of-type`(
     "&:nth-last-of-type($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:nth-last-of-type)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `:nth-last-of-type`(
     selector: Selector,
@@ -666,6 +915,9 @@ inline fun <T : JsAny> `:nth-last-of-type`(
     ":nth-last-of-type($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:nth-last-of-type)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `:nth-last-of-type`(
     selector: String,
@@ -674,6 +926,9 @@ inline fun <T : JsAny> `:nth-last-of-type`(
     ":nth-last-of-type($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:nth-of-type)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `&:nth-of-type`(
     selector: Selector,
@@ -682,6 +937,9 @@ inline fun <T : JsAny> `&:nth-of-type`(
     "&:nth-of-type($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:nth-of-type)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `&:nth-of-type`(
     selector: String,
@@ -690,6 +948,9 @@ inline fun <T : JsAny> `&:nth-of-type`(
     "&:nth-of-type($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:nth-of-type)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `:nth-of-type`(
     selector: Selector,
@@ -698,6 +959,9 @@ inline fun <T : JsAny> `:nth-of-type`(
     ":nth-of-type($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:nth-of-type)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `:nth-of-type`(
     selector: String,
@@ -706,6 +970,9 @@ inline fun <T : JsAny> `:nth-of-type`(
     ":nth-of-type($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:state)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `&:state`(
     selector: Selector,
@@ -714,6 +981,9 @@ inline fun <T : JsAny> `&:state`(
     "&:state($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:state)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `&:state`(
     selector: String,
@@ -722,6 +992,9 @@ inline fun <T : JsAny> `&:state`(
     "&:state($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:state)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `:state`(
     selector: Selector,
@@ -730,6 +1003,9 @@ inline fun <T : JsAny> `:state`(
     ":state($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:state)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `:state`(
     selector: String,
@@ -738,6 +1014,9 @@ inline fun <T : JsAny> `:state`(
     ":state($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:where)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `&:where`(
     selector: Selector,
@@ -746,6 +1025,9 @@ inline fun <T : JsAny> `&:where`(
     "&:where($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:where)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `&:where`(
     selector: String,
@@ -754,6 +1036,9 @@ inline fun <T : JsAny> `&:where`(
     "&:where($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:where)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `:where`(
     selector: Selector,
@@ -762,6 +1047,9 @@ inline fun <T : JsAny> `:where`(
     ":where($selector)"(block)
 }
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:where)
+ */
 context(_: Rules<T>)
 inline fun <T : JsAny> `:where`(
     selector: String,

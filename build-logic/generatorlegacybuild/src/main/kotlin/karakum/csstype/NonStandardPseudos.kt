@@ -45,6 +45,7 @@ private val BODY = NON_STANDARD_PSEUDO_SIMPLE_ELEMENTS
     .flatMap { sequenceOf("&$it", it) }
     .joinToString("\n\n") { name ->
         """
+        ${selectorKDoc(name)}
         inline val `$name`: $SELECTOR
             get() = $SELECTOR("$name")
         """.trimIndent()
