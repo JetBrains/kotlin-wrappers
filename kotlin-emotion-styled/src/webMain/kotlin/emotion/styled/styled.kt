@@ -2,7 +2,7 @@
 
 package emotion.styled
 
-import csstype.Properties
+import emotion.serialize.CSSObject
 import react.ElementType
 import react.Props
 
@@ -10,4 +10,4 @@ import react.Props
 external fun <P : Props> styled(
     type: ElementType<P>,
     options: StyledOptions? = definedExternally,
-): ((P) -> Properties) -> StyledComponent<P>
+): ((P) -> CSSObject) -> StyledComponent<P>
