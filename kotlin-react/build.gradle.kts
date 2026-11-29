@@ -5,7 +5,6 @@ plugins {
 kotlin {
     sourceSets.webMain.dependencies {
         api(projects.kotlinBrowser)
-        api(projects.kotlinCsstype)
         api(libs.coroutines.core)
 
         npm(jspkg.react)
