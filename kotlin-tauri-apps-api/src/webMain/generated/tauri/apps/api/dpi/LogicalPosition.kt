@@ -21,6 +21,8 @@ external class LogicalPosition {
 
     /**
      * Converts the logical position to a physical one.
+     *
+     * The result can have fractional pixels, see {@linkcode PhysicalPosition.round}.
      * @example
      * ```typescript
      * import { LogicalPosition } from '@tauri-apps/api/dpi';
@@ -35,6 +37,25 @@ external class LogicalPosition {
      * @since 2.0.0
      */
     fun toPhysical(scaleFactor: Double): PhysicalPosition
+
+    /**
+     * Rounds the coordinates to whole pixels, rounding halves away from zero
+     * like Rust's `LogicalPosition::cast::<i32>()`.
+     *
+     * Returns a new {@linkcode LogicalPosition} and leaves this one unchanged.
+     * @example
+     * ```typescript
+     * import { getCurrentWindow } from '@tauri-apps/api/window';
+     *
+     * const appWindow = getCurrentWindow();
+     * const factor = await appWindow.scaleFactor();
+     * const position = await appWindow.innerPosition(); // PhysicalPosition
+     * const logical = position.toLogical(factor).round();
+     * ```
+     *
+     * @since 2.13.0
+     */
+    fun round(): LogicalPosition
 
     fun toJSON(): LogicalPositionToJSONResult
 }

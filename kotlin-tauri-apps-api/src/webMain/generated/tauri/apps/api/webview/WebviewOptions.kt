@@ -180,13 +180,13 @@ external interface WebviewOptions {
     var disableInputAccessoryView: Boolean?
 
     /**
-     * Set a custom path for the webview's data directory (localStorage, cache, etc.) **relative to [`appDataDir()`]/${label}**.
+     * Set a custom path for the webview's data directory (localStorage, cache, etc.) **relative to `localDataDir()`/${label}**.
      * For security reasons, paths outside of that location can only be configured on the Rust side.
      *
      * #### Platform-specific:
      *
      * - **Windows**: WebViews with different values for settings like `additionalBrowserArgs`, `browserExtensionsEnabled` or `scrollBarStyle` must have different data directories.
-     * - **macOS / iOS**: Unsupported, use `dataStoreIdentifier` instead.
+     * - **macOS / iOS**: Unsupported, use `profileIdentifier` instead.
      * - **Android**: Unsupported.
      *
      * @since 2.9.0
@@ -194,19 +194,26 @@ external interface WebviewOptions {
     var dataDirectory: String?
 
     /**
-     * Initialize the WebView with a custom data store identifier. This can be seen as a replacement for `dataDirectory` which is unavailable in WKWebView.
-     * See https://developer.apple.com/documentation/webkit/wkwebsitedatastore/init(foridentifier:)?language=objc
+     * Isolates the webview's browsing data (cookies, local storage, IndexedDB, cache, etc.)
+     * in a profile identified by the given 16 bytes, usually a UUID.
+     *
+     * Webviews using the same identifier share their browsing data,
+     * while webviews using different identifiers are fully isolated from each other.
      *
      * The array must contain 16 u8 numbers.
      *
      * #### Platform-specific:
      *
-     * - **macOS / iOS**: Available on macOS >= 14 and iOS >= 17
-     * - **Windows / Linux / Android**: Unsupported.
+     * - **macOS / iOS**: Uses a [`WKWebsiteDataStore`](https://developer.apple.com/documentation/webkit/wkwebsitedatastore/init(foridentifier:)) created with this identifier.
+     *   Available on macOS >= 14 and iOS >= 17.
+     * - **Windows**: Uses a [WebView2 profile](https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/multi-profile-support)
+     *   named after the lowercase hex representation of the identifier, stored inside the data directory.
+     *   Requires WebView2 Runtime 101+, older runtimes ignore this option.
+     * - **Linux / Android**: Unsupported.
      *
-     * @since 2.9.0
+     * @since 2.13.0
      */
-    var dataStoreIdentifier: js.array.ReadonlyArray<Double>?
+    var profileIdentifier: js.array.ReadonlyArray<Double>?
 
     /**
      * Specifies the native scrollbar style to use with the webview.
@@ -243,4 +250,26 @@ external interface WebviewOptions {
      * @since 2.11.0
      */
     var generalAutofillEnabled: Boolean?
+
+    /**
+     * Action to perform when a new window is requested to be created.
+     *
+     * 'allowDefault' lets the webview open the URL using the native implementation.
+     * 'allowTauriWindow' creates a Tauri window to load the URL.
+     * Additionally you can provide a list of filters to only allow URLs matching certain patterns.
+     * Each entry is a glob pattern such as `https:/&#47;*.tauri.app&#47;**`, where `*` does not match `/`
+     * and `**` matches any number of path segments.
+     * A pattern without a path such as `https://tauri.app` matches any path on that origin.
+     * The full {@link https://developer.mozilla.org/en-US/docs/Web/API/URLPattern|URL pattern spec} is used instead
+     * when the `url-pattern` Cargo feature is enabled.
+     *
+     * A new window is requested to be opened by the {@link https://developer.mozilla.org/en-US/docs/Web/API/Window/open|window.open API}.
+     *
+     * ## Platform-specific
+     *
+     * - **Android / iOS**: Not supported.
+     *
+     * @since 2.13.0
+     */
+    var onNewWindow: OnNewWindow?
 }

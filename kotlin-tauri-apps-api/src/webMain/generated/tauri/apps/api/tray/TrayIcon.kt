@@ -7,6 +7,7 @@ package tauri.apps.api.tray
 import tauri.apps.api.core.Resource
 import tauri.apps.api.image.JsImage
 import tauri.apps.api.menu.Menu
+import tauri.apps.api.menu.NativeIcon
 import tauri.apps.api.menu.Submenu
 
 /**
@@ -50,6 +51,32 @@ external class TrayIcon : Resource {
      * ```
      */
     fun setIcon(icon: JsImage?): js.promise.Promise<js.void.Void>
+
+    /**
+     * Sets a new tray icon from a platform-native icon, or removes it if `null` is
+     * provided.
+     *
+     * Note that this overrides any icon set with {@linkcode TrayIcon.setIcon}.
+     *
+     * #### Platform-specific:
+     *
+     * - **Linux:** Known variants map to freedesktop icon names, so the icon is
+     * resolved by the desktop icon theme and follows its light and dark variants.
+     * - **macOS:** Known variants map to AppKit image names.
+     * - **Windows:** Known variants map to stock shell icons where an equivalent
+     * exists, and an error is thrown otherwise.
+     *
+     * @example
+     * ```typescript
+     * import { NativeIcon } from '@tauri-apps/api/menu';
+     * await tray.setNativeIcon(NativeIcon.StatusAvailable);
+     * // remove the icon
+     * await tray.setNativeIcon(null);
+     * ```
+     *
+     * @since 2.13.0
+     */
+    fun setNativeIcon(icon: NativeIcon?): js.promise.Promise<js.void.Void>
 
     /**
      * Sets a new tray menu.
@@ -141,20 +168,10 @@ external class TrayIcon : Resource {
     fun setTempDirPath(path: String?): js.promise.Promise<js.void.Void>
 
     /**
-     * Sets the current icon as a [template](https://developer.apple.com/documentation/appkit/nsimage/1520017-template?language=objc). **macOS only**
+     * Sets a new tray icon, or removes it, and draws it as a [template](https://developer.apple.com/documentation/appkit/nsimage/1520017-template?language=objc).
      *
-     * A template image is recolored by the system so it matches the menu bar
-     * appearance in light and dark mode.
-     *
-     * @example
-     * ```typescript
-     * await tray.setIconAsTemplate(true);
-     * ```
-     */
-    fun setIconAsTemplate(asTemplate: Boolean): js.promise.Promise<js.void.Void>
-
-    /**
-     * Sets a new tray icon and template status atomically. **macOS only**.
+     * A template image is drawn using only its alpha channel, so the system recolors it to match
+     * the menu bar in light and dark mode. {@linkcode TrayIcon.setIcon} draws the icon as-is instead.
      *
      * Note that you may need the `image-ico` or `image-png` Cargo features to use this API.
      * To enable it, change your Cargo.toml file:
@@ -163,20 +180,21 @@ external class TrayIcon : Resource {
      * tauri = { version = "...", features = ["...", "image-png"] }
      * ```
      *
-     * Prefer this over calling {@linkcode TrayIcon.setIcon} and
-     * {@linkcode TrayIcon.setIconAsTemplate} in sequence, which can briefly show the
-     * new icon with the previous template setting.
+     * #### Platform-specific:
+     *
+     * - **Linux / Windows**: Same as {@linkcode TrayIcon.setIcon}, as only macOS has template images.
      *
      * @example
      * ```typescript
      * import { Image } from '@tauri-apps/api/image';
-     * await tray.setIconWithAsTemplate(await Image.fromPath('icons/active.png'), true);
+     * await tray.setIconTemplated(await Image.fromPath('icons/active.png'));
+     * // remove the icon
+     * await tray.setIconTemplated(null);
      * ```
+     *
+     * @since 2.13.0
      */
-    fun setIconWithAsTemplate(
-        icon: JsImage?,
-        asTemplate: Boolean,
-    ): js.promise.Promise<js.void.Void>
+    fun setIconTemplated(icon: JsImage?): js.promise.Promise<js.void.Void>
 
     /**
      *  Disable or enable showing the tray menu on left click.
@@ -197,6 +215,42 @@ external class TrayIcon : Resource {
      * @since 2.2.0
      */
     fun setShowMenuOnLeftClick(onLeft: Boolean): js.promise.Promise<js.void.Void>
+
+    /**
+     *  Disable or enable showing the tray menu on right click.
+     *
+     * #### Platform-specific:
+     *
+     * - **Linux**: Unsupported.
+     *
+     * @example
+     * ```typescript
+     * await tray.setShowMenuOnRightClick(false);
+     * ```
+     *
+     * @since 2.13.0
+     */
+    fun setShowMenuOnRightClick(onRight: Boolean): js.promise.Promise<js.void.Void>
+
+    /**
+     * Show the tray menu at the current cursor position.
+     *
+     * Useful with {@linkcode TrayIconOptions.showMenuOnLeftClick} and
+     * {@linkcode TrayIconOptions.showMenuOnRightClick} disabled, to control when
+     * the menu shows up, for instance after updating its items.
+     *
+     * #### Platform-specific:
+     *
+     * - **Linux**: Unsupported.
+     *
+     * @example
+     * ```typescript
+     * await tray.showMenu();
+     * ```
+     *
+     * @since 2.13.0
+     */
+    fun showMenu(): js.promise.Promise<js.void.Void>
 
     companion object {
         /**

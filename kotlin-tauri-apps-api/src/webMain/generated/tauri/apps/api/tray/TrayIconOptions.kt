@@ -3,6 +3,7 @@
 package tauri.apps.api.tray
 
 import tauri.apps.api.image.JsImage
+import tauri.apps.api.menu.NativeIcon
 
 /** {@link TrayIcon.new|`TrayIcon`} creation options */
 external interface TrayIconOptions {
@@ -23,6 +24,16 @@ external interface TrayIconOptions {
      * ```
      */
     var icon: JsImage?
+
+    /**
+     * The tray icon from a platform-native icon, ignored when
+     * {@linkcode TrayIconOptions.icon} is set.
+     *
+     * See {@linkcode TrayIcon.setNativeIcon} for the platform-specific behavior.
+     *
+     * @since 2.13.0
+     */
+    var nativeIcon: NativeIcon?
 
     /** The tray icon tooltip */
     var tooltip: String?
@@ -50,9 +61,31 @@ external interface TrayIconOptions {
     var tempDirPath: String?
 
     /**
-     * Use the icon as a [template](https://developer.apple.com/documentation/appkit/nsimage/1520017-template?language=objc). **macOS only**.
+     * A stable key for this tray icon's saved position in the menu bar. **macOS only**.
+     *
+     * macOS restores where the user <kbd>Cmd</kbd>+dragged a tray icon on the next launch
+     * either way, keyed by the order in which the app created its tray icons (`Item-0`,
+     * `Item-1`, and so on) when no name is given. Set one when that numbering isn't stable
+     * from launch to launch, as in an app that creates several tray icons or creates one
+     * conditionally, so that two icons don't come back holding each other's positions.
+     *
+     * Use one fixed string per tray icon, typically a reverse-DNS identifier such as
+     * `"com.example.app.tray"`. The position is saved under that name, so changing it
+     * abandons the position saved under the old one.
+     *
+     * @since 2.13.0
      */
-    var iconAsTemplate: Boolean?
+    var autosaveName: String?
+
+    /**
+     * Draw the icon as a [template](https://developer.apple.com/documentation/appkit/nsimage/1520017-template?language=objc). **macOS only**.
+     *
+     * A template image is drawn using only its alpha channel, so the system recolors it to match
+     * the menu bar in light and dark mode.
+     *
+     * @since 2.13.0
+     */
+    var iconIsTemplate: Boolean?
 
     /**
      * Whether to show the tray menu on left click or not, default is `true`.
@@ -64,6 +97,17 @@ external interface TrayIconOptions {
      * @since 2.2.0
      */
     var showMenuOnLeftClick: Boolean?
+
+    /**
+     * Whether to show the tray menu on right click or not, default is `true`.
+     *
+     * #### Platform-specific:
+     *
+     * - **Linux**: Unsupported.
+     *
+     * @since 2.13.0
+     */
+    var showMenuOnRightClick: Boolean?
 
     /** A handler for an event on the tray icon. */
     var action: ((event: TrayIconEvent) -> Unit)?

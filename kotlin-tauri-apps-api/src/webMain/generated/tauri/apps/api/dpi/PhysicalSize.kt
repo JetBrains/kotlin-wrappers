@@ -39,5 +39,27 @@ external class PhysicalSize {
      */
     fun toLogical(scaleFactor: Double): LogicalSize
 
+    /**
+     * Rounds the width and height to whole pixels, rounding halves away from zero
+     * like Rust's `PhysicalSize::cast::<u32>()`.
+     *
+     * Returns a new {@linkcode PhysicalSize} and leaves this one unchanged.
+     *
+     * APIs that take a physical size, such as `Window.setSize`, only accept whole pixels.
+     * @example
+     * ```typescript
+     * import { LogicalSize } from '@tauri-apps/api/dpi';
+     * import { getCurrentWindow } from '@tauri-apps/api/window';
+     *
+     * const appWindow = getCurrentWindow();
+     * const factor = await appWindow.scaleFactor();
+     * const physical = new LogicalSize(301, 201).toPhysical(factor).round();
+     * await appWindow.setSize(physical);
+     * ```
+     *
+     * @since 2.13.0
+     */
+    fun round(): PhysicalSize
+
     fun toJSON(): PhysicalSizeToJSONResult
 }

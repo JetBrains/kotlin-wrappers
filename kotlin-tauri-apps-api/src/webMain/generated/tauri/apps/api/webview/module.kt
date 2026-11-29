@@ -6,4 +6,4 @@ package tauri.apps.api.webview
 
 /* export { Webview, getCurrentWebview, getAllWebviews }; */
 
-/* export type { DragDropEvent, WebviewOptions, Color }; */
+/* export type { DragDropEvent, WebviewOptions, Color, OnNewWindow }; */

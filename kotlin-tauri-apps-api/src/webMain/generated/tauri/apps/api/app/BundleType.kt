@@ -30,6 +30,9 @@ private constructor() {
         /** Linux AppImage */
         val AppImage: BundleType
 
+        /** Linux Pacman package */
+        val Pacman: BundleType
+
         /** macOS app bundle */
         val App: BundleType
     }
