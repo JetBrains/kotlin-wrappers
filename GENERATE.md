@@ -33,11 +33,11 @@ Cesium
 ./gradlew :kotlin-cesium-widgets:build
 ```
 
-CSSType
+CSSOM
 
 ```sh
-./gradlew :kotlin-csstype-karakum:generate
-./gradlew :kotlin-csstype:build
+./gradlew :kotlin-cssom-core-karakum:generate
+./gradlew :kotlin-cssom-core:build
 ```
 
 React DOM

@@ -100,10 +100,10 @@ include("kotlin-css")
 // Kotlin/JS: Zero-runtime CSS core typings
 include("kotlin-cssom-core")
 
+includeKarakum("kotlin-cssom-core")
+
 // Kotlin/JS: Zero-runtime CSS typings
 include("kotlin-csstype")
-
-includeKarakum("kotlin-csstype")
 
 // Kotlin/JS: Electron wrappers
 include("kotlin-electron")
