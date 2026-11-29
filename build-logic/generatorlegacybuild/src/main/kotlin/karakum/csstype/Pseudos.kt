@@ -40,7 +40,7 @@ private fun convertPseudos(
     source: String,
     method: (selector: String) -> String,
 ): ConversionResult {
-    val selectors = source.substringAfter("=\n")
+    val body = source.substringAfter("=\n")
         .substringBefore(";")
         .trimIndent()
         .trimMargin("| ")
@@ -49,9 +49,11 @@ private fun convertPseudos(
         // deprecated
         .filter { it != ":matches()" }
         .distinctBy { it.removePrefix("::").removePrefix(":") }
+        .flatMap { sequenceOf("&$it", it) }
+        .joinToString("\n\n", transform = method)
 
     return ConversionResult(
         name = name,
-        body = selectors.joinToString("\n\n", transform = method),
+        body = body,
     )
 }

@@ -41,16 +41,14 @@ private val NON_STANDARD_PSEUDO_SIMPLE_ELEMENTS = listOf(
 )
 
 // language=Kotlin
-private val BODY = """
-${
-    NON_STANDARD_PSEUDO_SIMPLE_ELEMENTS.joinToString("\n\n") { name ->
+private val BODY = NON_STANDARD_PSEUDO_SIMPLE_ELEMENTS
+    .flatMap { sequenceOf("&$it", it) }
+    .joinToString("\n\n") { name ->
         """
         inline val `$name`: $SELECTOR
-            get() = Selector("$name")
+            get() = $SELECTOR("$name")
         """.trimIndent()
     }
-}
-""".trimIndent()
 
 internal fun NonStandardPseudoClasses(): ConversionResult =
     ConversionResult(
