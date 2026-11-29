@@ -13,4 +13,4 @@ inline fun ClassName(
     vararg classNames: ClassName?,
     crossinline block: CSSObject.() -> Unit,
 ): ClassName =
-    cx(classNames = classNames + ClassName(block))
+    cx(*classNames, ClassName(block))
