@@ -46,6 +46,7 @@ private fun convertPseudos(
         .trimMargin("| ")
         .split("\n")
         .toUnionValues()
+        // deprecated
         .filter { it != ":matches()" }
         .distinctBy { it.removePrefix("::").removePrefix(":") }
 
