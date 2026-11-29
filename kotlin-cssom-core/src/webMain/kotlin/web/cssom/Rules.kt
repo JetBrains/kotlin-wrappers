@@ -57,6 +57,22 @@ inline operator fun <T : JsAny> Selector.invoke(
     rules[this] = unsafeJso(block)
 }
 
+context(rules: Rules<T>)
+inline operator fun <T : JsAny> SelectorFactory.invoke(
+    selector: Selector,
+    block: T.() -> Unit,
+) {
+    "$this($selector)"(block)
+}
+
+context(rules: Rules<T>)
+inline operator fun <T : JsAny> SelectorFactory.invoke(
+    selector: String,
+    block: T.() -> Unit,
+) {
+    "$this($selector)"(block)
+}
+
 context(_: Rules<T>)
 inline operator fun <T : JsAny> ClassName.invoke(
     block: T.() -> Unit,
