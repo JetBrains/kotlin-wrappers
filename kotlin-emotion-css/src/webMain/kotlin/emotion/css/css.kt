@@ -2,9 +2,9 @@
 
 package emotion.css
 
-import csstype.Properties
+import emotion.serialize.CSSProperties
 import web.cssom.ClassName
 
 external fun css(
-    properties: Properties,
+    properties: CSSProperties,
 ): ClassName
