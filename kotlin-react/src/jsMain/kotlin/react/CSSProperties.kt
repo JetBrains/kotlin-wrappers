@@ -1,3 +1,5 @@
 package react
 
-typealias CSSProperties = csstype.Properties
+import web.cssom.StandardProperties
+
+typealias CSSProperties = StandardProperties
