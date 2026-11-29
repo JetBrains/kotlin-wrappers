@@ -8,14 +8,6 @@ import karakum.common.fileSuppress
 import karakum.common.writeCode
 import java.io.File
 
-private val CSSTYPE_TYPES = setOf(
-    "Properties",
-)
-
-private val CSSTYPE_IMPORTS = """
-import web.cssom.*
-""".trimIndent()
-
 private val MEDIA_IMPORTS = """
 import web.cssom.Length
 import web.cssom.MediaQuery
@@ -35,8 +27,8 @@ fun generateKotlinDeclarations(
     writeDeclarations(
         declarations = convertDefinitions(definitionsFile),
         sourceDir = sourceDir,
-        getPkg = { if (it in CSSTYPE_TYPES) "csstype" else "web.cssom" },
-        getImports = { if (it in CSSTYPE_TYPES) CSSTYPE_IMPORTS else COMMON_IMPORTS },
+        getPkg = { "web.cssom" },
+        getImports = { COMMON_IMPORTS },
     )
 
     writeDeclarations(

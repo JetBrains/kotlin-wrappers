@@ -14,6 +14,7 @@ internal fun convertDefinitions(
         .asSequence()
         .flatMap { (name, content) ->
             when {
+                name == "Properties" -> emptySequence()
                 name == "PropertyValue" -> emptySequence()
                 name.startsWith("Svg") -> emptySequence()
                 name.startsWith("Obsolete") -> emptySequence()
