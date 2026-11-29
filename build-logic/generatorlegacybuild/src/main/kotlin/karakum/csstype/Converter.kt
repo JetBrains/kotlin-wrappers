@@ -4,6 +4,7 @@ import karakum.common.ConversionResult
 import java.io.File
 
 internal const val SELECTOR: String = "Selector"
+internal const val SELECTOR_FACTORY: String = "SelectorFactory"
 
 internal fun convertDefinitions(
     definitionsFile: File,

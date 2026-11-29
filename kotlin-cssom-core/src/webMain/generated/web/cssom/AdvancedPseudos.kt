@@ -2,1058 +2,313 @@
 
 package web.cssom
 
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::cue)
- */
-context(_: Rules<T>)
-inline fun <T : JsAny> `&::cue`(
-    selector: Selector,
-    block: T.() -> Unit,
-) {
-    "&::cue($selector)"(block)
-}
+import js.reflect.unsafeCast
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::cue)
  */
-context(_: Rules<T>)
-inline fun <T : JsAny> `&::cue`(
-    selector: String,
-    block: T.() -> Unit,
-) {
-    "&::cue($selector)"(block)
-}
+external interface CueSelector :
+    Selector,
+    SelectorFactory
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::cue)
  */
-context(_: Rules<T>)
-inline fun <T : JsAny> `::cue`(
-    selector: Selector,
-    block: T.() -> Unit,
-) {
-    "::cue($selector)"(block)
-}
+inline val `&::cue`: CueSelector
+    get() = unsafeCast("&::cue")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::cue)
  */
-context(_: Rules<T>)
-inline fun <T : JsAny> `::cue`(
-    selector: String,
-    block: T.() -> Unit,
-) {
-    "::cue($selector)"(block)
-}
+inline val `::cue`: CueSelector
+    get() = unsafeCast("::cue")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::cue-region)
  */
-context(_: Rules<T>)
-inline fun <T : JsAny> `&::cue-region`(
-    selector: Selector,
-    block: T.() -> Unit,
-) {
-    "&::cue-region($selector)"(block)
-}
+external interface CueRegionSelector :
+    Selector,
+    SelectorFactory
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::cue-region)
  */
-context(_: Rules<T>)
-inline fun <T : JsAny> `&::cue-region`(
-    selector: String,
-    block: T.() -> Unit,
-) {
-    "&::cue-region($selector)"(block)
-}
+inline val `&::cue-region`: CueRegionSelector
+    get() = unsafeCast("&::cue-region")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::cue-region)
  */
-context(_: Rules<T>)
-inline fun <T : JsAny> `::cue-region`(
-    selector: Selector,
-    block: T.() -> Unit,
-) {
-    "::cue-region($selector)"(block)
-}
-
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::cue-region)
- */
-context(_: Rules<T>)
-inline fun <T : JsAny> `::cue-region`(
-    selector: String,
-    block: T.() -> Unit,
-) {
-    "::cue-region($selector)"(block)
-}
+inline val `::cue-region`: CueRegionSelector
+    get() = unsafeCast("::cue-region")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::highlight)
  */
-context(_: Rules<T>)
-inline fun <T : JsAny> `&::highlight`(
-    selector: Selector,
-    block: T.() -> Unit,
-) {
-    "&::highlight($selector)"(block)
-}
+inline val `&::highlight`: SelectorFactory
+    get() = SelectorFactory("&::highlight")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::highlight)
  */
-context(_: Rules<T>)
-inline fun <T : JsAny> `&::highlight`(
-    selector: String,
-    block: T.() -> Unit,
-) {
-    "&::highlight($selector)"(block)
-}
-
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::highlight)
- */
-context(_: Rules<T>)
-inline fun <T : JsAny> `::highlight`(
-    selector: Selector,
-    block: T.() -> Unit,
-) {
-    "::highlight($selector)"(block)
-}
-
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::highlight)
- */
-context(_: Rules<T>)
-inline fun <T : JsAny> `::highlight`(
-    selector: String,
-    block: T.() -> Unit,
-) {
-    "::highlight($selector)"(block)
-}
+inline val `::highlight`: SelectorFactory
+    get() = SelectorFactory("::highlight")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::part)
  */
-context(_: Rules<T>)
-inline fun <T : JsAny> `&::part`(
-    selector: Selector,
-    block: T.() -> Unit,
-) {
-    "&::part($selector)"(block)
-}
+inline val `&::part`: SelectorFactory
+    get() = SelectorFactory("&::part")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::part)
  */
-context(_: Rules<T>)
-inline fun <T : JsAny> `&::part`(
-    selector: String,
-    block: T.() -> Unit,
-) {
-    "&::part($selector)"(block)
-}
-
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::part)
- */
-context(_: Rules<T>)
-inline fun <T : JsAny> `::part`(
-    selector: Selector,
-    block: T.() -> Unit,
-) {
-    "::part($selector)"(block)
-}
-
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::part)
- */
-context(_: Rules<T>)
-inline fun <T : JsAny> `::part`(
-    selector: String,
-    block: T.() -> Unit,
-) {
-    "::part($selector)"(block)
-}
+inline val `::part`: SelectorFactory
+    get() = SelectorFactory("::part")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::picker)
  */
-context(_: Rules<T>)
-inline fun <T : JsAny> `&::picker`(
-    selector: Selector,
-    block: T.() -> Unit,
-) {
-    "&::picker($selector)"(block)
-}
+inline val `&::picker`: SelectorFactory
+    get() = SelectorFactory("&::picker")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::picker)
  */
-context(_: Rules<T>)
-inline fun <T : JsAny> `&::picker`(
-    selector: String,
-    block: T.() -> Unit,
-) {
-    "&::picker($selector)"(block)
-}
-
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::picker)
- */
-context(_: Rules<T>)
-inline fun <T : JsAny> `::picker`(
-    selector: Selector,
-    block: T.() -> Unit,
-) {
-    "::picker($selector)"(block)
-}
-
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::picker)
- */
-context(_: Rules<T>)
-inline fun <T : JsAny> `::picker`(
-    selector: String,
-    block: T.() -> Unit,
-) {
-    "::picker($selector)"(block)
-}
+inline val `::picker`: SelectorFactory
+    get() = SelectorFactory("::picker")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::slotted)
  */
-context(_: Rules<T>)
-inline fun <T : JsAny> `&::slotted`(
-    selector: Selector,
-    block: T.() -> Unit,
-) {
-    "&::slotted($selector)"(block)
-}
+inline val `&::slotted`: SelectorFactory
+    get() = SelectorFactory("&::slotted")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::slotted)
  */
-context(_: Rules<T>)
-inline fun <T : JsAny> `&::slotted`(
-    selector: String,
-    block: T.() -> Unit,
-) {
-    "&::slotted($selector)"(block)
-}
-
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::slotted)
- */
-context(_: Rules<T>)
-inline fun <T : JsAny> `::slotted`(
-    selector: Selector,
-    block: T.() -> Unit,
-) {
-    "::slotted($selector)"(block)
-}
-
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::slotted)
- */
-context(_: Rules<T>)
-inline fun <T : JsAny> `::slotted`(
-    selector: String,
-    block: T.() -> Unit,
-) {
-    "::slotted($selector)"(block)
-}
+inline val `::slotted`: SelectorFactory
+    get() = SelectorFactory("::slotted")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::view-transition-group)
  */
-context(_: Rules<T>)
-inline fun <T : JsAny> `&::view-transition-group`(
-    selector: Selector,
-    block: T.() -> Unit,
-) {
-    "&::view-transition-group($selector)"(block)
-}
+inline val `&::view-transition-group`: SelectorFactory
+    get() = SelectorFactory("&::view-transition-group")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::view-transition-group)
  */
-context(_: Rules<T>)
-inline fun <T : JsAny> `&::view-transition-group`(
-    selector: String,
-    block: T.() -> Unit,
-) {
-    "&::view-transition-group($selector)"(block)
-}
-
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::view-transition-group)
- */
-context(_: Rules<T>)
-inline fun <T : JsAny> `::view-transition-group`(
-    selector: Selector,
-    block: T.() -> Unit,
-) {
-    "::view-transition-group($selector)"(block)
-}
-
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::view-transition-group)
- */
-context(_: Rules<T>)
-inline fun <T : JsAny> `::view-transition-group`(
-    selector: String,
-    block: T.() -> Unit,
-) {
-    "::view-transition-group($selector)"(block)
-}
+inline val `::view-transition-group`: SelectorFactory
+    get() = SelectorFactory("::view-transition-group")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::view-transition-image-pair)
  */
-context(_: Rules<T>)
-inline fun <T : JsAny> `&::view-transition-image-pair`(
-    selector: Selector,
-    block: T.() -> Unit,
-) {
-    "&::view-transition-image-pair($selector)"(block)
-}
+inline val `&::view-transition-image-pair`: SelectorFactory
+    get() = SelectorFactory("&::view-transition-image-pair")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::view-transition-image-pair)
  */
-context(_: Rules<T>)
-inline fun <T : JsAny> `&::view-transition-image-pair`(
-    selector: String,
-    block: T.() -> Unit,
-) {
-    "&::view-transition-image-pair($selector)"(block)
-}
-
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::view-transition-image-pair)
- */
-context(_: Rules<T>)
-inline fun <T : JsAny> `::view-transition-image-pair`(
-    selector: Selector,
-    block: T.() -> Unit,
-) {
-    "::view-transition-image-pair($selector)"(block)
-}
-
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::view-transition-image-pair)
- */
-context(_: Rules<T>)
-inline fun <T : JsAny> `::view-transition-image-pair`(
-    selector: String,
-    block: T.() -> Unit,
-) {
-    "::view-transition-image-pair($selector)"(block)
-}
+inline val `::view-transition-image-pair`: SelectorFactory
+    get() = SelectorFactory("::view-transition-image-pair")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::view-transition-new)
  */
-context(_: Rules<T>)
-inline fun <T : JsAny> `&::view-transition-new`(
-    selector: Selector,
-    block: T.() -> Unit,
-) {
-    "&::view-transition-new($selector)"(block)
-}
+inline val `&::view-transition-new`: SelectorFactory
+    get() = SelectorFactory("&::view-transition-new")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::view-transition-new)
  */
-context(_: Rules<T>)
-inline fun <T : JsAny> `&::view-transition-new`(
-    selector: String,
-    block: T.() -> Unit,
-) {
-    "&::view-transition-new($selector)"(block)
-}
-
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::view-transition-new)
- */
-context(_: Rules<T>)
-inline fun <T : JsAny> `::view-transition-new`(
-    selector: Selector,
-    block: T.() -> Unit,
-) {
-    "::view-transition-new($selector)"(block)
-}
-
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::view-transition-new)
- */
-context(_: Rules<T>)
-inline fun <T : JsAny> `::view-transition-new`(
-    selector: String,
-    block: T.() -> Unit,
-) {
-    "::view-transition-new($selector)"(block)
-}
+inline val `::view-transition-new`: SelectorFactory
+    get() = SelectorFactory("::view-transition-new")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::view-transition-old)
  */
-context(_: Rules<T>)
-inline fun <T : JsAny> `&::view-transition-old`(
-    selector: Selector,
-    block: T.() -> Unit,
-) {
-    "&::view-transition-old($selector)"(block)
-}
+inline val `&::view-transition-old`: SelectorFactory
+    get() = SelectorFactory("&::view-transition-old")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::view-transition-old)
  */
-context(_: Rules<T>)
-inline fun <T : JsAny> `&::view-transition-old`(
-    selector: String,
-    block: T.() -> Unit,
-) {
-    "&::view-transition-old($selector)"(block)
-}
-
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::view-transition-old)
- */
-context(_: Rules<T>)
-inline fun <T : JsAny> `::view-transition-old`(
-    selector: Selector,
-    block: T.() -> Unit,
-) {
-    "::view-transition-old($selector)"(block)
-}
-
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::view-transition-old)
- */
-context(_: Rules<T>)
-inline fun <T : JsAny> `::view-transition-old`(
-    selector: String,
-    block: T.() -> Unit,
-) {
-    "::view-transition-old($selector)"(block)
-}
+inline val `::view-transition-old`: SelectorFactory
+    get() = SelectorFactory("::view-transition-old")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:active-view-transition-type)
  */
-context(_: Rules<T>)
-inline fun <T : JsAny> `&:active-view-transition-type`(
-    selector: Selector,
-    block: T.() -> Unit,
-) {
-    "&:active-view-transition-type($selector)"(block)
-}
+inline val `&:active-view-transition-type`: SelectorFactory
+    get() = SelectorFactory("&:active-view-transition-type")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:active-view-transition-type)
  */
-context(_: Rules<T>)
-inline fun <T : JsAny> `&:active-view-transition-type`(
-    selector: String,
-    block: T.() -> Unit,
-) {
-    "&:active-view-transition-type($selector)"(block)
-}
-
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:active-view-transition-type)
- */
-context(_: Rules<T>)
-inline fun <T : JsAny> `:active-view-transition-type`(
-    selector: Selector,
-    block: T.() -> Unit,
-) {
-    ":active-view-transition-type($selector)"(block)
-}
-
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:active-view-transition-type)
- */
-context(_: Rules<T>)
-inline fun <T : JsAny> `:active-view-transition-type`(
-    selector: String,
-    block: T.() -> Unit,
-) {
-    ":active-view-transition-type($selector)"(block)
-}
+inline val `:active-view-transition-type`: SelectorFactory
+    get() = SelectorFactory(":active-view-transition-type")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:dir)
  */
-context(_: Rules<T>)
-inline fun <T : JsAny> `&:dir`(
-    selector: Selector,
-    block: T.() -> Unit,
-) {
-    "&:dir($selector)"(block)
-}
+inline val `&:dir`: SelectorFactory
+    get() = SelectorFactory("&:dir")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:dir)
  */
-context(_: Rules<T>)
-inline fun <T : JsAny> `&:dir`(
-    selector: String,
-    block: T.() -> Unit,
-) {
-    "&:dir($selector)"(block)
-}
-
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:dir)
- */
-context(_: Rules<T>)
-inline fun <T : JsAny> `:dir`(
-    selector: Selector,
-    block: T.() -> Unit,
-) {
-    ":dir($selector)"(block)
-}
-
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:dir)
- */
-context(_: Rules<T>)
-inline fun <T : JsAny> `:dir`(
-    selector: String,
-    block: T.() -> Unit,
-) {
-    ":dir($selector)"(block)
-}
+inline val `:dir`: SelectorFactory
+    get() = SelectorFactory(":dir")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:has)
  */
-context(_: Rules<T>)
-inline fun <T : JsAny> `&:has`(
-    selector: Selector,
-    block: T.() -> Unit,
-) {
-    "&:has($selector)"(block)
-}
+inline val `&:has`: SelectorFactory
+    get() = SelectorFactory("&:has")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:has)
  */
-context(_: Rules<T>)
-inline fun <T : JsAny> `&:has`(
-    selector: String,
-    block: T.() -> Unit,
-) {
-    "&:has($selector)"(block)
-}
-
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:has)
- */
-context(_: Rules<T>)
-inline fun <T : JsAny> `:has`(
-    selector: Selector,
-    block: T.() -> Unit,
-) {
-    ":has($selector)"(block)
-}
-
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:has)
- */
-context(_: Rules<T>)
-inline fun <T : JsAny> `:has`(
-    selector: String,
-    block: T.() -> Unit,
-) {
-    ":has($selector)"(block)
-}
+inline val `:has`: SelectorFactory
+    get() = SelectorFactory(":has")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:host)
  */
-context(_: Rules<T>)
-inline fun <T : JsAny> `&:host`(
-    selector: Selector,
-    block: T.() -> Unit,
-) {
-    "&:host($selector)"(block)
-}
+external interface HostSelector :
+    Selector,
+    SelectorFactory
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:host)
  */
-context(_: Rules<T>)
-inline fun <T : JsAny> `&:host`(
-    selector: String,
-    block: T.() -> Unit,
-) {
-    "&:host($selector)"(block)
-}
+inline val `&:host`: HostSelector
+    get() = unsafeCast("&:host")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:host)
  */
-context(_: Rules<T>)
-inline fun <T : JsAny> `:host`(
-    selector: Selector,
-    block: T.() -> Unit,
-) {
-    ":host($selector)"(block)
-}
-
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:host)
- */
-context(_: Rules<T>)
-inline fun <T : JsAny> `:host`(
-    selector: String,
-    block: T.() -> Unit,
-) {
-    ":host($selector)"(block)
-}
+inline val `:host`: HostSelector
+    get() = unsafeCast(":host")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:host-context)
  */
-context(_: Rules<T>)
-inline fun <T : JsAny> `&:host-context`(
-    selector: Selector,
-    block: T.() -> Unit,
-) {
-    "&:host-context($selector)"(block)
-}
+inline val `&:host-context`: SelectorFactory
+    get() = SelectorFactory("&:host-context")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:host-context)
  */
-context(_: Rules<T>)
-inline fun <T : JsAny> `&:host-context`(
-    selector: String,
-    block: T.() -> Unit,
-) {
-    "&:host-context($selector)"(block)
-}
-
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:host-context)
- */
-context(_: Rules<T>)
-inline fun <T : JsAny> `:host-context`(
-    selector: Selector,
-    block: T.() -> Unit,
-) {
-    ":host-context($selector)"(block)
-}
-
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:host-context)
- */
-context(_: Rules<T>)
-inline fun <T : JsAny> `:host-context`(
-    selector: String,
-    block: T.() -> Unit,
-) {
-    ":host-context($selector)"(block)
-}
+inline val `:host-context`: SelectorFactory
+    get() = SelectorFactory(":host-context")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:is)
  */
-context(_: Rules<T>)
-inline fun <T : JsAny> `&:is`(
-    selector: Selector,
-    block: T.() -> Unit,
-) {
-    "&:is($selector)"(block)
-}
+inline val `&:is`: SelectorFactory
+    get() = SelectorFactory("&:is")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:is)
  */
-context(_: Rules<T>)
-inline fun <T : JsAny> `&:is`(
-    selector: String,
-    block: T.() -> Unit,
-) {
-    "&:is($selector)"(block)
-}
-
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:is)
- */
-context(_: Rules<T>)
-inline fun <T : JsAny> `:is`(
-    selector: Selector,
-    block: T.() -> Unit,
-) {
-    ":is($selector)"(block)
-}
-
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:is)
- */
-context(_: Rules<T>)
-inline fun <T : JsAny> `:is`(
-    selector: String,
-    block: T.() -> Unit,
-) {
-    ":is($selector)"(block)
-}
+inline val `:is`: SelectorFactory
+    get() = SelectorFactory(":is")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:lang)
  */
-context(_: Rules<T>)
-inline fun <T : JsAny> `&:lang`(
-    selector: Selector,
-    block: T.() -> Unit,
-) {
-    "&:lang($selector)"(block)
-}
+inline val `&:lang`: SelectorFactory
+    get() = SelectorFactory("&:lang")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:lang)
  */
-context(_: Rules<T>)
-inline fun <T : JsAny> `&:lang`(
-    selector: String,
-    block: T.() -> Unit,
-) {
-    "&:lang($selector)"(block)
-}
-
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:lang)
- */
-context(_: Rules<T>)
-inline fun <T : JsAny> `:lang`(
-    selector: Selector,
-    block: T.() -> Unit,
-) {
-    ":lang($selector)"(block)
-}
-
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:lang)
- */
-context(_: Rules<T>)
-inline fun <T : JsAny> `:lang`(
-    selector: String,
-    block: T.() -> Unit,
-) {
-    ":lang($selector)"(block)
-}
+inline val `:lang`: SelectorFactory
+    get() = SelectorFactory(":lang")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:not)
  */
-context(_: Rules<T>)
-inline fun <T : JsAny> `&:not`(
-    selector: Selector,
-    block: T.() -> Unit,
-) {
-    "&:not($selector)"(block)
-}
+inline val `&:not`: SelectorFactory
+    get() = SelectorFactory("&:not")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:not)
  */
-context(_: Rules<T>)
-inline fun <T : JsAny> `&:not`(
-    selector: String,
-    block: T.() -> Unit,
-) {
-    "&:not($selector)"(block)
-}
-
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:not)
- */
-context(_: Rules<T>)
-inline fun <T : JsAny> `:not`(
-    selector: Selector,
-    block: T.() -> Unit,
-) {
-    ":not($selector)"(block)
-}
-
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:not)
- */
-context(_: Rules<T>)
-inline fun <T : JsAny> `:not`(
-    selector: String,
-    block: T.() -> Unit,
-) {
-    ":not($selector)"(block)
-}
+inline val `:not`: SelectorFactory
+    get() = SelectorFactory(":not")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:nth-child)
  */
-context(_: Rules<T>)
-inline fun <T : JsAny> `&:nth-child`(
-    selector: Selector,
-    block: T.() -> Unit,
-) {
-    "&:nth-child($selector)"(block)
-}
+inline val `&:nth-child`: SelectorFactory
+    get() = SelectorFactory("&:nth-child")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:nth-child)
  */
-context(_: Rules<T>)
-inline fun <T : JsAny> `&:nth-child`(
-    selector: String,
-    block: T.() -> Unit,
-) {
-    "&:nth-child($selector)"(block)
-}
-
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:nth-child)
- */
-context(_: Rules<T>)
-inline fun <T : JsAny> `:nth-child`(
-    selector: Selector,
-    block: T.() -> Unit,
-) {
-    ":nth-child($selector)"(block)
-}
-
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:nth-child)
- */
-context(_: Rules<T>)
-inline fun <T : JsAny> `:nth-child`(
-    selector: String,
-    block: T.() -> Unit,
-) {
-    ":nth-child($selector)"(block)
-}
+inline val `:nth-child`: SelectorFactory
+    get() = SelectorFactory(":nth-child")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:nth-last-child)
  */
-context(_: Rules<T>)
-inline fun <T : JsAny> `&:nth-last-child`(
-    selector: Selector,
-    block: T.() -> Unit,
-) {
-    "&:nth-last-child($selector)"(block)
-}
+inline val `&:nth-last-child`: SelectorFactory
+    get() = SelectorFactory("&:nth-last-child")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:nth-last-child)
  */
-context(_: Rules<T>)
-inline fun <T : JsAny> `&:nth-last-child`(
-    selector: String,
-    block: T.() -> Unit,
-) {
-    "&:nth-last-child($selector)"(block)
-}
-
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:nth-last-child)
- */
-context(_: Rules<T>)
-inline fun <T : JsAny> `:nth-last-child`(
-    selector: Selector,
-    block: T.() -> Unit,
-) {
-    ":nth-last-child($selector)"(block)
-}
-
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:nth-last-child)
- */
-context(_: Rules<T>)
-inline fun <T : JsAny> `:nth-last-child`(
-    selector: String,
-    block: T.() -> Unit,
-) {
-    ":nth-last-child($selector)"(block)
-}
+inline val `:nth-last-child`: SelectorFactory
+    get() = SelectorFactory(":nth-last-child")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:nth-last-of-type)
  */
-context(_: Rules<T>)
-inline fun <T : JsAny> `&:nth-last-of-type`(
-    selector: Selector,
-    block: T.() -> Unit,
-) {
-    "&:nth-last-of-type($selector)"(block)
-}
+inline val `&:nth-last-of-type`: SelectorFactory
+    get() = SelectorFactory("&:nth-last-of-type")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:nth-last-of-type)
  */
-context(_: Rules<T>)
-inline fun <T : JsAny> `&:nth-last-of-type`(
-    selector: String,
-    block: T.() -> Unit,
-) {
-    "&:nth-last-of-type($selector)"(block)
-}
-
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:nth-last-of-type)
- */
-context(_: Rules<T>)
-inline fun <T : JsAny> `:nth-last-of-type`(
-    selector: Selector,
-    block: T.() -> Unit,
-) {
-    ":nth-last-of-type($selector)"(block)
-}
-
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:nth-last-of-type)
- */
-context(_: Rules<T>)
-inline fun <T : JsAny> `:nth-last-of-type`(
-    selector: String,
-    block: T.() -> Unit,
-) {
-    ":nth-last-of-type($selector)"(block)
-}
+inline val `:nth-last-of-type`: SelectorFactory
+    get() = SelectorFactory(":nth-last-of-type")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:nth-of-type)
  */
-context(_: Rules<T>)
-inline fun <T : JsAny> `&:nth-of-type`(
-    selector: Selector,
-    block: T.() -> Unit,
-) {
-    "&:nth-of-type($selector)"(block)
-}
+inline val `&:nth-of-type`: SelectorFactory
+    get() = SelectorFactory("&:nth-of-type")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:nth-of-type)
  */
-context(_: Rules<T>)
-inline fun <T : JsAny> `&:nth-of-type`(
-    selector: String,
-    block: T.() -> Unit,
-) {
-    "&:nth-of-type($selector)"(block)
-}
-
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:nth-of-type)
- */
-context(_: Rules<T>)
-inline fun <T : JsAny> `:nth-of-type`(
-    selector: Selector,
-    block: T.() -> Unit,
-) {
-    ":nth-of-type($selector)"(block)
-}
-
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:nth-of-type)
- */
-context(_: Rules<T>)
-inline fun <T : JsAny> `:nth-of-type`(
-    selector: String,
-    block: T.() -> Unit,
-) {
-    ":nth-of-type($selector)"(block)
-}
+inline val `:nth-of-type`: SelectorFactory
+    get() = SelectorFactory(":nth-of-type")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:state)
  */
-context(_: Rules<T>)
-inline fun <T : JsAny> `&:state`(
-    selector: Selector,
-    block: T.() -> Unit,
-) {
-    "&:state($selector)"(block)
-}
+inline val `&:state`: SelectorFactory
+    get() = SelectorFactory("&:state")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:state)
  */
-context(_: Rules<T>)
-inline fun <T : JsAny> `&:state`(
-    selector: String,
-    block: T.() -> Unit,
-) {
-    "&:state($selector)"(block)
-}
-
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:state)
- */
-context(_: Rules<T>)
-inline fun <T : JsAny> `:state`(
-    selector: Selector,
-    block: T.() -> Unit,
-) {
-    ":state($selector)"(block)
-}
-
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:state)
- */
-context(_: Rules<T>)
-inline fun <T : JsAny> `:state`(
-    selector: String,
-    block: T.() -> Unit,
-) {
-    ":state($selector)"(block)
-}
+inline val `:state`: SelectorFactory
+    get() = SelectorFactory(":state")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:where)
  */
-context(_: Rules<T>)
-inline fun <T : JsAny> `&:where`(
-    selector: Selector,
-    block: T.() -> Unit,
-) {
-    "&:where($selector)"(block)
-}
+inline val `&:where`: SelectorFactory
+    get() = SelectorFactory("&:where")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:where)
  */
-context(_: Rules<T>)
-inline fun <T : JsAny> `&:where`(
-    selector: String,
-    block: T.() -> Unit,
-) {
-    "&:where($selector)"(block)
-}
-
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:where)
- */
-context(_: Rules<T>)
-inline fun <T : JsAny> `:where`(
-    selector: Selector,
-    block: T.() -> Unit,
-) {
-    ":where($selector)"(block)
-}
-
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:where)
- */
-context(_: Rules<T>)
-inline fun <T : JsAny> `:where`(
-    selector: String,
-    block: T.() -> Unit,
-) {
-    ":where($selector)"(block)
-}
+inline val `:where`: SelectorFactory
+    get() = SelectorFactory(":where")

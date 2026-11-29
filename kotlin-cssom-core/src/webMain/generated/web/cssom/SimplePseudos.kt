@@ -51,30 +51,6 @@ inline val `::checkmark`: Selector
     get() = Selector("::checkmark")
 
 /**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::cue)
- */
-inline val `&::cue`: Selector
-    get() = Selector("&::cue")
-
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::cue)
- */
-inline val `::cue`: Selector
-    get() = Selector("::cue")
-
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::cue-region)
- */
-inline val `&::cue-region`: Selector
-    get() = Selector("&::cue-region")
-
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::cue-region)
- */
-inline val `::cue-region`: Selector
-    get() = Selector("::cue-region")
-
-/**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/::details-content)
  */
 inline val `&::details-content`: Selector
@@ -505,18 +481,6 @@ inline val `&:has-slotted`: Selector
  */
 inline val `:has-slotted`: Selector
     get() = Selector(":has-slotted")
-
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:host)
- */
-inline val `&:host`: Selector
-    get() = Selector("&:host")
-
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:host)
- */
-inline val `:host`: Selector
-    get() = Selector(":host")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Selectors/:hover)
