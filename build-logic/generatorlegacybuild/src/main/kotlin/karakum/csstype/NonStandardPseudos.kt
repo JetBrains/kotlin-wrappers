@@ -50,8 +50,8 @@ private val BODY = NON_STANDARD_PSEUDO_SIMPLE_ELEMENTS
         """.trimIndent()
     }
 
-internal fun NonStandardPseudoClasses(): ConversionResult =
+internal fun NonStandardPseudos(): ConversionResult =
     ConversionResult(
-        name = "NonStandardPseudoClasses",
+        name = "NonStandardPseudos",
         body = BODY,
     )

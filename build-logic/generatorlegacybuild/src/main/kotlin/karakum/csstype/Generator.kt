@@ -47,10 +47,10 @@ fun generateKotlinDeclarations(
     )
 
     writeDeclarations(
-        declarations = sequenceOf(NonStandardPseudoClasses()),
+        declarations = sequenceOf(NonStandardPseudos()),
         sourceDir = sourceDir,
-        getPkg = { "csstype" },
-        getImports = { CSSTYPE_IMPORTS },
+        getPkg = { "web.cssom" },
+        getImports = { "" },
     )
 }
 
