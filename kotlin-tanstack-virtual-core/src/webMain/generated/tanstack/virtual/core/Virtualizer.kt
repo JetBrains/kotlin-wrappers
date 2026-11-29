@@ -14,9 +14,23 @@ open external class Virtualizer<TScrollElement : web.events.EventTarget /* Eleme
     var measurementsCache: js.array.ReadonlyArray<VirtualItem>
     var itemSizeCache: js.collections.ReadonlyMap<Key, Int>
     var scrollRect: Rect?
+
+    /**
+     * The scroll position in the list's layout, consistent with
+     * `getOffsetForIndex`, `scrollToOffset` and `initialOffset`. While a
+     * correction is held (`_holdOffset`), `getVirtualItems()` and
+     * `getTotalSize()` describe what is rendered, shifted by the held amount;
+     * this stays the layout position.
+     */
     var scrollOffset: Int?
     var scrollDirection: ScrollDirection?
-    var scrollAdjustments: Int
+
+    /**
+     * @deprecated Always 0: a scroll correction is folded into `scrollOffset`
+     * at once, so there is never an outstanding adjustment to add to it. Read
+     * `scrollOffset` alone.
+     */
+    val scrollAdjustments: Int
     var shouldAdjustScrollPositionOnItemSizeChange: (
         (item: VirtualItem, delta: Int, instance: Virtualizer<TScrollElement, TItemElement>) -> Boolean
     )?
@@ -46,6 +60,7 @@ open external class Virtualizer<TScrollElement : web.events.EventTarget /* Eleme
     var scrollToIndex: (index: Int, options: ScrollToIndexOptions? /* use undefined for default */) -> Unit
     var scrollBy: (delta: Int, options: ScrollToOffsetOptions? /* use undefined for default */) -> Unit
     var scrollToEnd: (options: ScrollToEndOptions? /* use undefined for default */) -> Unit
+    var cancelScroll: () -> Unit
     var getTotalSize: () -> Int
 
     /**
