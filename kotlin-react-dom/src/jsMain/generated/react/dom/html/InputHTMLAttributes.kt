@@ -42,6 +42,15 @@ external interface InputHTMLAttributes<T : Element> : HTMLAttributes<T> {
     var step: Double?
     var type: InputType?
     var value: Any? // string | readonly string[] | number
+
+    /**
+     * Non-standard, supported by Chrome and Safari: lets the user pick a
+     * directory instead of a file. The idiomatic JSX value is an empty
+     * string; a boolean is accepted for parity with `HTMLInputElement`.
+     *
+     * @see https://developer.mozilla.org/docs/Web/API/HTMLInputElement/webkitdirectory
+     */
+    var webkitdirectory: Boolean?
     var width: Double?
 
     // No other element dispatching change events can be nested in a <input>
