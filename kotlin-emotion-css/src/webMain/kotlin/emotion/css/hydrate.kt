@@ -4,4 +4,6 @@ package emotion.css
 
 import js.array.ReadonlyArray
 
-external fun hydrate(ids: ReadonlyArray<String>)
+external fun hydrate(
+    ids: ReadonlyArray<JsString>,
+)
