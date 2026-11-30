@@ -4,6 +4,7 @@
 
 package mui.material
 
+import kotlinx.js.JsPlainObject
 import mui.material.styles.Theme
 import mui.system.PropsWithSx
 import mui.system.StandardProps
@@ -189,7 +190,10 @@ external interface PopoverPosition {
     var left: Number
 }
 
-external interface PopoverOwnerState
+@JsPlainObject
+external interface PopoverOwnerState {
+    val open: Boolean
+}
 
 external interface PopoverActions {
     fun updatePosition()

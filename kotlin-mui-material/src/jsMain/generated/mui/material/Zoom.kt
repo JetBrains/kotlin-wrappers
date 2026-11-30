@@ -8,6 +8,7 @@ import mui.material.transitions.TransitionProps
 import react.FC
 import react.PropsWithChildren
 import react.ReactNode
+import web.html.HTMLElement
 
 external interface ZoomProps :
     TransitionProps,
@@ -20,14 +21,14 @@ external interface ZoomProps :
      * @param {HTMLElement} node The transitioning DOM node.
      * @param {Function} done Call this when the transition has finished.
      */
-    var addEndListener: Any? /* TransitionProps['addEndListener'] */
+    override var addEndListener: ((node: HTMLElement, done: () -> Unit) -> Unit)?
 
     /**
      * Perform the enter transition when it first mounts if `in` is also `true`.
      * Set this to `false` to disable this behavior.
      * @default true
      */
-    var appear: Boolean?
+    override var appear: Boolean?
 
     /**
      * A single child content element.
@@ -38,18 +39,18 @@ external interface ZoomProps :
      * If `true`, the transition ignores `theme.motion.reducedMotion` and keeps its normal timing.
      * @default false
      */
-    var disablePrefersReducedMotion: Boolean?
+    override var disablePrefersReducedMotion: Boolean?
 
     /**
      * The transition timing function.
      * You may specify a single easing or a object containing enter and exit values.
      */
-    var easing: Any? /* TransitionProps['easing'] */
+    override var easing: Any? /* TransitionProps['easing'] */
 
     /**
      * If `true`, the component will transition in.
      */
-    var `in`: Boolean?
+    override var `in`: Boolean?
 
     /**
      * The duration for the transition, in milliseconds.
@@ -59,7 +60,7 @@ external interface ZoomProps :
      *   exit: theme.transitions.duration.leavingScreen,
      * }
      */
-    var timeout: Any? /* TransitionProps['timeout'] */
+    override var timeout: Any? /* TransitionProps['timeout'] */
 }
 
 /**

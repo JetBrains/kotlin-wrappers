@@ -4,6 +4,7 @@
 
 package mui.material
 
+import kotlinx.js.JsPlainObject
 import mui.material.styles.Theme
 import mui.system.PropsWithSx
 import mui.system.StandardProps
@@ -150,7 +151,10 @@ external interface MenuSlotsAndSlotProps : Props {
     var slotProps: MenuSlotProps?
 }
 
-external interface MenuOwnerState
+@JsPlainObject
+external interface MenuOwnerState {
+    val open: Boolean
+}
 
 /**
  *
