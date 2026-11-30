@@ -54,6 +54,7 @@ external interface ThemeOptions : mui.system.ThemeOptions {
 @JsPlainObject
 external interface BaseTheme :
     mui.system.Theme,
+    ResponsiveFontSizesTheme,
     FocusVisibleThemeMembers {
     override val mixins: Mixins
 

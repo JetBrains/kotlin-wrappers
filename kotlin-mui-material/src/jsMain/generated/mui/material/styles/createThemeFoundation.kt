@@ -5,6 +5,7 @@ package mui.material.styles
 import js.array.ReadonlyArray
 import js.objects.ReadonlyRecord
 import kotlinx.js.JsPlainObject
+import mui.system.Breakpoints
 import mui.system.Shadows
 import mui.system.Union
 import react.CSSProperties
@@ -324,6 +325,7 @@ external interface FocusVisibleThemeMembers {
 @JsPlainObject
 external interface CssVarsTheme :
     ColorSystem,
+    ResponsiveFontSizesTheme,
     FocusVisibleThemeMembers {
     val colorSchemes: Any? /* Partial<Record<SupportedColorScheme, ColorSystem>> */
 
@@ -349,11 +351,11 @@ external interface CssVarsTheme :
 
     val spacing: Any /* SystemTheme['spacing'] */
 
-    val breakpoints: Any /* SystemTheme['breakpoints'] */
+    override val breakpoints: Breakpoints
 
     val shape: Shape
 
-    val typography: TypographyVariants
+    override val typography: TypographyVariants
 
     val motion: Motion
 
