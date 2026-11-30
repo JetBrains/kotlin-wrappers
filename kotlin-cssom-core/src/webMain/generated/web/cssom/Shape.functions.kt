@@ -50,6 +50,11 @@ inline fun ellipse(
     unsafeCast("ellipse($rx $ry at $cx $cy)")
 
 inline fun inset(
+    value: Length,
+): BasicShape =
+    unsafeCast("inset($value)")
+
+inline fun inset(
     vertical: Length,
     horizontal: Length,
 ): BasicShape =
@@ -108,3 +113,71 @@ inline fun path(
     d: String,
 ): BasicShape =
     unsafeCast("path($d)")
+
+inline fun path(
+    fillRule: FillRule,
+    d: String,
+): BasicShape =
+    unsafeCast("path($fillRule,$d)")
+
+inline fun rect(
+    top: AutoLength,
+    right: AutoLength,
+    bottom: AutoLength,
+    left: AutoLength,
+): BasicShape =
+    unsafeCast("rect($top $right $bottom $left)")
+
+inline fun rect(
+    top: AutoLength,
+    right: AutoLength,
+    bottom: AutoLength,
+    left: AutoLength,
+    round: Round,
+    borderRadius: Length,
+): BasicShape =
+    unsafeCast("rect($top $right $bottom $left $round $borderRadius)")
+
+inline fun xywh(
+    x: Length,
+    y: Length,
+    width: Length,
+    height: Length,
+): BasicShape =
+    unsafeCast("xywh($x $y $width $height)")
+
+inline fun xywh(
+    x: Length,
+    y: Length,
+    width: Length,
+    height: Length,
+    round: Round,
+    borderRadius: Length,
+): BasicShape =
+    unsafeCast("xywh($x $y $width $height $round $borderRadius)")
+
+inline fun polygon(
+    vararg points: Pair<Length, Length>,
+): BasicShape =
+    unsafeCast("polygon(${points.joinToString(",") { "${it.first} ${it.second}" }})")
+
+inline fun polygon(
+    fillRule: FillRule,
+    vararg points: Pair<Length, Length>,
+): BasicShape =
+    unsafeCast("polygon($fillRule,${points.joinToString(",") { "${it.first} ${it.second}" }})")
+
+inline fun polygon(
+    round: Round,
+    radius: Length,
+    vararg points: Pair<Length, Length>,
+): BasicShape =
+    unsafeCast("polygon($round $radius,${points.joinToString(",") { "${it.first} ${it.second}" }})")
+
+inline fun polygon(
+    fillRule: FillRule,
+    round: Round,
+    radius: Length,
+    vararg points: Pair<Length, Length>,
+): BasicShape =
+    unsafeCast("polygon($fillRule $round $radius,${points.joinToString(",") { "${it.first} ${it.second}" }})")
