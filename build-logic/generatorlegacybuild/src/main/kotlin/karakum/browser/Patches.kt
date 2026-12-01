@@ -410,29 +410,9 @@ internal fun String.applyPatches(): String {
         .patchInterface("WebGLRenderingContextBase") {
             "$it\n    makeXRCompatible(): Promise<void>;"
         }
-        // TODO: remove after fix
-        //  https://github.com/microsoft/TypeScript-DOM-lib-generator/issues/2439
-        .replace(
-            "interface WebTransportReceiveStream extends ReadableStream {",
-            "interface WebTransportReceiveStream extends ReadableStream<Uint8Array<ArrayBuffer>> {",
-        )
-        .replace(
-            "interface WebTransportSendStream extends WritableStream {",
-            "interface WebTransportSendStream extends WritableStream<BufferSource> {",
-        )
-        .replace(
-            "interface WebTransportDatagramsWritable extends WritableStream {",
-            "interface WebTransportDatagramsWritable extends WritableStream<BufferSource> {",
-        )
-        // TODO: remove after fix
-        //  https://github.com/microsoft/TypeScript-DOM-lib-generator/issues/2447
-        .replace(
-            "interface Memory {",
-            "interface Memory<B extends ArrayBufferLike> {",
-        )
-        .patchInterface("Memory", inNamespace = true) {
-            it.replace(": ArrayBuffer;", ": B;")
-        }
+        // WebAssembly.Memory
+        .replace("\n        new(descriptor: MemoryDescriptor & { shared?: false }): Memory<ArrayBuffer>;", "")
+        .replace("TArrayBuffer", "B")
         .replace(
             "\n    from(value: any): Origin;",
             "\n    from(value: OriginSource): Origin;\n    from(value: string): Origin;",

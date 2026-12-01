@@ -1063,6 +1063,7 @@ internal fun convertInterface(
             "Worklet<M : WorkletModule>" -> "<in M : WorkletModule>"
             "WritableStream<W>" -> "<in W>"
             "WritableStreamDefaultWriter<W>" -> "<in W>"
+            "Memory<B : ArrayBufferLike = ArrayBufferLike>" -> "<out B : ArrayBufferLike>"
 
             else -> TODO("Unable to calculate bounds correction for: '$name$typeParameters'")
         }
