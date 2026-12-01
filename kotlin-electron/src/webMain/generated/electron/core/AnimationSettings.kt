@@ -21,4 +21,13 @@ external interface AnimationSettings {
      * Determines whether the user desires reduced motion based on platform APIs.
      */
     var prefersReducedMotion: Boolean
+
+    /**
+     * Determines whether the user prefers that animated images (e.g. GIFs) start
+     * paused, so they play only when the user chooses. On macOS 14 and later, this is
+     * `true` when the "Auto-play animated images" accessibility setting is off. Always
+     * `false` on Windows and Linux, which have no equivalent setting, and on earlier
+     * versions of macOS.
+     */
+    var prefersAnimatedImagesStartPaused: Boolean
 }

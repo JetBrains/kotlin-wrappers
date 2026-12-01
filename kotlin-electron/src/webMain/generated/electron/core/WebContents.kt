@@ -665,25 +665,16 @@ external class WebContents : NodeEventEmitter {
 
     /**
      * Sends an input `event` to the page.
-     *
-     * > [!NOTE] The `BrowserWindow` containing the contents needs to be focused for
-     * `sendInputEvent()` to work.
      */
     fun sendInputEvent(inputEvent: MouseInputEvent)
 
     /**
      * Sends an input `event` to the page.
-     *
-     * > [!NOTE] The `BrowserWindow` containing the contents needs to be focused for
-     * `sendInputEvent()` to work.
      */
     fun sendInputEvent(inputEvent: MouseWheelInputEvent)
 
     /**
      * Sends an input `event` to the page.
-     *
-     * > [!NOTE] The `BrowserWindow` containing the contents needs to be focused for
-     * `sendInputEvent()` to work.
      */
     fun sendInputEvent(inputEvent: KeyboardInputEvent)
 

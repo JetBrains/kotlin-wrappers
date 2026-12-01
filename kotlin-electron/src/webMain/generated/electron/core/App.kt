@@ -673,6 +673,14 @@ external interface App : node.events.EventEmitter {
      * process should immediately quit as it has sent its parameters to another
      * instance that has already acquired the lock.
      *
+     * The single instance lock is scoped to the application's user data directory
+     * (`app.getPath('userData')`). Processes that share the same user data directory
+     * (and on Windows, the same executable name) will share the single instance lock.
+     * To run multiple independent instances of an application concurrently without
+     * triggering the single instance lock, set a different user data directory for
+     * each instance using `app.setPath('userData', newPath)` before calling
+     * `app.requestSingleInstanceLock()`.
+     *
      * On macOS, the system enforces single instance automatically when users try to
      * open a second instance of your app in Finder, and the `open-file` and `open-url`
      * events will be emitted for that. However when users start your app in command

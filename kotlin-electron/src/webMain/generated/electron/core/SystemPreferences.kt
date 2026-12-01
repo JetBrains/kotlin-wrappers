@@ -49,8 +49,18 @@ external interface SystemPreferences : node.events.EventEmitter {
      * whether scroll animations (e.g. produced by home/end key) should be enabled.
      * * `prefersReducedMotion` boolean - Determines whether the user desires reduced
      * motion based on platform APIs.
+     * * `prefersAnimatedImagesStartPaused` boolean - Determines whether the user
+     * prefers that animated images (e.g. GIFs) start paused, so they play only when
+     * the user chooses. On macOS 14 and later, this is `true` when the "Auto-play
+     * animated images" accessibility setting is off. Always `false` on Windows and
+     * Linux, which have no equivalent setting, and on earlier versions of macOS.
      *
      * Returns an object with system animation settings.
+     *
+     * To be notified when `prefersAnimatedImagesStartPaused` changes on macOS, pass
+     * `com.apple.accessibility.reduce.motion.autoplay.animated.images.status` (the
+     * value of `AXAnimatedImagesEnabledDidChangeNotification`) to
+     * `systemPreferences.subscribeLocalNotification()`.
      */
     fun getAnimationSettings(): AnimationSettings
 
@@ -227,7 +237,9 @@ external interface SystemPreferences : node.events.EventEmitter {
      *
      * Same as `subscribeNotification`, but uses `NSNotificationCenter` for local
      * defaults. This is necessary for events such as
-     * `NSUserDefaultsDidChangeNotification`.
+     * `NSUserDefaultsDidChangeNotification`. `callback` is always called on the main
+     * thread. Notifications posted on other threads are delivered to it
+     * asynchronously.
      *
      * If `event` is null, the `NSNotificationCenter` doesn’t use it as criteria for
      * delivery to the observer. See docs for more information.
