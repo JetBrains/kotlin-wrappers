@@ -108,3 +108,39 @@ inline fun path(
     d: String,
 ): BasicShape =
     unsafeCast("path($d)")
+
+inline fun rect(
+    top: AutoLength,
+    right: AutoLength,
+    bottom: AutoLength,
+    left: AutoLength,
+): BasicShape =
+    unsafeCast("rect($top $right $bottom $left)")
+
+inline fun rect(
+    top: AutoLength,
+    right: AutoLength,
+    bottom: AutoLength,
+    left: AutoLength,
+    round: Round,
+    borderRadius: Length,
+): BasicShape =
+    unsafeCast("rect($top $right $bottom $left $round $borderRadius)")
+
+inline fun xywh(
+    x: Length,
+    y: Length,
+    width: Length,
+    height: Length,
+): BasicShape =
+    unsafeCast("xywh($x $y $width $height)")
+
+inline fun xywh(
+    x: Length,
+    y: Length,
+    width: Length,
+    height: Length,
+    round: Round,
+    borderRadius: Length,
+): BasicShape =
+    unsafeCast("xywh($x $y $width $height $round $borderRadius)")
