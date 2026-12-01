@@ -1184,6 +1184,14 @@ val BROWSER_TYPES: List<BrowserType> = listOf(
         kotlinFqn = "web.canvas.CanvasTextRendering",
     ),
     BrowserType(
+        jsName = "CanvasToneMapping",
+        kotlinFqn = "web.canvas.CanvasToneMapping",
+    ),
+    BrowserType(
+        jsName = "CanvasToneMappingMode",
+        kotlinFqn = "web.canvas.CanvasToneMappingMode",
+    ),
+    BrowserType(
         jsName = "CanvasTransform",
         kotlinFqn = "web.canvas.CanvasTransform",
     ),
@@ -2616,14 +2624,6 @@ val BROWSER_TYPES: List<BrowserType> = listOf(
     BrowserType(
         jsName = "GPUCanvasContext",
         kotlinFqn = "web.gpu.GPUCanvasContext",
-    ),
-    BrowserType(
-        jsName = "GPUCanvasToneMapping",
-        kotlinFqn = "web.gpu.GPUCanvasToneMapping",
-    ),
-    BrowserType(
-        jsName = "GPUCanvasToneMappingMode",
-        kotlinFqn = "web.gpu.GPUCanvasToneMappingMode",
     ),
     BrowserType(
         jsName = "GPUColor",
@@ -5587,6 +5587,10 @@ val BROWSER_TYPES: List<BrowserType> = listOf(
         kotlinFqn = "web.performance.PerformanceEntryList",
     ),
     BrowserType(
+        jsName = "PerformanceEntryType",
+        kotlinFqn = "web.performance.PerformanceEntryType",
+    ),
+    BrowserType(
         jsName = "PerformanceEventTiming",
         kotlinFqn = "web.performance.PerformanceEventTiming",
     ),
@@ -6149,6 +6153,10 @@ val BROWSER_TYPES: List<BrowserType> = listOf(
     BrowserType(
         jsName = "RTCEncodedVideoFrameMetadata",
         kotlinFqn = "web.rtc.RTCEncodedVideoFrameMetadata",
+    ),
+    BrowserType(
+        jsName = "RTCEncodingOptions",
+        kotlinFqn = "web.rtc.RTCEncodingOptions",
     ),
     BrowserType(
         jsName = "RTCError",
