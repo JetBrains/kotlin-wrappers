@@ -5,7 +5,6 @@ import karakum.common.ConversionResult
 internal const val BASIC_SHAPE = "BasicShape"
 private val BASIC_SHAPE_BODY = """
 sealed external interface $BASIC_SHAPE:
-    BorderShape,
     ClipPath,
     ShapeOutside,
     OffsetPath

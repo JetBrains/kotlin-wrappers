@@ -9,7 +9,6 @@ internal fun shapeFunctions(): ConversionResult {
         .plus(pathFunctions())
         .plus(rectFunctions())
         .plus(xywhFunctions())
-        .plus(polygonFunctions())
 
     return ConversionResult(
         name = "Shape.functions",
@@ -63,7 +62,7 @@ private val ROUND_PARAMETERS = listOf(
 )
 
 private fun insetFunctions(): Sequence<String> {
-    val basicParameters = LAYOUT_PARAMETERS
+    val basicParameters = LAYOUT_PARAMETERS.drop(1)
         .map { it.map { it to LENGTH } }
 
     val roundParameters = LAYOUT_PARAMETERS
@@ -84,19 +83,17 @@ private fun insetFunctions(): Sequence<String> {
 }
 
 private val D = "d" to STRING
-private val FILL_RULE = "fillRule" to "FillRule"
 
 private fun pathFunctions(): Sequence<String> =
     sequenceOf(
         listOf(D),
-        listOf(FILL_RULE, D),
     ).map { it.toTypedArray() }
         .map { parameters ->
             function(
                 name = "path",
                 returnType = BASIC_SHAPE,
                 parameters = parameters,
-                delimiter = ",",
+                delimiter = " ",
             )
         }
 
@@ -136,26 +133,3 @@ private fun roundedRectFunctions(
                 delimiter = " ",
             )
         }
-
-private val POINTS = "points" to "Pair<$LENGTH, $LENGTH>"
-
-private val POLYGON_ROUND_PARAMETERS = listOf(
-    "round" to ROUND,
-    "radius" to LENGTH,
-)
-
-private fun polygonFunctions(): Sequence<String> =
-    sequenceOf(
-        emptyList(),
-        listOf(FILL_RULE),
-        POLYGON_ROUND_PARAMETERS,
-        listOf(FILL_RULE) + POLYGON_ROUND_PARAMETERS,
-    ).map { header ->
-        function(
-            name = "polygon",
-            returnType = BASIC_SHAPE,
-            parameters = arrayOf(POINTS),
-            delimiter = ",",
-            header = header.toTypedArray(),
-        )
-    }

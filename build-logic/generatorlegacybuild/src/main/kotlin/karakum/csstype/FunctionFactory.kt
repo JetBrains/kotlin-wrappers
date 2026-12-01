@@ -45,7 +45,6 @@ internal fun function(
     returnType: String,
     parameters: Parameters,
     delimiter: String = ",",
-    header: Parameters = emptyArray(),
 ): String {
     val typeParameters = when (returnType) {
         "T", "T?" -> "<T: JsAny>"
@@ -56,21 +55,14 @@ internal fun function(
     if (functionName == "var")
         functionName = "`$functionName`"
 
-    var params = arrayOf(*header, *parameters).stringify()
+    var params = parameters.stringify()
     if (params.isNotEmpty())
         params = "\n$params\n"
 
-    val cssParams = buildList {
-        if (header.isNotEmpty()) {
-            add(header.joinToString(" ") { (n) -> parameterString(n) })
-        }
-
-        addAll(
-            parameters
-                .flatMap { (n) -> sequenceOf(prefix(name, n), parameterString(n)) }
-                .filterNotNull(),
-        )
-    }.joinToString(delimiter)
+    val cssParams = parameters
+        .flatMap { (n) -> sequenceOf(prefix(name, n), parameterString(n)) }
+        .filterNotNull()
+        .joinToString(delimiter)
 
     return """
     inline fun $typeParameters $functionName($params): $returnType =
@@ -79,10 +71,7 @@ internal fun function(
 }
 
 private fun parameterString(n: String): String =
-    when (n) {
-        in PAIR_PARAMETERS -> "\${$n.joinToString(\",\") { \"\${it.first} \${it.second}\" }}"
-        else -> "$${if (n in VARARG_PARAMETERS) "{$n.joinToString(\",\")}" else n}"
-    }
+    "$${if (n in VARARG_PARAMETERS) "{$n.joinToString(\",\")}" else n}"
 
 private fun prefix(
     name: String,
@@ -105,15 +94,11 @@ private fun prefix(
 
 private fun Parameters.stringify(): String =
     joinToString("\n") { (n, v) ->
-        val vararg = if (n in VARARG_PARAMETERS || n in PAIR_PARAMETERS) "vararg" else ""
+        val vararg = if (n in VARARG_PARAMETERS) "vararg" else ""
         "$vararg $n: $v,"
     }
 
 private val VARARG_PARAMETERS = arrayOf(
     "stops",
     "values",
-)
-
-private val PAIR_PARAMETERS = arrayOf(
-    "points",
 )
