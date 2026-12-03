@@ -6,7 +6,9 @@ package mui.material
 
 import kotlinx.js.JsPlainObject
 import mui.material.styles.Theme
+import mui.material.transitions.TransitionProps
 import mui.system.PropsWithSx
+import mui.system.SlotComponentProps
 import mui.system.StandardProps
 import mui.system.SxProps
 import react.*
@@ -139,7 +141,7 @@ external interface MenuSlotProps : Props {
     var list: MenuListProps?
 
     /** TS: SlotComponentProps< // use SlotComponentProps because transition slot does not support `component` and `sx` prop React.ElementType<TransitionProps>, TransitionProps & MenuTransitionSlotPropsOverrides, MenuOwnerState> */
-    var transition: Any?
+    var transition: SlotComponentProps<TransitionProps, MenuOwnerState>?
 
     /** TS: SlotProps<React.ElementType<BackdropProps>, MenuBackdropSlotPropsOverrides, MenuOwnerState> */
     var backdrop: BackdropProps?
