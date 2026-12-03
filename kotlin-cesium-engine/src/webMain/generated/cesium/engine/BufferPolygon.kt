@@ -30,7 +30,7 @@ open external class BufferPolygon :
      * internal rings (holes), number of VEC3 elements.
      * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/BufferPolygon.html#vertexCount">Online Documentation</a>
      */
-    val vertexCount: Double
+    val vertexCount: Int
 
     /**
      * Returns an array view of this polygon's vertex positions. If 'result'
@@ -56,7 +56,7 @@ open external class BufferPolygon :
      * of VEC3 elements.
      * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/BufferPolygon.html#outerVertexCount">Online Documentation</a>
      */
-    val outerVertexCount: Double
+    val outerVertexCount: Int
 
     /**
      * Returns an array view of this polygon's outer linear ring vertex positions.
@@ -72,7 +72,7 @@ open external class BufferPolygon :
      * Count of holes (indices) in this polygon.
      * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/BufferPolygon.html#holeCount">Online Documentation</a>
      */
-    val holeCount: Double
+    val holeCount: Int
 
     /**
      * Gets this polygon's hole indices, with each hole represented as a single
@@ -100,7 +100,7 @@ open external class BufferPolygon :
      * Returns the number of (VEC3) vertices in the specified hole.
      * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/BufferPolygon.html#getHoleVertexCount">Online Documentation</a>
      */
-    fun getHoleVertexCount(holeIndex: Int): Double
+    fun getHoleVertexCount(holeIndex: Int): Int
 
     /**
      * Returns an array view of the inner linear ring vertex positions for the
@@ -120,7 +120,7 @@ open external class BufferPolygon :
      * Count of triangles in this polygon, number of VEC3 elements.
      * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/BufferPolygon.html#triangleCount">Online Documentation</a>
      */
-    val triangleCount: Double
+    val triangleCount: Int
 
     /**
      * Returns an array view of this polygon's triangle indices, represented as

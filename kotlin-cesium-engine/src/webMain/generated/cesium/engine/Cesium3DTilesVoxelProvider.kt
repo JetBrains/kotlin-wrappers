@@ -117,7 +117,7 @@ open external class Cesium3DTilesVoxelProvider(
      * If this value is not known it can be undefined.
      * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/Cesium3DTilesVoxelProvider.html#maximumTileCount">Online Documentation</a>
      */
-    val maximumTileCount: Double?
+    val maximumTileCount: Int?
 
     /**
      * The number of levels of detail containing available tiles in the tileset.
@@ -194,7 +194,7 @@ open external class Cesium3DTilesVoxelProvider(
         val maxBounds: Cartesian3?
         val minimumValues: ReadonlyArray<ReadonlyArray<JsDouble>>?
         val maximumValues: ReadonlyArray<ReadonlyArray<JsDouble>>?
-        val maximumTileCount: Double?
+        val maximumTileCount: Int?
     }
 
     companion object {

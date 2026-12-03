@@ -55,7 +55,7 @@ open external class BufferPointCollection(
     @JsPlainObject
     interface ConstructorOptions {
         val modelMatrix: Matrix4?
-        val primitiveCountMax: Double?
+        val primitiveCountMax: Int?
         val positionDatatype: ComponentDatatype?
         val positionNormalized: Boolean?
         val show: Boolean?

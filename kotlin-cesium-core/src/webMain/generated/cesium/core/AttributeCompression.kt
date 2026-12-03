@@ -204,7 +204,7 @@ external object AttributeCompression {
         typedArray: TypedArray<*, *, *, *>, /* Int8Array | Uint8Array | Int16Array | Uint16Array | Int32Array | Uint32Array */
         componentDatatype: ComponentDatatype,
         type: AttributeType,
-        count: Double,
+        count: Int,
     ): Float32Array<ArrayBuffer>
 
     /**

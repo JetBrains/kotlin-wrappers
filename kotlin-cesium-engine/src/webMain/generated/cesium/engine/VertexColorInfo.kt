@@ -12,5 +12,5 @@ import kotlinx.js.JsPlainObject
 @JsPlainObject
 external interface VertexColorInfo {
     val colors: Float32Array<*>
-    val count: Double
+    val count: Int
 }

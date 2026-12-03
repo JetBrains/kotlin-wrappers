@@ -114,7 +114,7 @@ open external class BufferPrimitiveCollection<T : BufferPrimitive>(
      * [primitiveCount].
      * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/BufferPrimitiveCollection.html#primitiveCountMax">Online Documentation</a>
      */
-    val primitiveCountMax: Double
+    val primitiveCountMax: Int
 
     /**
      * Total byte length of buffers owned by this collection. Includes any unused
@@ -128,14 +128,14 @@ open external class BufferPrimitiveCollection<T : BufferPrimitive>(
      * Number of vertices in collection. Must be <= [vertexCountMax].
      * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/BufferPrimitiveCollection.html#vertexCount">Online Documentation</a>
      */
-    val vertexCount: Double
+    val vertexCount: Int
 
     /**
      * Maximum number of vertices this collection can contain. Must be >=
      * [vertexCount].
      * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/BufferPrimitiveCollection.html#vertexCountMax">Online Documentation</a>
      */
-    val vertexCountMax: Double
+    val vertexCountMax: Int
 
     /**
      * Transforms geometry from model to world coordinates.

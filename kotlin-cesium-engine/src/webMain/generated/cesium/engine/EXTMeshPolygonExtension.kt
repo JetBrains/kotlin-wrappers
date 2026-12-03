@@ -7,7 +7,7 @@ import kotlinx.js.JsPlainObject
 
 @JsPlainObject
 external interface EXTMeshPolygonExtension {
-    val count: Double
+    val count: Int
     val indicesOffsets: Double
     val loopIndices: Double?
     val loopIndicesOffsets: Double?

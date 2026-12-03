@@ -16,7 +16,7 @@ open external class ControllerHost {
      * The number of controllers registered to this host.
      * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/ControllerHost.html#controllerCount">Online Documentation</a>
      */
-    val controllerCount: Double
+    val controllerCount: Int
 
     /**
      * Registers a controller implementation with this host.

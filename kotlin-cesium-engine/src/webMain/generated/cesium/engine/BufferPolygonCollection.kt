@@ -73,25 +73,25 @@ open external class BufferPolygonCollection(
      * Number of holes in collection. Must be <= [holeCountMax].
      * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/BufferPolygonCollection.html#holeCount">Online Documentation</a>
      */
-    val holeCount: Double
+    val holeCount: Int
 
     /**
      * Maximum number of holes in collection. Must be >= [holeCount].
      * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/BufferPolygonCollection.html#holeCountMax">Online Documentation</a>
      */
-    val holeCountMax: Double
+    val holeCountMax: Int
 
     /**
      * Number of triangles in collection. Must be <= [triangleCountMax].
      * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/BufferPolygonCollection.html#triangleCount">Online Documentation</a>
      */
-    val triangleCount: Double
+    val triangleCount: Int
 
     /**
      * Maximum number of triangles in collection. Must be >= [triangleCount].
      * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/BufferPolygonCollection.html#triangleCountMax">Online Documentation</a>
      */
-    val triangleCountMax: Double
+    val triangleCountMax: Int
 
     /**
      * Updates vertex positions over the specified range of primitives. For
