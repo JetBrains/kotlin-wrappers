@@ -104,11 +104,6 @@ inline fun inset(
 ): BasicShape =
     unsafeCast("inset($top $right $bottom $left $round $borderRadius)")
 
-inline fun path(
-    d: String,
-): BasicShape =
-    unsafeCast("path($d)")
-
 inline fun rect(
     top: AutoLength,
     right: AutoLength,
