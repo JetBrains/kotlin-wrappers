@@ -194,9 +194,8 @@ internal abstract class TypeBase(
                 .replace("fun removeEventListener(", "internal fun removeEventListener(")
         }
 
-        // TODO: move cleanup to separate method
         body = "$constructorBody $parentNames {\n$body\n}\n"
-            .replace(": $name.", ": ")
+            .stripSelfQualifiers(name)
 
         val header = if (top) {
             DEFAULT_PACKAGE
@@ -244,3 +243,18 @@ private fun Constructor?.toMemberFilter(): (Member) -> Boolean {
         it !is SimpleType || !it.name.startsWith(CONSTRUCTOR_OPTIONS)
     }
 }
+
+private fun String.stripSelfQualifiers(
+    name: String,
+): String =
+    lineSequence()
+        .joinToString("\n") { line ->
+            if (line.trimStart().startsWith("*")) {
+                line
+            } else {
+                line
+                    .replace(": $name.", ": ")
+                    .replace("<$name.", "<")
+                    .replace(", $name.", ", ")
+            }
+        }

@@ -73,7 +73,7 @@ open external class DistanceDisplayConditionGeometryInstanceAttribute(
          * const instance = new GeometryInstance({
          *   geometry : geometry,
          *   attributes : {
-         *     distanceDisplayCondition : fromDistanceDisplayCondition(distanceDisplayCondition)
+         *     distanceDisplayCondition : DistanceDisplayConditionGeometryInstanceAttribute.fromDistanceDisplayCondition(distanceDisplayCondition)
          *   }
          * });
          * ```

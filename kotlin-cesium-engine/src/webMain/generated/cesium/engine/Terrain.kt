@@ -92,13 +92,13 @@ open external class Terrain(
          * ```
          * // Create Cesium World Terrain with default settings
          * const viewer = new Viewer("cesiumContainer", {
-         *   terrain: fromWorldTerrain()
+         *   terrain: Terrain.fromWorldTerrain()
          * });
          * ```
          * ```
          * // Create Cesium World Terrain with water and normals.
          * const viewer1 = new Viewer("cesiumContainer", {
-         *   terrain: fromWorldTerrain({
+         *   terrain: Terrain.fromWorldTerrain({
          *      requestWaterMask: true,
          *      requestVertexNormals: true
          *    });
@@ -144,13 +144,13 @@ open external class Terrain(
          * ```
          * // Create Cesium World Bathymetry with default settings
          * const viewer = new Viewer("cesiumContainer", {
-         *   terrain: fromWorldBathymetry)
+         *   terrain: Terrain.fromWorldBathymetry)
          * });
          * ```
          * ```
          * // Create Cesium World Terrain with normals.
          * const viewer1 = new Viewer("cesiumContainer", {
-         *   terrain: fromWorldBathymetry({
+         *   terrain: Terrain.fromWorldBathymetry({
          *      requestVertexNormals: true
          *    });
          * });

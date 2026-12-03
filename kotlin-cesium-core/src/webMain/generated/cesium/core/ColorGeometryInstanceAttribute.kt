@@ -76,7 +76,7 @@ open external class ColorGeometryInstanceAttribute(
          * const instance = new GeometryInstance({
          *   geometry : geometry,
          *   attributes : {
-         *     color : fromColor(Color.CORNFLOWERBLUE),
+         *     color : ColorGeometryInstanceAttribute.fromColor(Color.CORNFLOWERBLUE),
          *   }
          * });
          * ```

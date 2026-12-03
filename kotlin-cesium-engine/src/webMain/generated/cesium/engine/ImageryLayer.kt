@@ -446,7 +446,7 @@ open external class ImageryLayer(
          * ```
          * // Create a new base layer
          * const viewer = new Viewer("cesiumContainer", {
-         *   baseLayer: fromProviderAsync(IonImageryProvider.fromAssetId(3812));
+         *   baseLayer: ImageryLayer.fromProviderAsync(IonImageryProvider.fromAssetId(3812));
          * });
          * ```
          * ```
@@ -510,7 +510,7 @@ open external class ImageryLayer(
          * ```
          * // Create a new base layer
          * const viewer = new Viewer("cesiumContainer", {
-         *   baseLayer: fromWorldImagery();
+         *   baseLayer: ImageryLayer.fromWorldImagery();
          * });
          * ```
          * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/ImageryLayer.html#.fromWorldImagery">Online Documentation</a>
