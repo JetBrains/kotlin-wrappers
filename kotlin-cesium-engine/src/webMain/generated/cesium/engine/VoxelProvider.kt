@@ -134,7 +134,7 @@ abstract external class VoxelProvider {
      * If this value is not known it can be undefined.
      * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/VoxelProvider.html#maximumTileCount">Online Documentation</a>
      */
-    abstract val maximumTileCount: Double?
+    abstract val maximumTileCount: Int?
 
     /**
      * The number of levels of detail containing available tiles in the tileset.

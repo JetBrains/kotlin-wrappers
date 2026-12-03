@@ -35,10 +35,10 @@ import kotlinx.js.JsPlainObject
  */
 @JsPlainObject
 external interface BufferPolygonCollectionOptions {
-    val primitiveCountMax: Double?
-    val vertexCountMax: Double?
-    val holeCountMax: Double?
-    val triangleCountMax: Double?
+    val primitiveCountMax: Int?
+    val vertexCountMax: Int?
+    val holeCountMax: Int?
+    val triangleCountMax: Int?
     val positionDatatype: ComponentDatatype?
     val positionNormalized: Boolean?
     val show: Boolean?

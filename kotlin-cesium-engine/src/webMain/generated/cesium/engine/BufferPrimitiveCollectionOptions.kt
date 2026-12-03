@@ -39,8 +39,8 @@ import kotlinx.js.JsPlainObject
 @JsPlainObject
 external interface BufferPrimitiveCollectionOptions {
     val modelMatrix: Matrix4?
-    val primitiveCountMax: Double?
-    val vertexCountMax: Double?
+    val primitiveCountMax: Int?
+    val vertexCountMax: Int?
     val show: Boolean?
     val positionDatatype: ComponentDatatype?
     val positionNormalized: Boolean?

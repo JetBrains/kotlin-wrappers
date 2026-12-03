@@ -23,7 +23,7 @@ open external class BufferPoint :
      * Count of positions (vertices) in this primitive. Always 1.
      * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/BufferPoint.html#vertexCount">Online Documentation</a>
      */
-    val vertexCount: Double
+    val vertexCount: Int
 
     /**
      * Gets the position of this point.

@@ -23,7 +23,7 @@ open external class BufferPolyline :
      * Count of positions (vertices) in this polyline, number of VEC3 elements.
      * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/BufferPolyline.html#vertexCount">Online Documentation</a>
      */
-    val vertexCount: Double
+    val vertexCount: Int
 
     /**
      * Returns an array view of this polyline's vertex positions. If 'result'

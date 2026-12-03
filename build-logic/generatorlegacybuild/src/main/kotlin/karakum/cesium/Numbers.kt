@@ -81,7 +81,7 @@ private val INTEGER_NAMES = setOf(
 
     "byteOffset",
     "primitiveOffset",
-    "primitiveCount",
+    "count",
 
     "SIXTY_FOUR_KILOBYTES",
     "FOUR_GIGABYTES",
@@ -102,6 +102,8 @@ internal fun isInteger(name: String?): Boolean {
         name.endsWith("Index") -> true
         name.endsWith("Level") -> true
         name.endsWith("Length") -> true
+        name.endsWith("Count") -> true
+        name.endsWith("CountMax") -> true
         name.endsWith("Partitions") -> true
         name.endsWith("SpaceError") -> true
         name.endsWith("MemoryUsage") -> true
