@@ -13,6 +13,7 @@ import react.*
 import react.dom.html.HTMLAttributes
 import web.cssom.ClassName
 import web.html.HTMLDivElement
+import web.html.HTMLElement
 
 external interface CollapseProps :
     StandardProps,
@@ -29,7 +30,7 @@ external interface CollapseProps :
      * @param {HTMLElement} node The transitioning DOM node.
      * @param {Function} done Call this when the transition has finished.
      */
-    var addEndListener: Any? /* TransitionProps['addEndListener'] */
+    override var addEndListener: ((node: HTMLElement, done: () -> Unit) -> Unit)?
 
     /**
      * The content node to be collapsed.
@@ -59,18 +60,18 @@ external interface CollapseProps :
      * If `true`, the transition ignores `theme.motion.reducedMotion` and keeps its normal timing.
      * @default false
      */
-    var disablePrefersReducedMotion: Boolean?
+    override var disablePrefersReducedMotion: Boolean?
 
     /**
      * The transition timing function.
      * You may specify a single easing or a object containing enter and exit values.
      */
-    var easing: Any? /* TransitionProps['easing'] */
+    override var easing: Any? /* TransitionProps['easing'] */
 
     /**
      * If `true`, the component will transition in.
      */
-    var `in`: Boolean?
+    override var `in`: Boolean?
 
     /**
      * The transition orientation.
@@ -85,7 +86,7 @@ external interface CollapseProps :
      * Set to 'auto' to automatically calculate transition time based on height.
      * @default duration.standard
      */
-    var timeout: Any? /* TransitionProps['timeout'] | 'auto' */
+    override var timeout: Any? /* TransitionProps['timeout'] | 'auto' */
 
     /**
      * The system prop that allows defining system overrides as well as additional CSS styles.

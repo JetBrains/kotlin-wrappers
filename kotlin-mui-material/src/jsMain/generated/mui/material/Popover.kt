@@ -4,11 +4,10 @@
 
 package mui.material
 
+import kotlinx.js.JsPlainObject
 import mui.material.styles.Theme
-import mui.system.PropsWithSx
-import mui.system.StandardProps
-import mui.system.SxProps
-import mui.system.Union
+import mui.material.transitions.TransitionProps
+import mui.system.*
 import react.*
 import web.dom.Element
 
@@ -165,7 +164,7 @@ external interface PopoverSlotProps : Props {
     var paper: PaperProps?
 
     /** TS: SlotComponentProps< // use SlotComponentProps because transition slot does not support `component` and `sx` prop React.ElementType<TransitionProps>, TransitionProps & PopoverTransitionSlotPropsOverrides, PopoverOwnerState> */
-    var transition: Any?
+    var transition: SlotComponentProps<TransitionProps, PopoverOwnerState>?
 
     /** TS: SlotProps<React.ElementType<BackdropProps>, PopoverBackdropSlotPropsOverrides, PopoverOwnerState> */
     var backdrop: BackdropProps?
@@ -189,7 +188,10 @@ external interface PopoverPosition {
     var left: Number
 }
 
-external interface PopoverOwnerState
+@JsPlainObject
+external interface PopoverOwnerState {
+    val open: Boolean
+}
 
 external interface PopoverActions {
     fun updatePosition()

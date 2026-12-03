@@ -9,6 +9,7 @@ import react.FC
 import react.PropsWithChildren
 import react.ReactNode
 import web.dom.Element
+import web.html.HTMLElement
 
 external interface SlideProps :
     TransitionProps,
@@ -21,14 +22,14 @@ external interface SlideProps :
      * @param {HTMLElement} node The transitioning DOM node.
      * @param {Function} done Call this when the transition has finished.
      */
-    var addEndListener: Any? /* TransitionProps['addEndListener'] */
+    override var addEndListener: ((node: HTMLElement, done: () -> Unit) -> Unit)?
 
     /**
      * Perform the enter transition when it first mounts if `in` is also `true`.
      * Set this to `false` to disable this behavior.
      * @default true
      */
-    var appear: Boolean?
+    override var appear: Boolean?
 
     /**
      * A single child content element.
@@ -45,7 +46,7 @@ external interface SlideProps :
      * If `true`, the transition ignores `theme.motion.reducedMotion` and keeps its normal timing.
      * @default false
      */
-    var disablePrefersReducedMotion: Boolean?
+    override var disablePrefersReducedMotion: Boolean?
 
     /**
      * Direction the child node will enter from.
@@ -61,12 +62,12 @@ external interface SlideProps :
      *   exit: theme.transitions.easing.sharp,
      * }
      */
-    var easing: Any? /* TransitionProps['easing'] */
+    override var easing: Any? /* TransitionProps['easing'] */
 
     /**
      * If `true`, the component will transition in.
      */
-    var `in`: Any? /* TransitionProps['in'] */
+    override var `in`: Boolean?
 
     /**
      * The duration for the transition, in milliseconds.
@@ -76,7 +77,7 @@ external interface SlideProps :
      *   exit: theme.transitions.duration.leavingScreen,
      * }
      */
-    var timeout: Any? /* TransitionProps['timeout'] */
+    override var timeout: Any? /* TransitionProps['timeout'] */
 }
 
 /**
