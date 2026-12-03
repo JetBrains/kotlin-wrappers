@@ -98,10 +98,10 @@ open external class BufferPrimitiveCollection<T : BufferPrimitive>(
      */
     fun add(
         options: BufferPrimitiveOptions,
-        result: JsAny,
-        /* BufferPrimitive): BufferPrimitive;
-    update(frameState: any */
-    )
+        result: BufferPrimitive,
+    ): BufferPrimitive
+
+    fun update(frameState: JsAny)
 
     /**
      * Number of primitives in collection. Must be <= [primitiveCountMax].

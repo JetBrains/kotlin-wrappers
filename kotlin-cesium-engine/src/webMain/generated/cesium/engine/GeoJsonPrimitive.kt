@@ -95,6 +95,10 @@ open external class GeoJsonPrimitive(
      */
     val polygons: BufferPolygonCollection?
 
+    fun getId(featureId: Int)
+
+    fun getProperties(featureId: Int)
+
     companion object {
         /**
          * Loads GeoJSON from a URL or [Resource].
@@ -132,9 +136,7 @@ open external class GeoJsonPrimitive(
          */
         fun fromGeoJson(
             geoJson: JsAny,
-            options: JsAny /* GeoJsonPrimitiveConstructorOptions): GeoJsonPrimitive;
-    getId(featureId: number): void;
-    getProperties(featureId: number */? = definedExternally,
-        )
+            options: GeoJsonPrimitiveConstructorOptions? = definedExternally,
+        ): GeoJsonPrimitive
     }
 }

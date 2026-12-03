@@ -45,28 +45,51 @@ private fun String.splitToMemberSources(): Sequence<String> =
         val delimiter = ";\n    "
 
         var currentPart = ""
-        for (part in splitToSequence(delimiter)) {
-            val pushPrevious = when {
-                currentPart.isEmpty() -> false
-                part.startsWith("/**") -> true
-                part.startsWith("function ") -> true
-                part.startsWith("static ") -> true
-                part.startsWith("protected ") -> true
-                part.startsWith("readonly ") -> true
-                part.startsWith("setPositions(") -> true
-                part.startsWith("getMaterial(") -> true
-                part.startsWith("setMaterial(") -> true
-                else -> false
-            }
+        var inBlockComment = false
+        var braceDepth = 0
 
-            if (pushPrevious) {
+        for (part in splitToSequence(delimiter)) {
+            if (currentPart.isNotEmpty() && !inBlockComment && braceDepth == 0) {
                 yield(currentPart)
                 currentPart = ""
             }
 
             currentPart = if (currentPart.isNotEmpty()) {
                 currentPart + delimiter + part
-            } else part
+            } else {
+                part
+            }
+
+            var index = 0
+            while (index < part.length) {
+                if (inBlockComment) {
+                    if (part.startsWith("*/", index)) {
+                        inBlockComment = false
+                        index += 2
+                    } else {
+                        index++
+                    }
+                } else {
+                    when {
+                        part.startsWith("/*", index) -> {
+                            inBlockComment = true
+                            index += 2
+                        }
+
+                        part[index] == '{' -> {
+                            braceDepth++
+                            index++
+                        }
+
+                        part[index] == '}' -> {
+                            braceDepth--
+                            index++
+                        }
+
+                        else -> index++
+                    }
+                }
+            }
         }
 
         if (currentPart.isNotEmpty()) {
