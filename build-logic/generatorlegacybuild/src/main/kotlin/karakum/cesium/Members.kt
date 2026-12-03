@@ -1,20 +1,7 @@
 package karakum.cesium
 
-import karakum.common.count
-
 private val OPTIONS_REGEX = Regex("""(options|apiOptions)\??: (\{.+})""", RegexOption.DOT_MATCHES_ALL)
 private val INNER_OPTIONS_REGEX = Regex("""(\w+\??): \{.+?}""", RegexOption.DOT_MATCHES_ALL)
-
-// WA for Cesium `1.105.0`
-// GeocoderViewModel
-private val DESTROY = """
-    /**
-     * Destroys the widget.  Should be called if permanently
-     * removing the widget from layout.
-     */
-    destroy(): void;
-""".trimEnd()
-
 
 internal fun members(
     body: String,
@@ -22,13 +9,6 @@ internal fun members(
 ): List<Member> {
     if (body.endsWith("{\n}"))
         return emptyList()
-
-    if (DESTROY in body && body.count(DESTROY) > 1) {
-        return members(
-            body = body.replaceFirst(DESTROY, ""),
-            optionsDoc = optionsDoc,
-        )
-    }
 
     return body
         .substringAfter("\n    ")
@@ -125,7 +105,7 @@ internal fun Definition.toMethodMembers(): Sequence<Member> {
         .substringAfter("(")
         .substringBeforeLast(")")
 
-    var optionTypes = OPTIONS_REGEX.findAll(parameters)
+    val optionTypes = OPTIONS_REGEX.findAll(parameters)
         .map { it.groupValues[2] }
         .flatMap { source ->
             val types = source.toOptionTypes(prefix, static, optionsKdocBody())
@@ -133,14 +113,6 @@ internal fun Definition.toMethodMembers(): Sequence<Member> {
             types.asSequence()
         }
         .toList()
-
-    // TEMP WA
-    if (optionTypes.size == 1
-        && "fromUrl(url: string," in body
-        && "featureIdProperty?: string" in body
-    ) {
-        optionTypes = emptyList()
-    }
 
     return sequenceOf(Method(copy(body = methodBody)))
         .filter { !it.protected }

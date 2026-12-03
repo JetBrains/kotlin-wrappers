@@ -187,14 +187,6 @@ private fun readDeclarations(
         .replace("= (this: Terrain, ", "= (")
         .replace("= (this: TerrainProvider, ", "= (")
         .replace(
-            "export function PickId(pickObjects: Map<number, object>, key: number, color: Color): void;",
-            """|/**
-                          |  * TODO: Missing description
-                          |  */
-                          |export function PickId(pickObjects: Map<number_object>, key: number, color: Color): void;
-                        """.trimMargin(),
-        )
-        .replace(
             "interpolateHeight(rectangle: Rectangle, longitude: number, latitude: number): number | undefined;",
             "interpolateHeight(rectangle: Rectangle, longitude: number, latitude: number): number;",
         )

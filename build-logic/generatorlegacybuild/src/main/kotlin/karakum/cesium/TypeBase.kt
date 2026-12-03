@@ -137,6 +137,7 @@ internal abstract class TypeBase(
             }
 
             val companionBody = staticMembers
+                .distinct()
                 .map { it.toCode() }
                 .filter { it.isNotEmpty() } // TEMP
                 .joinToString(separator = "\n\n")
