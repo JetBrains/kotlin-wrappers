@@ -33,6 +33,7 @@ internal fun members(
     return body
         .substringAfter("\n    ")
         .removeSuffix(";\n}")
+        .replace("\n    }\n    /**", "\n    };\n    /**")
         .splitToMemberSources()
         .map { it.removePrefix("function ") }
         .flatMap { parseTopDefinition(it) }
@@ -82,6 +83,13 @@ private fun Definition.toMembers(optionsDoc: String): Sequence<Member> =
                 .replace("\n    ", "\n")
                 .removeSuffix("\n}")
             sequenceOf(NestedNamespace(copy(body = newBody)))
+        }
+
+        body.startsWith("enum ") -> {
+            val newBody = body
+                .removePrefix("enum ")
+                .replace("\n    ", "\n")
+            sequenceOf(NestedEnum(copy(body = newBody)))
         }
 
         body.startsWith("type ")

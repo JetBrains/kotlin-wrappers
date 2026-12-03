@@ -6,30 +6,45 @@ internal class Enum(
     override val name: String =
         source.defaultName
 
-    override fun toCode(): String {
-        val body = source.body
-            .substringAfter("\n    ")
-            .removeSuffix("}")
-            .replace(",\n     *", "__COMMA__\n     *")
-            .split(Regex(""",\n\s+"""))
-            .asSequence()
-            .map { it.replace("__COMMA__\n", ",\n") }
-            .flatMap { parseTopDefinition(it) }
-            .map { EnumConstant(it, this) }
-            .joinToString("\n\n") {
-                it.toCode()
-            }
+    override fun toCode(): String =
+        toCode(true)
 
-        return DEFAULT_PACKAGE +
-                source.doc(DocLink(this)) +
+    fun toCode(
+        top: Boolean,
+        link: DocLink = DocLink(this),
+    ): String {
+        val rawBody = source.body
+            .substringAfter("{")
+            .substringBeforeLast("}")
+            .trim()
+
+        val body = if (rawBody.isNotEmpty()) {
+            source.body
+                .substringAfter("\n    ")
+                .removeSuffix("}")
+                .replace(",\n     *", "__COMMA__\n     *")
+                .split(Regex(""",\n\s+"""))
+                .asSequence()
+                .map { it.replace("__COMMA__\n", ",\n") }
+                .flatMap { parseTopDefinition(it) }
+                .map { EnumConstant(it, this) }
+                .joinToString("\n\n") {
+                    it.toCode()
+                }
+        } else ""
+
+        val header = if (top) DEFAULT_PACKAGE else ""
+        val modifier = if (top) "external " else ""
+        val classBody = if (body.isNotEmpty()) {
+            " {\ncompanion object {\n\n$body\n}\n}"
+        } else ""
+
+        return header +
+                source.doc(link) +
                 "\n" +
                 "/* enum */\n" +
-                "external class $name\n" +
-                "private constructor() {\n" +
-                "companion object {\n\n" +
-                "$body\n" +
-                "}\n" +
-                "}"
+                "${modifier}class $name\n" +
+                "private constructor()$classBody"
     }
 
     companion object {

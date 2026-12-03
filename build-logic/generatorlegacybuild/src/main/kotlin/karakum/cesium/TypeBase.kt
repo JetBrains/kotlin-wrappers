@@ -226,7 +226,7 @@ internal abstract class TypeBase(
 }
 
 private fun Member.isNestedType(): Boolean {
-    if (this is NestedNamespace)
+    if (this is NestedNamespace || this is NestedEnum)
         return true
 
     if (this !is SimpleType)
