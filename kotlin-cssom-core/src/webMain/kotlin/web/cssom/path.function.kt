@@ -11,4 +11,4 @@ inline fun path(
     fillRule: FillRule,
     d: String,
 ): BasicShape =
-    unsafeCast("path($fillRule, $d)")
+    unsafeCast("path($fillRule,$d)")
