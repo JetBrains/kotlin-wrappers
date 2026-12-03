@@ -1,20 +1,7 @@
 package karakum.cesium
 
-import karakum.common.count
-
 private val OPTIONS_REGEX = Regex("""(options|apiOptions)\??: (\{.+})""", RegexOption.DOT_MATCHES_ALL)
 private val INNER_OPTIONS_REGEX = Regex("""(\w+\??): \{.+?}""", RegexOption.DOT_MATCHES_ALL)
-
-// WA for Cesium `1.105.0`
-// GeocoderViewModel
-private val DESTROY = """
-    /**
-     * Destroys the widget.  Should be called if permanently
-     * removing the widget from layout.
-     */
-    destroy(): void;
-""".trimEnd()
-
 
 internal fun members(
     body: String,
@@ -22,13 +9,6 @@ internal fun members(
 ): List<Member> {
     if (body.endsWith("{\n}"))
         return emptyList()
-
-    if (DESTROY in body && body.count(DESTROY) > 1) {
-        return members(
-            body = body.replaceFirst(DESTROY, ""),
-            optionsDoc = optionsDoc,
-        )
-    }
 
     return body
         .substringAfter("\n    ")
