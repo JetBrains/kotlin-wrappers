@@ -1,6 +1,7 @@
 package karakum.cesium
 
 import karakum.common.TYPED_ARRAYS
+import karakum.common.startsWithAnyQuote
 
 internal const val JS_FUNCTION = "Function"
 
@@ -165,7 +166,17 @@ internal fun kotlinType(
         "string[] | number[]",
             -> "ReadonlyArray<JsAny>"
 
-        else -> if (type.endsWith(" | undefined")) "JsAny?" else "JsAny"
+        else -> {
+            val nullable = type.endsWith(" | undefined")
+            val baseType = type.removeSuffix(" | undefined")
+            when {
+                baseType.splitToSequence(" | ").all { it.startsWithAnyQuote() } ->
+                    if (nullable) "String?" else "String"
+
+                nullable -> "JsAny?"
+                else -> "JsAny"
+            }
+        }
     }
 
     return "$placeholder /* $type */"

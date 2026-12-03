@@ -268,10 +268,10 @@ open external class Google2DImageryProvider(
         @JsPlainObject
         interface FromIonAssetIdOptions {
             val assetId: String
-            val mapType: JsAny /* "satellite" | "terrain" | "roadmap" */?
+            val mapType: String /* "satellite" | "terrain" | "roadmap" */?
             val language: String?
             val region: String?
-            val overlayLayerType: JsAny /* "layerRoadmap" | "layerStreetview" | "layerTraffic" */?
+            val overlayLayerType: String /* "layerRoadmap" | "layerStreetview" | "layerTraffic" */?
             val styles: JsAny?
             val ellipsoid: Ellipsoid?
             val minimumLevel: Int?
@@ -344,10 +344,10 @@ open external class Google2DImageryProvider(
         @JsPlainObject
         interface FromUrlOptions {
             val key: String?
-            val mapType: JsAny /* "satellite" | "terrain" | "roadmap" */?
+            val mapType: String /* "satellite" | "terrain" | "roadmap" */?
             val language: String?
             val region: String?
-            val overlayLayerType: JsAny /* "layerRoadmap" | "layerStreetview" | "layerTraffic" */?
+            val overlayLayerType: String /* "layerRoadmap" | "layerStreetview" | "layerTraffic" */?
             val styles: JsAny?
             val ellipsoid: Ellipsoid?
             val minimumLevel: Int?

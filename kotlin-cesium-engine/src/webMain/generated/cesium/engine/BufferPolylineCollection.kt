@@ -71,7 +71,7 @@ open external class BufferPolylineCollection(
         val debugShowBoundingVolume: Boolean?
         val blendOption: BlendOption?
         val heightReference: HeightReference?
-        val widthUnits: JsAny /* "pixels" | "meters" */?
+        val widthUnits: String /* "pixels" | "meters" */?
     }
 
     /**
@@ -79,7 +79,7 @@ open external class BufferPolylineCollection(
      * `"meters"` in world space, measured on the ellipsoid surface when clamped.
      * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/BufferPolylineCollection.html#widthUnits">Online Documentation</a>
      */
-    val widthUnits: JsAny /* "pixels" | "meters" */
+    val widthUnits: String /* "pixels" | "meters" */
 
     /**
      * Adds a new polyline to the collection, with the specified options. A
