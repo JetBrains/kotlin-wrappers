@@ -42,8 +42,18 @@ internal class EnumConstant(
     override val source: Definition,
     private val parent: Enum,
 ) : Declaration() {
-    override val name: String =
+    private val rawName: String =
         source.body.split(" = ")[0]
+
+    private val jsName: String? =
+        if (rawName.startsWith('"')) {
+            rawName.removeSurrounding("\"")
+        } else null
+
+    override val name: String =
+        if (jsName != null) {
+            if (jsName[0].isDigit()) "_$jsName" else jsName
+        } else rawName
 
     private val value: String =
         source.body.split(" = ")[1]
@@ -70,7 +80,10 @@ internal class EnumConstant(
             }
         }
 
-        val body = "val $name: ${parent.name}"
+        val jsNameAnnotation = if (jsName != null && jsName != name) {
+            "@JsName(\"$jsName\")\n"
+        } else ""
+        val body = "${jsNameAnnotation}val $name: ${parent.name}"
 
         return "$doc\n$body"
     }
