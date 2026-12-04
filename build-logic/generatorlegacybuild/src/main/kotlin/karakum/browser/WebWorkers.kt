@@ -19,6 +19,12 @@ private val SERVICE_WORKER_TYPES = setOf(
     "WindowClient",
 )
 
+private val ROUTER_TYPES = setOf(
+    "RouterCondition",
+    "RouterRule",
+    "RouterSourceDict",
+)
+
 private val PUSH_TYPES = setOf(
     "PushMessageData",
     "PushMessageDataInit",
@@ -54,6 +60,8 @@ private val WEB_WORKER_TYPES = RTC_TYPES
 
 private val PKG_MAP = mapOf(
     "PushMessageDataInit" to "web.push",
+    "RouterSource" to "web.router",
+    "RunningStatus" to "web.router",
     "FrameType" to "web.serviceworker",
 )
 
@@ -102,6 +110,7 @@ private fun workersDeclarations(
                 in RTC_TYPES -> "web.rtc"
                 in MEDIA_STREAM_TYPES -> "web.mediastreams"
                 in SERVICE_WORKER_TYPES -> "web.serviceworker"
+                in ROUTER_TYPES -> "web.router"
 
                 else -> return@mapNotNull null
             }
@@ -140,4 +149,10 @@ internal fun serviceWorkerContent(
         .splitUnion("string | URL")
         .splitUnion("(string | URL)[]", "string[] | URL[]")
         .splitUnion("Response | PromiseLike<Response>")
+        .splitUnion("RouterRule | RouterRule[]")
+        .replace(
+            "\ninterface RouterSourceDict {",
+            "\ninterface RouterSourceDict extends RouterSource {",
+        )
+        .replace("RouterSourceEnum", "RouterSource")
         .addStrictPostMessageSupport()

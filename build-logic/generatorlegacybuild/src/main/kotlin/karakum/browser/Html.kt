@@ -2239,6 +2239,9 @@ private fun convertProperty(
         in TYPED_ARRAYS,
             -> "$type<*>"
 
+        "URLPatternCompatible",
+            -> "JsAny /* $type */"
+
         "\"file\"",
         "\"directory\"",
             -> "FileSystemHandleKind.${type.removeSurrounding("\"")}"

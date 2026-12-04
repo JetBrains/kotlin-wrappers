@@ -188,7 +188,7 @@ private fun event(
 
     val typeProvider = TypeProvider(name)
 
-    val eventExtensionsCollector = BrowserSuspendExtensionsCollector.forParent(name, eventParent)
+    val eventExtensionsCollector = BrowserSuspendExtensionsCollector.forParent(name, null)
     val eventMembers = when {
         eventSource.endsWith(" {") -> null
 
