@@ -5,7 +5,7 @@ karakum = "1.0.0-alpha.133"
 kfc = "19.21.0"
 kotlin = "2.4.21"
 serialization = "1.13.0"
-seskar = "4.66.0"
+seskar = "4.70.0"
 download = "5.7.0"
 
 # https://nodejs.org
