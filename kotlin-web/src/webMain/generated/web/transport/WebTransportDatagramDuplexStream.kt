@@ -2,6 +2,9 @@
 
 package web.transport
 
+import js.buffer.ArrayBuffer
+import js.buffer.BufferSource
+import js.typedarrays.Uint8Array
 import web.errors.DOMExceptionType.InvalidStateError
 import web.errors.JsThrows
 import web.streams.ReadableStream
@@ -57,14 +60,14 @@ private constructor() {
      *
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/WebTransportDatagramDuplexStream/readable)
      */
-    open val readable: ReadableStream<*>
+    open val readable: ReadableStream<Uint8Array<ArrayBuffer>>
 
     /**
      * The **`writable`** read-only property of the WebTransportDatagramDuplexStream interface returns a WritableStream instance that can be used to unreliably write outgoing datagrams to the stream.
      *
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/WebTransportDatagramDuplexStream/writable)
      */
-    open val writable: WritableStream<*>
+    open val writable: WritableStream<BufferSource>
 
     /**
      * The **`createWritable()`** method of the WebTransportDatagramDuplexStream interface returns a WebTransportDatagramsWritable instance that can be used to write outgoing datagrams to the transport.

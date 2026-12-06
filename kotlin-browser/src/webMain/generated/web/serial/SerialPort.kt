@@ -2,8 +2,11 @@
 
 package web.serial
 
+import js.buffer.ArrayBuffer
+import js.buffer.BufferSource
 import js.promise.Promise
 import js.promise.await
+import js.typedarrays.Uint8Array
 import js.void.Void
 import web.errors.DOMExceptionType.InvalidStateError
 import web.errors.DOMExceptionType.NetworkError
@@ -46,14 +49,14 @@ private constructor() :
      *
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/SerialPort/readable)
      */
-    open val readable: ReadableStream<*>?
+    open val readable: ReadableStream<Uint8Array<ArrayBuffer>>?
 
     /**
      * The **`writable`** read-only property of the SerialPort interface returns a WritableStream for sending data to the device connected to the port. Chunks written to this stream must be instances of ArrayBuffer, TypedArray, or DataView. This property is non-null as long as the port is open and has not encountered a fatal error.
      *
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/SerialPort/writable)
      */
-    open val writable: WritableStream<*>?
+    open val writable: WritableStream<BufferSource>?
 
     /**
      * The **`close()`** method of the SerialPort interface returns a Promise that resolves when the port closes.

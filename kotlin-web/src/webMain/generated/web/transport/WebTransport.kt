@@ -63,14 +63,14 @@ open external class WebTransport(
      *
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/WebTransport/incomingBidirectionalStreams)
      */
-    open val incomingBidirectionalStreams: ReadableStream<*>
+    open val incomingBidirectionalStreams: ReadableStream<WebTransportBidirectionalStream>
 
     /**
      * The **`incomingUnidirectionalStreams`** read-only property of the WebTransport interface represents one or more unidirectional streams opened by the server. Returns a ReadableStream of WebTransportReceiveStream objects. Each one can be used to reliably read data from the server.
      *
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/WebTransport/incomingUnidirectionalStreams)
      */
-    open val incomingUnidirectionalStreams: ReadableStream<*>
+    open val incomingUnidirectionalStreams: ReadableStream<WebTransportReceiveStream>
 
     /**
      * The **`protocol`** read-only property of the WebTransport interface returns the application-specific protocol selected by the server.

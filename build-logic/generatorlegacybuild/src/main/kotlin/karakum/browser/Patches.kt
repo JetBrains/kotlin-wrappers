@@ -493,6 +493,44 @@ internal fun String.applyPatches(): String {
             )
         }
         .applyPerformanceFixes()
+        // TODO: remove after https://github.com/microsoft/TypeScript-DOM-lib-generator/pull/2606
+        .patchInterfaces(
+            "WebTransportDatagramDuplexStream",
+            "WebTransportBidirectionalStream",
+        ) {
+            it.replace(
+                "  readonly readable: ReadableStream;",
+                "  readonly readable: ReadableStream<Uint8Array<ArrayBuffer>>;",
+            )
+                .replace(
+                    "  readonly writable: WritableStream;",
+                    "  readonly writable: WritableStream<BufferSource>;",
+                )
+        }
+        .patchInterfaces(
+            "SerialPort",
+        ) {
+            it.replace(
+                "  readonly readable: ReadableStream | null;",
+                "  readonly readable: ReadableStream<Uint8Array<ArrayBuffer>> | null;",
+            )
+                .replace(
+                    "  readonly writable: WritableStream | null;",
+                    "  readonly writable: WritableStream<BufferSource> | null;",
+                )
+        }
+        .patchInterface(
+            "WebTransport",
+        ) {
+            it.replace(
+                "  readonly incomingBidirectionalStreams: ReadableStream;",
+                "  readonly incomingBidirectionalStreams: ReadableStream<WebTransportBidirectionalStream>;",
+            )
+                .replace(
+                    "  readonly incomingUnidirectionalStreams: ReadableStream;",
+                    "  readonly incomingUnidirectionalStreams: ReadableStream<WebTransportReceiveStream>;",
+                )
+        }
 }
 
 private fun String.applyPerformanceFixes(): String =
