@@ -1,5 +1,6 @@
 import org.gradle.api.Task
 import org.gradle.api.file.Directory
+import org.gradle.api.provider.Provider
 import java.io.File
 
 val Task.nodeModules: File
@@ -14,3 +15,6 @@ val Task.webGeneratedDir: Directory
 
 val Task.jsGeneratedDir: Directory
     get() = rootGeneratedDir.dir("src/jsMain/generated")
+
+val Task.mdnContentDir: Provider<Directory>
+    get() = project.layout.buildDirectory.dir("mdn-content")
