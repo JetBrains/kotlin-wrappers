@@ -1043,7 +1043,6 @@ internal fun convertInterface(
             "HTMLCollection<T : Element>" -> "<out T : Element>"
             "HTMLCollectionBase<T : Element>" -> "<out T : Element>"
             "IDBRequest<T>" -> typeParameters // out?
-            "Memory<B : ArrayBufferLike>" -> "<out B : ArrayBufferLike>"
             "NodeList<T : Node>" -> "<out T : Node>"
             "QueuingStrategy<T>" -> "<in T>"
             "QueuingStrategySize<T>" -> typeParameters // callback
