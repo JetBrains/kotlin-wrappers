@@ -2,6 +2,7 @@
 
 package web.transport
 
+import js.buffer.BufferSource
 import js.promise.Promise
 import js.promise.await
 import js.void.Void
@@ -126,7 +127,7 @@ open external class WebTransport(
      */
     @JsThrows(InvalidStateError::class)
     @JsName("createUnidirectionalStream")
-    open fun createUnidirectionalStreamAsync(options: WebTransportSendStreamOptions = definedExternally): Promise<WritableStream<*>>
+    open fun createUnidirectionalStreamAsync(options: WebTransportSendStreamOptions = definedExternally): Promise<WritableStream<BufferSource>>
 
     /**
      * The **`getStats()`** method of the WebTransport interface asynchronously returns an object containing HTTP/3 connection statistics.
@@ -175,7 +176,7 @@ suspend inline fun WebTransport.createBidirectionalStream(options: WebTransportS
  * [MDN Reference](https://developer.mozilla.org/docs/Web/API/WebTransport/createUnidirectionalStream)
  */
 @JsThrows(InvalidStateError::class)
-suspend inline fun WebTransport.createUnidirectionalStream(): WritableStream<*> {
+suspend inline fun WebTransport.createUnidirectionalStream(): WritableStream<BufferSource> {
     return createUnidirectionalStreamAsync().await()
 }
 
@@ -185,7 +186,7 @@ suspend inline fun WebTransport.createUnidirectionalStream(): WritableStream<*> 
  * [MDN Reference](https://developer.mozilla.org/docs/Web/API/WebTransport/createUnidirectionalStream)
  */
 @JsThrows(InvalidStateError::class)
-suspend inline fun WebTransport.createUnidirectionalStream(options: WebTransportSendStreamOptions): WritableStream<*> {
+suspend inline fun WebTransport.createUnidirectionalStream(options: WebTransportSendStreamOptions): WritableStream<BufferSource> {
     return createUnidirectionalStreamAsync(
         options = options,
     ).await()

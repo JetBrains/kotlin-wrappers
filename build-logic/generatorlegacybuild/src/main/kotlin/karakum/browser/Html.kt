@@ -2528,7 +2528,6 @@ private fun convertFunction(
         .replace(": Promise<SerialPort[]>", ": Promise<ReadonlyArray<SerialPort>>")
         .replace(": Promise<CryptoKeyPair | CryptoKey>", ": Promise<JsAny /* CryptoKeyPair | CryptoKey */>")
         .replace(": Promise<CryptoKeyPair | CryptoKey>", ": Promise<JsAny /* CryptoKeyPair | CryptoKey */>")
-        .replace(": Promise<WritableStream>", ": Promise<WritableStream<*>>")
         .replace("<string[]", "<ReadonlyArray<String>")
         .replace(": StaticRange[]", ": ReadonlyArray<StaticRange>")
         .replace(": CookieStoreGetOptions[]", ": ReadonlyArray<CookieStoreGetOptions>")

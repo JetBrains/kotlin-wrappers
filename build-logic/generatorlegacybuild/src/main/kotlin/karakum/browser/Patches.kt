@@ -530,6 +530,10 @@ internal fun String.applyPatches(): String {
                     "  readonly incomingUnidirectionalStreams: ReadableStream;",
                     "  readonly incomingUnidirectionalStreams: ReadableStream<WebTransportReceiveStream>;",
                 )
+                .replace(
+                    "  createUnidirectionalStream(options?: WebTransportSendStreamOptions): Promise<WritableStream>;",
+                    "  createUnidirectionalStream(options?: WebTransportSendStreamOptions): Promise<WritableStream<BufferSource>>;",
+                )
         }
 }
 
