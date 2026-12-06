@@ -2354,7 +2354,6 @@ private fun convertProperty(
 
         "ReadableStream" -> "ReadableStream<*>"
         "ReadableStream<string>" -> "ReadableStream<String>"
-        "ReadableStream<Uint8Array>" -> "ReadableStream<Uint8Array<*>>"
         "WritableStream" -> "WritableStream<*>"
         "WritableStream<string>" -> "WritableStream<String>"
         "QueuingStrategySize<ArrayBufferView>" -> "QueuingStrategySize<ArrayBufferView<*>>"
