@@ -17,7 +17,7 @@ import web.streams.WritableStream
  *
  * [MDN Reference](https://developer.mozilla.org/docs/Web/API/RTCRtpScriptTransformer)
  */
-open external class RTCRtpScriptTransformer
+open external class RTCRtpScriptTransformer<T : RTCEncodedFrame>
 private constructor() :
     EventTarget {
     /**
@@ -32,14 +32,14 @@ private constructor() :
      *
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/RTCRtpScriptTransformer/readable)
      */
-    open val readable: ReadableStream<*>
+    open val readable: ReadableStream<T>
 
     /**
      * The **`writable`** read-only property of the RTCRtpScriptTransformer interface returns a WritableStream instance that can be used as a sink for encoded media frames enqueued on the corresponding RTCRtpScriptTransformer.readable.
      *
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/RTCRtpScriptTransformer/writable)
      */
-    open val writable: WritableStream<*>
+    open val writable: WritableStream<T>
 
     /**
      * The **`generateKeyFrame()`** method of the RTCRtpScriptTransformer interface causes a video encoder to generate a key frame.
@@ -68,7 +68,7 @@ private constructor() :
  */
 @JsThrows(InvalidStateError::class)
 @JsThrows(NotFoundError::class)
-suspend inline fun RTCRtpScriptTransformer.generateKeyFrame() {
+suspend inline fun <T : RTCEncodedFrame> RTCRtpScriptTransformer<T>.generateKeyFrame() {
     generateKeyFrameAsync().await()
 }
 
@@ -79,7 +79,7 @@ suspend inline fun RTCRtpScriptTransformer.generateKeyFrame() {
  */
 @JsThrows(InvalidStateError::class)
 @JsThrows(NotFoundError::class)
-suspend inline fun RTCRtpScriptTransformer.generateKeyFrame(rid: String) {
+suspend inline fun <T : RTCEncodedFrame> RTCRtpScriptTransformer<T>.generateKeyFrame(rid: String) {
     generateKeyFrameAsync(
         rid = rid,
     ).await()
@@ -91,6 +91,6 @@ suspend inline fun RTCRtpScriptTransformer.generateKeyFrame(rid: String) {
  * [MDN Reference](https://developer.mozilla.org/docs/Web/API/RTCRtpScriptTransformer/sendKeyFrameRequest)
  */
 @JsThrows(InvalidStateError::class)
-suspend inline fun RTCRtpScriptTransformer.sendKeyFrameRequest() {
+suspend inline fun <T : RTCEncodedFrame> RTCRtpScriptTransformer<T>.sendKeyFrameRequest() {
     sendKeyFrameRequestAsync().await()
 }

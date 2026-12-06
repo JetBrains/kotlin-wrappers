@@ -13,6 +13,7 @@ import js.serialization.Serializable
  */
 open external class RTCEncodedAudioFrame
 private constructor() :
+    RTCEncodedFrame,
     Serializable {
     /**
      * The **`data`** property of the RTCEncodedAudioFrame interface returns a buffer containing the data for an encoded frame.

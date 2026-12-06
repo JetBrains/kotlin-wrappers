@@ -1017,7 +1017,10 @@ internal fun convertInterface(
 
         "Memory",
         "Worklet",
-            -> declaration.replace(" extends ", " : ")
+        "RTCRtpScriptTransformer",
+            -> declaration
+            .replaceFirst(" extends ", " : ")
+            .replace(" extends ", " :\n")
 
         else -> {
             declaration
@@ -1063,6 +1066,7 @@ internal fun convertInterface(
             "WritableStream<W>" -> "<in W>"
             "WritableStreamDefaultWriter<W>" -> "<in W>"
             "Memory<B : ArrayBufferLike = ArrayBufferLike>" -> "<out B : ArrayBufferLike>"
+            "RTCRtpScriptTransformer<T : RTCEncodedFrame>" -> "<T : RTCEncodedFrame>"
 
             else -> TODO("Unable to calculate bounds correction for: '$name$typeParameters'")
         }
@@ -2356,6 +2360,7 @@ private fun convertProperty(
         "WritableStream" -> "WritableStream<*>"
         "WritableStream<string>" -> "WritableStream<String>"
         "QueuingStrategySize<ArrayBufferView>" -> "QueuingStrategySize<ArrayBufferView<*>>"
+        "RTCRtpScriptTransformer" -> "RTCRtpScriptTransformer<*>"
 
         "Promise<any>" -> "Promise<*>"
         "ReadonlyArray<string>" -> "ReadonlyArray<String>"

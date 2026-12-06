@@ -14,6 +14,7 @@ import web.codecs.EncodedVideoChunkType
  */
 open external class RTCEncodedVideoFrame
 private constructor() :
+    RTCEncodedFrame,
     Serializable {
     /**
      * The **`data`** property of the RTCEncodedVideoFrame interface returns a buffer containing the frame data.

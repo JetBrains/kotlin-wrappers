@@ -18,7 +18,7 @@ private constructor() :
      *
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/RTCTransformEvent/transformer)
      */
-    open val transformer: RTCRtpScriptTransformer
+    open val transformer: RTCRtpScriptTransformer<*>
 
     companion object
 }

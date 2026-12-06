@@ -468,6 +468,7 @@ private fun convertType(
             "Base64URLString",
             "PublicKeyCredentialJSON",
 
+            "RTCEncodedFrame",
             "RTCRtpReceiverTransform",
             "RTCRtpSenderTransform",
 

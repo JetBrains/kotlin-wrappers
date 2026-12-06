@@ -97,6 +97,7 @@ private fun workersDeclarations(
             val name = source
                 .substringAfter(" ")
                 .substringBefore(" ")
+                .substringBefore("<")
 
             if (!typeFilter(name))
                 return@mapNotNull null
@@ -133,6 +134,21 @@ internal fun webWorkerContent(
                 "readonly readable: ReadableStream;",
                 "readonly readable: ReadableStream<VideoFrame>;",
             )
+        }
+        // TODO: remove after https://github.com/microsoft/TypeScript-DOM-lib-generator/issues/2612
+        .replace(
+            "interface RTCRtpScriptTransformer extends EventTarget {",
+            "interface RTCRtpScriptTransformer<T extends RTCEncodedFrame> extends EventTarget {",
+        )
+        .patchInterface("RTCRtpScriptTransformer") {
+            it.replace(
+                "  readonly readable: ReadableStream;",
+                "  readonly readable: ReadableStream<T>;",
+            )
+                .replace(
+                    "  readonly writable: WritableStream;",
+                    "  readonly writable: WritableStream<T>;",
+                )
         }
         .addStrictPostMessageSupport()
 

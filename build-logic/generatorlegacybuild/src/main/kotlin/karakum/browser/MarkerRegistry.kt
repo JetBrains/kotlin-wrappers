@@ -33,6 +33,8 @@ private val BROWSER_MARKER_DECLARATIONS = setOf(
     "RenderingContext",
 
     "MediaProvider",
+
+    "RTCEncodedFrame",
 )
 
 internal val MARKER_DECLARATIONS =
