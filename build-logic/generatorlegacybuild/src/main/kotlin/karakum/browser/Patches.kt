@@ -535,6 +535,11 @@ internal fun String.applyPatches(): String {
                     "  createUnidirectionalStream(options?: WebTransportSendStreamOptions): Promise<WritableStream<BufferSource>>;",
                 )
         }
+        // TODO: remove after https://github.com/microsoft/TypeScript-DOM-lib-generator/issues/2611
+        .replace(
+            " transfer?: any[]): RTCRtpScriptTransform;",
+            " transfer?: Transferable[]): RTCRtpScriptTransform;",
+        )
 }
 
 private fun String.applyPerformanceFixes(): String =

@@ -3,6 +3,7 @@
 package web.rtc
 
 import js.array.ReadonlyArray
+import js.serialization.Transferable
 import web.workers.Worker
 
 /**
@@ -13,5 +14,5 @@ import web.workers.Worker
 open external class RTCRtpScriptTransform(
     worker: Worker,
     options: JsAny? = definedExternally,
-    transfer: ReadonlyArray<*> = definedExternally,
+    transfer: ReadonlyArray<Transferable> = definedExternally,
 )
