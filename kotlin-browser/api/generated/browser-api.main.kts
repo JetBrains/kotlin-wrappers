@@ -3918,6 +3918,10 @@ val BROWSER_TYPES: List<BrowserType> = listOf(
         kotlinFqn = "web.dom.InsertPosition",
     ),
     BrowserType(
+        jsName = "InstallEvent",
+        kotlinFqn = "web.serviceworker.InstallEvent",
+    ),
+    BrowserType(
         jsName = "Int16Array",
         kotlinFqn = "js.typedarrays.Int16Array",
     ),
@@ -6143,6 +6147,10 @@ val BROWSER_TYPES: List<BrowserType> = listOf(
         kotlinFqn = "web.rtc.RTCEncodedAudioFrameMetadata",
     ),
     BrowserType(
+        jsName = "RTCEncodedFrame",
+        kotlinFqn = "web.rtc.RTCEncodedFrame",
+    ),
+    BrowserType(
         jsName = "RTCEncodedFrameMetadata",
         kotlinFqn = "web.rtc.RTCEncodedFrameMetadata",
     ),
@@ -6774,6 +6782,22 @@ val BROWSER_TYPES: List<BrowserType> = listOf(
         kotlinFqn = "js.json.Reviver",
     ),
     BrowserType(
+        jsName = "RouterCondition",
+        kotlinFqn = "web.router.RouterCondition",
+    ),
+    BrowserType(
+        jsName = "RouterRule",
+        kotlinFqn = "web.router.RouterRule",
+    ),
+    BrowserType(
+        jsName = "RouterSource",
+        kotlinFqn = "web.router.RouterSource",
+    ),
+    BrowserType(
+        jsName = "RouterSourceDict",
+        kotlinFqn = "web.router.RouterSourceDict",
+    ),
+    BrowserType(
         jsName = "RsaHashedImportParams",
         kotlinFqn = "web.crypto.RsaHashedImportParams",
     ),
@@ -6804,6 +6828,10 @@ val BROWSER_TYPES: List<BrowserType> = listOf(
     BrowserType(
         jsName = "RsaPssParams",
         kotlinFqn = "web.crypto.RsaPssParams",
+    ),
+    BrowserType(
+        jsName = "RunningStatus",
+        kotlinFqn = "web.router.RunningStatus",
     ),
     BrowserType(
         jsName = "SVGAElement",
