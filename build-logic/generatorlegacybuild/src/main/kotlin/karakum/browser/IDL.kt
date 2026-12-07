@@ -339,6 +339,8 @@ internal object IDLRegistry {
                     ("NumberFormat" to "start") to "Double",
                     ("NumberFormat" to "value") to "Double",
                     ("PluralRules" to "n") to "Int",
+                    ("PluralRules" to "start") to "Int",
+                    ("PluralRules" to "end") to "Int",
                     ("RelativeTimeFormat" to "value") to "Double",
                     ("Segments" to "codeUnitIndex") to "Int",
                 ),

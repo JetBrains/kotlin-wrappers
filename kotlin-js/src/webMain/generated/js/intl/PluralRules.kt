@@ -16,6 +16,10 @@ open external class PluralRules(
 
     open fun resolvedOptions(): ResolvedPluralRulesOptions
     open fun select(n: Int): LDMLPluralRule
+    open fun selectRange(
+        start: Int,
+        end: Int,
+    ): LDMLPluralRule
 
     companion object {
         fun supportedLocalesOf(

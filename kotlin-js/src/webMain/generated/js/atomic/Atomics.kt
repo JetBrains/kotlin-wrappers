@@ -110,7 +110,7 @@ external object Atomics {
      * Performs a finite-time microwait by signaling to the operating system or
      * CPU that the current executing code is in a spin-wait loop.
      */
-    fun pause(n: Int = definedExternally)
+    fun pause()
 
     /**
      * Stores a value at the given position in the array, returning the new value. Until this

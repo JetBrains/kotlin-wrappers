@@ -49,10 +49,14 @@ external interface ClassMethodDecoratorContext<This : JsAny, Value : JsFunction<
      *
      * @example
      * ```ts
-     * const bound: ClassMethodDecoratorFunction = (value, context) {
+     * function bound<This, Value extends (...args: any) => any>(
+     *   value: Value,
+     *   context: ClassMethodDecoratorContext<This, Value>,
+     * ) {
      *   if (context.private) throw new TypeError("Not supported on private methods.");
-     *   context.addInitializer(function () {
-     *     this[context.name] = this[context.name].bind(this);
+     *   context.addInitializer(function (this: This) {
+     *     const self = this as Record<PropertyKey, any>;
+     *     self[context.name] = self[context.name].bind(this);
      *   });
      * }
      *

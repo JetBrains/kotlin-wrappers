@@ -20,16 +20,19 @@ external interface ClassDecoratorContext<Class : JsClass<*>> {
      *
      * @example
      * ```ts
-     * function customElement(name: string): ClassDecoratorFunction {
-     *   return (target, context) => {
+     * function customElement(name: string) {
+     *   return <Class extends CustomElementConstructor>(
+     *     target: Class,
+     *     context: ClassDecoratorContext<Class>,
+     *   ) => {
      *     context.addInitializer(function () {
      *       customElements.define(name, this);
      *     });
-     *   }
+     *   };
      * }
      *
      * @customElement("my-element")
-     * class MyElement {}
+     * class MyElement extends HTMLElement {}
      * ```
      */
     fun addInitializer(initializer: (/* this: Class */) -> Unit)
