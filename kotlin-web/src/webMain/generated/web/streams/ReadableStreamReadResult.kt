@@ -5,7 +5,7 @@ package web.streams
 import kotlinx.js.JsPlainObject
 
 @JsPlainObject
-external interface ReadableStreamReadResult<T : JsAny?> {
-    var done: Boolean
-    var value: T?
+external interface ReadableStreamReadResult<out T : JsAny?> {
+    val done: Boolean
+    val value: T?
 }

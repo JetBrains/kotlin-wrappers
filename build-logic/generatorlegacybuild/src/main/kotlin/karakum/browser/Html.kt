@@ -1054,7 +1054,7 @@ internal fun convertInterface(
         var newTypeParameters = when (name + typeParameters) {
             "DOMTokenList<T : JsAny>" -> typeParameters
             "ElementDefinitionOptions<T : HTMLElement>" -> typeParameters
-            "GenericTransformStream<I, O>" -> typeParameters // "<in I, out O>"
+            "GenericTransformStream<I, O>" -> "<in I, out O>"
             "Global<T>" -> typeParameters
             "GlobalDescriptor<T>" -> typeParameters // out?
             "HTMLCollection<T : Element>" -> "<out T : Element>"
@@ -1063,14 +1063,14 @@ internal fun convertInterface(
             "NodeList<T : Node>" -> "<out T : Node>"
             "QueuingStrategy<T>" -> "<in T>"
             "QueuingStrategySize<T>" -> typeParameters // callback
-            "ReadableStream<R>" -> typeParameters  // !!! "<out R>"
+            "ReadableStream<R>" -> "out R"
             "ReadableStreamDefaultController<R>" -> "<in R>"
-            "ReadableStreamDefaultReader<R>" -> typeParameters  // !!! "<out R>"
-            "ReadableStreamReadResult<T>" -> typeParameters // out?
+            "ReadableStreamDefaultReader<R>" -> "<out R>"
+            "ReadableStreamReadResult<T>" -> "<out T>"
             "SVGAnimatedEnumeration<T>" -> typeParameters
             "SegmentIterator<T>" -> "<out T>"
-            "TransformStream<I, O>" -> typeParameters // !!! "<in I, out O>"
-            "TransformStreamLike<I, O>" -> typeParameters // !!! "<in I, out O>"
+            "TransformStream<I, O>" -> "<in I, out O>"
+            "TransformStreamLike<I, O>" -> "<in I, out O>"
             "TransformStreamDefaultController<O>" -> "<in O>"
             "Transformer<I, O>" -> typeParameters // in? out?
             "UnderlyingDefaultSource<R>" -> typeParameters // in?
@@ -1479,6 +1479,7 @@ internal fun convertInterface(
                 .replace("open fun toJSON()", "override fun toJSON()")
 
             "QueuingStrategy",
+            "ReadableStreamReadResult",
                 -> result.replace("var ", "val ")
 
             "ByteLengthQueuingStrategy",

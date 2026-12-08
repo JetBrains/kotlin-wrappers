@@ -9,7 +9,7 @@ import js.serialization.Transferable
  *
  * [MDN Reference](https://developer.mozilla.org/docs/Web/API/TransformStream)
  */
-open external class TransformStream<I : JsAny?, O : JsAny?>(
+open external class TransformStream<in I : JsAny?, out O : JsAny?>(
     transformer: Transformer<I, O> = definedExternally,
     writableStrategy: QueuingStrategy<I> = definedExternally,
     readableStrategy: QueuingStrategy<O> = definedExternally,

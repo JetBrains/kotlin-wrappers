@@ -2,7 +2,7 @@
 
 package web.streams
 
-external interface TransformStreamLike<I : JsAny?, O : JsAny?> {
+external interface TransformStreamLike<in I : JsAny?, out O : JsAny?> {
     val readable: ReadableStream<O>
 
     /**

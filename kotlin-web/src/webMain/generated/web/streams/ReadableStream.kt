@@ -23,7 +23,7 @@ import web.http.BodyInit
  *
  * [MDN Reference](https://developer.mozilla.org/docs/Web/API/ReadableStream)
  */
-open external class ReadableStream<R : JsAny?>(
+open external class ReadableStream<out R : JsAny?>(
     underlyingSource: UnderlyingByteSource,
     strategy: QueuingStrategy<R> = definedExternally,
 ) : BodyInit,

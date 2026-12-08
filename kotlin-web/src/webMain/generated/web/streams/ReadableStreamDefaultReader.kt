@@ -12,7 +12,7 @@ import js.void.Void
  *
  * [MDN Reference](https://developer.mozilla.org/docs/Web/API/ReadableStreamDefaultReader)
  */
-open external class ReadableStreamDefaultReader<R : JsAny?>(
+open external class ReadableStreamDefaultReader<out R : JsAny?>(
     stream: ReadableStream<R>,
 ) : ReadableStreamGenericReader {
     /**
