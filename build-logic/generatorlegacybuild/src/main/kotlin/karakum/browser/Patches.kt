@@ -571,7 +571,7 @@ private fun String.applyTransformStreamFixes(): String {
     return result
         .replace(
             "interface GenericTransformStream {",
-            "interface GenericTransformStream<I = any, O = any> {",
+            "interface GenericTransformStream<I = any, O = any> extends TransformStreamLike<I, O> {",
         )
         .patchInterface("GenericTransformStream") {
             it.replace(
@@ -583,6 +583,28 @@ private fun String.applyTransformStreamFixes(): String {
                     "  readonly writable: WritableStream<I>;",
                 )
         }
+        .replace(
+            "(transform: ReadableWritablePair<T, R>,",
+            "(transform: TransformStreamLike<R, T>,",
+        )
+        .replace(
+            "interface ReadableWritablePair<R = any, W = any>",
+            "interface TransformStreamLike<I = any, O = any>",
+        )
+        .patchInterface("TransformStreamLike") {
+            it.replace(
+                "  readable: ReadableStream<R>;",
+                "  readonly readable: ReadableStream<O>;",
+            )
+                .replace(
+                    "  writable: WritableStream<W>;",
+                    "  readonly writable: WritableStream<I>;",
+                )
+        }
+        .replace(
+            "interface TransformStream<I = any, O = any> {",
+            "interface TransformStream<I = any, O = any> extends TransformStreamLike<I, O> {",
+        )
 }
 
 private fun String.applyPerformanceFixes(): String =

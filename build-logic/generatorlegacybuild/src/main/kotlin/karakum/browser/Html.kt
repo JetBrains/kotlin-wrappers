@@ -564,9 +564,9 @@ private val STREAMS_TYPES = listOf(
     "ReadableStreamGetReaderOptions",
     "ReadableStreamIteratorOptions",
     "ReadableStreamReadResult",
-    "ReadableWritablePair",
     "StreamPipeOptions",
     "TransformStream",
+    "TransformStreamLike",
     "TransformStreamDefaultController",
     "Transformer",
     "UnderlyingByteSource",
@@ -1022,6 +1022,11 @@ internal fun convertInterface(
             .replaceFirst(" extends ", " : ")
             .replace(" extends ", " :\n")
 
+        "TransformStream",
+        "GenericTransformStream",
+            -> declaration
+            .replaceFirst(" extends ", " :\n")
+
         else -> {
             if (" extends GenericTransformStream<" in declaration) {
                 declaration
@@ -1062,10 +1067,10 @@ internal fun convertInterface(
             "ReadableStreamDefaultController<R>" -> "<in R>"
             "ReadableStreamDefaultReader<R>" -> typeParameters  // !!! "<out R>"
             "ReadableStreamReadResult<T>" -> typeParameters // out?
-            "ReadableWritablePair<R, W>" -> typeParameters // out? in?
             "SVGAnimatedEnumeration<T>" -> typeParameters
             "SegmentIterator<T>" -> "<out T>"
             "TransformStream<I, O>" -> typeParameters // !!! "<in I, out O>"
+            "TransformStreamLike<I, O>" -> typeParameters // !!! "<in I, out O>"
             "TransformStreamDefaultController<O>" -> "<in O>"
             "Transformer<I, O>" -> typeParameters // in? out?
             "UnderlyingDefaultSource<R>" -> typeParameters // in?
@@ -1086,7 +1091,7 @@ internal fun convertInterface(
             .map { if (":" !in it) "$it : JsAny?" else it }
             .joinToString(", ", "<", ">")
 
-        declaration = declaration.replace(typeParameters, newTypeParameters)
+        declaration = declaration.replaceFirst(typeParameters, newTypeParameters)
     }
 
     var memberSource = source
@@ -1450,6 +1455,12 @@ internal fun convertInterface(
             "RTCInboundRtpStreamStats",
                 -> result.replace("open var kind:", "override var kind:")
 
+            "GenericTransformStream",
+                -> result
+                .replace("val readable:", "override val readable:")
+                .replace("val writable:", "override val writable:")
+
+            "TransformStream",
             "CompressionStream",
             "DecompressionStream",
             "TextDecoderStream",
@@ -2669,9 +2680,9 @@ private fun getFunctionParameters(
             "options: ClipboardItemOptions = definedExternally",
         )
 
-        "transform: ReadableWritablePair<T, R>, options?: StreamPipeOptions",
+        "transform: TransformStreamLike<R, T>, options?: StreamPipeOptions",
             -> listOf(
-            "transform: ReadableWritablePair<T, R>",
+            "transform: TransformStreamLike<R, T>",
             "options: StreamPipeOptions = definedExternally",
         )
 

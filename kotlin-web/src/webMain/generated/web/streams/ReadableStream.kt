@@ -69,7 +69,7 @@ open external class ReadableStream<R : JsAny?>(
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/ReadableStream/pipeThrough)
      */
     open fun <T : JsAny?> pipeThrough(
-        transform: ReadableWritablePair<T, R>,
+        transform: TransformStreamLike<R, T>,
         options: StreamPipeOptions = definedExternally,
     ): ReadableStream<T>
 
