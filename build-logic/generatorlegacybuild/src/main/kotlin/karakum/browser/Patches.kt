@@ -542,6 +542,47 @@ internal fun String.applyPatches(): String {
         )
         // TODO: remove after https://github.com/microsoft/TypeScript-DOM-lib-generator/issues/2612
         .plus("\ntype RTCEncodedFrame = RTCEncodedAudioFrame | RTCEncodedVideoFrame")
+        .applyTransformStreamFixes()
+}
+
+private fun String.applyTransformStreamFixes(): String {
+    val delimiter = "Stream extends GenericTransformStream"
+    val bodies = splitToSequence(delimiter)
+        .drop(1)
+        .map { it.substringBefore("\n}\n") }
+        .toList()
+
+    var result = this
+
+    for (oldBody in bodies) {
+        val input = oldBody
+            .substringAfter("readonly writable: WritableStream<", "")
+            .substringBefore(">;", "")
+
+        val output = oldBody
+            .substringAfter("readonly readable: ReadableStream<", "")
+            .substringBefore(">;", "")
+
+        val newBody = "<$input, $output> $oldBody"
+
+        result = result.replaceFirst(oldBody, newBody)
+    }
+
+    return result
+        .replace(
+            "interface GenericTransformStream {",
+            "interface GenericTransformStream<I = any, O = any> {",
+        )
+        .patchInterface("GenericTransformStream") {
+            it.replace(
+                "  readonly readable: ReadableStream;",
+                "  readonly readable: ReadableStream<O>;",
+            )
+                .replace(
+                    "  readonly writable: WritableStream;",
+                    "  readonly writable: WritableStream<I>;",
+                )
+        }
 }
 
 private fun String.applyPerformanceFixes(): String =

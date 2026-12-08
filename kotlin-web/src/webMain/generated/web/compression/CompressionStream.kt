@@ -16,7 +16,7 @@ import web.streams.WritableStream
  */
 open external class CompressionStream(
     format: CompressionFormat,
-) : GenericTransformStream {
+) : GenericTransformStream<BufferSource, Uint8Array<ArrayBuffer>> {
     /**
      * The **`readable`** read-only property of the CompressionStream interface returns a ReadableStream that emits compressed data as Uint8Array chunks.
      */

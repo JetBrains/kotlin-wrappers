@@ -14,7 +14,7 @@ import web.streams.WritableStream
  * [MDN Reference](https://developer.mozilla.org/docs/Web/API/TextEncoderStream)
  */
 open external class TextEncoderStream :
-    GenericTransformStream,
+    GenericTransformStream<JsString, Uint8Array<ArrayBuffer>>,
     TextEncoderCommon {
     /**
      * The **`readable`** read-only property of the TextEncoderStream interface returns a ReadableStream that emits encoded binary data as Uint8Array chunks.

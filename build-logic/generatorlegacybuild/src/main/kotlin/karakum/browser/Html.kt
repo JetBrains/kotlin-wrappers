@@ -1023,10 +1023,18 @@ internal fun convertInterface(
             .replace(" extends ", " :\n")
 
         else -> {
-            declaration
-                .replace(" extends ", " :\n")
-                .replace("<ArrayBufferView>", "<ArrayBufferView<*>>")
-                .let { if (":" in it) it.replace(", ", ",\n") else it }
+            if (" extends GenericTransformStream<" in declaration) {
+                declaration
+                    .replace(" extends GenericTransformStream<", " :\nGenericTransformStream<")
+                    .replace(", Text", ",\nText")
+                    .replace("<string, ", "<String, ")
+                    .replace(", string>", ", String>")
+            } else {
+                declaration
+                    .replace(" extends ", " :\n")
+                    .replace("<ArrayBufferView>", "<ArrayBufferView<*>>")
+                    .let { if (":" in it) it.replace(", ", ",\n") else it }
+            }
         }
     }
 
@@ -1041,6 +1049,7 @@ internal fun convertInterface(
         var newTypeParameters = when (name + typeParameters) {
             "DOMTokenList<T : JsAny>" -> typeParameters
             "ElementDefinitionOptions<T : HTMLElement>" -> typeParameters
+            "GenericTransformStream<I, O>" -> typeParameters // "<in I, out O>"
             "Global<T>" -> typeParameters
             "GlobalDescriptor<T>" -> typeParameters // out?
             "HTMLCollection<T : Element>" -> "<out T : Element>"

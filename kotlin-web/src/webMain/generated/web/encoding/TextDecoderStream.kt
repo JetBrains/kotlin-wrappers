@@ -15,7 +15,7 @@ import web.streams.WritableStream
 open external class TextDecoderStream(
     label: String = definedExternally,
     options: TextDecoderOptions = definedExternally,
-) : GenericTransformStream,
+) : GenericTransformStream<BufferSource, JsString>,
     TextDecoderCommon {
     /**
      * The **`readable`** read-only property of the TextDecoderStream interface returns a ReadableStream that emits decoded strings.

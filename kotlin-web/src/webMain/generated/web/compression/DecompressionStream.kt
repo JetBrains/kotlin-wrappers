@@ -16,7 +16,7 @@ import web.streams.WritableStream
  */
 open external class DecompressionStream(
     format: CompressionFormat,
-) : GenericTransformStream {
+) : GenericTransformStream<BufferSource, Uint8Array<ArrayBuffer>> {
     /**
      * The **`readable`** read-only property of the DecompressionStream interface returns a ReadableStream that emits decompressed data as Uint8Array chunks.
      */
