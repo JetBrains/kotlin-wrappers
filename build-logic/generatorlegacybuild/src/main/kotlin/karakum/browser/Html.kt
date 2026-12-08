@@ -2364,9 +2364,7 @@ private fun convertProperty(
         "boolean | MediaTrackConstraints",
             -> "MediaTrackConstraints /* | Boolean */"
 
-        "ReadableStream" -> "ReadableStream<*>"
         "ReadableStream<string>" -> "ReadableStream<String>"
-        "WritableStream" -> "WritableStream<*>"
         "WritableStream<string>" -> "WritableStream<String>"
         "QueuingStrategySize<ArrayBufferView>" -> "QueuingStrategySize<ArrayBufferView<*>>"
         "RTCRtpScriptTransformer" -> "RTCRtpScriptTransformer<*>"
@@ -2808,9 +2806,6 @@ internal fun getParameterType(
 
         source == "Promise<any>"
             -> "Promise<*>"
-
-        source == "ReadableStream"
-            -> "ReadableStream<*>"
 
         source == "Partial<Record<DurationFormatUnit, number>>"
             -> "ReadonlyRecord<DurationFormatUnit, JsInt>"
