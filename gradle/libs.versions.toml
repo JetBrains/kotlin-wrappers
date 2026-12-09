@@ -9,7 +9,7 @@ seskar = "4.70.0"
 download = "5.7.0"
 
 # https://nodejs.org
-node = "26.14.0"
+node = "26.15.0"
 # https://npmx.dev/package/webpack
 webpack = "5.113.0"
 # https://npmx.dev/package/webpack-cli
