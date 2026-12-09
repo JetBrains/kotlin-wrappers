@@ -15,7 +15,7 @@ private suspend fun <T> fetchData(
     request: Request,
 ): T {
     val data = fetch(request)
-        .use { it.value.json() }
+        .use { it.json() }
 
     // TODO use serialization instead
     return unsafeCast(data!!)

@@ -21,10 +21,8 @@ suspend fun <T : JsAny?> awaitResource(
             .thenTo(continuation)
     }
 
-    return object : Resource<T> {
-        override val value: T = value
-        override fun close() {
-            controller.abort()
-        }
-    }
+    return Resource(
+        value = value,
+        closeAction = controller::abort,
+    )
 }

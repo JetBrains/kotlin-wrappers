@@ -1,7 +1,17 @@
 package js.resource
 
-interface Resource<T> :
-    AutoCloseable {
+import kotlin.use as kotlinUse
 
-    val value: T
+class Resource<T>(
+    val value: T,
+    private val closeAction: () -> Unit,
+) : AutoCloseable {
+    override fun close() {
+        closeAction()
+    }
+
+    inline fun <R> use(
+        block: (T) -> R,
+    ): R =
+        kotlinUse { block(value) }
 }
