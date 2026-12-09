@@ -42,7 +42,7 @@ class FetchTest {
         globalThis[FETCH] = FetchFunction { Promise.resolve(response) }
 
         val actualResult = fetch(request)
-            .use { it.value.text() }
+            .use { it.text() }
 
         assertEquals(expectedResult, actualResult)
     }
