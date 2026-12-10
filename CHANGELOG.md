@@ -39,7 +39,7 @@ val data = fetch("./data.json") // support cancellation
 
 // after
 val data = fetch("./data.json") // support cancellation
-    .use { it.json() }    // support cancellation (`close` will use `AbortController` from `fetch`)
+    .use { it.json() }          // support cancellation (`close` will use `AbortController` from `fetch`)
 ```
 
 2. `DOMException` name constants extracted to `DOMExceptionName` namespace
