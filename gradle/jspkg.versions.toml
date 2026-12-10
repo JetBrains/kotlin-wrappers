@@ -63,7 +63,7 @@ vscode = "^1.146.0"
 yaml = "^2.8.3"
 
 types-ecma = "7.1.1-rc"
-types-web = "0.0.368"
+types-web = "0.0.369"
 types-webworker = "0.0.90"
 types-serviceworker = "0.0.211"
 types-audioworklet = "0.0.103"
