@@ -1060,9 +1060,11 @@ internal fun convertInterface(
             "HTMLCollection<T : Element>" -> "<out T : Element>"
             "HTMLCollectionBase<T : Element>" -> "<out T : Element>"
             "IDBRequest<T>" -> typeParameters // out?
+            "Memory<B : ArrayBufferLike = ArrayBufferLike>" -> "<out B : ArrayBufferLike>"
             "NodeList<T : Node>" -> "<out T : Node>"
             "QueuingStrategy<T>" -> "<in T>"
             "QueuingStrategySize<T>" -> typeParameters // callback
+            "RTCRtpScriptTransformer<T : RTCEncodedFrame>" -> "<T : RTCEncodedFrame>"
             "ReadableStream<R>" -> "out R"
             "ReadableStreamDefaultController<R>" -> "<in R>"
             "ReadableStreamDefaultReader<R>" -> "<out R>"
@@ -1070,8 +1072,8 @@ internal fun convertInterface(
             "SVGAnimatedEnumeration<T>" -> typeParameters
             "SegmentIterator<T>" -> "<out T>"
             "TransformStream<I, O>" -> "<in I, out O>"
-            "TransformStreamLike<I, O>" -> "<in I, out O>"
             "TransformStreamDefaultController<O>" -> "<in O>"
+            "TransformStreamLike<I, O>" -> "<in I, out O>"
             "Transformer<I, O>" -> typeParameters // in? out?
             "UnderlyingDefaultSource<R>" -> typeParameters // in?
             "UnderlyingSink<W>" -> typeParameters // in?
@@ -1079,8 +1081,6 @@ internal fun convertInterface(
             "Worklet<M : WorkletModule>" -> "<in M : WorkletModule>"
             "WritableStream<W>" -> "<in W>"
             "WritableStreamDefaultWriter<W>" -> "<in W>"
-            "Memory<B : ArrayBufferLike = ArrayBufferLike>" -> "<out B : ArrayBufferLike>"
-            "RTCRtpScriptTransformer<T : RTCEncodedFrame>" -> "<T : RTCEncodedFrame>"
 
             else -> TODO("Unable to calculate bounds correction for: '$name$typeParameters'")
         }
