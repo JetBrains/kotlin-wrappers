@@ -14,15 +14,24 @@ internal val SAFE_MIXINS: Set<String> = setOf(
     "WindowEventHandlers",
 )
 
+private class Overrider(
+    private val map: Map<String, String>,
+) {
+    fun getOverrides(name: String): String? {
+        return map[name]
+    }
+}
+
 internal fun List<ConversionResult>.withMixinOverrides(): List<ConversionResult> {
-    val overridesMap: Map<String, String> = asSequence()
+    val overrider = asSequence()
         .filter { IDLRegistry.isMixin(it.name) }
         .filter { it.name !in SAFE_MIXINS }
         .filter { it.name != "GenericTransformStream" }
         .filter { it.name != "NonElementParentNode" }
         .associate { it.name to getOverrides(it) }
+        .let { Overrider(it) }
 
-    return map { withOverrides(it, overridesMap) }
+    return map { withOverrides(it, overrider) }
 }
 
 private fun getOverrides(
@@ -46,7 +55,7 @@ private fun getOverrides(
 
 private fun withOverrides(
     result: ConversionResult,
-    overridesMap: Map<String, String>,
+    overrider: Overrider,
 ): ConversionResult {
     val body = result.body
     val overrides = body.substringAfter("external class ", "")
@@ -59,7 +68,7 @@ private fun withOverrides(
         }
         .splitToSequence(",\n")
         .map { it.trim() }
-        .mapNotNull { overridesMap[it] }
+        .mapNotNull { overrider.getOverrides(it) }
         .joinToString("\n\n")
         .ifEmpty { return result }
 
