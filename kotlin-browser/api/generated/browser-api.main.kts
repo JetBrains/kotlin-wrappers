@@ -6555,10 +6555,6 @@ val BROWSER_TYPES: List<BrowserType> = listOf(
         kotlinFqn = "web.streams.ReadableStreamType",
     ),
     BrowserType(
-        jsName = "ReadableWritablePair",
-        kotlinFqn = "web.streams.ReadableWritablePair",
-    ),
-    BrowserType(
         jsName = "ReadonlyArray",
         kotlinFqn = "js.array.ReadonlyArray",
     ),
@@ -8204,6 +8200,10 @@ val BROWSER_TYPES: List<BrowserType> = listOf(
     BrowserType(
         jsName = "TransformStreamDefaultController",
         kotlinFqn = "web.streams.TransformStreamDefaultController",
+    ),
+    BrowserType(
+        jsName = "TransformStreamLike",
+        kotlinFqn = "web.streams.TransformStreamLike",
     ),
     BrowserType(
         jsName = "Transformer",
