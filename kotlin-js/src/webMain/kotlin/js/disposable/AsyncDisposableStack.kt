@@ -3,13 +3,14 @@ package js.disposable
 import js.promise.Promise
 import js.promise.PromiseLike
 import js.promise.await
+import js.symbol.NoSymbolSupportOnWasm
 import js.void.Void
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/AsyncDisposableStack)
  */
 open external class AsyncDisposableStack :
-    AsyncDisposable.Mixin {
+    AsyncDisposable {
     /**
      * Returns a value indicating whether this stack has been disposed.
      *
@@ -90,6 +91,9 @@ open external class AsyncDisposableStack :
      * [MDN Reference](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/AsyncDisposableStack/move)
      */
     open fun move(): AsyncDisposableStack
+
+    @NoSymbolSupportOnWasm
+    override fun `[@@asyncDispose]`(): PromiseLike<Void>
 }
 
 /**

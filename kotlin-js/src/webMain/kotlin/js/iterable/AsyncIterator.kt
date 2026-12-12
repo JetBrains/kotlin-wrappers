@@ -2,7 +2,10 @@ package js.iterable
 
 import js.disposable.AsyncDisposable
 import js.internal.InternalApi
+import js.promise.PromiseLike
 import js.reflect.JsExternalInheritorsOnly
+import js.symbol.NoSymbolSupportOnWasm
+import js.void.Void
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/AsyncIterator)
@@ -12,4 +15,8 @@ import js.reflect.JsExternalInheritorsOnly
 external interface /* class */ AsyncIterator<out T : JsAny?> :
     AsyncIteratorLike<T>,
     AsyncIterable.Mixin<T>,
-    AsyncDisposable.Mixin
+    AsyncDisposable {
+
+    @NoSymbolSupportOnWasm
+    override fun `[@@asyncDispose]`(): PromiseLike<Void>
+}

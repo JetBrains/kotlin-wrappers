@@ -5,6 +5,8 @@ import js.iterable.AsyncIterator
 import js.iterable.IteratorResult
 import js.promise.Promise
 import js.promise.PromiseLike
+import js.symbol.NoSymbolSupportOnWasm
+import js.void.Void
 
 private const val ASYNC_GENERATOR: String = "(async function* () {}.constructor.prototype.prototype)"
 
@@ -44,4 +46,8 @@ private constructor() :
      * [MDN Reference](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/AsyncGenerator/throw)
      */
     open fun `throw`(error: JsError): Promise<IteratorResult<T, TReturn>>
+
+    // TODO: remove when `AsyncIterator` will become class
+    @NoSymbolSupportOnWasm
+    override fun `[@@asyncDispose]`(): PromiseLike<Void>
 }
