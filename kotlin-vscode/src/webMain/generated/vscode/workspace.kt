@@ -97,6 +97,20 @@ external object workspace {
     val workspaceFile: Uri?
 
     /**
+     * Whether the editor manages the workspace for agent sessions, rather than the user
+     * opening it. A workspace that the user opened is not agent-managed, even when agents
+     * work in it.
+     *
+     * The [workspace folders][workspace.workspaceFolders] of an agent-managed
+     * workspace follow the active agent session and can change when the user switches
+     * sessions. Sessions can span projects, so resources outside the current folders can
+     * still be part of the user's work.
+     *
+     * [Online Documentation](https://code.visualstudio.com/api/references/vscode-api#workspace.isAgentManaged)
+     */
+    val isAgentManaged: Boolean
+
+    /**
      * An event that is emitted when a workspace folder is added or removed.
      *
      * **Note:** this event will not fire if the first workspace folder is added, removed or changed,

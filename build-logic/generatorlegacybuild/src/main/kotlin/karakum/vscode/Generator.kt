@@ -70,6 +70,7 @@ private fun fileContent(
         import js.date.Date
         import js.iterable.AsyncIterable
         import js.iterable.JsIterable
+        import js.iterable.JsIterator
         import js.errors.JsError
         import js.objects.ReadonlyRecord
         import js.objects.Record
