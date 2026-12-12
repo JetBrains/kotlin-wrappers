@@ -60,6 +60,8 @@ actual external class JsArray<T : JsAny?> :
      */
     override fun values(): JsIterator<T>
 
+    override fun `[@@iterator]`(): JsIterator<T>
+
     companion object {
         /**
          * [MDN Reference](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array/of)

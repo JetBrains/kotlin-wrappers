@@ -17,8 +17,7 @@ external interface CollectionLike<K : JsAny?, out V : JsAny?> :
     @SubclassOptInRequired(InternalApi::class)
     @Suppress("NON_ABSTRACT_MEMBER_OF_EXTERNAL_INTERFACE")
     interface Mixin<K : JsAny?, out V : JsAny?> :
-        CollectionLike<K, V>,
-        JsIterable.Mixin<V> {
+        CollectionLike<K, V> {
 
         override fun entries(): JsIterator<Tuple2<K, V>> = definedExternally
         override fun keys(): JsIterator<K> = definedExternally

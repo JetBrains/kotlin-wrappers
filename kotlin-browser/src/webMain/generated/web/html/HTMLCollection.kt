@@ -2,6 +2,8 @@
 
 package web.html
 
+import js.iterable.JsIterator
+import js.symbol.NoSymbolSupportOnWasm
 import web.dom.Element
 
 open external class HTMLCollection<out T : Element>
@@ -16,4 +18,9 @@ private constructor() :
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/HTMLCollection/namedItem)
      */
     open fun namedItem(name: String): T?
+
+    /* `HTMLCollectionBase` overrides */
+
+    @NoSymbolSupportOnWasm
+    override fun `[@@iterator]`(): JsIterator<T>
 }

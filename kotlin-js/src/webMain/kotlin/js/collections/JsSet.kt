@@ -98,4 +98,6 @@ open external class JsSet<T : JsAny?>(
      * [MDN Reference](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Set/values)
      */
     override fun values(): JsIterator<T>
+
+    override fun `[@@iterator]`(): JsIterator<T>
 }

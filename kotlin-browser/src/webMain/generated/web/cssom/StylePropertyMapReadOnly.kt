@@ -3,10 +3,12 @@
 package web.cssom
 
 import js.array.ReadonlyArray
+import js.array.Tuple2
 import js.collections.MapLike
 import js.collections.ReadonlySetLike
 import js.iterable.JsIterable
 import js.iterable.JsIterator
+import js.symbol.NoSymbolSupportOnWasm
 
 /**
  * The **`StylePropertyMapReadOnly`** interface of the CSS Typed Object Model API provides a read-only representation of a CSS declaration block that is an alternative to CSSStyleDeclaration. Retrieve an instance of this interface using Element.computedStyleMap().
@@ -45,4 +47,9 @@ private constructor() :
      */
     override fun has(key: JsString): Boolean
     override fun keys(): JsIterator<JsString>
+
+    /* `MapLike` overrides */
+
+    @NoSymbolSupportOnWasm
+    override fun `[@@iterator]`(): JsIterator<Tuple2<JsString, JsIterable<CSSStyleValue>>>
 }

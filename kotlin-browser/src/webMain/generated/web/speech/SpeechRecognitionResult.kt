@@ -4,6 +4,8 @@ package web.speech
 
 import js.array.ArrayLike
 import js.iterable.JsIterable
+import js.iterable.JsIterator
+import js.symbol.NoSymbolSupportOnWasm
 
 /**
  * The **`SpeechRecognitionResult`** interface of the Web Speech API represents a single recognition match, which may contain multiple SpeechRecognitionAlternative objects.
@@ -14,7 +16,7 @@ import js.iterable.JsIterable
 open external class SpeechRecognitionResult
 private constructor() :
     ArrayLike<SpeechRecognitionAlternative>,
-    JsIterable.Mixin<SpeechRecognitionAlternative> {
+    JsIterable<SpeechRecognitionAlternative> {
     /**
      * The **`isFinal`** read-only property of the SpeechRecognitionResult interface is a boolean value that states whether this result is final (true) or not (false) — if so, then this is the final time this result will be returned; if not, then this result is an interim result, and may be updated later on.
      *
@@ -35,4 +37,9 @@ private constructor() :
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/SpeechRecognitionResult/item)
      */
     open fun item(index: Int): SpeechRecognitionAlternative?
+
+    /* `JsIterable` overrides */
+
+    @NoSymbolSupportOnWasm
+    override fun `[@@iterator]`(): JsIterator<SpeechRecognitionAlternative>
 }

@@ -4,6 +4,8 @@ package web.data
 
 import js.array.ArrayLike
 import js.iterable.JsIterable
+import js.iterable.JsIterator
+import js.symbol.NoSymbolSupportOnWasm
 import web.errors.DOMExceptionType.InvalidStateError
 import web.errors.DOMExceptionType.NotSupportedError
 import web.errors.JsThrows
@@ -17,7 +19,7 @@ import web.file.File
 open external class DataTransferItemList
 private constructor() :
     ArrayLike<DataTransferItem>,
-    JsIterable.Mixin<DataTransferItem> {
+    JsIterable<DataTransferItem> {
     /**
      * The **`length`** read-only property of the DataTransferItemList interface returns the number of items currently in the drag item list.
      *
@@ -53,4 +55,9 @@ private constructor() :
      */
     @JsThrows(InvalidStateError::class)
     open fun remove(index: Int)
+
+    /* `JsIterable` overrides */
+
+    @NoSymbolSupportOnWasm
+    override fun `[@@iterator]`(): JsIterator<DataTransferItem>
 }

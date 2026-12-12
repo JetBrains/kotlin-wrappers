@@ -3,6 +3,8 @@
 package web.html
 
 import js.iterable.JsIterable
+import js.iterable.JsIterator
+import js.symbol.NoSymbolSupportOnWasm
 import web.autofill.AutoFill
 import web.dom.Node
 import web.dom.NodeList
@@ -21,7 +23,7 @@ import web.validation.ValidityState
 open external class HTMLSelectElement
 protected constructor() :
     HTMLElement,
-    JsIterable.Mixin<HTMLOptionElement>,
+    JsIterable<HTMLOptionElement>,
     FormControl {
     /**
      * The **`autocomplete`** property of the HTMLSelectElement interface indicates whether the value of the control can be automatically completed by the browser. It reflects the <select> element's autocomplete attribute.
@@ -240,6 +242,11 @@ protected constructor() :
     @JsThrows(SecurityError::class)
     open fun showPicker()
     // [name: number]: HTMLOptionElement | HTMLOptGroupElement
+
+    /* `JsIterable` overrides */
+
+    @NoSymbolSupportOnWasm
+    override fun `[@@iterator]`(): JsIterator<HTMLOptionElement>
 }
 
 /**

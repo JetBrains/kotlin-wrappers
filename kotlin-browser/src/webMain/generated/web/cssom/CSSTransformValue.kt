@@ -4,6 +4,8 @@ package web.cssom
 
 import js.array.ReadonlyArray
 import js.collections.ListLike
+import js.iterable.JsIterator
+import js.symbol.NoSymbolSupportOnWasm
 import web.geometry.DOMMatrix
 
 /**
@@ -35,4 +37,9 @@ open external class CSSTransformValue(
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSTransformValue/toMatrix)
      */
     open fun toMatrix(): DOMMatrix
+
+    /* `ListLike` overrides */
+
+    @NoSymbolSupportOnWasm
+    override fun `[@@iterator]`(): JsIterator<CSSTransformComponent>
 }

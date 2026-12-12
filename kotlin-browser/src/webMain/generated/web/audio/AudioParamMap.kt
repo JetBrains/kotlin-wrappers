@@ -2,7 +2,10 @@
 
 package web.audio
 
+import js.array.Tuple2
 import js.collections.ReadonlyMap
+import js.iterable.JsIterator
+import js.symbol.NoSymbolSupportOnWasm
 
 /**
  * The **`AudioParamMap`** interface of the Web Audio API represents an iterable and read-only set of multiple audio parameters.
@@ -11,4 +14,10 @@ import js.collections.ReadonlyMap
  */
 open external class AudioParamMap
 private constructor() :
-    ReadonlyMap.Mixin<AudioParamName, AudioParam>
+    ReadonlyMap.Mixin<AudioParamName, AudioParam> {
+
+    /* `ReadonlyMap` overrides */
+
+    @NoSymbolSupportOnWasm
+    override fun `[@@iterator]`(): JsIterator<Tuple2<AudioParamName, AudioParam>>
+}

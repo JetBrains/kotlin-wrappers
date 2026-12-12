@@ -4,6 +4,8 @@ package web.cssom
 
 import js.array.ArrayLike
 import js.iterable.JsIterable
+import js.iterable.JsIterator
+import js.symbol.NoSymbolSupportOnWasm
 
 /**
  * The **`StyleSheetList`** interface represents a list of CSSStyleSheet objects. An instance of this object can be returned by Document.styleSheets.
@@ -13,7 +15,7 @@ import js.iterable.JsIterable
 open external class StyleSheetList
 private constructor() :
     ArrayLike<CSSStyleSheet>,
-    JsIterable.Mixin<CSSStyleSheet> {
+    JsIterable<CSSStyleSheet> {
     /**
      * The **`length`** read-only property of the StyleSheetList interface returns the number of CSSStyleSheet objects in the collection.
      *
@@ -27,4 +29,9 @@ private constructor() :
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/StyleSheetList/item)
      */
     open fun item(index: Int): CSSStyleSheet?
+
+    /* `JsIterable` overrides */
+
+    @NoSymbolSupportOnWasm
+    override fun `[@@iterator]`(): JsIterator<CSSStyleSheet>
 }

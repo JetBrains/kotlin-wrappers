@@ -4,6 +4,8 @@ package web.svg
 
 import js.array.ArrayLike
 import js.iterable.JsIterable
+import js.iterable.JsIterator
+import js.symbol.NoSymbolSupportOnWasm
 import web.errors.DOMExceptionType.IndexSizeError
 import web.errors.DOMExceptionType.NoModificationAllowedError
 import web.errors.JsThrows
@@ -16,7 +18,7 @@ import web.errors.JsThrows
 open external class SVGStringList
 private constructor() :
     ArrayLike<JsString>,
-    JsIterable.Mixin<JsString> {
+    JsIterable<JsString> {
     /**
      * The **`length`** property of the SVGStringList interface returns the number of items in the list. It is an alias of numberOfItems to make SVG lists more array-like.
      *
@@ -94,4 +96,9 @@ private constructor() :
         newItem: String,
         index: Int,
     ): String
+
+    /* `JsIterable` overrides */
+
+    @NoSymbolSupportOnWasm
+    override fun `[@@iterator]`(): JsIterator<JsString>
 }

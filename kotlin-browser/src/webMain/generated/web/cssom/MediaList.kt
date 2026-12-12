@@ -4,6 +4,8 @@ package web.cssom
 
 import js.array.ArrayLike
 import js.iterable.JsIterable
+import js.iterable.JsIterator
+import js.symbol.NoSymbolSupportOnWasm
 import web.errors.DOMExceptionType.NotFoundError
 import web.errors.JsThrows
 
@@ -15,7 +17,7 @@ import web.errors.JsThrows
 open external class MediaList
 private constructor() :
     ArrayLike<MediaQuery>,
-    JsIterable.Mixin<MediaQuery> {
+    JsIterable<MediaQuery> {
     /**
      * The read-only **`length`** property of the MediaList interface returns the number of media queries in the list.
      *
@@ -51,4 +53,9 @@ private constructor() :
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/MediaList/item)
      */
     open fun item(index: Int): MediaQuery?
+
+    /* `JsIterable` overrides */
+
+    @NoSymbolSupportOnWasm
+    override fun `[@@iterator]`(): JsIterator<MediaQuery>
 }

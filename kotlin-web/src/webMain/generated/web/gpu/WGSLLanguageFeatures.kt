@@ -3,6 +3,8 @@
 package web.gpu
 
 import js.collections.ReadonlySet
+import js.iterable.JsIterator
+import js.symbol.NoSymbolSupportOnWasm
 
 /**
  * The **`WGSLLanguageFeatures`** interface of the WebGPU API is a setlike object that reports the WGSL language extensions supported by the WebGPU implementation.
@@ -14,4 +16,9 @@ open external class WGSLLanguageFeatures
 private constructor() :
     ReadonlySet.Mixin<JsString> {
     override fun forEach(action: (item: JsString) -> Unit)
+
+    /* `ReadonlySet` overrides */
+
+    @NoSymbolSupportOnWasm
+    override fun `[@@iterator]`(): JsIterator<JsString>
 }

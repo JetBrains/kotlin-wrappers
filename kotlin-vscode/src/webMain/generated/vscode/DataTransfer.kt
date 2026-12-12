@@ -6,6 +6,7 @@ package vscode
 
 import js.array.Tuple2
 import js.iterable.JsIterable
+import js.iterable.JsIterator
 
 /**
  * A map containing a mapping of the mime type of the corresponding transferred data.
@@ -17,7 +18,7 @@ import js.iterable.JsIterable
  * [Online Documentation](https://code.visualstudio.com/api/references/vscode-api#DataTransfer)
  */
 open external class DataTransfer :
-    JsIterable.Mixin<Tuple2</* mimeType: */ JsString, /* item: */ DataTransferItem>> {
+    JsIterable<Tuple2</* mimeType: */ JsString, /* item: */ DataTransferItem>> {
     /**
      * Retrieves the data transfer item for a given mime type.
      *
@@ -67,5 +68,5 @@ open external class DataTransfer :
      *
      * [Online Documentation](https://code.visualstudio.com/api/references/vscode-api#DataTransfer.[Symbol.iterator])
      */
-    // [Symbol.iterator](): IterableIterator<[mimeType: string, item: DataTransferItem]>
+    override fun `[@@iterator]`(): JsIterator<Tuple2<JsString, DataTransferItem>>
 }

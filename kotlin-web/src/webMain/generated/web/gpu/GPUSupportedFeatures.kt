@@ -3,6 +3,8 @@
 package web.gpu
 
 import js.collections.ReadonlySet
+import js.iterable.JsIterator
+import js.symbol.NoSymbolSupportOnWasm
 
 /**
  * The **`GPUSupportedFeatures`** interface of the WebGPU API is a Set-like object that describes additional functionality supported by a GPUAdapter.
@@ -14,4 +16,9 @@ open external class GPUSupportedFeatures
 private constructor() :
     ReadonlySet.Mixin<JsString> {
     override fun forEach(action: (item: JsString) -> Unit)
+
+    /* `ReadonlySet` overrides */
+
+    @NoSymbolSupportOnWasm
+    override fun `[@@iterator]`(): JsIterator<JsString>
 }

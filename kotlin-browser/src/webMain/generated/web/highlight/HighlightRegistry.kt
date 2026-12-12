@@ -3,7 +3,10 @@
 package web.highlight
 
 import js.array.ReadonlyArray
+import js.array.Tuple2
 import js.collections.MutableMapLike
+import js.iterable.JsIterator
+import js.symbol.NoSymbolSupportOnWasm
 
 /**
  * The **`HighlightRegistry`** interface of the CSS Custom Highlight API is used to register Highlight objects to be styled using the API. It is accessed via CSS.highlights.
@@ -23,4 +26,9 @@ private constructor() :
         y: Float,
         options: HighlightsFromPointOptions = definedExternally,
     ): ReadonlyArray<HighlightHitResult>
+
+    /* `MutableMapLike` overrides */
+
+    @NoSymbolSupportOnWasm
+    override fun `[@@iterator]`(): JsIterator<Tuple2<JsString, Highlight>>
 }

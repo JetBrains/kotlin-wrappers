@@ -3,6 +3,8 @@
 package web.highlight
 
 import js.collections.MutableSetLike
+import js.iterable.JsIterator
+import js.symbol.NoSymbolSupportOnWasm
 import web.ranges.AbstractRange
 
 /**
@@ -26,4 +28,9 @@ open external class Highlight(
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/Highlight/type)
      */
     open var type: HighlightType
+
+    /* `MutableSetLike` overrides */
+
+    @NoSymbolSupportOnWasm
+    override fun `[@@iterator]`(): JsIterator<AbstractRange>
 }

@@ -4,6 +4,8 @@ package web.speech
 
 import js.array.ArrayLike
 import js.iterable.JsIterable
+import js.iterable.JsIterator
+import js.symbol.NoSymbolSupportOnWasm
 
 /**
  * The **`SpeechRecognitionResultList`** interface of the Web Speech API represents a list of SpeechRecognitionResult objects, or a single one if results are being captured in non-continuous mode.
@@ -14,7 +16,7 @@ import js.iterable.JsIterable
 open external class SpeechRecognitionResultList
 private constructor() :
     ArrayLike<SpeechRecognitionResult>,
-    JsIterable.Mixin<SpeechRecognitionResult> {
+    JsIterable<SpeechRecognitionResult> {
     /**
      * The **`length`** read-only property of the SpeechRecognitionResultList interface returns the length of the "array" — the number of SpeechRecognitionResult objects in the list.
      *
@@ -28,4 +30,9 @@ private constructor() :
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/SpeechRecognitionResultList/item)
      */
     open fun item(index: Int): SpeechRecognitionResult?
+
+    /* `JsIterable` overrides */
+
+    @NoSymbolSupportOnWasm
+    override fun `[@@iterator]`(): JsIterator<SpeechRecognitionResult>
 }

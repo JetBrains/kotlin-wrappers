@@ -4,6 +4,8 @@ package web.svg
 
 import js.array.ArrayLike
 import js.iterable.JsIterable
+import js.iterable.JsIterator
+import js.symbol.NoSymbolSupportOnWasm
 import web.errors.DOMExceptionType.IndexSizeError
 import web.errors.DOMExceptionType.NoModificationAllowedError
 import web.errors.JsThrows
@@ -17,7 +19,7 @@ import web.geometry.DOMMatrixReadOnly
 open external class SVGTransformList
 private constructor() :
     ArrayLike<SVGTransform>,
-    JsIterable.Mixin<SVGTransform> {
+    JsIterable<SVGTransform> {
     /**
      * The **`length`** read-only property of the SVGTransformList interface represents the number of items in the list.
      *
@@ -110,4 +112,9 @@ private constructor() :
         newItem: SVGTransform,
         index: Int,
     ): SVGTransform
+
+    /* `JsIterable` overrides */
+
+    @NoSymbolSupportOnWasm
+    override fun `[@@iterator]`(): JsIterator<SVGTransform>
 }

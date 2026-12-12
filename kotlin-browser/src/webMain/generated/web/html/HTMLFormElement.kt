@@ -4,6 +4,8 @@ package web.html
 
 import js.array.ArrayLike
 import js.iterable.JsIterable
+import js.iterable.JsIterator
+import js.symbol.NoSymbolSupportOnWasm
 import web.autofill.AutoFillBase
 import web.dom.DOMTokenList
 import web.dom.Element
@@ -27,7 +29,7 @@ open external class HTMLFormElement
 protected constructor() :
     HTMLElement,
     ArrayLike<Element>,
-    JsIterable.Mixin<Element> {
+    JsIterable<Element> {
     /**
      * The **`HTMLFormElement.acceptCharset`** property represents the character encoding for the given <form> element.
      *
@@ -155,6 +157,11 @@ protected constructor() :
      */
     open fun submit()
     // [name: string]: any
+
+    /* `JsIterable` overrides */
+
+    @NoSymbolSupportOnWasm
+    override fun `[@@iterator]`(): JsIterator<Element>
 }
 
 /**

@@ -3,6 +3,8 @@
 package web.cssom
 
 import js.collections.ListLike
+import js.iterable.JsIterator
+import js.symbol.NoSymbolSupportOnWasm
 
 /**
  * The **`CSSNumericArray`** interface of the CSS Typed Object Model API represents an iterable of CSSNumericValue-based objects.
@@ -18,4 +20,9 @@ private constructor() :
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSNumericArray/length)
      */
     override val length: Int
+
+    /* `ListLike` overrides */
+
+    @NoSymbolSupportOnWasm
+    override fun `[@@iterator]`(): JsIterator<CSSNumericValue>
 }

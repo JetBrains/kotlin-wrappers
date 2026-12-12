@@ -3,7 +3,10 @@
 package web.form
 
 import js.array.ReadonlyArray
+import js.array.Tuple2
 import js.collections.MapLike
+import js.iterable.JsIterator
+import js.symbol.NoSymbolSupportOnWasm
 import web.blob.Blob
 import web.events.EventTarget
 import web.http.BodyInit
@@ -97,4 +100,9 @@ open external class FormData(
         blobValue: Blob,
         filename: String = definedExternally,
     )
+
+    /* `MapLike` overrides */
+
+    @NoSymbolSupportOnWasm
+    override fun `[@@iterator]`(): JsIterator<Tuple2<JsString, FormDataEntryValue>>
 }

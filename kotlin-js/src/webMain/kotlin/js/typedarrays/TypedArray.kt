@@ -7,6 +7,7 @@ import js.buffer.ArrayBuffer
 import js.buffer.ArrayBufferLike
 import js.buffer.ArrayBufferView
 import js.collections.ListLike
+import js.iterable.JsIterator
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/TypedArray)
@@ -423,4 +424,6 @@ sealed external class TypedArray<
         index: Int,
         value: T,
     ): R
+
+    override fun `[@@iterator]`(): JsIterator<T>
 }

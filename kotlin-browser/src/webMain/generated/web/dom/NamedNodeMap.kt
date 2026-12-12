@@ -4,6 +4,8 @@ package web.dom
 
 import js.array.ArrayLike
 import js.iterable.JsIterable
+import js.iterable.JsIterator
+import js.symbol.NoSymbolSupportOnWasm
 import web.errors.DOMExceptionType.InUseAttributeError
 import web.errors.DOMExceptionType.NotFoundError
 import web.errors.JsThrows
@@ -16,7 +18,7 @@ import web.errors.JsThrows
 open external class NamedNodeMap
 private constructor() :
     ArrayLike<Attr>,
-    JsIterable.Mixin<Attr> {
+    JsIterable<Attr> {
     /**
      * The read-only **`length`** property of the NamedNodeMap interface is the number of objects stored in the map.
      *
@@ -82,4 +84,9 @@ private constructor() :
      */
     @JsThrows(InUseAttributeError::class)
     open fun setNamedItemNS(attr: Attr): Attr?
+
+    /* `JsIterable` overrides */
+
+    @NoSymbolSupportOnWasm
+    override fun `[@@iterator]`(): JsIterator<Attr>
 }

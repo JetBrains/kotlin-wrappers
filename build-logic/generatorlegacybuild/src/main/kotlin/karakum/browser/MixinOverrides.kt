@@ -57,10 +57,11 @@ private fun withOverrides(
     overrider: Overrider,
 ): ConversionResult {
     val body = result.body
-    val overrides = body.substringAfter("external class ", "")
-        .substringBefore(" {\n", "")
+    val overrides = body
+        .substringAfter("external class ", "")
+        .substringBefore(" {\n")
         .let { str ->
-            sequenceOf(":\n", "):")
+            sequenceOf(":\n", "):", ") :")
                 .map { str.substringAfter(it, "") }
                 .firstOrNull { it.isNotEmpty() }
                 ?: ""
@@ -75,6 +76,8 @@ private fun withOverrides(
         body.replaceFirst("\ncompanion object", "\n\n$overrides\ncompanion object")
     } else {
         body.replaceFirst("\n}", "\n\n$overrides\n}")
+            .takeIf { it != body }
+            ?: "$body {\n\n$overrides\n}\n"
     }
 
     require(newBody != body) {

@@ -10,7 +10,7 @@ import js.symbol.NoSymbolSupportOnWasm
 @JsName("Iterator")
 abstract external class JsIterator<out T : JsAny?> :
     JsIteratorLike<T>,
-    JsIterable.Mixin<T>,
+    JsIterable<T>,
     Disposable {
 
     /**
@@ -133,6 +133,9 @@ abstract external class JsIterator<out T : JsAny?> :
         windowSize: Int,
         underSized: UnderSized = definedExternally,
     ): JsIterator<T>
+
+    @NoSymbolSupportOnWasm
+    override fun `[@@iterator]`(): JsIterator<T>
 
     @NoSymbolSupportOnWasm
     override fun `[@@dispose]`()

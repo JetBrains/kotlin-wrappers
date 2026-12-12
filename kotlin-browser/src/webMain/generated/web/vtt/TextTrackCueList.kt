@@ -4,6 +4,8 @@ package web.vtt
 
 import js.array.ArrayLike
 import js.iterable.JsIterable
+import js.iterable.JsIterator
+import js.symbol.NoSymbolSupportOnWasm
 
 /**
  * The **`TextTrackCueList`** interface of the WebVTT API is an array-like object that represents a dynamically updating list of TextTrackCue objects.
@@ -13,7 +15,7 @@ import js.iterable.JsIterable
 open external class TextTrackCueList
 private constructor() :
     ArrayLike<TextTrackCue>,
-    JsIterable.Mixin<TextTrackCue> {
+    JsIterable<TextTrackCue> {
     /**
      * The **`length`** read-only property of the TextTrackCueList interface returns the number of cues in the list.
      *
@@ -27,4 +29,9 @@ private constructor() :
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/TextTrackCueList/getCueById)
      */
     open fun getCueById(id: String): TextTrackCue?
+
+    /* `JsIterable` overrides */
+
+    @NoSymbolSupportOnWasm
+    override fun `[@@iterator]`(): JsIterator<TextTrackCue>
 }

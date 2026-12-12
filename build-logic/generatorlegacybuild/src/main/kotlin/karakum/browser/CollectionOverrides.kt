@@ -28,4 +28,46 @@ private val TEMPLATE_MAP = mapOf(
     @NoSymbolSupportOnWasm
     override fun `[@@asyncIterator]`(): AsyncIterator<Tuple2<%T_P%>>
     """.trimIndent(),
+
+    "JsIterable" to """
+    @NoSymbolSupportOnWasm
+    override fun `[@@iterator]`(): JsIterator<%T_P%>
+    """.trimIndent(),
+
+    "ListLike" to """
+    @NoSymbolSupportOnWasm
+    override fun `[@@iterator]`(): JsIterator<%T_P%>
+    """.trimIndent(),
+
+    "ReadonlySet" to """
+    @NoSymbolSupportOnWasm
+    override fun `[@@iterator]`(): JsIterator<%T_P%>
+    """.trimIndent(),
+
+    "MutableSetLike" to """
+    @NoSymbolSupportOnWasm
+    override fun `[@@iterator]`(): JsIterator<%T_P%>
+    """.trimIndent(),
+
+    "MapLike" to """
+    @NoSymbolSupportOnWasm
+    override fun `[@@iterator]`(): JsIterator<Tuple2<%T_P%>>
+    """.trimIndent(),
+
+    "ReadonlyMap" to """
+    @NoSymbolSupportOnWasm
+    override fun `[@@iterator]`(): JsIterator<Tuple2<%T_P%>>
+    """.trimIndent(),
+
+    "MutableMapLike" to """
+    @NoSymbolSupportOnWasm
+    override fun `[@@iterator]`(): JsIterator<Tuple2<%T_P%>>
+    """.trimIndent(),
+
+    // workaround
+
+    "HTMLCollectionBase" to """
+    @NoSymbolSupportOnWasm
+    override fun `[@@iterator]`(): JsIterator<%T_P%>
+    """.trimIndent(),
 )

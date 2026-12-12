@@ -3,6 +3,8 @@
 package web.dom
 
 import js.collections.ListLike
+import js.iterable.JsIterator
+import js.symbol.NoSymbolSupportOnWasm
 import web.errors.DOMExceptionType.InvalidCharacterError
 import web.errors.DOMExceptionType.SyntaxError
 import web.errors.JsThrows
@@ -85,4 +87,9 @@ private constructor() :
         token: T,
         force: Boolean = definedExternally,
     ): Boolean
+
+    /* `ListLike` overrides */
+
+    @NoSymbolSupportOnWasm
+    override fun `[@@iterator]`(): JsIterator<T>
 }

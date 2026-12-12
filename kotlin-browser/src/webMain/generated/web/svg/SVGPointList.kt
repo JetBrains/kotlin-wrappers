@@ -4,6 +4,8 @@ package web.svg
 
 import js.array.ArrayLike
 import js.iterable.JsIterable
+import js.iterable.JsIterator
+import js.symbol.NoSymbolSupportOnWasm
 import web.errors.DOMExceptionType.IndexSizeError
 import web.errors.DOMExceptionType.NoModificationAllowedError
 import web.errors.JsThrows
@@ -16,7 +18,7 @@ import web.errors.JsThrows
 open external class SVGPointList
 private constructor() :
     ArrayLike<SVGPoint>,
-    JsIterable.Mixin<SVGPoint> {
+    JsIterable<SVGPoint> {
     /**
      * The **`length`** read-only property of the SVGPointList interface returns the number of items in the list.
      *
@@ -94,4 +96,9 @@ private constructor() :
         newItem: SVGPoint,
         index: Int,
     ): SVGPoint
+
+    /* `JsIterable` overrides */
+
+    @NoSymbolSupportOnWasm
+    override fun `[@@iterator]`(): JsIterator<SVGPoint>
 }

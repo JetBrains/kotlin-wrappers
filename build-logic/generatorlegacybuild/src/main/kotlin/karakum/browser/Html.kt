@@ -677,9 +677,9 @@ internal fun htmlDeclarations(
                 name = "EventCounts",
                 // language=kotlin
                 body = """
-                    open external class EventCounts
-                    private constructor():
-                    ReadonlyMap.Mixin<EventType<*>, Int>
+                open external class EventCounts
+                private constructor() :
+                    ReadonlyMap.Mixin<EventType<*>, JsInt>
                 """.trimIndent(),
                 pkg = "web.performance",
             ),
@@ -1172,7 +1172,7 @@ internal fun convertInterface(
             listLikeMode
                 -> "ListLike.Mixin<$typeParameter>"
 
-            else -> "JsIterable.Mixin<$typeParameter>"
+            else -> "JsIterable<$typeParameter>"
         }
 
         declaration += if (":" in declaration && name != "NodeList" && name != "DOMTokenList") "," else ":"

@@ -4,6 +4,8 @@ package web.mediasource
 
 import js.array.ArrayLike
 import js.iterable.JsIterable
+import js.iterable.JsIterator
+import js.symbol.NoSymbolSupportOnWasm
 import web.events.Event
 import web.events.EventHandler
 import web.events.EventInstance
@@ -18,7 +20,7 @@ open external class SourceBufferList
 private constructor() :
     EventTarget,
     ArrayLike<SourceBuffer>,
-    JsIterable.Mixin<SourceBuffer> {
+    JsIterable<SourceBuffer> {
     /**
      * The **`length`** read-only property of the SourceBufferList interface returns the number of SourceBuffer objects in the list.
      *
@@ -27,6 +29,11 @@ private constructor() :
     override val length: Int
     open var onaddsourcebuffer: EventHandler<Event, SourceBufferList, SourceBufferList>?
     open var onremovesourcebuffer: EventHandler<Event, SourceBufferList, SourceBufferList>?
+
+    /* `JsIterable` overrides */
+
+    @NoSymbolSupportOnWasm
+    override fun `[@@iterator]`(): JsIterator<SourceBuffer>
 }
 
 /**

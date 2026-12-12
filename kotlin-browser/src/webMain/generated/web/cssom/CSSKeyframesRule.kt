@@ -4,6 +4,8 @@ package web.cssom
 
 import js.array.ArrayLike
 import js.iterable.JsIterable
+import js.iterable.JsIterator
+import js.symbol.NoSymbolSupportOnWasm
 
 /**
  * The **`CSSKeyframesRule`** interface describes an object representing a complete set of keyframes for a CSS animation. It corresponds to the contents of a whole @keyframes at-rule.
@@ -14,7 +16,7 @@ open external class CSSKeyframesRule
 private constructor() :
     CSSRule,
     ArrayLike<CSSKeyframeRule>,
-    JsIterable.Mixin<CSSKeyframeRule> {
+    JsIterable<CSSKeyframeRule> {
     /**
      * The read-only **`cssRules`** property of the CSSKeyframeRule interface returns a CSSRuleList containing the rules in the keyframes at-rule.
      *
@@ -56,4 +58,9 @@ private constructor() :
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSKeyframesRule/findRule)
      */
     open fun findRule(select: String): CSSKeyframeRule?
+
+    /* `JsIterable` overrides */
+
+    @NoSymbolSupportOnWasm
+    override fun `[@@iterator]`(): JsIterator<CSSKeyframeRule>
 }

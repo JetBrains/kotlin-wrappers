@@ -4,8 +4,10 @@ package web.fonts
 
 import js.array.ReadonlyArray
 import js.collections.MutableSetLike
+import js.iterable.JsIterator
 import js.promise.Promise
 import js.promise.await
+import js.symbol.NoSymbolSupportOnWasm
 import web.events.EventHandler
 import web.events.EventInstance
 import web.events.EventTarget
@@ -68,6 +70,11 @@ private constructor() :
         font: String,
         text: String = definedExternally,
     ): Promise<ReadonlyArray<FontFace>>
+
+    /* `MutableSetLike` overrides */
+
+    @NoSymbolSupportOnWasm
+    override fun `[@@iterator]`(): JsIterator<FontFace>
 }
 
 /**

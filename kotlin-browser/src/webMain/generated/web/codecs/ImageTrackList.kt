@@ -4,7 +4,9 @@ package web.codecs
 
 import js.array.ArrayLike
 import js.iterable.JsIterable
+import js.iterable.JsIterator
 import js.promise.Promise
+import js.symbol.NoSymbolSupportOnWasm
 import js.void.Void
 
 /**
@@ -16,7 +18,7 @@ import js.void.Void
 open external class ImageTrackList
 private constructor() :
     ArrayLike<ImageTrack>,
-    JsIterable.Mixin<ImageTrack> {
+    JsIterable<ImageTrack> {
     /**
      * The **`length`** property of the ImageTrackList interface returns the length of the ImageTrackList.
      *
@@ -44,4 +46,9 @@ private constructor() :
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/ImageTrackList/selectedTrack)
      */
     open val selectedTrack: ImageTrack?
+
+    /* `JsIterable` overrides */
+
+    @NoSymbolSupportOnWasm
+    override fun `[@@iterator]`(): JsIterator<ImageTrack>
 }

@@ -2,8 +2,11 @@
 
 package web.mediaencrypted
 
+import js.array.Tuple2
 import js.buffer.BufferSource
 import js.collections.ReadonlyMap
+import js.iterable.JsIterator
+import js.symbol.NoSymbolSupportOnWasm
 
 /**
  * The **`MediaKeyStatusMap`** interface of the Encrypted Media Extensions API is a read-only map of media key statuses by key IDs.
@@ -34,4 +37,9 @@ private constructor() :
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/MediaKeyStatusMap/has)
      */
     override fun has(key: BufferSource): Boolean
+
+    /* `ReadonlyMap` overrides */
+
+    @NoSymbolSupportOnWasm
+    override fun `[@@iterator]`(): JsIterator<Tuple2<BufferSource, MediaKeyStatus>>
 }

@@ -79,6 +79,8 @@ open external class JsMap<K : JsAny?, V : JsAny?>(
      */
     override fun values(): JsIterator<V>
 
+    override fun `[@@iterator]`(): JsIterator<Tuple2<K, V>>
+
     companion object {
         /**
          * [MDN Reference](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Map/groupBy)
