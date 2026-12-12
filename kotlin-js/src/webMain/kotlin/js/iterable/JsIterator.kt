@@ -2,6 +2,7 @@ package js.iterable
 
 import js.array.ReadonlyArray
 import js.disposable.Disposable
+import js.symbol.NoSymbolSupportOnWasm
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Iterator)
@@ -10,7 +11,7 @@ import js.disposable.Disposable
 abstract external class JsIterator<out T : JsAny?> :
     JsIteratorLike<T>,
     JsIterable.Mixin<T>,
-    Disposable.Mixin {
+    Disposable {
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Iterator/return)
@@ -132,6 +133,9 @@ abstract external class JsIterator<out T : JsAny?> :
         windowSize: Int,
         underSized: UnderSized = definedExternally,
     ): JsIterator<T>
+
+    @NoSymbolSupportOnWasm
+    override fun `[@@dispose]`()
 
     companion object {
         /**

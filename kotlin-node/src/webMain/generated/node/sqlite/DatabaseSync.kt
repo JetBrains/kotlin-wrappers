@@ -11,7 +11,7 @@ import node.fs.PathLike
  * exposed by this class execute synchronously.
  * @since v22.5.0
  */
-external class DatabaseSync : js.disposable.Disposable.Mixin {
+external class DatabaseSync : js.disposable.Disposable {
     /**
      * Constructs a new `DatabaseSync` instance.
      * @param path The path of the database.
@@ -323,4 +323,6 @@ external class DatabaseSync : js.disposable.Disposable.Mixin {
         changeset: js.typedarrays.Uint8Array<*>,
         options: ApplyChangesetOptions = definedExternally,
     ): Boolean
+
+    override fun `[@@dispose]`()
 }

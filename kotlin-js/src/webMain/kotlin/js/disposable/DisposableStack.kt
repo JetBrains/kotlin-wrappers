@@ -1,10 +1,12 @@
 package js.disposable
 
+import js.symbol.NoSymbolSupportOnWasm
+
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/DisposableStack)
  */
 open external class DisposableStack :
-    Disposable.Mixin {
+    Disposable {
     /**
      * Returns a value indicating whether this stack has been disposed.
      *
@@ -85,4 +87,7 @@ open external class DisposableStack :
      * [MDN Reference](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/DisposableStack/move)
      */
     open fun move(): DisposableStack
+
+    @NoSymbolSupportOnWasm
+    override fun `[@@dispose]`()
 }

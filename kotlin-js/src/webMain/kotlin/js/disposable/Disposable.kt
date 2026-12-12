@@ -1,21 +1,16 @@
-@file:Suppress(
-    "EXPECTED_EXTERNAL_DECLARATION",
-    "INTERFACE_WITH_SUPERCLASS",
-)
-
 package js.disposable
 
 import js.hacks.safeCall
-import js.internal.InternalApi
+import js.symbol.NoSymbolSupportOnWasm
 import js.symbol.Symbol
 import js.void.Void
 
-expect external interface Disposable :
+external interface Disposable :
     JsAny {
 
-    @SubclassOptInRequired(InternalApi::class)
-    interface Mixin :
-        Disposable
+    @JsSymbol("dispose")
+    @NoSymbolSupportOnWasm
+    fun `[@@dispose]`()
 }
 
 // false positive

@@ -17,7 +17,7 @@ import web.abort.Abortable
 @JsName("Interface")
 open external class _Interface :
     EventEmitter,
-    js.disposable.Disposable.Mixin {
+    js.disposable.Disposable {
     /**
      * NOTE: According to the documentation:
      *
@@ -314,6 +314,8 @@ open external class _Interface :
         event: String,
         listener: Function<Unit>, /* (...args: any[]) => void */
     ) /* this */
+
+    override fun `[@@dispose]`()
 
     @web.events.JsEvent("close")
     open val closeEvent: node.events.EventInstance<js.array.Tuple>
