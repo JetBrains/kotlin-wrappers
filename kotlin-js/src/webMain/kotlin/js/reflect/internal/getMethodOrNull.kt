@@ -3,17 +3,17 @@ package js.reflect.internal
 import js.objects.PropertyKey
 import js.reflect.Reflect
 
-private external interface FunctionWithoutContext<C : JsAny, R : JsAny?> {
-    fun bind(thisArg: C): () -> R
+private external interface FunctionWithoutContext<R : JsAny?> {
+    fun bind(thisArg: JsAny): () -> R
 }
 
-internal fun <C : JsAny, R : JsAny?> C.getMethodOrNull(
+internal fun <R : JsAny?> JsAny.getMethodOrNull(
     propertyKey: PropertyKey,
 ): (() -> R)? {
     val function = Reflect.get(this, propertyKey)
         ?: return null
 
     return function
-        .unsafeCast<FunctionWithoutContext<C, R>>()
+        .unsafeCast<FunctionWithoutContext<R>>()
         .bind(this)
 }

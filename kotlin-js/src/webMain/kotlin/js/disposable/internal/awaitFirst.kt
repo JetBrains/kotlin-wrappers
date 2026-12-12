@@ -12,7 +12,7 @@ internal suspend fun JsAny.awaitFirst(
 ) {
     val method = methodKeys
         .filterNotNull()
-        .firstNotNullOfOrNull { getMethodOrNull<_, Promise<Void>>(propertyKey = it) }
+        .firstNotNullOfOrNull { getMethodOrNull<Promise<Void>>(propertyKey = it) }
         ?: if (strict) {
             error("No method to await found!")
         } else return
