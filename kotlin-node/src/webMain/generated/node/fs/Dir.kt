@@ -4,6 +4,8 @@
 
 package node.fs
 
+import js.iterable.AsyncIterator
+
 /**
  * A class representing a directory stream.
  *
@@ -25,7 +27,7 @@ package node.fs
  * closed after the iterator exits.
  * @since v12.12.0
  */
-external class Dir : js.iterable.AsyncIterable.Mixin<Dirent<*>> {
+external class Dir : js.iterable.AsyncIterable<Dirent<*>> {
     /**
      * The read-only path of this directory as was provided to {@link opendir},{@link opendirSync}, or `fsPromises.opendir()`.
      * @since v12.12.0
@@ -88,4 +90,6 @@ external class Dir : js.iterable.AsyncIterable.Mixin<Dirent<*>> {
      * @since v12.12.0
      */
     fun readSync(): Dirent<*>?
+
+    override fun `[@@asyncIterator]`(): AsyncIterator<Dirent<*>>
 }

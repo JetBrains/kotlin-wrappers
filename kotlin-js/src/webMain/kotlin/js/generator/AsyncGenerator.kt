@@ -49,5 +49,9 @@ private constructor() :
 
     // TODO: remove when `AsyncIterator` will become class
     @NoSymbolSupportOnWasm
+    override fun `[@@asyncIterator]`(): AsyncIterator<T>
+
+    // TODO: remove when `AsyncIterator` will become class
+    @NoSymbolSupportOnWasm
     override fun `[@@asyncDispose]`(): PromiseLike<Void>
 }

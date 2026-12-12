@@ -3,10 +3,13 @@
 package web.fs
 
 import js.array.ReadonlyArray
+import js.array.Tuple2
 import js.collections.AsyncMapLike
+import js.iterable.AsyncIterator
 import js.promise.Promise
 import js.promise.await
 import js.serialization.Serializable
+import js.symbol.NoSymbolSupportOnWasm
 import js.void.Void
 import web.errors.DOMExceptionType.*
 import web.errors.JsThrows
@@ -71,6 +74,9 @@ private constructor() :
      */
     @JsName("resolve")
     open fun resolveAsync(possibleDescendant: FileSystemHandle): Promise<ReadonlyArray<JsString>?>
+
+    @NoSymbolSupportOnWasm
+    override fun `[@@asyncIterator]`(): AsyncIterator<Tuple2<JsString, FileSystemHandle>>
 }
 
 /**

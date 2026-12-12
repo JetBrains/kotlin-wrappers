@@ -13,6 +13,7 @@ import js.promise.Promise
 import js.promise.PromiseLike
 import js.promise.await
 import js.serialization.Transferable
+import js.symbol.NoSymbolSupportOnWasm
 import js.void.Void
 import web.abort.unsafeAbortable
 import web.coroutines.await
@@ -28,7 +29,7 @@ open external class ReadableStream<out R : JsAny?>(
     strategy: QueuingStrategy<R> = definedExternally,
 ) : BodyInit,
     Transferable,
-    AsyncIterable.Mixin<R>,
+    AsyncIterable<R>,
     AsyncCloseableDisposable {
     constructor(
         underlyingSource: UnderlyingDefaultSource<R>,
@@ -91,6 +92,9 @@ open external class ReadableStream<out R : JsAny?>(
      */
     open fun tee(): Tuple2<ReadableStream<R>, ReadableStream<R>>
     open fun values(options: ReadableStreamIteratorOptions = definedExternally): AsyncIterator<R>
+
+    @NoSymbolSupportOnWasm
+    override fun `[@@asyncIterator]`(): AsyncIterator<R>
 
     companion object {
         /**

@@ -14,8 +14,11 @@ import js.void.Void
 @SubclassOptInRequired(InternalApi::class)
 external interface /* class */ AsyncIterator<out T : JsAny?> :
     AsyncIteratorLike<T>,
-    AsyncIterable.Mixin<T>,
+    AsyncIterable<T>,
     AsyncDisposable {
+
+    @NoSymbolSupportOnWasm
+    override fun `[@@asyncIterator]`(): AsyncIterator<T>
 
     @NoSymbolSupportOnWasm
     override fun `[@@asyncDispose]`(): PromiseLike<Void>
