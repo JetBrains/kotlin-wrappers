@@ -69,7 +69,7 @@ types-serviceworker = "0.0.211"
 types-audioworklet = "0.0.103"
 types-webxr = "0.5.24"
 webref-events = "1.30.0"
-webref-idl = "3.88.1"
+webref-idl = "3.88.2"
 
 types-react = "19.3.3"
 types-semver = "7.7.1"
