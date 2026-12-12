@@ -11,7 +11,7 @@ class IteratorResultTest {
     @Test
     fun returnResult() {
         val set = JsSet<JsString>()
-        val result = set.`[@@iterator]`().next()
+        val result = set.jsIterator().next()
 
         assertTrue(result.done)
     }
@@ -19,7 +19,7 @@ class IteratorResultTest {
     @Test
     fun yieldResult() {
         val set = JsSet(jsArrayOf(1.n, 2.n))
-        val result = set.`[@@iterator]`().next()
+        val result = set.jsIterator().next()
 
         assertFalse(result.done)
     }

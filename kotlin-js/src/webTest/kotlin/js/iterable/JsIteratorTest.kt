@@ -13,7 +13,7 @@ class JsIteratorTest {
         val jsSet = JsSet(jsArrayOf(1.n, 2.n, 3.n))
 
         val actualSet = mutableSetOf<BigInt>()
-        for (element in jsSet.`[@@iterator]`()) {
+        for (element in jsSet.jsIterator()) {
             actualSet.add(element)
         }
 

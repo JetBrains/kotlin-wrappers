@@ -20,11 +20,11 @@ expect external interface JsIterable<out T : JsAny?> :
         JsIterable<T>
 }
 
-fun <T : JsAny?> JsIterable<T>.`[@@iterator]`(): JsIterator<T> =
+internal fun <T : JsAny?> JsIterable<T>.jsIterator(): JsIterator<T> =
     safeCall(Symbol.iterator)
 
 operator fun <T : JsAny?> JsIterable<T>.iterator(): Iterator<T> {
-    val iterator = this.`[@@iterator]`()
+    val iterator = this.jsIterator()
     return generateSequence {
         val result = iterator.next()
         if (isYield(result)) result else null
