@@ -17,9 +17,8 @@ internal val SAFE_MIXINS: Set<String> = setOf(
 private class Overrider(
     private val map: Map<String, String>,
 ) {
-    fun getOverrides(name: String): String? {
-        return map[name]
-    }
+    fun getOverrides(name: String): String? =
+        map[name] ?: getCollectionOverrides(name)
 }
 
 internal fun List<ConversionResult>.withMixinOverrides(): List<ConversionResult> {

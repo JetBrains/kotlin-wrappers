@@ -75,6 +75,8 @@ private constructor() :
     @JsName("resolve")
     open fun resolveAsync(possibleDescendant: FileSystemHandle): Promise<ReadonlyArray<JsString>?>
 
+    /* `AsyncMapLike` overrides */
+
     @NoSymbolSupportOnWasm
     override fun `[@@asyncIterator]`(): AsyncIterator<Tuple2<JsString, FileSystemHandle>>
 }

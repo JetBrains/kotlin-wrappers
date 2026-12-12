@@ -49,7 +49,7 @@ internal object IterableRegistry {
     fun additionalParent(type: String): String? {
         if (type == "ReadableStream") {
             require(additionalParentMap[type] == null)
-            return "AsyncIterable.Mixin<R>"
+            return "AsyncIterable<R>"
         }
 
         if (type == "FileSystemDirectoryHandle") {

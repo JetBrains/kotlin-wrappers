@@ -93,6 +93,8 @@ open external class ReadableStream<out R : JsAny?>(
     open fun tee(): Tuple2<ReadableStream<R>, ReadableStream<R>>
     open fun values(options: ReadableStreamIteratorOptions = definedExternally): AsyncIterator<R>
 
+    /* `AsyncIterable` overrides */
+
     @NoSymbolSupportOnWasm
     override fun `[@@asyncIterator]`(): AsyncIterator<R>
 

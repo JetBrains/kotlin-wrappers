@@ -74,6 +74,7 @@ private val DEFAULT_IMPORTS = Imports(
     "js.serialization.Serializable",
     "js.serialization.Transferable",
     "js.string.JsStrings.toKotlinString",
+    "js.symbol.NoSymbolSupportOnWasm",
     "js.temporal.Instant",
     "js.temporal.PlainDate",
     "js.temporal.PlainDateTime",
