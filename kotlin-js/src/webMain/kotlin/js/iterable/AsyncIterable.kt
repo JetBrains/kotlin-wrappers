@@ -1,8 +1,3 @@
-@file:Suppress(
-    "EXPECTED_EXTERNAL_DECLARATION",
-    "INTERFACE_WITH_SUPERCLASS",
-)
-
 package js.iterable
 
 import js.disposable.internal.SuspendCloseable
