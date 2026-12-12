@@ -4,6 +4,7 @@ import js.array.ReadonlyArray
 import js.iterable.JsIterable
 import js.serialization.Serializable
 import js.string.*
+import js.symbol.NoSymbolSupportOnWasm
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/RegExp)
@@ -134,6 +135,7 @@ open external class RegExp(
      *
      * @param string A string to search within.
      */
+    @NoSymbolSupportOnWasm
     override fun `[@@match]`(
         string: String,
     ): RegExpMatchArray?
@@ -146,6 +148,7 @@ open external class RegExp(
      *
      * @param string A string to search within.
      */
+    @NoSymbolSupportOnWasm
     override fun `[@@matchAll]`(
         string: String,
     ): JsIterable<RegExpExecArray>
@@ -160,6 +163,7 @@ open external class RegExp(
      * @param replaceValue A String object or string literal containing the text to replace for every
      *                     successful match of this regular expression.
      */
+    @NoSymbolSupportOnWasm
     override fun `[@@replace]`(
         string: String,
         replaceValue: String,
@@ -174,6 +178,7 @@ open external class RegExp(
      *               this regular expression will be replaced
      * @param replacer A function that returns the replacement text.
      */
+    @NoSymbolSupportOnWasm
     override fun `[@@replace]`(
         string: String,
         replacer: (substring: String) -> String,
@@ -187,6 +192,7 @@ open external class RegExp(
      *
      * @param string The string to search within.
      */
+    @NoSymbolSupportOnWasm
     override fun `[@@search]`(
         string: String,
     ): Int
@@ -205,6 +211,7 @@ open external class RegExp(
      * @param limit if not undefined, the output array is truncated so that it contains no more
      * than 'limit' elements.
      */
+    @NoSymbolSupportOnWasm
     override fun `[@@split]`(
         string: String,
         limit: Int,
