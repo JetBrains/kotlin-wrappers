@@ -54,7 +54,7 @@ internal object IterableRegistry {
 
         if (type == "FileSystemDirectoryHandle") {
             require(additionalParentMap[type] == null)
-            return "AsyncMapLike.Mixin<String, FileSystemHandle>"
+            return "AsyncMapLike<String, FileSystemHandle>"
         }
 
         var result = additionalParentMap[type]

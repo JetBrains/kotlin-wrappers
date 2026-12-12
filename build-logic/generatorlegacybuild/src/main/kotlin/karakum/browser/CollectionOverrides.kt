@@ -5,15 +5,21 @@ fun getCollectionOverrides(name: String): String? {
         // TEMP
         .substringBefore(".")
 
+    val template = TEMPLATE_MAP[collectionName]
+        ?: return null
+
     val typeParameters = name
         .substringAfter("<", "")
         .substringBeforeLast(">", "")
 
-    val template = TEMPLATE_MAP[collectionName]
-        ?: return null
-
-    val overrides = template
-        .replace("%T_P%", typeParameters)
+    val overrides = sequenceOf(
+        "%T_P%" to typeParameters,
+        "%K%" to typeParameters.substringBefore(", ", ""),
+        "%V%" to typeParameters.substringAfter(", ", ""),
+    ).filter { it.second.isNotEmpty() }
+        .fold(template) { acc, (key, value) ->
+            acc.replace(key, value)
+        }
 
     return "/* `${collectionName}` overrides */\n\n$overrides"
 }
@@ -25,6 +31,10 @@ private val TEMPLATE_MAP = mapOf(
     """.trimIndent(),
 
     "AsyncMapLike" to """
+    override fun entries(): AsyncIterator<Tuple2<%K%, %V%>>
+    override fun keys(): AsyncIterator<%K%>
+    override fun values(): AsyncIterator<%V%>
+
     @NoSymbolSupportOnWasm
     override fun `[@@asyncIterator]`(): AsyncIterator<Tuple2<%T_P%>>
     """.trimIndent(),

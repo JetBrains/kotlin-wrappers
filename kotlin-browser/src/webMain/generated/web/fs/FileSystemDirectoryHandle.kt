@@ -23,7 +23,7 @@ import web.errors.JsThrows
 open external class FileSystemDirectoryHandle
 private constructor() :
     FileSystemHandle,
-    AsyncMapLike.Mixin<JsString, FileSystemHandle>,
+    AsyncMapLike<JsString, FileSystemHandle>,
     Serializable {
     override val kind: FileSystemHandleKind.directory
 
@@ -76,6 +76,10 @@ private constructor() :
     open fun resolveAsync(possibleDescendant: FileSystemHandle): Promise<ReadonlyArray<JsString>?>
 
     /* `AsyncMapLike` overrides */
+
+    override fun entries(): AsyncIterator<Tuple2<JsString, FileSystemHandle>>
+    override fun keys(): AsyncIterator<JsString>
+    override fun values(): AsyncIterator<FileSystemHandle>
 
     @NoSymbolSupportOnWasm
     override fun `[@@asyncIterator]`(): AsyncIterator<Tuple2<JsString, FileSystemHandle>>
