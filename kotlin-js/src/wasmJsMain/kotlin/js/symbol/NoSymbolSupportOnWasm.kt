@@ -6,4 +6,4 @@ import kotlin.annotation.AnnotationTarget.FUNCTION
 @RequiresOptIn(level = ERROR)
 @Retention(AnnotationRetention.BINARY)
 @Target(FUNCTION)
-internal actual annotation class NoSymbolSupportOnWasm
+actual annotation class NoSymbolSupportOnWasm
