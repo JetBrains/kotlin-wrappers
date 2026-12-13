@@ -17,7 +17,6 @@ fun generateApiReport() {
         data class BrowserType(
             val jsName: String,
             val kotlinFqn: String,
-            val kotlinMixinFqn: String? = null,
         )
     """.trimIndent()
 
@@ -34,7 +33,6 @@ fun generateApiReport() {
                 "BrowserType(",
                 """jsName = "${item.jsName}",""",
                 """kotlinFqn = "${item.kotlinFqn}",""",
-                if (item.hasMixin) """kotlinMixinFqn = "${item.kotlinFqn}.Mixin",""" else null,
                 ")",
             ).joinToString(separator = "\n")
         }
@@ -49,7 +47,6 @@ fun generateApiReport() {
 data class ApiItem(
     val jsName: String,
     val kotlinFqn: String,
-    val hasMixin: Boolean,
 )
 
 val EXCLUDED_NAMES = setOf(
@@ -87,9 +84,6 @@ fun getApiItems(
         return emptySequence()
     }
 
-    val hasMixin = " interface Mixin :" in content
-            || " interface Mixin<" in content
-
     return content
         .replace("private external ", "")
         .replace("internal external ", "")
@@ -125,7 +119,6 @@ fun getApiItems(
             ApiItem(
                 jsName = jsName,
                 kotlinFqn = "$pkg.$name",
-                hasMixin = hasMixin,
             )
         }
 }

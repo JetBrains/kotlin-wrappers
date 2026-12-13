@@ -1,7 +1,6 @@
 data class BrowserType(
     val jsName: String,
     val kotlinFqn: String,
-    val kotlinMixinFqn: String? = null,
 )
 
 val BROWSER_TYPES: List<BrowserType> = listOf(
@@ -292,7 +291,6 @@ val BROWSER_TYPES: List<BrowserType> = listOf(
     BrowserType(
         jsName = "AsyncDisposable",
         kotlinFqn = "js.disposable.AsyncDisposable",
-        kotlinMixinFqn = "js.disposable.AsyncDisposable.Mixin",
     ),
     BrowserType(
         jsName = "AsyncDisposableStack",
@@ -309,7 +307,6 @@ val BROWSER_TYPES: List<BrowserType> = listOf(
     BrowserType(
         jsName = "AsyncIterable",
         kotlinFqn = "js.iterable.AsyncIterable",
-        kotlinMixinFqn = "js.iterable.AsyncIterable.Mixin",
     ),
     BrowserType(
         jsName = "AsyncIterator",
@@ -1342,7 +1339,6 @@ val BROWSER_TYPES: List<BrowserType> = listOf(
     BrowserType(
         jsName = "CollectionLike",
         kotlinFqn = "js.collections.CollectionLike",
-        kotlinMixinFqn = "js.collections.CollectionLike.Mixin",
     ),
     BrowserType(
         jsName = "ColorGamut",
@@ -1787,7 +1783,6 @@ val BROWSER_TYPES: List<BrowserType> = listOf(
     BrowserType(
         jsName = "Disposable",
         kotlinFqn = "js.disposable.Disposable",
-        kotlinMixinFqn = "js.disposable.Disposable.Mixin",
     ),
     BrowserType(
         jsName = "DisposableStack",
@@ -4384,7 +4379,6 @@ val BROWSER_TYPES: List<BrowserType> = listOf(
     BrowserType(
         jsName = "Iterable",
         kotlinFqn = "js.iterable.JsIterable",
-        kotlinMixinFqn = "js.iterable.JsIterable.Mixin",
     ),
     BrowserType(
         jsName = "IterationCompositeOperation",
@@ -4565,7 +4559,6 @@ val BROWSER_TYPES: List<BrowserType> = listOf(
     BrowserType(
         jsName = "ListLike",
         kotlinFqn = "js.collections.ListLike",
-        kotlinMixinFqn = "js.collections.ListLike.Mixin",
     ),
     BrowserType(
         jsName = "Loading",
@@ -4674,7 +4667,6 @@ val BROWSER_TYPES: List<BrowserType> = listOf(
     BrowserType(
         jsName = "MapLike",
         kotlinFqn = "js.collections.MapLike",
-        kotlinMixinFqn = "js.collections.MapLike.Mixin",
     ),
     BrowserType(
         jsName = "MathMLElement",
@@ -5015,12 +5007,10 @@ val BROWSER_TYPES: List<BrowserType> = listOf(
     BrowserType(
         jsName = "MutableMapLike",
         kotlinFqn = "js.collections.MutableMapLike",
-        kotlinMixinFqn = "js.collections.MutableMapLike.Mixin",
     ),
     BrowserType(
         jsName = "MutableSetLike",
         kotlinFqn = "js.collections.MutableSetLike",
-        kotlinMixinFqn = "js.collections.MutableSetLike.Mixin",
     ),
     BrowserType(
         jsName = "MutationCallback",
@@ -6561,7 +6551,6 @@ val BROWSER_TYPES: List<BrowserType> = listOf(
     BrowserType(
         jsName = "ReadonlyMap",
         kotlinFqn = "js.collections.ReadonlyMap",
-        kotlinMixinFqn = "js.collections.ReadonlyMap.Mixin",
     ),
     BrowserType(
         jsName = "ReadonlyRecord",
@@ -6570,12 +6559,10 @@ val BROWSER_TYPES: List<BrowserType> = listOf(
     BrowserType(
         jsName = "ReadonlySet",
         kotlinFqn = "js.collections.ReadonlySet",
-        kotlinMixinFqn = "js.collections.ReadonlySet.Mixin",
     ),
     BrowserType(
         jsName = "ReadonlySetLike",
         kotlinFqn = "js.collections.ReadonlySetLike",
-        kotlinMixinFqn = "js.collections.ReadonlySetLike.Mixin",
     ),
     BrowserType(
         jsName = "ReadyState",
