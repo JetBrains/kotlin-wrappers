@@ -57,6 +57,12 @@ internal object IterableRegistry {
             return "AsyncMapLike<String, FileSystemHandle>"
         }
 
+        // TODO: remove after https://github.com/microsoft/TypeScript-DOM-lib-generator/issues/2621
+        if (type == "RTCStatsReport") {
+            require(additionalParentMap[type] == "ReadonlyMap<string, any>")
+            return "ReadonlyMap<String, RTCStats>"
+        }
+
         var result = additionalParentMap[type]
             ?: return null
 

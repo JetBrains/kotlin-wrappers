@@ -14,18 +14,18 @@ import js.symbol.NoSymbolSupportOnWasm
  */
 open external class RTCStatsReport
 private constructor() :
-    ReadonlyMap<JsString, JsAny?> {
+    ReadonlyMap<JsString, RTCStats> {
 
     /* `ReadonlyMap` overrides */
 
     override val size: Int
-    override fun entries(): JsIterator<Tuple2<JsString, JsAny?>>
-    override fun forEach(action: (value: JsAny?, key: JsString) -> Unit)
-    override fun get(key: JsString): JsAny?
+    override fun entries(): JsIterator<Tuple2<JsString, RTCStats>>
+    override fun forEach(action: (value: RTCStats, key: JsString) -> Unit)
+    override fun get(key: JsString): RTCStats?
     override fun has(key: JsString): Boolean
     override fun keys(): JsIterator<JsString>
-    override fun values(): JsIterator<JsAny?>
+    override fun values(): JsIterator<RTCStats>
 
     @NoSymbolSupportOnWasm
-    override fun `[@@iterator]`(): JsIterator<Tuple2<JsString, JsAny?>>
+    override fun `[@@iterator]`(): JsIterator<Tuple2<JsString, RTCStats>>
 }
