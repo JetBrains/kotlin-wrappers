@@ -2,8 +2,10 @@
 
 package web.dom
 
+import js.array.Tuple2
 import js.collections.ListLike
 import js.iterable.JsIterator
+import js.numbers.JsInt
 import js.symbol.NoSymbolSupportOnWasm
 import web.errors.DOMExceptionType.InvalidCharacterError
 import web.errors.DOMExceptionType.SyntaxError
@@ -16,7 +18,7 @@ import web.errors.JsThrows
  */
 open external class DOMTokenList<T : JsAny>
 private constructor() :
-    ListLike.Mixin<T> {
+    ListLike<T> {
     /**
      * The read-only **`length`** property of the DOMTokenList interface is an integer representing the number of objects stored in the object.
      *
@@ -89,6 +91,11 @@ private constructor() :
     ): Boolean
 
     /* `ListLike` overrides */
+
+    override fun entries(): JsIterator<Tuple2<JsInt, T>>
+    override fun forEach(action: (item: T) -> Unit)
+    override fun keys(): JsIterator<JsInt>
+    override fun values(): JsIterator<T>
 
     @NoSymbolSupportOnWasm
     override fun `[@@iterator]`(): JsIterator<T>

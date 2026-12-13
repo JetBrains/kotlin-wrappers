@@ -5,8 +5,6 @@ fun getCollectionOverrides(
     parentName: String,
 ): String? {
     val collectionName = parentName.substringBefore("<", "")
-        // TEMP
-        .substringBefore(".")
 
     val template = TEMPLATE_MAP[collectionName]
         ?: return null
@@ -26,12 +24,28 @@ fun getCollectionOverrides(
             acc.replace(key, value)
         }
 
-    if (name == "MediaKeyStatusMap" || name == "URLSearchParams") {
+    val excluded = when (name) {
+        "MediaKeyStatusMap",
+        "URLSearchParams",
+            -> setOf(
+            "val size:",
+            "fun get(",
+            "fun has(",
+        )
+
+        "WGSLLanguageFeatures",
+        "GPUSupportedFeatures",
+            -> setOf(
+            "fun forEach(",
+        )
+
+        else -> emptySet()
+    }
+
+    if (excluded.isNotEmpty()) {
         overrides = overrides
             .splitToSequence("\n")
-            .filter { "val size:" !in it }
-            .filter { "fun get(" !in it }
-            .filter { "fun has(" !in it }
+            .filter { line -> excluded.none { it in line } }
             .joinToString("\n")
     }
 
@@ -59,16 +73,38 @@ private val TEMPLATE_MAP = mapOf(
     """.trimIndent(),
 
     "ListLike" to """
+    override fun entries(): JsIterator<Tuple2<JsInt, %T_P%>>
+    override fun forEach(action: (item: %T_P%) -> Unit)
+    override fun keys(): JsIterator<JsInt>
+    override fun values(): JsIterator<%T_P%>
+
     @NoSymbolSupportOnWasm
     override fun `[@@iterator]`(): JsIterator<%T_P%>
     """.trimIndent(),
 
     "ReadonlySet" to """
+    override val size: Int
+    override fun entries(): JsIterator<Tuple2<%T_P%, %T_P%>>
+    override fun forEach(action: (item: %T_P%) -> Unit)
+    override fun has(key: %T_P%): Boolean
+    override fun keys(): JsIterator<%T_P%>
+    override fun values(): JsIterator<%T_P%>
+
     @NoSymbolSupportOnWasm
     override fun `[@@iterator]`(): JsIterator<%T_P%>
     """.trimIndent(),
 
     "MutableSetLike" to """
+    override val size: Int
+    override fun add(value: %T_P%)
+    override fun clear()
+    override fun delete(value: %T_P%): Boolean
+    override fun entries(): JsIterator<Tuple2<%T_P%, %T_P%>>
+    override fun forEach(action: (item: %T_P%) -> Unit)
+    override fun has(key: %T_P%): Boolean
+    override fun keys(): JsIterator<%T_P%>
+    override fun values(): JsIterator<%T_P%>
+
     @NoSymbolSupportOnWasm
     override fun `[@@iterator]`(): JsIterator<%T_P%>
     """.trimIndent(),

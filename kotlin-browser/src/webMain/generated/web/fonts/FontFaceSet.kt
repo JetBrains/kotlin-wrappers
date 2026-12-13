@@ -3,6 +3,7 @@
 package web.fonts
 
 import js.array.ReadonlyArray
+import js.array.Tuple2
 import js.collections.MutableSetLike
 import js.iterable.JsIterator
 import js.promise.Promise
@@ -20,7 +21,7 @@ import web.events.EventTarget
 open external class FontFaceSet
 private constructor() :
     EventTarget,
-    MutableSetLike.Mixin<FontFace> {
+    MutableSetLike<FontFace> {
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/FontFaceSet/loading_event)
      */
@@ -72,6 +73,16 @@ private constructor() :
     ): Promise<ReadonlyArray<FontFace>>
 
     /* `MutableSetLike` overrides */
+
+    override val size: Int
+    override fun add(value: FontFace)
+    override fun clear()
+    override fun delete(value: FontFace): Boolean
+    override fun entries(): JsIterator<Tuple2<FontFace, FontFace>>
+    override fun forEach(action: (item: FontFace) -> Unit)
+    override fun has(key: FontFace): Boolean
+    override fun keys(): JsIterator<FontFace>
+    override fun values(): JsIterator<FontFace>
 
     @NoSymbolSupportOnWasm
     override fun `[@@iterator]`(): JsIterator<FontFace>

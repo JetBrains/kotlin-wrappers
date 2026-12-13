@@ -2,8 +2,10 @@
 
 package web.cssom
 
+import js.array.Tuple2
 import js.collections.ListLike
 import js.iterable.JsIterator
+import js.numbers.JsInt
 import js.symbol.NoSymbolSupportOnWasm
 
 /**
@@ -13,7 +15,7 @@ import js.symbol.NoSymbolSupportOnWasm
  */
 open external class CSSNumericArray
 private constructor() :
-    ListLike.Mixin<CSSNumericValue> {
+    ListLike<CSSNumericValue> {
     /**
      * The **`length`** read-only property of the CSSNumericArray interface returns the number of items in the object.
      *
@@ -22,6 +24,11 @@ private constructor() :
     override val length: Int
 
     /* `ListLike` overrides */
+
+    override fun entries(): JsIterator<Tuple2<JsInt, CSSNumericValue>>
+    override fun forEach(action: (item: CSSNumericValue) -> Unit)
+    override fun keys(): JsIterator<JsInt>
+    override fun values(): JsIterator<CSSNumericValue>
 
     @NoSymbolSupportOnWasm
     override fun `[@@iterator]`(): JsIterator<CSSNumericValue>

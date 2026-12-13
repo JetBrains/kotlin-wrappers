@@ -2,6 +2,7 @@
 
 package web.components
 
+import js.array.Tuple2
 import js.collections.MutableSetLike
 import js.iterable.JsIterator
 import js.symbol.NoSymbolSupportOnWasm
@@ -13,9 +14,19 @@ import js.symbol.NoSymbolSupportOnWasm
  */
 open external class CustomStateSet
 private constructor() :
-    MutableSetLike.Mixin<JsString> {
+    MutableSetLike<JsString> {
 
     /* `MutableSetLike` overrides */
+
+    override val size: Int
+    override fun add(value: JsString)
+    override fun clear()
+    override fun delete(value: JsString): Boolean
+    override fun entries(): JsIterator<Tuple2<JsString, JsString>>
+    override fun forEach(action: (item: JsString) -> Unit)
+    override fun has(key: JsString): Boolean
+    override fun keys(): JsIterator<JsString>
+    override fun values(): JsIterator<JsString>
 
     @NoSymbolSupportOnWasm
     override fun `[@@iterator]`(): JsIterator<JsString>

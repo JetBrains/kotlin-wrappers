@@ -18,7 +18,7 @@ import js.symbol.NoSymbolSupportOnWasm
 open external class StylePropertyMapReadOnly
 private constructor() :
     MapLike<JsString, JsIterable<CSSStyleValue>>,
-    ReadonlySetLike.Mixin<JsString> {
+    ReadonlySetLike<JsString> {
     /**
      * The **`size`** read-only property of the StylePropertyMapReadOnly interface returns a positive integer containing the size of the StylePropertyMapReadOnly object.
      *

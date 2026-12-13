@@ -53,7 +53,7 @@ internal fun webXrDeclarations(
                     -> """
                     open external class $name
                     private constructor() :
-                        ListLike.Mixin<${name.removeSuffix("Array")}>
+                        ListLike<${name.removeSuffix("Array")}>
                     """.trimIndent()
 
                 name == "XRHand"
@@ -99,7 +99,7 @@ internal fun webXrDeclarations(
                 body = """
                 open external class $name
                 private constructor() :
-                    MutableSetLike.Mixin<$typeParameter>
+                    MutableSetLike<$typeParameter>
                 """.trimIndent(),
                 pkg = "web.xr",
             )

@@ -1165,12 +1165,12 @@ internal fun convertInterface(
 
                 val result = "$mapLikeType<${mapLikeParameters.key}, ${mapLikeParameters.value}>"
                 if (name == "StylePropertyMapReadOnly") {
-                    "$result,\nReadonlySetLike.Mixin<${mapLikeParameters.key}>"
+                    "$result,\nReadonlySetLike<${mapLikeParameters.key}>"
                 } else result
             }
 
             listLikeMode
-                -> "ListLike.Mixin<$typeParameter>"
+                -> "ListLike<$typeParameter>"
 
             else -> "JsIterable<$typeParameter>"
         }
@@ -1227,7 +1227,7 @@ internal fun convertInterface(
         additionalIterableParent == null -> false
         additionalIterableParent.startsWith("ReadonlyMap<") -> true
         additionalIterableParent.startsWith("MutableMapLike<") -> true
-        additionalIterableParent.startsWith("MutableSetLike.Mixin<") -> true
+        additionalIterableParent.startsWith("MutableSetLike<") -> true
         else -> false
     }
 

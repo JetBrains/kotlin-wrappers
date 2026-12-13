@@ -2,6 +2,7 @@
 
 package web.gpu
 
+import js.array.Tuple2
 import js.collections.ReadonlySet
 import js.iterable.JsIterator
 import js.symbol.NoSymbolSupportOnWasm
@@ -14,10 +15,16 @@ import js.symbol.NoSymbolSupportOnWasm
  */
 open external class WGSLLanguageFeatures
 private constructor() :
-    ReadonlySet.Mixin<JsString> {
+    ReadonlySet<JsString> {
     override fun forEach(action: (item: JsString) -> Unit)
 
     /* `ReadonlySet` overrides */
+
+    override val size: Int
+    override fun entries(): JsIterator<Tuple2<JsString, JsString>>
+    override fun has(key: JsString): Boolean
+    override fun keys(): JsIterator<JsString>
+    override fun values(): JsIterator<JsString>
 
     @NoSymbolSupportOnWasm
     override fun `[@@iterator]`(): JsIterator<JsString>

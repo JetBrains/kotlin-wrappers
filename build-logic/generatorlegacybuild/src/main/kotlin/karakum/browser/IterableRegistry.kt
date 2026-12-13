@@ -67,10 +67,10 @@ internal object IterableRegistry {
             ?: return null
 
         result = sequenceOf(
-            "Set<" to "MutableSetLike.Mixin<",
+            "Set<" to "MutableSetLike<",
             "Map<" to "MutableMapLike<",
             "ReadonlyMap<" to "ReadonlyMap<",
-            "ReadonlySet<" to "ReadonlySet.Mixin<",
+            "ReadonlySet<" to "ReadonlySet<",
         ).fold(result) { acc, (from, to) ->
             if (acc.startsWith(from)) {
                 acc.replaceFirst(from, to)

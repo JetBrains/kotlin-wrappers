@@ -2,8 +2,10 @@
 
 package web.dom
 
+import js.array.Tuple2
 import js.collections.ListLike
 import js.iterable.JsIterator
+import js.numbers.JsInt
 import js.symbol.NoSymbolSupportOnWasm
 
 /**
@@ -13,7 +15,7 @@ import js.symbol.NoSymbolSupportOnWasm
  */
 open external class NodeList<out T : Node>
 private constructor() :
-    ListLike.Mixin<T> {
+    ListLike<T> {
     /**
      * The **`NodeList.length`** property returns the number of items in a NodeList.
      *
@@ -29,6 +31,11 @@ private constructor() :
     open fun item(index: Int): T?
 
     /* `ListLike` overrides */
+
+    override fun entries(): JsIterator<Tuple2<JsInt, T>>
+    override fun forEach(action: (item: T) -> Unit)
+    override fun keys(): JsIterator<JsInt>
+    override fun values(): JsIterator<T>
 
     @NoSymbolSupportOnWasm
     override fun `[@@iterator]`(): JsIterator<T>
