@@ -49,6 +49,10 @@ fun getCollectionOverrides(
             .joinToString("\n")
     }
 
+    // TEMP
+    if (name == "XRInputSourceArray")
+        overrides = "override val length: Int\n$overrides"
+
     return "/* `${collectionName}` overrides */\n\n$overrides"
 }
 
