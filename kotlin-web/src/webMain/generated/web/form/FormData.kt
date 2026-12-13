@@ -19,7 +19,7 @@ import web.http.BodyInit
 open external class FormData(
     form: EventTarget /* HTMLFormElement */ = definedExternally,
     submitter: EventTarget /* HTMLElement */? = definedExternally,
-) : MapLike.Mixin<JsString, FormDataEntryValue>,
+) : MapLike<JsString, FormDataEntryValue>,
     BodyInit {
     /**
      * The **`append()`** method of the FormData interface appends a new value onto an existing key inside a FormData object, or adds the key if it does not already exist.
@@ -102,6 +102,11 @@ open external class FormData(
     )
 
     /* `MapLike` overrides */
+
+    override fun entries(): JsIterator<Tuple2<JsString, FormDataEntryValue>>
+    override fun forEach(action: (value: FormDataEntryValue, key: JsString) -> Unit)
+    override fun keys(): JsIterator<JsString>
+    override fun values(): JsIterator<FormDataEntryValue>
 
     @NoSymbolSupportOnWasm
     override fun `[@@iterator]`(): JsIterator<Tuple2<JsString, FormDataEntryValue>>

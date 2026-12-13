@@ -17,7 +17,7 @@ import web.http.BodyInit
  */
 open external class URLSearchParams(
     init: ReadonlyArray<Tuple2<JsString, JsString>> = definedExternally,
-) : ReadonlyMap.Mixin<JsString, JsString>,
+) : ReadonlyMap<JsString, JsString>,
     BodyInit {
     constructor(init: ReadonlyRecord<JsString, JsString>)
     constructor(init: String)
@@ -93,6 +93,11 @@ open external class URLSearchParams(
     open fun sort()
 
     /* `ReadonlyMap` overrides */
+
+    override fun entries(): JsIterator<Tuple2<JsString, JsString>>
+    override fun forEach(action: (value: JsString, key: JsString) -> Unit)
+    override fun keys(): JsIterator<JsString>
+    override fun values(): JsIterator<JsString>
 
     @NoSymbolSupportOnWasm
     override fun `[@@iterator]`(): JsIterator<Tuple2<JsString, JsString>>

@@ -1,25 +1,39 @@
 package karakum.browser
 
-fun getCollectionOverrides(name: String): String? {
-    val collectionName = name.substringBefore("<", "")
+fun getCollectionOverrides(
+    name: String,
+    parentName: String,
+): String? {
+    val collectionName = parentName.substringBefore("<", "")
         // TEMP
         .substringBefore(".")
 
     val template = TEMPLATE_MAP[collectionName]
         ?: return null
 
-    val typeParameters = name
+    val typeParameters = parentName
         .substringAfter("<", "")
         .substringBeforeLast(">", "")
 
-    val overrides = sequenceOf(
+    var overrides = mapOf(
         "%T_P%" to typeParameters,
         "%K%" to typeParameters.substringBefore(", ", ""),
         "%V%" to typeParameters.substringAfter(", ", ""),
-    ).filter { it.second.isNotEmpty() }
+    ).filter { it.value.isNotEmpty() }
+        .mapValues { it.value.takeIf { it != "String" } ?: "JsString" }
+        .asSequence()
         .fold(template) { acc, (key, value) ->
             acc.replace(key, value)
         }
+
+    if (name == "MediaKeyStatusMap" || name == "URLSearchParams") {
+        overrides = overrides
+            .splitToSequence("\n")
+            .filter { "val size:" !in it }
+            .filter { "fun get(" !in it }
+            .filter { "fun has(" !in it }
+            .joinToString("\n")
+    }
 
     return "/* `${collectionName}` overrides */\n\n$overrides"
 }
@@ -60,16 +74,40 @@ private val TEMPLATE_MAP = mapOf(
     """.trimIndent(),
 
     "MapLike" to """
+    override fun entries(): JsIterator<Tuple2<%K%, %V%>>
+    override fun forEach(action: (value: %V%, key: %K%) -> Unit)
+    override fun keys(): JsIterator<%K%>
+    override fun values(): JsIterator<%V%>
+
     @NoSymbolSupportOnWasm
     override fun `[@@iterator]`(): JsIterator<Tuple2<%T_P%>>
     """.trimIndent(),
 
     "ReadonlyMap" to """
+    override val size: Int
+    override fun entries(): JsIterator<Tuple2<%K%, %V%>>
+    override fun forEach(action: (value: %V%, key: %K%) -> Unit)
+    override fun get(key: %K%): %V%?
+    override fun has(key: %K%): Boolean
+    override fun keys(): JsIterator<%K%>
+    override fun values(): JsIterator<%V%>
+
     @NoSymbolSupportOnWasm
     override fun `[@@iterator]`(): JsIterator<Tuple2<%T_P%>>
     """.trimIndent(),
 
     "MutableMapLike" to """
+    override val size: Int
+    override fun clear()
+    override fun delete(key: %K%): Boolean
+    override fun entries(): JsIterator<Tuple2<%K%, %V%>>
+    override fun forEach(action: (value: %V%, key: %K%) -> Unit)
+    override fun get(key: %K%): %V%?
+    override fun has(key: %K%): Boolean
+    override fun keys(): JsIterator<%K%>
+    override fun set(key: %K%, value: %V%)
+    override fun values(): JsIterator<%V%>
+
     @NoSymbolSupportOnWasm
     override fun `[@@iterator]`(): JsIterator<Tuple2<%T_P%>>
     """.trimIndent(),

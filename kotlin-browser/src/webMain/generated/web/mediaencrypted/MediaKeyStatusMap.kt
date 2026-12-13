@@ -16,7 +16,7 @@ import js.symbol.NoSymbolSupportOnWasm
  */
 open external class MediaKeyStatusMap
 private constructor() :
-    ReadonlyMap.Mixin<BufferSource, MediaKeyStatus> {
+    ReadonlyMap<BufferSource, MediaKeyStatus> {
     /**
      * The **`size`** read-only property of the MediaKeyStatusMap interface returns the number of key/value paIrs in the status map.
      *
@@ -39,6 +39,11 @@ private constructor() :
     override fun has(key: BufferSource): Boolean
 
     /* `ReadonlyMap` overrides */
+
+    override fun entries(): JsIterator<Tuple2<BufferSource, MediaKeyStatus>>
+    override fun forEach(action: (value: MediaKeyStatus, key: BufferSource) -> Unit)
+    override fun keys(): JsIterator<BufferSource>
+    override fun values(): JsIterator<MediaKeyStatus>
 
     @NoSymbolSupportOnWasm
     override fun `[@@iterator]`(): JsIterator<Tuple2<BufferSource, MediaKeyStatus>>

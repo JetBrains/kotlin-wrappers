@@ -60,7 +60,7 @@ internal fun webXrDeclarations(
                     -> """
                     open external class $name
                     private constructor() :
-                        ReadonlyMap.Mixin<XRHandJoint, XRJointSpace>
+                        ReadonlyMap<XRHandJoint, XRJointSpace>
                     """.trimIndent()
 
                 else -> null

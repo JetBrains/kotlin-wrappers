@@ -62,8 +62,8 @@ internal object IterableRegistry {
 
         result = sequenceOf(
             "Set<" to "MutableSetLike.Mixin<",
-            "Map<" to "MutableMapLike.Mixin<",
-            "ReadonlyMap<" to "ReadonlyMap.Mixin<",
+            "Map<" to "MutableMapLike<",
+            "ReadonlyMap<" to "ReadonlyMap<",
             "ReadonlySet<" to "ReadonlySet.Mixin<",
         ).fold(result) { acc, (from, to) ->
             if (acc.startsWith(from)) {

@@ -17,7 +17,7 @@ import js.symbol.NoSymbolSupportOnWasm
  */
 open external class StylePropertyMapReadOnly
 private constructor() :
-    MapLike.Mixin<JsString, JsIterable<CSSStyleValue>>,
+    MapLike<JsString, JsIterable<CSSStyleValue>>,
     ReadonlySetLike.Mixin<JsString> {
     /**
      * The **`size`** read-only property of the StylePropertyMapReadOnly interface returns a positive integer containing the size of the StylePropertyMapReadOnly object.
@@ -46,9 +46,13 @@ private constructor() :
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/StylePropertyMapReadOnly/has)
      */
     override fun has(key: JsString): Boolean
-    override fun keys(): JsIterator<JsString>
 
     /* `MapLike` overrides */
+
+    override fun entries(): JsIterator<Tuple2<JsString, JsIterable<CSSStyleValue>>>
+    override fun forEach(action: (value: JsIterable<CSSStyleValue>, key: JsString) -> Unit)
+    override fun keys(): JsIterator<JsString>
+    override fun values(): JsIterator<JsIterable<CSSStyleValue>>
 
     @NoSymbolSupportOnWasm
     override fun `[@@iterator]`(): JsIterator<Tuple2<JsString, JsIterable<CSSStyleValue>>>

@@ -14,9 +14,17 @@ import js.symbol.NoSymbolSupportOnWasm
  */
 open external class RTCStatsReport
 private constructor() :
-    ReadonlyMap.Mixin<JsString, JsAny?> {
+    ReadonlyMap<JsString, JsAny?> {
 
     /* `ReadonlyMap` overrides */
+
+    override val size: Int
+    override fun entries(): JsIterator<Tuple2<JsString, JsAny?>>
+    override fun forEach(action: (value: JsAny?, key: JsString) -> Unit)
+    override fun get(key: JsString): JsAny?
+    override fun has(key: JsString): Boolean
+    override fun keys(): JsIterator<JsString>
+    override fun values(): JsIterator<JsAny?>
 
     @NoSymbolSupportOnWasm
     override fun `[@@iterator]`(): JsIterator<Tuple2<JsString, JsAny?>>

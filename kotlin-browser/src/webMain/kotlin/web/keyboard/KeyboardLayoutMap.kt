@@ -12,9 +12,17 @@ import web.experimental.ExperimentalWebApi
 @ExperimentalWebApi
 open external class KeyboardLayoutMap
 private constructor() :
-    ReadonlyMap.Mixin<KeyCode, JsString> {
+    ReadonlyMap<KeyCode, JsString> {
 
     /* `ReadonlyMap` overrides */
+
+    override val size: Int
+    override fun entries(): JsIterator<Tuple2<KeyCode, JsString>>
+    override fun forEach(action: (value: JsString, key: KeyCode) -> Unit)
+    override fun get(key: KeyCode): JsString?
+    override fun has(key: KeyCode): Boolean
+    override fun keys(): JsIterator<KeyCode>
+    override fun values(): JsIterator<JsString>
 
     @NoSymbolSupportOnWasm
     override fun `[@@iterator]`(): JsIterator<Tuple2<KeyCode, JsString>>

@@ -16,7 +16,7 @@ import js.symbol.NoSymbolSupportOnWasm
  */
 open external class Headers(
     init: ReadonlyArray<Tuple2<JsString, JsString>> = definedExternally,
-) : MapLike.Mixin<JsString, JsString>,
+) : MapLike<JsString, JsString>,
     HeadersInit {
     constructor(init: ReadonlyRecord<JsString, JsString>)
     constructor(init: HeadersInit)
@@ -70,6 +70,11 @@ open external class Headers(
     )
 
     /* `MapLike` overrides */
+
+    override fun entries(): JsIterator<Tuple2<JsString, JsString>>
+    override fun forEach(action: (value: JsString, key: JsString) -> Unit)
+    override fun keys(): JsIterator<JsString>
+    override fun values(): JsIterator<JsString>
 
     @NoSymbolSupportOnWasm
     override fun `[@@iterator]`(): JsIterator<Tuple2<JsString, JsString>>

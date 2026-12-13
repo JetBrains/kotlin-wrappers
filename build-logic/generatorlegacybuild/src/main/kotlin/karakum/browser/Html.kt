@@ -679,7 +679,7 @@ internal fun htmlDeclarations(
                 body = """
                 open external class EventCounts
                 private constructor() :
-                    ReadonlyMap.Mixin<EventType<*>, JsInt>
+                    ReadonlyMap<EventType<*>, JsInt>
                 """.trimIndent(),
                 pkg = "web.performance",
             ),
@@ -1158,9 +1158,9 @@ internal fun convertInterface(
                 val mapLikeType = when (name) {
                     "URLSearchParams",
                     "MediaKeyStatusMap",
-                        -> "ReadonlyMap.Mixin"
+                        -> "ReadonlyMap"
 
-                    else -> "MapLike.Mixin"
+                    else -> "MapLike"
                 }
 
                 val result = "$mapLikeType<${mapLikeParameters.key}, ${mapLikeParameters.value}>"
@@ -1225,8 +1225,8 @@ internal fun convertInterface(
         listLikeMode -> true
         mapLikeParameters != null -> true
         additionalIterableParent == null -> false
-        additionalIterableParent.startsWith("ReadonlyMap.Mixin<") -> true
-        additionalIterableParent.startsWith("MutableMapLike.Mixin<") -> true
+        additionalIterableParent.startsWith("ReadonlyMap<") -> true
+        additionalIterableParent.startsWith("MutableMapLike<") -> true
         additionalIterableParent.startsWith("MutableSetLike.Mixin<") -> true
         else -> false
     }
@@ -1336,7 +1336,6 @@ internal fun convertInterface(
                 -> result
                 .replace("open val size: Int", "override val size: Int")
                 .replaceFirst("open fun has(", "override fun has(")
-                .plus("\noverride fun keys(): JsIterator<String>")
 
             "GPUSupportedFeatures",
             "WGSLLanguageFeatures",

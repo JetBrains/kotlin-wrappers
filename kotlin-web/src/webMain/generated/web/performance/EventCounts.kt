@@ -11,9 +11,17 @@ import web.events.EventType
 
 open external class EventCounts
 private constructor() :
-    ReadonlyMap.Mixin<EventType<*>, JsInt> {
+    ReadonlyMap<EventType<*>, JsInt> {
 
     /* `ReadonlyMap` overrides */
+
+    override val size: Int
+    override fun entries(): JsIterator<Tuple2<EventType<*>, JsInt>>
+    override fun forEach(action: (value: JsInt, key: EventType<*>) -> Unit)
+    override fun get(key: EventType<*>): JsInt?
+    override fun has(key: EventType<*>): Boolean
+    override fun keys(): JsIterator<EventType<*>>
+    override fun values(): JsIterator<JsInt>
 
     @NoSymbolSupportOnWasm
     override fun `[@@iterator]`(): JsIterator<Tuple2<EventType<*>, JsInt>>

@@ -14,9 +14,17 @@ import js.symbol.NoSymbolSupportOnWasm
  */
 open external class AudioParamMap
 private constructor() :
-    ReadonlyMap.Mixin<AudioParamName, AudioParam> {
+    ReadonlyMap<AudioParamName, AudioParam> {
 
     /* `ReadonlyMap` overrides */
+
+    override val size: Int
+    override fun entries(): JsIterator<Tuple2<AudioParamName, AudioParam>>
+    override fun forEach(action: (value: AudioParam, key: AudioParamName) -> Unit)
+    override fun get(key: AudioParamName): AudioParam?
+    override fun has(key: AudioParamName): Boolean
+    override fun keys(): JsIterator<AudioParamName>
+    override fun values(): JsIterator<AudioParam>
 
     @NoSymbolSupportOnWasm
     override fun `[@@iterator]`(): JsIterator<Tuple2<AudioParamName, AudioParam>>

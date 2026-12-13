@@ -15,9 +15,17 @@ import js.symbol.NoSymbolSupportOnWasm
  */
 open external class MIDIInputMap
 private constructor() :
-    ReadonlyMap.Mixin<JsString, MIDIInput> {
+    ReadonlyMap<JsString, MIDIInput> {
 
     /* `ReadonlyMap` overrides */
+
+    override val size: Int
+    override fun entries(): JsIterator<Tuple2<JsString, MIDIInput>>
+    override fun forEach(action: (value: MIDIInput, key: JsString) -> Unit)
+    override fun get(key: JsString): MIDIInput?
+    override fun has(key: JsString): Boolean
+    override fun keys(): JsIterator<JsString>
+    override fun values(): JsIterator<MIDIInput>
 
     @NoSymbolSupportOnWasm
     override fun `[@@iterator]`(): JsIterator<Tuple2<JsString, MIDIInput>>

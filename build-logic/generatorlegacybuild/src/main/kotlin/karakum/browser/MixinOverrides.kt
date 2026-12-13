@@ -17,8 +17,11 @@ internal val SAFE_MIXINS: Set<String> = setOf(
 private class Overrider(
     private val map: Map<String, String>,
 ) {
-    fun getOverrides(name: String): String? =
-        map[name] ?: getCollectionOverrides(name)
+    fun getOverrides(
+        name: String,
+        parentName: String,
+    ): String? =
+        map[parentName] ?: getCollectionOverrides(name, parentName)
 }
 
 internal fun List<ConversionResult>.withMixinOverrides(): List<ConversionResult> {
@@ -68,7 +71,7 @@ private fun withOverrides(
         }
         .splitToSequence(",\n")
         .map { it.trim() }
-        .mapNotNull { overrider.getOverrides(it) }
+        .mapNotNull { overrider.getOverrides(result.name, it) }
         .joinToString("\n\n")
         .ifEmpty { return result }
 

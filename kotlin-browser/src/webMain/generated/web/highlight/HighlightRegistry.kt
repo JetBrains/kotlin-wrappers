@@ -15,7 +15,7 @@ import js.symbol.NoSymbolSupportOnWasm
  */
 open external class HighlightRegistry
 private constructor() :
-    MutableMapLike.Mixin<JsString, Highlight> {
+    MutableMapLike<JsString, Highlight> {
     /**
      * The **`highlightsFromPoint()`** method of the HighlightRegistry interface returns an array of objects representing the custom highlights applied at a specific point within the viewport.
      *
@@ -28,6 +28,17 @@ private constructor() :
     ): ReadonlyArray<HighlightHitResult>
 
     /* `MutableMapLike` overrides */
+
+    override val size: Int
+    override fun clear()
+    override fun delete(key: JsString): Boolean
+    override fun entries(): JsIterator<Tuple2<JsString, Highlight>>
+    override fun forEach(action: (value: Highlight, key: JsString) -> Unit)
+    override fun get(key: JsString): Highlight?
+    override fun has(key: JsString): Boolean
+    override fun keys(): JsIterator<JsString>
+    override fun set(key: JsString, value: Highlight)
+    override fun values(): JsIterator<Highlight>
 
     @NoSymbolSupportOnWasm
     override fun `[@@iterator]`(): JsIterator<Tuple2<JsString, Highlight>>
