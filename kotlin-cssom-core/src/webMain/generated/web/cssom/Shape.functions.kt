@@ -73,7 +73,7 @@ inline fun inset(
 inline fun inset(
     value: Length,
     round: Round,
-    borderRadius: Length,
+    borderRadius: BorderRadius,
 ): BasicShape =
     unsafeCast("inset($value $round $borderRadius)")
 
@@ -81,7 +81,7 @@ inline fun inset(
     vertical: Length,
     horizontal: Length,
     round: Round,
-    borderRadius: Length,
+    borderRadius: BorderRadius,
 ): BasicShape =
     unsafeCast("inset($vertical $horizontal $round $borderRadius)")
 
@@ -90,7 +90,7 @@ inline fun inset(
     horizontal: Length,
     bottom: Length,
     round: Round,
-    borderRadius: Length,
+    borderRadius: BorderRadius,
 ): BasicShape =
     unsafeCast("inset($top $horizontal $bottom $round $borderRadius)")
 
@@ -100,7 +100,7 @@ inline fun inset(
     bottom: Length,
     left: Length,
     round: Round,
-    borderRadius: Length,
+    borderRadius: BorderRadius,
 ): BasicShape =
     unsafeCast("inset($top $right $bottom $left $round $borderRadius)")
 
@@ -118,7 +118,7 @@ inline fun rect(
     bottom: AutoLength,
     left: AutoLength,
     round: Round,
-    borderRadius: Length,
+    borderRadius: BorderRadius,
 ): BasicShape =
     unsafeCast("rect($top $right $bottom $left $round $borderRadius)")
 
@@ -136,6 +136,6 @@ inline fun xywh(
     width: Length,
     height: Length,
     round: Round,
-    borderRadius: Length,
+    borderRadius: BorderRadius,
 ): BasicShape =
     unsafeCast("xywh($x $y $width $height $round $borderRadius)")

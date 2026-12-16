@@ -133,6 +133,7 @@ internal fun convertDefinitions(
         ShapeRadius(),
         GeometryBox(),
         Round(),
+        Slash(),
         shapeFunctions(),
 
         PropertyName(contentMap),
@@ -421,6 +422,7 @@ private fun convertUnion(
     tryToAlias(name, values)?.let {
         return when (name) {
             in LAYOUT_CLASSES -> it.copy(body = it.body + "\n\n" + layoutFactories(name))
+            BORDER_RADIUS -> it.copy(body = it.body + "\n\n" + borderRadiusFactories())
             else -> it
         }
     }

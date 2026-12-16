@@ -56,8 +56,8 @@ private fun ellipseFunctions(): Sequence<String> =
         }
 
 private val ROUND_PARAMETERS = listOf(
-    "round" to "Round",
-    "borderRadius" to LENGTH,
+    "round" to ROUND,
+    "borderRadius" to BORDER_RADIUS,
 )
 
 private fun insetFunctions(): Sequence<String> {
