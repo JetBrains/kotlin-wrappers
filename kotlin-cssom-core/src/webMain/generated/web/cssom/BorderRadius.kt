@@ -7,11 +7,6 @@ import js.reflect.unsafeCast
 typealias BorderRadius = LengthProperty
 
 inline fun BorderRadius(
-    value: Length,
-): BorderRadius =
-    unsafeCast("$value")
-
-inline fun BorderRadius(
     vertical: Length,
     horizontal: Length,
 ): BorderRadius =

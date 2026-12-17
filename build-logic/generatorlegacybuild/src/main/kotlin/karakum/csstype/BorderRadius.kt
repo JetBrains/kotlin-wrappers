@@ -7,6 +7,7 @@ private val RADIUS_PARAMETERS = LAYOUT_PARAMETERS
 
 internal fun borderRadiusFactories(): String {
     val basic = RADIUS_PARAMETERS
+        .drop(1)
         .map { factory(BORDER_RADIUS, it.toTypedArray()) }
 
     val withSlash = RADIUS_PARAMETERS
