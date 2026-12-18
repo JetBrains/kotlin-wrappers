@@ -247,14 +247,14 @@ private fun convertNamespaceTypes(
         .drop(1)
         .map { it.replace("<TLength>", "") }
         .map { it.replace("<TTime>", "") }
-        .mapNotNull { content ->
+        .flatMap { content ->
             val name = content
                 .substringBefore(" ")
                 .substringBefore("<")
 
             if (typeEnabled(name)) {
                 convertUnion(name, content, true)
-            } else null
+            } else emptyList()
         }
 }
 
@@ -289,7 +289,7 @@ private fun convertDefinition(
     }
 
     return when {
-        content.startsWith("type ") -> sequenceOf(convertUnion(name, content))
+        content.startsWith("type ") -> convertUnion(name, content).asSequence()
         else -> sequenceOf(convertInterface(name, content))
     }
 }
@@ -312,7 +312,7 @@ private fun convertUnion(
     name: String,
     source: String,
     enumMode: Boolean = false,
-): ConversionResult {
+): List<ConversionResult> {
     if (source.startsWith("type Color ="))
         return convertUnion(
             name = COLOR_PROPERTY,
@@ -322,7 +322,7 @@ private fun convertUnion(
     if (name.startsWith("Corner")
         && name.endsWith("Shape")
         && name != CORNER_SHAPE
-    ) return ConversionResult(name, "typealias $name = $CORNER_SHAPE")
+    ) return listOf(ConversionResult(name, "typealias $name = $CORNER_SHAPE"))
 
     sequenceOf(
         "InterestDelay",
@@ -330,7 +330,7 @@ private fun convertUnion(
         "TimelineTriggerActiveRange",
     ).filter { name.startsWith(it) }
         .filter { name != it }
-        .forEach { return ConversionResult(name, "typealias $name = $it") }
+        .forEach { return listOf(ConversionResult(name, "typealias $name = $it")) }
 
     if (name == BACKGROUND && "| Color " in source)
         return convertUnion(
@@ -384,31 +384,33 @@ private fun convertUnion(
         return convertNumberType(name, source)
 
     if (body == """"false" | "true"""")
-        return ConversionResult(name, "typealias $name = Boolean")
+        return listOf(ConversionResult(name, "typealias $name = Boolean"))
 
-    tryToUnion(name, body, enumMode)?.let {
-        return when (name) {
-            FONT -> it.copy(body = it.body + "\n\n" + fontFactories())
-            FLEX -> it.copy(body = it.body + "\n\n" + flexFactories())
-            BOX_SHADOW -> it.copy(body = it.body + "\n\n" + boxShadowFactories())
-            TEXT_SHADOW -> it.copy(body = it.body + "\n\n" + textShadowFactories())
-            TRANSFORM_ORIGIN -> it.copy(body = it.body + "\n\n" + transformOriginFactories())
-            TRANSITION -> it.copy(body = it.body + "\n\n" + transitionFactories())
-            else -> it
+    tryToUnion(name, body, enumMode)
+        .map {
+            when (it.name) {
+                FONT -> it.copy(body = it.body + "\n\n" + fontFactories())
+                FLEX -> it.copy(body = it.body + "\n\n" + flexFactories())
+                BOX_SHADOW -> it.copy(body = it.body + "\n\n" + boxShadowFactories())
+                TEXT_SHADOW -> it.copy(body = it.body + "\n\n" + textShadowFactories())
+                TRANSFORM_ORIGIN -> it.copy(body = it.body + "\n\n" + transformOriginFactories())
+                TRANSITION -> it.copy(body = it.body + "\n\n" + transitionFactories())
+                else -> it
+            }
         }
-    }
+        .also { if (it.isNotEmpty()) return it }
 
     when (name) {
         "ColumnGap",
         "RowGap",
-            -> return ConversionResult(name, "typealias $name = Gap")
+            -> return listOf(ConversionResult(name, "typealias $name = Gap"))
 
         OUTLINE,
             -> return tryToUnion(
             name = name,
             body = body.replace("DataType.LineWidth | DataType.OutlineLineStyle | DataType.Color | ", ""),
             enumMode = false,
-        )!!.let { it.copy(body = it.body + "\n\n" + borderFactories(name)) }
+        ).map { it.copy(body = it.body + "\n\n" + borderFactories(name)) }
     }
 
     val values = body
@@ -420,19 +422,24 @@ private fun convertUnion(
         .joinToString(" | ")
 
     tryToAlias(name, values)?.let {
-        return when (name) {
-            in LAYOUT_CLASSES -> it.copy(body = it.body + "\n\n" + layoutFactories(name))
-            BORDER_RADIUS -> it.copy(body = it.body + "\n\n" + borderRadiusFactories())
-            else -> it
-        }
+        return listOf(
+            when (name) {
+                in LAYOUT_CLASSES -> it.copy(body = it.body + "\n\n" + layoutFactories(name))
+                BORDER_RADIUS -> it.copy(body = it.body + "\n\n" + borderRadiusFactories())
+                else -> it
+            },
+        )
     }
 
-    return ConversionResult(name, "// $values\nsealed external interface $declaration").let {
-        when (name) {
-            ANIMATION -> it.copy(body = it.body + "\n\n" + animationFactories())
-            else -> it
-        }
-    }
+    return listOf(
+        ConversionResult(name, "// $values\nsealed external interface $declaration")
+            .let {
+                when (name) {
+                    ANIMATION -> it.copy(body = it.body + "\n\n" + animationFactories())
+                    else -> it
+                }
+            },
+    )
 }
 
 private val INT_TYPES = setOf(
@@ -471,7 +478,7 @@ private val DOUBLE_TYPES = setOf(
 private fun convertNumberType(
     name: String,
     source: String,
-): ConversionResult {
+): List<ConversionResult> {
     val comment = when (name) {
         in INT_TYPES -> INTEGER
         in DOUBLE_TYPES -> NUMBER
@@ -483,11 +490,13 @@ private fun convertNumberType(
         .replace(" | (string & {}) | (number & {})", "")
         .replace(" | (number & {})", "")
 
-    val body = "// $comment\n" + convertUnion(name, bodySource).body
+    val body = "// $comment\n" + convertUnion(name, bodySource).single().body
 
-    return ConversionResult(
-        name = name,
-        body = body,
+    return listOf(
+        ConversionResult(
+            name = name,
+            body = body,
+        ),
     )
 }
 

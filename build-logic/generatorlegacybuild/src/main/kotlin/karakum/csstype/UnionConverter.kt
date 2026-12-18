@@ -73,7 +73,7 @@ internal fun tryToUnion(
     name: String,
     body: String,
     enumMode: Boolean,
-): ConversionResult? {
+): List<ConversionResult> {
     var items = body
         .removePrefix("| ")
         .replace("\n|", " |")
@@ -82,14 +82,14 @@ internal fun tryToUnion(
 
     if (enumMode && name !in EXCLUDED_ENUMS) {
         if (!items.all { it.startsWith('"') })
-            return null
+            return emptyList()
 
         if (name == NAMED_COLOR) {
             val constants = items.toUnionValues()
                 .map { inlineConstant(name = it, value = NAMED_COLOR_MAP.getValue(it), type = COLOR) }
                 .joinToString("\n\n")
 
-            return ConversionResult("named.colors", constants)
+            return listOf(ConversionResult("named.colors", constants))
         }
 
         // TODO: extract constants
@@ -99,7 +99,7 @@ internal fun tryToUnion(
             sealedUnionBody(name, items.toUnionValues())
         }
 
-        return ConversionResult(name, enumBody)
+        return listOf(ConversionResult(name, enumBody))
     }
 
     items = items - "(string & {})"
@@ -112,7 +112,7 @@ internal fun tryToUnion(
         name in EXCLUDED_ENUMS
             -> parentType = ""
 
-        else -> return null
+        else -> return emptyList()
     }
 
     items = when (name) {
@@ -127,7 +127,7 @@ internal fun tryToUnion(
     }
 
     if (items.isEmpty())
-        return null
+        return emptyList()
 
     when {
         items[0] == "DataType.Color" && items.size >= 2 -> {
@@ -147,7 +147,7 @@ internal fun tryToUnion(
     }
 
     if (!items.all { it.startsWith('"') })
-        return null
+        return emptyList()
 
     var comment = when (parentType) {
         NAMED_COLOR,
@@ -178,9 +178,11 @@ internal fun tryToUnion(
     }
 
     if (items.isEmpty())
-        return ConversionResult(
-            name = name,
-            body = comment + "sealed external interface $name",
+        return listOf(
+            ConversionResult(
+                name = name,
+                body = comment + "sealed external interface $name",
+            ),
         )
 
     var content = sealedUnionBody(name, items.toUnionValues())
@@ -189,9 +191,11 @@ internal fun tryToUnion(
         content = JsUnionConverter.sealedUnionBody(name, items.toUnionValues())
     }
 
-    return ConversionResult(
-        name = name,
-        body = comment + content,
+    return listOf(
+        ConversionResult(
+            name = name,
+            body = comment + content,
+        ),
     )
 }
 
