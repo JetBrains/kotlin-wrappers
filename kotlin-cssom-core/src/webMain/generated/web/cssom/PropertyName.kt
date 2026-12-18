@@ -1,1655 +1,1652 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface PropertyName<T : JsAny> :
-    Ident {
-    companion object {
-        @JsValue("accent-color")
-        val accentColor: PropertyName<AccentColor>
+@JsUnion
+sealed /* union */
+external interface PropertyName<T : JsAny> :
+    Ident
 
-        @JsValue("align-content")
-        val alignContent: PropertyName<AlignContent>
+inline val PropertyName.Companion.accentColor: PropertyName<AccentColor>
+    get() = unsafeCast("accent-color")
 
-        @JsValue("align-items")
-        val alignItems: PropertyName<AlignItems>
+inline val PropertyName.Companion.alignContent: PropertyName<AlignContent>
+    get() = unsafeCast("align-content")
 
-        @JsValue("align-self")
-        val alignSelf: PropertyName<AlignSelf>
+inline val PropertyName.Companion.alignItems: PropertyName<AlignItems>
+    get() = unsafeCast("align-items")
 
-        @JsValue("align-tracks")
-        val alignTracks: PropertyName<AlignTracks>
+inline val PropertyName.Companion.alignSelf: PropertyName<AlignSelf>
+    get() = unsafeCast("align-self")
 
-        @JsValue("alignment-baseline")
-        val alignmentBaseline: PropertyName<AlignmentBaseline>
+inline val PropertyName.Companion.alignTracks: PropertyName<AlignTracks>
+    get() = unsafeCast("align-tracks")
 
-        @JsValue("all")
-        val all: PropertyName<All>
+inline val PropertyName.Companion.alignmentBaseline: PropertyName<AlignmentBaseline>
+    get() = unsafeCast("alignment-baseline")
 
-        @JsValue("anchor-name")
-        val anchorName: PropertyName<AnchorName>
+inline val PropertyName.Companion.all: PropertyName<All>
+    get() = unsafeCast("all")
 
-        @JsValue("anchor-scope")
-        val anchorScope: PropertyName<AnchorScope>
+inline val PropertyName.Companion.anchorName: PropertyName<AnchorName>
+    get() = unsafeCast("anchor-name")
 
-        @JsValue("animation")
-        val animation: PropertyName<Animation>
+inline val PropertyName.Companion.anchorScope: PropertyName<AnchorScope>
+    get() = unsafeCast("anchor-scope")
 
-        @JsValue("animation-composition")
-        val animationComposition: PropertyName<AnimationComposition>
+inline val PropertyName.Companion.animation: PropertyName<Animation>
+    get() = unsafeCast("animation")
 
-        @JsValue("animation-delay")
-        val animationDelay: PropertyName<AnimationDelay>
+inline val PropertyName.Companion.animationComposition: PropertyName<AnimationComposition>
+    get() = unsafeCast("animation-composition")
 
-        @JsValue("animation-direction")
-        val animationDirection: PropertyName<AnimationDirection>
+inline val PropertyName.Companion.animationDelay: PropertyName<AnimationDelay>
+    get() = unsafeCast("animation-delay")
 
-        @JsValue("animation-duration")
-        val animationDuration: PropertyName<AnimationDuration>
+inline val PropertyName.Companion.animationDirection: PropertyName<AnimationDirection>
+    get() = unsafeCast("animation-direction")
 
-        @JsValue("animation-fill-mode")
-        val animationFillMode: PropertyName<AnimationFillMode>
+inline val PropertyName.Companion.animationDuration: PropertyName<AnimationDuration>
+    get() = unsafeCast("animation-duration")
 
-        @JsValue("animation-iteration-count")
-        val animationIterationCount: PropertyName<AnimationIterationCount>
+inline val PropertyName.Companion.animationFillMode: PropertyName<AnimationFillMode>
+    get() = unsafeCast("animation-fill-mode")
 
-        @JsValue("animation-name")
-        val animationName: PropertyName<AnimationName>
+inline val PropertyName.Companion.animationIterationCount: PropertyName<AnimationIterationCount>
+    get() = unsafeCast("animation-iteration-count")
 
-        @JsValue("animation-play-state")
-        val animationPlayState: PropertyName<AnimationPlayState>
+inline val PropertyName.Companion.animationName: PropertyName<AnimationName>
+    get() = unsafeCast("animation-name")
 
-        @JsValue("animation-range")
-        val animationRange: PropertyName<AnimationRange>
+inline val PropertyName.Companion.animationPlayState: PropertyName<AnimationPlayState>
+    get() = unsafeCast("animation-play-state")
 
-        @JsValue("animation-range-end")
-        val animationRangeEnd: PropertyName<AnimationRange>
+inline val PropertyName.Companion.animationRange: PropertyName<AnimationRange>
+    get() = unsafeCast("animation-range")
 
-        @JsValue("animation-range-start")
-        val animationRangeStart: PropertyName<AnimationRange>
+inline val PropertyName.Companion.animationRangeEnd: PropertyName<AnimationRange>
+    get() = unsafeCast("animation-range-end")
 
-        @JsValue("animation-timeline")
-        val animationTimeline: PropertyName<AnimationTimeline>
+inline val PropertyName.Companion.animationRangeStart: PropertyName<AnimationRange>
+    get() = unsafeCast("animation-range-start")
 
-        @JsValue("animation-timing-function")
-        val animationTimingFunction: PropertyName<AnimationTimingFunction>
+inline val PropertyName.Companion.animationTimeline: PropertyName<AnimationTimeline>
+    get() = unsafeCast("animation-timeline")
 
-        @JsValue("animation-trigger")
-        val animationTrigger: PropertyName<AnimationTrigger>
+inline val PropertyName.Companion.animationTimingFunction: PropertyName<AnimationTimingFunction>
+    get() = unsafeCast("animation-timing-function")
 
-        @JsValue("appearance")
-        val appearance: PropertyName<Appearance>
+inline val PropertyName.Companion.animationTrigger: PropertyName<AnimationTrigger>
+    get() = unsafeCast("animation-trigger")
 
-        @JsValue("aspect-ratio")
-        val aspectRatio: PropertyName<AspectRatio>
+inline val PropertyName.Companion.appearance: PropertyName<Appearance>
+    get() = unsafeCast("appearance")
 
-        @JsValue("backdrop-filter")
-        val backdropFilter: PropertyName<BackdropFilter>
+inline val PropertyName.Companion.aspectRatio: PropertyName<AspectRatio>
+    get() = unsafeCast("aspect-ratio")
 
-        @JsValue("backface-visibility")
-        val backfaceVisibility: PropertyName<BackfaceVisibility>
+inline val PropertyName.Companion.backdropFilter: PropertyName<BackdropFilter>
+    get() = unsafeCast("backdrop-filter")
 
-        @JsValue("background")
-        val background: PropertyName<Background>
+inline val PropertyName.Companion.backfaceVisibility: PropertyName<BackfaceVisibility>
+    get() = unsafeCast("backface-visibility")
 
-        @JsValue("background-attachment")
-        val backgroundAttachment: PropertyName<BackgroundAttachment>
+inline val PropertyName.Companion.background: PropertyName<Background>
+    get() = unsafeCast("background")
 
-        @JsValue("background-blend-mode")
-        val backgroundBlendMode: PropertyName<BackgroundBlendMode>
+inline val PropertyName.Companion.backgroundAttachment: PropertyName<BackgroundAttachment>
+    get() = unsafeCast("background-attachment")
 
-        @JsValue("background-clip")
-        val backgroundClip: PropertyName<BackgroundClip>
+inline val PropertyName.Companion.backgroundBlendMode: PropertyName<BackgroundBlendMode>
+    get() = unsafeCast("background-blend-mode")
 
-        @JsValue("background-color")
-        val backgroundColor: PropertyName<BackgroundColor>
+inline val PropertyName.Companion.backgroundClip: PropertyName<BackgroundClip>
+    get() = unsafeCast("background-clip")
 
-        @JsValue("background-image")
-        val backgroundImage: PropertyName<BackgroundImage>
+inline val PropertyName.Companion.backgroundColor: PropertyName<BackgroundColor>
+    get() = unsafeCast("background-color")
 
-        @JsValue("background-origin")
-        val backgroundOrigin: PropertyName<BackgroundOrigin>
+inline val PropertyName.Companion.backgroundImage: PropertyName<BackgroundImage>
+    get() = unsafeCast("background-image")
 
-        @JsValue("background-position")
-        val backgroundPosition: PropertyName<BackgroundPosition>
+inline val PropertyName.Companion.backgroundOrigin: PropertyName<BackgroundOrigin>
+    get() = unsafeCast("background-origin")
 
-        @JsValue("background-position-x")
-        val backgroundPositionX: PropertyName<BackgroundPositionX>
+inline val PropertyName.Companion.backgroundPosition: PropertyName<BackgroundPosition>
+    get() = unsafeCast("background-position")
 
-        @JsValue("background-position-y")
-        val backgroundPositionY: PropertyName<BackgroundPositionY>
+inline val PropertyName.Companion.backgroundPositionX: PropertyName<BackgroundPositionX>
+    get() = unsafeCast("background-position-x")
 
-        @JsValue("background-repeat")
-        val backgroundRepeat: PropertyName<BackgroundRepeat>
+inline val PropertyName.Companion.backgroundPositionY: PropertyName<BackgroundPositionY>
+    get() = unsafeCast("background-position-y")
 
-        @JsValue("background-size")
-        val backgroundSize: PropertyName<BackgroundSize>
+inline val PropertyName.Companion.backgroundRepeat: PropertyName<BackgroundRepeat>
+    get() = unsafeCast("background-repeat")
 
-        @JsValue("baseline-shift")
-        val baselineShift: PropertyName<BaselineShift>
+inline val PropertyName.Companion.backgroundSize: PropertyName<BackgroundSize>
+    get() = unsafeCast("background-size")
 
-        @JsValue("baseline-source")
-        val baselineSource: PropertyName<BaselineSource>
+inline val PropertyName.Companion.baselineShift: PropertyName<BaselineShift>
+    get() = unsafeCast("baseline-shift")
 
-        @JsValue("block-size")
-        val blockSize: PropertyName<BlockSize>
+inline val PropertyName.Companion.baselineSource: PropertyName<BaselineSource>
+    get() = unsafeCast("baseline-source")
 
-        @JsValue("border")
-        val border: PropertyName<Border>
+inline val PropertyName.Companion.blockSize: PropertyName<BlockSize>
+    get() = unsafeCast("block-size")
 
-        @JsValue("border-block")
-        val borderBlock: PropertyName<BorderBlock>
+inline val PropertyName.Companion.border: PropertyName<Border>
+    get() = unsafeCast("border")
 
-        @JsValue("border-block-color")
-        val borderBlockColor: PropertyName<BorderBlockColor>
+inline val PropertyName.Companion.borderBlock: PropertyName<BorderBlock>
+    get() = unsafeCast("border-block")
 
-        @JsValue("border-block-end")
-        val borderBlockEnd: PropertyName<BorderBlockEnd>
+inline val PropertyName.Companion.borderBlockColor: PropertyName<BorderBlockColor>
+    get() = unsafeCast("border-block-color")
 
-        @JsValue("border-block-end-color")
-        val borderBlockEndColor: PropertyName<BorderBlockEndColor>
+inline val PropertyName.Companion.borderBlockEnd: PropertyName<BorderBlockEnd>
+    get() = unsafeCast("border-block-end")
 
-        @JsValue("border-block-end-style")
-        val borderBlockEndStyle: PropertyName<BorderBlockEndStyle>
+inline val PropertyName.Companion.borderBlockEndColor: PropertyName<BorderBlockEndColor>
+    get() = unsafeCast("border-block-end-color")
 
-        @JsValue("border-block-end-width")
-        val borderBlockEndWidth: PropertyName<BorderBlockEndWidth>
+inline val PropertyName.Companion.borderBlockEndStyle: PropertyName<BorderBlockEndStyle>
+    get() = unsafeCast("border-block-end-style")
 
-        @JsValue("border-block-start")
-        val borderBlockStart: PropertyName<BorderBlockStart>
+inline val PropertyName.Companion.borderBlockEndWidth: PropertyName<BorderBlockEndWidth>
+    get() = unsafeCast("border-block-end-width")
 
-        @JsValue("border-block-start-color")
-        val borderBlockStartColor: PropertyName<BorderBlockStartColor>
+inline val PropertyName.Companion.borderBlockStart: PropertyName<BorderBlockStart>
+    get() = unsafeCast("border-block-start")
 
-        @JsValue("border-block-start-style")
-        val borderBlockStartStyle: PropertyName<BorderBlockStartStyle>
+inline val PropertyName.Companion.borderBlockStartColor: PropertyName<BorderBlockStartColor>
+    get() = unsafeCast("border-block-start-color")
 
-        @JsValue("border-block-start-width")
-        val borderBlockStartWidth: PropertyName<BorderBlockStartWidth>
+inline val PropertyName.Companion.borderBlockStartStyle: PropertyName<BorderBlockStartStyle>
+    get() = unsafeCast("border-block-start-style")
 
-        @JsValue("border-block-style")
-        val borderBlockStyle: PropertyName<BorderBlockStyle>
+inline val PropertyName.Companion.borderBlockStartWidth: PropertyName<BorderBlockStartWidth>
+    get() = unsafeCast("border-block-start-width")
 
-        @JsValue("border-block-width")
-        val borderBlockWidth: PropertyName<BorderBlockWidth>
+inline val PropertyName.Companion.borderBlockStyle: PropertyName<BorderBlockStyle>
+    get() = unsafeCast("border-block-style")
 
-        @JsValue("border-bottom")
-        val borderBottom: PropertyName<BorderBottom>
+inline val PropertyName.Companion.borderBlockWidth: PropertyName<BorderBlockWidth>
+    get() = unsafeCast("border-block-width")
 
-        @JsValue("border-bottom-color")
-        val borderBottomColor: PropertyName<BorderBottomColor>
+inline val PropertyName.Companion.borderBottom: PropertyName<BorderBottom>
+    get() = unsafeCast("border-bottom")
 
-        @JsValue("border-bottom-left-radius")
-        val borderBottomLeftRadius: PropertyName<BorderBottomLeftRadius>
+inline val PropertyName.Companion.borderBottomColor: PropertyName<BorderBottomColor>
+    get() = unsafeCast("border-bottom-color")
 
-        @JsValue("border-bottom-right-radius")
-        val borderBottomRightRadius: PropertyName<BorderBottomRightRadius>
+inline val PropertyName.Companion.borderBottomLeftRadius: PropertyName<BorderBottomLeftRadius>
+    get() = unsafeCast("border-bottom-left-radius")
 
-        @JsValue("border-bottom-style")
-        val borderBottomStyle: PropertyName<BorderBottomStyle>
+inline val PropertyName.Companion.borderBottomRightRadius: PropertyName<BorderBottomRightRadius>
+    get() = unsafeCast("border-bottom-right-radius")
 
-        @JsValue("border-bottom-width")
-        val borderBottomWidth: PropertyName<BorderBottomWidth>
+inline val PropertyName.Companion.borderBottomStyle: PropertyName<BorderBottomStyle>
+    get() = unsafeCast("border-bottom-style")
 
-        @JsValue("border-collapse")
-        val borderCollapse: PropertyName<BorderCollapse>
+inline val PropertyName.Companion.borderBottomWidth: PropertyName<BorderBottomWidth>
+    get() = unsafeCast("border-bottom-width")
 
-        @JsValue("border-color")
-        val borderColor: PropertyName<BorderColor>
+inline val PropertyName.Companion.borderCollapse: PropertyName<BorderCollapse>
+    get() = unsafeCast("border-collapse")
 
-        @JsValue("border-end-end-radius")
-        val borderEndEndRadius: PropertyName<BorderEndEndRadius>
+inline val PropertyName.Companion.borderColor: PropertyName<BorderColor>
+    get() = unsafeCast("border-color")
 
-        @JsValue("border-end-start-radius")
-        val borderEndStartRadius: PropertyName<BorderEndStartRadius>
+inline val PropertyName.Companion.borderEndEndRadius: PropertyName<BorderEndEndRadius>
+    get() = unsafeCast("border-end-end-radius")
 
-        @JsValue("border-image")
-        val borderImage: PropertyName<BorderImage>
+inline val PropertyName.Companion.borderEndStartRadius: PropertyName<BorderEndStartRadius>
+    get() = unsafeCast("border-end-start-radius")
 
-        @JsValue("border-image-outset")
-        val borderImageOutset: PropertyName<BorderImageOutset>
+inline val PropertyName.Companion.borderImage: PropertyName<BorderImage>
+    get() = unsafeCast("border-image")
 
-        @JsValue("border-image-repeat")
-        val borderImageRepeat: PropertyName<BorderImageRepeat>
+inline val PropertyName.Companion.borderImageOutset: PropertyName<BorderImageOutset>
+    get() = unsafeCast("border-image-outset")
 
-        @JsValue("border-image-slice")
-        val borderImageSlice: PropertyName<BorderImageSlice>
+inline val PropertyName.Companion.borderImageRepeat: PropertyName<BorderImageRepeat>
+    get() = unsafeCast("border-image-repeat")
 
-        @JsValue("border-image-source")
-        val borderImageSource: PropertyName<BorderImageSource>
+inline val PropertyName.Companion.borderImageSlice: PropertyName<BorderImageSlice>
+    get() = unsafeCast("border-image-slice")
 
-        @JsValue("border-image-width")
-        val borderImageWidth: PropertyName<BorderImageWidth>
+inline val PropertyName.Companion.borderImageSource: PropertyName<BorderImageSource>
+    get() = unsafeCast("border-image-source")
 
-        @JsValue("border-inline")
-        val borderInline: PropertyName<BorderInline>
+inline val PropertyName.Companion.borderImageWidth: PropertyName<BorderImageWidth>
+    get() = unsafeCast("border-image-width")
 
-        @JsValue("border-inline-color")
-        val borderInlineColor: PropertyName<BorderInlineColor>
+inline val PropertyName.Companion.borderInline: PropertyName<BorderInline>
+    get() = unsafeCast("border-inline")
 
-        @JsValue("border-inline-end")
-        val borderInlineEnd: PropertyName<BorderInlineEnd>
+inline val PropertyName.Companion.borderInlineColor: PropertyName<BorderInlineColor>
+    get() = unsafeCast("border-inline-color")
 
-        @JsValue("border-inline-end-color")
-        val borderInlineEndColor: PropertyName<BorderInlineEndColor>
+inline val PropertyName.Companion.borderInlineEnd: PropertyName<BorderInlineEnd>
+    get() = unsafeCast("border-inline-end")
 
-        @JsValue("border-inline-end-style")
-        val borderInlineEndStyle: PropertyName<BorderInlineEndStyle>
+inline val PropertyName.Companion.borderInlineEndColor: PropertyName<BorderInlineEndColor>
+    get() = unsafeCast("border-inline-end-color")
 
-        @JsValue("border-inline-end-width")
-        val borderInlineEndWidth: PropertyName<BorderInlineEndWidth>
+inline val PropertyName.Companion.borderInlineEndStyle: PropertyName<BorderInlineEndStyle>
+    get() = unsafeCast("border-inline-end-style")
 
-        @JsValue("border-inline-start")
-        val borderInlineStart: PropertyName<BorderInlineStart>
+inline val PropertyName.Companion.borderInlineEndWidth: PropertyName<BorderInlineEndWidth>
+    get() = unsafeCast("border-inline-end-width")
 
-        @JsValue("border-inline-start-color")
-        val borderInlineStartColor: PropertyName<BorderInlineStartColor>
+inline val PropertyName.Companion.borderInlineStart: PropertyName<BorderInlineStart>
+    get() = unsafeCast("border-inline-start")
 
-        @JsValue("border-inline-start-style")
-        val borderInlineStartStyle: PropertyName<BorderInlineStartStyle>
+inline val PropertyName.Companion.borderInlineStartColor: PropertyName<BorderInlineStartColor>
+    get() = unsafeCast("border-inline-start-color")
 
-        @JsValue("border-inline-start-width")
-        val borderInlineStartWidth: PropertyName<BorderInlineStartWidth>
+inline val PropertyName.Companion.borderInlineStartStyle: PropertyName<BorderInlineStartStyle>
+    get() = unsafeCast("border-inline-start-style")
 
-        @JsValue("border-inline-style")
-        val borderInlineStyle: PropertyName<BorderInlineStyle>
+inline val PropertyName.Companion.borderInlineStartWidth: PropertyName<BorderInlineStartWidth>
+    get() = unsafeCast("border-inline-start-width")
 
-        @JsValue("border-inline-width")
-        val borderInlineWidth: PropertyName<BorderInlineWidth>
+inline val PropertyName.Companion.borderInlineStyle: PropertyName<BorderInlineStyle>
+    get() = unsafeCast("border-inline-style")
 
-        @JsValue("border-left")
-        val borderLeft: PropertyName<BorderLeft>
+inline val PropertyName.Companion.borderInlineWidth: PropertyName<BorderInlineWidth>
+    get() = unsafeCast("border-inline-width")
 
-        @JsValue("border-left-color")
-        val borderLeftColor: PropertyName<BorderLeftColor>
+inline val PropertyName.Companion.borderLeft: PropertyName<BorderLeft>
+    get() = unsafeCast("border-left")
 
-        @JsValue("border-left-style")
-        val borderLeftStyle: PropertyName<BorderLeftStyle>
+inline val PropertyName.Companion.borderLeftColor: PropertyName<BorderLeftColor>
+    get() = unsafeCast("border-left-color")
 
-        @JsValue("border-left-width")
-        val borderLeftWidth: PropertyName<BorderLeftWidth>
+inline val PropertyName.Companion.borderLeftStyle: PropertyName<BorderLeftStyle>
+    get() = unsafeCast("border-left-style")
 
-        @JsValue("border-radius")
-        val borderRadius: PropertyName<BorderRadius>
+inline val PropertyName.Companion.borderLeftWidth: PropertyName<BorderLeftWidth>
+    get() = unsafeCast("border-left-width")
 
-        @JsValue("border-right")
-        val borderRight: PropertyName<BorderRight>
+inline val PropertyName.Companion.borderRadius: PropertyName<BorderRadius>
+    get() = unsafeCast("border-radius")
 
-        @JsValue("border-right-color")
-        val borderRightColor: PropertyName<BorderRightColor>
+inline val PropertyName.Companion.borderRight: PropertyName<BorderRight>
+    get() = unsafeCast("border-right")
 
-        @JsValue("border-right-style")
-        val borderRightStyle: PropertyName<BorderRightStyle>
+inline val PropertyName.Companion.borderRightColor: PropertyName<BorderRightColor>
+    get() = unsafeCast("border-right-color")
 
-        @JsValue("border-right-width")
-        val borderRightWidth: PropertyName<BorderRightWidth>
+inline val PropertyName.Companion.borderRightStyle: PropertyName<BorderRightStyle>
+    get() = unsafeCast("border-right-style")
 
-        @JsValue("border-shape")
-        val borderShape: PropertyName<BorderShape>
+inline val PropertyName.Companion.borderRightWidth: PropertyName<BorderRightWidth>
+    get() = unsafeCast("border-right-width")
 
-        @JsValue("border-spacing")
-        val borderSpacing: PropertyName<BorderSpacing>
+inline val PropertyName.Companion.borderShape: PropertyName<BorderShape>
+    get() = unsafeCast("border-shape")
 
-        @JsValue("border-start-end-radius")
-        val borderStartEndRadius: PropertyName<BorderStartEndRadius>
+inline val PropertyName.Companion.borderSpacing: PropertyName<BorderSpacing>
+    get() = unsafeCast("border-spacing")
 
-        @JsValue("border-start-start-radius")
-        val borderStartStartRadius: PropertyName<BorderStartStartRadius>
+inline val PropertyName.Companion.borderStartEndRadius: PropertyName<BorderStartEndRadius>
+    get() = unsafeCast("border-start-end-radius")
 
-        @JsValue("border-style")
-        val borderStyle: PropertyName<BorderStyle>
+inline val PropertyName.Companion.borderStartStartRadius: PropertyName<BorderStartStartRadius>
+    get() = unsafeCast("border-start-start-radius")
 
-        @JsValue("border-top")
-        val borderTop: PropertyName<BorderTop>
+inline val PropertyName.Companion.borderStyle: PropertyName<BorderStyle>
+    get() = unsafeCast("border-style")
 
-        @JsValue("border-top-color")
-        val borderTopColor: PropertyName<BorderTopColor>
+inline val PropertyName.Companion.borderTop: PropertyName<BorderTop>
+    get() = unsafeCast("border-top")
 
-        @JsValue("border-top-left-radius")
-        val borderTopLeftRadius: PropertyName<BorderTopLeftRadius>
+inline val PropertyName.Companion.borderTopColor: PropertyName<BorderTopColor>
+    get() = unsafeCast("border-top-color")
 
-        @JsValue("border-top-right-radius")
-        val borderTopRightRadius: PropertyName<BorderTopRightRadius>
+inline val PropertyName.Companion.borderTopLeftRadius: PropertyName<BorderTopLeftRadius>
+    get() = unsafeCast("border-top-left-radius")
 
-        @JsValue("border-top-style")
-        val borderTopStyle: PropertyName<BorderTopStyle>
+inline val PropertyName.Companion.borderTopRightRadius: PropertyName<BorderTopRightRadius>
+    get() = unsafeCast("border-top-right-radius")
 
-        @JsValue("border-top-width")
-        val borderTopWidth: PropertyName<BorderTopWidth>
+inline val PropertyName.Companion.borderTopStyle: PropertyName<BorderTopStyle>
+    get() = unsafeCast("border-top-style")
 
-        @JsValue("border-width")
-        val borderWidth: PropertyName<BorderWidth>
+inline val PropertyName.Companion.borderTopWidth: PropertyName<BorderTopWidth>
+    get() = unsafeCast("border-top-width")
 
-        @JsValue("bottom")
-        val bottom: PropertyName<Bottom>
+inline val PropertyName.Companion.borderWidth: PropertyName<BorderWidth>
+    get() = unsafeCast("border-width")
 
-        @JsValue("box-decoration-break")
-        val boxDecorationBreak: PropertyName<BoxDecorationBreak>
+inline val PropertyName.Companion.bottom: PropertyName<Bottom>
+    get() = unsafeCast("bottom")
 
-        @JsValue("box-shadow")
-        val boxShadow: PropertyName<BoxShadow>
+inline val PropertyName.Companion.boxDecorationBreak: PropertyName<BoxDecorationBreak>
+    get() = unsafeCast("box-decoration-break")
 
-        @JsValue("box-sizing")
-        val boxSizing: PropertyName<BoxSizing>
+inline val PropertyName.Companion.boxShadow: PropertyName<BoxShadow>
+    get() = unsafeCast("box-shadow")
 
-        @JsValue("break-after")
-        val breakAfter: PropertyName<BreakAfter>
+inline val PropertyName.Companion.boxSizing: PropertyName<BoxSizing>
+    get() = unsafeCast("box-sizing")
 
-        @JsValue("break-before")
-        val breakBefore: PropertyName<BreakBefore>
+inline val PropertyName.Companion.breakAfter: PropertyName<BreakAfter>
+    get() = unsafeCast("break-after")
 
-        @JsValue("break-inside")
-        val breakInside: PropertyName<BreakInside>
+inline val PropertyName.Companion.breakBefore: PropertyName<BreakBefore>
+    get() = unsafeCast("break-before")
 
-        @JsValue("caption-side")
-        val captionSide: PropertyName<CaptionSide>
+inline val PropertyName.Companion.breakInside: PropertyName<BreakInside>
+    get() = unsafeCast("break-inside")
 
-        @JsValue("caret")
-        val caret: PropertyName<Caret>
+inline val PropertyName.Companion.captionSide: PropertyName<CaptionSide>
+    get() = unsafeCast("caption-side")
 
-        @JsValue("caret-animation")
-        val caretAnimation: PropertyName<CaretAnimation>
+inline val PropertyName.Companion.caret: PropertyName<Caret>
+    get() = unsafeCast("caret")
 
-        @JsValue("caret-color")
-        val caretColor: PropertyName<CaretColor>
+inline val PropertyName.Companion.caretAnimation: PropertyName<CaretAnimation>
+    get() = unsafeCast("caret-animation")
 
-        @JsValue("caret-shape")
-        val caretShape: PropertyName<CaretShape>
+inline val PropertyName.Companion.caretColor: PropertyName<CaretColor>
+    get() = unsafeCast("caret-color")
 
-        @JsValue("clear")
-        val clear: PropertyName<Clear>
+inline val PropertyName.Companion.caretShape: PropertyName<CaretShape>
+    get() = unsafeCast("caret-shape")
 
-        @JsValue("clip-path")
-        val clipPath: PropertyName<ClipPath>
+inline val PropertyName.Companion.clear: PropertyName<Clear>
+    get() = unsafeCast("clear")
 
-        @JsValue("clip-rule")
-        val clipRule: PropertyName<ClipRule>
+inline val PropertyName.Companion.clipPath: PropertyName<ClipPath>
+    get() = unsafeCast("clip-path")
 
-        @JsValue("color")
-        val color: PropertyName<ColorProperty>
+inline val PropertyName.Companion.clipRule: PropertyName<ClipRule>
+    get() = unsafeCast("clip-rule")
 
-        @JsValue("color-adjust")
-        val colorAdjust: PropertyName<PrintColorAdjust>
+inline val PropertyName.Companion.color: PropertyName<ColorProperty>
+    get() = unsafeCast("color")
 
-        @JsValue("color-interpolation-filters")
-        val colorInterpolationFilters: PropertyName<ColorInterpolationFilters>
+inline val PropertyName.Companion.colorAdjust: PropertyName<PrintColorAdjust>
+    get() = unsafeCast("color-adjust")
 
-        @JsValue("color-scheme")
-        val colorScheme: PropertyName<ColorScheme>
+inline val PropertyName.Companion.colorInterpolationFilters: PropertyName<ColorInterpolationFilters>
+    get() = unsafeCast("color-interpolation-filters")
 
-        @JsValue("column-count")
-        val columnCount: PropertyName<ColumnCount>
+inline val PropertyName.Companion.colorScheme: PropertyName<ColorScheme>
+    get() = unsafeCast("color-scheme")
 
-        @JsValue("column-fill")
-        val columnFill: PropertyName<ColumnFill>
+inline val PropertyName.Companion.columnCount: PropertyName<ColumnCount>
+    get() = unsafeCast("column-count")
 
-        @JsValue("column-gap")
-        val columnGap: PropertyName<ColumnGap>
+inline val PropertyName.Companion.columnFill: PropertyName<ColumnFill>
+    get() = unsafeCast("column-fill")
 
-        @JsValue("column-height")
-        val columnHeight: PropertyName<ColumnHeight>
+inline val PropertyName.Companion.columnGap: PropertyName<ColumnGap>
+    get() = unsafeCast("column-gap")
 
-        @JsValue("column-rule")
-        val columnRule: PropertyName<ColumnRule>
+inline val PropertyName.Companion.columnHeight: PropertyName<ColumnHeight>
+    get() = unsafeCast("column-height")
 
-        @JsValue("column-rule-color")
-        val columnRuleColor: PropertyName<ColumnRuleColor>
+inline val PropertyName.Companion.columnRule: PropertyName<ColumnRule>
+    get() = unsafeCast("column-rule")
 
-        @JsValue("column-rule-style")
-        val columnRuleStyle: PropertyName<ColumnRuleStyle>
+inline val PropertyName.Companion.columnRuleColor: PropertyName<ColumnRuleColor>
+    get() = unsafeCast("column-rule-color")
 
-        @JsValue("column-rule-width")
-        val columnRuleWidth: PropertyName<ColumnRuleWidth>
+inline val PropertyName.Companion.columnRuleStyle: PropertyName<ColumnRuleStyle>
+    get() = unsafeCast("column-rule-style")
 
-        @JsValue("column-span")
-        val columnSpan: PropertyName<ColumnSpan>
+inline val PropertyName.Companion.columnRuleWidth: PropertyName<ColumnRuleWidth>
+    get() = unsafeCast("column-rule-width")
 
-        @JsValue("column-width")
-        val columnWidth: PropertyName<ColumnWidth>
+inline val PropertyName.Companion.columnSpan: PropertyName<ColumnSpan>
+    get() = unsafeCast("column-span")
 
-        @JsValue("column-wrap")
-        val columnWrap: PropertyName<ColumnWrap>
+inline val PropertyName.Companion.columnWidth: PropertyName<ColumnWidth>
+    get() = unsafeCast("column-width")
 
-        @JsValue("columns")
-        val columns: PropertyName<Columns>
+inline val PropertyName.Companion.columnWrap: PropertyName<ColumnWrap>
+    get() = unsafeCast("column-wrap")
 
-        @JsValue("contain")
-        val contain: PropertyName<Contain>
+inline val PropertyName.Companion.columns: PropertyName<Columns>
+    get() = unsafeCast("columns")
 
-        @JsValue("contain-intrinsic-block-size")
-        val containIntrinsicBlockSize: PropertyName<ContainIntrinsicBlockSize>
+inline val PropertyName.Companion.contain: PropertyName<Contain>
+    get() = unsafeCast("contain")
 
-        @JsValue("contain-intrinsic-height")
-        val containIntrinsicHeight: PropertyName<ContainIntrinsicHeight>
+inline val PropertyName.Companion.containIntrinsicBlockSize: PropertyName<ContainIntrinsicBlockSize>
+    get() = unsafeCast("contain-intrinsic-block-size")
 
-        @JsValue("contain-intrinsic-inline-size")
-        val containIntrinsicInlineSize: PropertyName<ContainIntrinsicInlineSize>
+inline val PropertyName.Companion.containIntrinsicHeight: PropertyName<ContainIntrinsicHeight>
+    get() = unsafeCast("contain-intrinsic-height")
 
-        @JsValue("contain-intrinsic-size")
-        val containIntrinsicSize: PropertyName<ContainIntrinsicSize>
+inline val PropertyName.Companion.containIntrinsicInlineSize: PropertyName<ContainIntrinsicInlineSize>
+    get() = unsafeCast("contain-intrinsic-inline-size")
 
-        @JsValue("contain-intrinsic-width")
-        val containIntrinsicWidth: PropertyName<ContainIntrinsicWidth>
+inline val PropertyName.Companion.containIntrinsicSize: PropertyName<ContainIntrinsicSize>
+    get() = unsafeCast("contain-intrinsic-size")
 
-        @JsValue("container")
-        val container: PropertyName<Container>
+inline val PropertyName.Companion.containIntrinsicWidth: PropertyName<ContainIntrinsicWidth>
+    get() = unsafeCast("contain-intrinsic-width")
 
-        @JsValue("container-name")
-        val containerName: PropertyName<ContainerName>
+inline val PropertyName.Companion.container: PropertyName<Container>
+    get() = unsafeCast("container")
 
-        @JsValue("container-type")
-        val containerType: PropertyName<ContainerType>
+inline val PropertyName.Companion.containerName: PropertyName<ContainerName>
+    get() = unsafeCast("container-name")
 
-        @JsValue("content")
-        val content: PropertyName<Content>
+inline val PropertyName.Companion.containerType: PropertyName<ContainerType>
+    get() = unsafeCast("container-type")
 
-        @JsValue("content-visibility")
-        val contentVisibility: PropertyName<ContentVisibility>
+inline val PropertyName.Companion.content: PropertyName<Content>
+    get() = unsafeCast("content")
 
-        @JsValue("corner-block-end-shape")
-        val cornerBlockEndShape: PropertyName<CornerBlockEndShape>
+inline val PropertyName.Companion.contentVisibility: PropertyName<ContentVisibility>
+    get() = unsafeCast("content-visibility")
 
-        @JsValue("corner-block-start-shape")
-        val cornerBlockStartShape: PropertyName<CornerBlockStartShape>
+inline val PropertyName.Companion.cornerBlockEndShape: PropertyName<CornerBlockEndShape>
+    get() = unsafeCast("corner-block-end-shape")
 
-        @JsValue("corner-bottom-left-shape")
-        val cornerBottomLeftShape: PropertyName<CornerBottomLeftShape>
+inline val PropertyName.Companion.cornerBlockStartShape: PropertyName<CornerBlockStartShape>
+    get() = unsafeCast("corner-block-start-shape")
 
-        @JsValue("corner-bottom-right-shape")
-        val cornerBottomRightShape: PropertyName<CornerBottomRightShape>
+inline val PropertyName.Companion.cornerBottomLeftShape: PropertyName<CornerBottomLeftShape>
+    get() = unsafeCast("corner-bottom-left-shape")
 
-        @JsValue("corner-bottom-shape")
-        val cornerBottomShape: PropertyName<CornerBottomShape>
+inline val PropertyName.Companion.cornerBottomRightShape: PropertyName<CornerBottomRightShape>
+    get() = unsafeCast("corner-bottom-right-shape")
 
-        @JsValue("corner-end-end-shape")
-        val cornerEndEndShape: PropertyName<CornerEndEndShape>
+inline val PropertyName.Companion.cornerBottomShape: PropertyName<CornerBottomShape>
+    get() = unsafeCast("corner-bottom-shape")
 
-        @JsValue("corner-end-start-shape")
-        val cornerEndStartShape: PropertyName<CornerEndStartShape>
+inline val PropertyName.Companion.cornerEndEndShape: PropertyName<CornerEndEndShape>
+    get() = unsafeCast("corner-end-end-shape")
 
-        @JsValue("corner-inline-end-shape")
-        val cornerInlineEndShape: PropertyName<CornerInlineEndShape>
+inline val PropertyName.Companion.cornerEndStartShape: PropertyName<CornerEndStartShape>
+    get() = unsafeCast("corner-end-start-shape")
 
-        @JsValue("corner-inline-start-shape")
-        val cornerInlineStartShape: PropertyName<CornerInlineStartShape>
+inline val PropertyName.Companion.cornerInlineEndShape: PropertyName<CornerInlineEndShape>
+    get() = unsafeCast("corner-inline-end-shape")
 
-        @JsValue("corner-left-shape")
-        val cornerLeftShape: PropertyName<CornerLeftShape>
+inline val PropertyName.Companion.cornerInlineStartShape: PropertyName<CornerInlineStartShape>
+    get() = unsafeCast("corner-inline-start-shape")
 
-        @JsValue("corner-right-shape")
-        val cornerRightShape: PropertyName<CornerRightShape>
+inline val PropertyName.Companion.cornerLeftShape: PropertyName<CornerLeftShape>
+    get() = unsafeCast("corner-left-shape")
 
-        @JsValue("corner-shape")
-        val cornerShape: PropertyName<CornerShape>
+inline val PropertyName.Companion.cornerRightShape: PropertyName<CornerRightShape>
+    get() = unsafeCast("corner-right-shape")
 
-        @JsValue("corner-start-end-shape")
-        val cornerStartEndShape: PropertyName<CornerStartEndShape>
+inline val PropertyName.Companion.cornerShape: PropertyName<CornerShape>
+    get() = unsafeCast("corner-shape")
 
-        @JsValue("corner-start-start-shape")
-        val cornerStartStartShape: PropertyName<CornerStartStartShape>
+inline val PropertyName.Companion.cornerStartEndShape: PropertyName<CornerStartEndShape>
+    get() = unsafeCast("corner-start-end-shape")
 
-        @JsValue("corner-top-left-shape")
-        val cornerTopLeftShape: PropertyName<CornerTopLeftShape>
+inline val PropertyName.Companion.cornerStartStartShape: PropertyName<CornerStartStartShape>
+    get() = unsafeCast("corner-start-start-shape")
 
-        @JsValue("corner-top-right-shape")
-        val cornerTopRightShape: PropertyName<CornerTopRightShape>
+inline val PropertyName.Companion.cornerTopLeftShape: PropertyName<CornerTopLeftShape>
+    get() = unsafeCast("corner-top-left-shape")
 
-        @JsValue("corner-top-shape")
-        val cornerTopShape: PropertyName<CornerTopShape>
+inline val PropertyName.Companion.cornerTopRightShape: PropertyName<CornerTopRightShape>
+    get() = unsafeCast("corner-top-right-shape")
 
-        @JsValue("counter-increment")
-        val counterIncrement: PropertyName<CounterIncrement>
+inline val PropertyName.Companion.cornerTopShape: PropertyName<CornerTopShape>
+    get() = unsafeCast("corner-top-shape")
 
-        @JsValue("counter-reset")
-        val counterReset: PropertyName<CounterReset>
+inline val PropertyName.Companion.counterIncrement: PropertyName<CounterIncrement>
+    get() = unsafeCast("counter-increment")
 
-        @JsValue("counter-set")
-        val counterSet: PropertyName<CounterSet>
+inline val PropertyName.Companion.counterReset: PropertyName<CounterReset>
+    get() = unsafeCast("counter-reset")
 
-        @JsValue("cursor")
-        val cursor: PropertyName<Cursor>
+inline val PropertyName.Companion.counterSet: PropertyName<CounterSet>
+    get() = unsafeCast("counter-set")
 
-        @JsValue("cx")
-        val cx: PropertyName<Cx>
+inline val PropertyName.Companion.cursor: PropertyName<Cursor>
+    get() = unsafeCast("cursor")
 
-        @JsValue("cy")
-        val cy: PropertyName<Cy>
+inline val PropertyName.Companion.cx: PropertyName<Cx>
+    get() = unsafeCast("cx")
 
-        @JsValue("d")
-        val d: PropertyName<D>
+inline val PropertyName.Companion.cy: PropertyName<Cy>
+    get() = unsafeCast("cy")
 
-        @JsValue("direction")
-        val direction: PropertyName<Direction>
+inline val PropertyName.Companion.d: PropertyName<D>
+    get() = unsafeCast("d")
 
-        @JsValue("display")
-        val display: PropertyName<Display>
+inline val PropertyName.Companion.direction: PropertyName<Direction>
+    get() = unsafeCast("direction")
 
-        @JsValue("dominant-baseline")
-        val dominantBaseline: PropertyName<DominantBaseline>
+inline val PropertyName.Companion.display: PropertyName<Display>
+    get() = unsafeCast("display")
 
-        @JsValue("dynamic-range-limit")
-        val dynamicRangeLimit: PropertyName<DynamicRangeLimit>
+inline val PropertyName.Companion.dominantBaseline: PropertyName<DominantBaseline>
+    get() = unsafeCast("dominant-baseline")
 
-        @JsValue("empty-cells")
-        val emptyCells: PropertyName<EmptyCells>
+inline val PropertyName.Companion.dynamicRangeLimit: PropertyName<DynamicRangeLimit>
+    get() = unsafeCast("dynamic-range-limit")
 
-        @JsValue("field-sizing")
-        val fieldSizing: PropertyName<FieldSizing>
+inline val PropertyName.Companion.emptyCells: PropertyName<EmptyCells>
+    get() = unsafeCast("empty-cells")
 
-        @JsValue("fill")
-        val fill: PropertyName<Fill>
+inline val PropertyName.Companion.fieldSizing: PropertyName<FieldSizing>
+    get() = unsafeCast("field-sizing")
 
-        @JsValue("fill-opacity")
-        val fillOpacity: PropertyName<FillOpacity>
+inline val PropertyName.Companion.fill: PropertyName<Fill>
+    get() = unsafeCast("fill")
 
-        @JsValue("fill-rule")
-        val fillRule: PropertyName<FillRule>
+inline val PropertyName.Companion.fillOpacity: PropertyName<FillOpacity>
+    get() = unsafeCast("fill-opacity")
 
-        @JsValue("filter")
-        val filter: PropertyName<Filter>
+inline val PropertyName.Companion.fillRule: PropertyName<FillRule>
+    get() = unsafeCast("fill-rule")
 
-        @JsValue("flex")
-        val flex: PropertyName<Flex>
+inline val PropertyName.Companion.filter: PropertyName<Filter>
+    get() = unsafeCast("filter")
 
-        @JsValue("flex-basis")
-        val flexBasis: PropertyName<FlexBasis>
+inline val PropertyName.Companion.flex: PropertyName<Flex>
+    get() = unsafeCast("flex")
 
-        @JsValue("flex-direction")
-        val flexDirection: PropertyName<FlexDirection>
+inline val PropertyName.Companion.flexBasis: PropertyName<FlexBasis>
+    get() = unsafeCast("flex-basis")
 
-        @JsValue("flex-flow")
-        val flexFlow: PropertyName<FlexFlow>
+inline val PropertyName.Companion.flexDirection: PropertyName<FlexDirection>
+    get() = unsafeCast("flex-direction")
 
-        @JsValue("flex-grow")
-        val flexGrow: PropertyName<FlexGrow>
+inline val PropertyName.Companion.flexFlow: PropertyName<FlexFlow>
+    get() = unsafeCast("flex-flow")
 
-        @JsValue("flex-line-count")
-        val flexLineCount: PropertyName<FlexLineCount>
+inline val PropertyName.Companion.flexGrow: PropertyName<FlexGrow>
+    get() = unsafeCast("flex-grow")
 
-        @JsValue("flex-shrink")
-        val flexShrink: PropertyName<FlexShrink>
+inline val PropertyName.Companion.flexLineCount: PropertyName<FlexLineCount>
+    get() = unsafeCast("flex-line-count")
 
-        @JsValue("flex-wrap")
-        val flexWrap: PropertyName<FlexWrap>
+inline val PropertyName.Companion.flexShrink: PropertyName<FlexShrink>
+    get() = unsafeCast("flex-shrink")
 
-        @JsValue("float")
-        val float: PropertyName<Float>
+inline val PropertyName.Companion.flexWrap: PropertyName<FlexWrap>
+    get() = unsafeCast("flex-wrap")
 
-        @JsValue("flood-color")
-        val floodColor: PropertyName<FloodColor>
+inline val PropertyName.Companion.float: PropertyName<Float>
+    get() = unsafeCast("float")
 
-        @JsValue("flood-opacity")
-        val floodOpacity: PropertyName<FloodOpacity>
+inline val PropertyName.Companion.floodColor: PropertyName<FloodColor>
+    get() = unsafeCast("flood-color")
 
-        @JsValue("font")
-        val font: PropertyName<Font>
+inline val PropertyName.Companion.floodOpacity: PropertyName<FloodOpacity>
+    get() = unsafeCast("flood-opacity")
 
-        @JsValue("font-family")
-        val fontFamily: PropertyName<FontFamily>
+inline val PropertyName.Companion.font: PropertyName<Font>
+    get() = unsafeCast("font")
 
-        @JsValue("font-feature-settings")
-        val fontFeatureSettings: PropertyName<FontFeatureSettings>
+inline val PropertyName.Companion.fontFamily: PropertyName<FontFamily>
+    get() = unsafeCast("font-family")
 
-        @JsValue("font-kerning")
-        val fontKerning: PropertyName<FontKerning>
+inline val PropertyName.Companion.fontFeatureSettings: PropertyName<FontFeatureSettings>
+    get() = unsafeCast("font-feature-settings")
 
-        @JsValue("font-language-override")
-        val fontLanguageOverride: PropertyName<FontLanguageOverride>
+inline val PropertyName.Companion.fontKerning: PropertyName<FontKerning>
+    get() = unsafeCast("font-kerning")
 
-        @JsValue("font-optical-sizing")
-        val fontOpticalSizing: PropertyName<FontOpticalSizing>
+inline val PropertyName.Companion.fontLanguageOverride: PropertyName<FontLanguageOverride>
+    get() = unsafeCast("font-language-override")
 
-        @JsValue("font-palette")
-        val fontPalette: PropertyName<FontPalette>
+inline val PropertyName.Companion.fontOpticalSizing: PropertyName<FontOpticalSizing>
+    get() = unsafeCast("font-optical-sizing")
 
-        @JsValue("font-size")
-        val fontSize: PropertyName<FontSize>
+inline val PropertyName.Companion.fontPalette: PropertyName<FontPalette>
+    get() = unsafeCast("font-palette")
 
-        @JsValue("font-size-adjust")
-        val fontSizeAdjust: PropertyName<FontSizeAdjust>
+inline val PropertyName.Companion.fontSize: PropertyName<FontSize>
+    get() = unsafeCast("font-size")
 
-        @JsValue("font-smooth")
-        val fontSmooth: PropertyName<FontSmooth>
+inline val PropertyName.Companion.fontSizeAdjust: PropertyName<FontSizeAdjust>
+    get() = unsafeCast("font-size-adjust")
 
-        @JsValue("font-style")
-        val fontStyle: PropertyName<FontStyle>
+inline val PropertyName.Companion.fontSmooth: PropertyName<FontSmooth>
+    get() = unsafeCast("font-smooth")
 
-        @JsValue("font-synthesis")
-        val fontSynthesis: PropertyName<FontSynthesis>
+inline val PropertyName.Companion.fontStyle: PropertyName<FontStyle>
+    get() = unsafeCast("font-style")
 
-        @JsValue("font-synthesis-position")
-        val fontSynthesisPosition: PropertyName<FontSynthesisPosition>
+inline val PropertyName.Companion.fontSynthesis: PropertyName<FontSynthesis>
+    get() = unsafeCast("font-synthesis")
 
-        @JsValue("font-synthesis-small-caps")
-        val fontSynthesisSmallCaps: PropertyName<FontSynthesisSmallCaps>
+inline val PropertyName.Companion.fontSynthesisPosition: PropertyName<FontSynthesisPosition>
+    get() = unsafeCast("font-synthesis-position")
 
-        @JsValue("font-synthesis-style")
-        val fontSynthesisStyle: PropertyName<FontSynthesisStyle>
+inline val PropertyName.Companion.fontSynthesisSmallCaps: PropertyName<FontSynthesisSmallCaps>
+    get() = unsafeCast("font-synthesis-small-caps")
 
-        @JsValue("font-synthesis-weight")
-        val fontSynthesisWeight: PropertyName<FontSynthesisWeight>
+inline val PropertyName.Companion.fontSynthesisStyle: PropertyName<FontSynthesisStyle>
+    get() = unsafeCast("font-synthesis-style")
 
-        @JsValue("font-variant")
-        val fontVariant: PropertyName<FontVariant>
+inline val PropertyName.Companion.fontSynthesisWeight: PropertyName<FontSynthesisWeight>
+    get() = unsafeCast("font-synthesis-weight")
 
-        @JsValue("font-variant-alternates")
-        val fontVariantAlternates: PropertyName<FontVariantAlternates>
+inline val PropertyName.Companion.fontVariant: PropertyName<FontVariant>
+    get() = unsafeCast("font-variant")
 
-        @JsValue("font-variant-caps")
-        val fontVariantCaps: PropertyName<FontVariantCaps>
+inline val PropertyName.Companion.fontVariantAlternates: PropertyName<FontVariantAlternates>
+    get() = unsafeCast("font-variant-alternates")
 
-        @JsValue("font-variant-east-asian")
-        val fontVariantEastAsian: PropertyName<FontVariantEastAsian>
+inline val PropertyName.Companion.fontVariantCaps: PropertyName<FontVariantCaps>
+    get() = unsafeCast("font-variant-caps")
 
-        @JsValue("font-variant-emoji")
-        val fontVariantEmoji: PropertyName<FontVariantEmoji>
+inline val PropertyName.Companion.fontVariantEastAsian: PropertyName<FontVariantEastAsian>
+    get() = unsafeCast("font-variant-east-asian")
 
-        @JsValue("font-variant-ligatures")
-        val fontVariantLigatures: PropertyName<FontVariantLigatures>
+inline val PropertyName.Companion.fontVariantEmoji: PropertyName<FontVariantEmoji>
+    get() = unsafeCast("font-variant-emoji")
 
-        @JsValue("font-variant-numeric")
-        val fontVariantNumeric: PropertyName<FontVariantNumeric>
+inline val PropertyName.Companion.fontVariantLigatures: PropertyName<FontVariantLigatures>
+    get() = unsafeCast("font-variant-ligatures")
 
-        @JsValue("font-variant-position")
-        val fontVariantPosition: PropertyName<FontVariantPosition>
+inline val PropertyName.Companion.fontVariantNumeric: PropertyName<FontVariantNumeric>
+    get() = unsafeCast("font-variant-numeric")
 
-        @JsValue("font-variation-settings")
-        val fontVariationSettings: PropertyName<FontVariationSettings>
+inline val PropertyName.Companion.fontVariantPosition: PropertyName<FontVariantPosition>
+    get() = unsafeCast("font-variant-position")
 
-        @JsValue("font-weight")
-        val fontWeight: PropertyName<FontWeight>
+inline val PropertyName.Companion.fontVariationSettings: PropertyName<FontVariationSettings>
+    get() = unsafeCast("font-variation-settings")
 
-        @JsValue("font-width")
-        val fontWidth: PropertyName<FontWidth>
+inline val PropertyName.Companion.fontWeight: PropertyName<FontWeight>
+    get() = unsafeCast("font-weight")
 
-        @JsValue("forced-color-adjust")
-        val forcedColorAdjust: PropertyName<ForcedColorAdjust>
+inline val PropertyName.Companion.fontWidth: PropertyName<FontWidth>
+    get() = unsafeCast("font-width")
 
-        @JsValue("frame-sizing")
-        val frameSizing: PropertyName<FrameSizing>
+inline val PropertyName.Companion.forcedColorAdjust: PropertyName<ForcedColorAdjust>
+    get() = unsafeCast("forced-color-adjust")
 
-        @JsValue("gap")
-        val gap: PropertyName<Gap>
+inline val PropertyName.Companion.frameSizing: PropertyName<FrameSizing>
+    get() = unsafeCast("frame-sizing")
 
-        @JsValue("grid")
-        val grid: PropertyName<Grid>
+inline val PropertyName.Companion.gap: PropertyName<Gap>
+    get() = unsafeCast("gap")
 
-        @JsValue("grid-area")
-        val gridArea: PropertyName<GridArea>
+inline val PropertyName.Companion.grid: PropertyName<Grid>
+    get() = unsafeCast("grid")
 
-        @JsValue("grid-auto-columns")
-        val gridAutoColumns: PropertyName<GridAutoColumns>
+inline val PropertyName.Companion.gridArea: PropertyName<GridArea>
+    get() = unsafeCast("grid-area")
 
-        @JsValue("grid-auto-flow")
-        val gridAutoFlow: PropertyName<GridAutoFlow>
+inline val PropertyName.Companion.gridAutoColumns: PropertyName<GridAutoColumns>
+    get() = unsafeCast("grid-auto-columns")
 
-        @JsValue("grid-auto-rows")
-        val gridAutoRows: PropertyName<GridAutoRows>
+inline val PropertyName.Companion.gridAutoFlow: PropertyName<GridAutoFlow>
+    get() = unsafeCast("grid-auto-flow")
 
-        @JsValue("grid-column")
-        val gridColumn: PropertyName<GridColumn>
+inline val PropertyName.Companion.gridAutoRows: PropertyName<GridAutoRows>
+    get() = unsafeCast("grid-auto-rows")
 
-        @JsValue("grid-column-end")
-        val gridColumnEnd: PropertyName<GridColumnEnd>
+inline val PropertyName.Companion.gridColumn: PropertyName<GridColumn>
+    get() = unsafeCast("grid-column")
 
-        @JsValue("grid-column-start")
-        val gridColumnStart: PropertyName<GridColumnStart>
+inline val PropertyName.Companion.gridColumnEnd: PropertyName<GridColumnEnd>
+    get() = unsafeCast("grid-column-end")
 
-        @JsValue("grid-row")
-        val gridRow: PropertyName<GridRow>
+inline val PropertyName.Companion.gridColumnStart: PropertyName<GridColumnStart>
+    get() = unsafeCast("grid-column-start")
 
-        @JsValue("grid-row-end")
-        val gridRowEnd: PropertyName<GridRowEnd>
+inline val PropertyName.Companion.gridRow: PropertyName<GridRow>
+    get() = unsafeCast("grid-row")
 
-        @JsValue("grid-row-start")
-        val gridRowStart: PropertyName<GridRowStart>
+inline val PropertyName.Companion.gridRowEnd: PropertyName<GridRowEnd>
+    get() = unsafeCast("grid-row-end")
 
-        @JsValue("grid-template")
-        val gridTemplate: PropertyName<GridTemplate>
+inline val PropertyName.Companion.gridRowStart: PropertyName<GridRowStart>
+    get() = unsafeCast("grid-row-start")
 
-        @JsValue("grid-template-areas")
-        val gridTemplateAreas: PropertyName<GridTemplateAreas>
+inline val PropertyName.Companion.gridTemplate: PropertyName<GridTemplate>
+    get() = unsafeCast("grid-template")
 
-        @JsValue("grid-template-columns")
-        val gridTemplateColumns: PropertyName<GridTemplateColumns>
+inline val PropertyName.Companion.gridTemplateAreas: PropertyName<GridTemplateAreas>
+    get() = unsafeCast("grid-template-areas")
 
-        @JsValue("grid-template-rows")
-        val gridTemplateRows: PropertyName<GridTemplateRows>
+inline val PropertyName.Companion.gridTemplateColumns: PropertyName<GridTemplateColumns>
+    get() = unsafeCast("grid-template-columns")
 
-        @JsValue("hanging-punctuation")
-        val hangingPunctuation: PropertyName<HangingPunctuation>
+inline val PropertyName.Companion.gridTemplateRows: PropertyName<GridTemplateRows>
+    get() = unsafeCast("grid-template-rows")
 
-        @JsValue("height")
-        val height: PropertyName<Height>
+inline val PropertyName.Companion.hangingPunctuation: PropertyName<HangingPunctuation>
+    get() = unsafeCast("hanging-punctuation")
 
-        @JsValue("hyphenate-character")
-        val hyphenateCharacter: PropertyName<HyphenateCharacter>
+inline val PropertyName.Companion.height: PropertyName<Height>
+    get() = unsafeCast("height")
 
-        @JsValue("hyphenate-limit-chars")
-        val hyphenateLimitChars: PropertyName<HyphenateLimitChars>
+inline val PropertyName.Companion.hyphenateCharacter: PropertyName<HyphenateCharacter>
+    get() = unsafeCast("hyphenate-character")
 
-        @JsValue("hyphens")
-        val hyphens: PropertyName<Hyphens>
+inline val PropertyName.Companion.hyphenateLimitChars: PropertyName<HyphenateLimitChars>
+    get() = unsafeCast("hyphenate-limit-chars")
 
-        @JsValue("image-orientation")
-        val imageOrientation: PropertyName<ImageOrientation>
+inline val PropertyName.Companion.hyphens: PropertyName<Hyphens>
+    get() = unsafeCast("hyphens")
 
-        @JsValue("image-rendering")
-        val imageRendering: PropertyName<ImageRendering>
+inline val PropertyName.Companion.imageOrientation: PropertyName<ImageOrientation>
+    get() = unsafeCast("image-orientation")
 
-        @JsValue("image-resolution")
-        val imageResolution: PropertyName<ImageResolution>
+inline val PropertyName.Companion.imageRendering: PropertyName<ImageRendering>
+    get() = unsafeCast("image-rendering")
 
-        @JsValue("initial-letter")
-        val initialLetter: PropertyName<InitialLetter>
+inline val PropertyName.Companion.imageResolution: PropertyName<ImageResolution>
+    get() = unsafeCast("image-resolution")
 
-        @JsValue("initial-letter-align")
-        val initialLetterAlign: PropertyName<InitialLetterAlign>
+inline val PropertyName.Companion.initialLetter: PropertyName<InitialLetter>
+    get() = unsafeCast("initial-letter")
 
-        @JsValue("inline-size")
-        val inlineSize: PropertyName<InlineSize>
+inline val PropertyName.Companion.initialLetterAlign: PropertyName<InitialLetterAlign>
+    get() = unsafeCast("initial-letter-align")
 
-        @JsValue("inset")
-        val inset: PropertyName<Inset>
+inline val PropertyName.Companion.inlineSize: PropertyName<InlineSize>
+    get() = unsafeCast("inline-size")
 
-        @JsValue("inset-block")
-        val insetBlock: PropertyName<InsetBlock>
+inline val PropertyName.Companion.inset: PropertyName<Inset>
+    get() = unsafeCast("inset")
 
-        @JsValue("inset-block-end")
-        val insetBlockEnd: PropertyName<InsetBlockEnd>
+inline val PropertyName.Companion.insetBlock: PropertyName<InsetBlock>
+    get() = unsafeCast("inset-block")
 
-        @JsValue("inset-block-start")
-        val insetBlockStart: PropertyName<InsetBlockStart>
+inline val PropertyName.Companion.insetBlockEnd: PropertyName<InsetBlockEnd>
+    get() = unsafeCast("inset-block-end")
 
-        @JsValue("inset-inline")
-        val insetInline: PropertyName<InsetInline>
+inline val PropertyName.Companion.insetBlockStart: PropertyName<InsetBlockStart>
+    get() = unsafeCast("inset-block-start")
 
-        @JsValue("inset-inline-end")
-        val insetInlineEnd: PropertyName<InsetInlineEnd>
+inline val PropertyName.Companion.insetInline: PropertyName<InsetInline>
+    get() = unsafeCast("inset-inline")
 
-        @JsValue("inset-inline-start")
-        val insetInlineStart: PropertyName<InsetInlineStart>
+inline val PropertyName.Companion.insetInlineEnd: PropertyName<InsetInlineEnd>
+    get() = unsafeCast("inset-inline-end")
 
-        @JsValue("interactivity")
-        val interactivity: PropertyName<Interactivity>
+inline val PropertyName.Companion.insetInlineStart: PropertyName<InsetInlineStart>
+    get() = unsafeCast("inset-inline-start")
 
-        @JsValue("interest-delay")
-        val interestDelay: PropertyName<InterestDelay>
+inline val PropertyName.Companion.interactivity: PropertyName<Interactivity>
+    get() = unsafeCast("interactivity")
 
-        @JsValue("interest-delay-end")
-        val interestDelayEnd: PropertyName<InterestDelayEnd>
+inline val PropertyName.Companion.interestDelay: PropertyName<InterestDelay>
+    get() = unsafeCast("interest-delay")
 
-        @JsValue("interest-delay-start")
-        val interestDelayStart: PropertyName<InterestDelayStart>
+inline val PropertyName.Companion.interestDelayEnd: PropertyName<InterestDelayEnd>
+    get() = unsafeCast("interest-delay-end")
 
-        @JsValue("interpolate-size")
-        val interpolateSize: PropertyName<InterpolateSize>
+inline val PropertyName.Companion.interestDelayStart: PropertyName<InterestDelayStart>
+    get() = unsafeCast("interest-delay-start")
 
-        @JsValue("isolation")
-        val isolation: PropertyName<Isolation>
+inline val PropertyName.Companion.interpolateSize: PropertyName<InterpolateSize>
+    get() = unsafeCast("interpolate-size")
 
-        @JsValue("justify-content")
-        val justifyContent: PropertyName<JustifyContent>
+inline val PropertyName.Companion.isolation: PropertyName<Isolation>
+    get() = unsafeCast("isolation")
 
-        @JsValue("justify-items")
-        val justifyItems: PropertyName<JustifyItems>
+inline val PropertyName.Companion.justifyContent: PropertyName<JustifyContent>
+    get() = unsafeCast("justify-content")
 
-        @JsValue("justify-self")
-        val justifySelf: PropertyName<JustifySelf>
+inline val PropertyName.Companion.justifyItems: PropertyName<JustifyItems>
+    get() = unsafeCast("justify-items")
 
-        @JsValue("justify-tracks")
-        val justifyTracks: PropertyName<JustifyTracks>
+inline val PropertyName.Companion.justifySelf: PropertyName<JustifySelf>
+    get() = unsafeCast("justify-self")
 
-        @JsValue("left")
-        val left: PropertyName<Left>
+inline val PropertyName.Companion.justifyTracks: PropertyName<JustifyTracks>
+    get() = unsafeCast("justify-tracks")
 
-        @JsValue("letter-spacing")
-        val letterSpacing: PropertyName<LetterSpacing>
+inline val PropertyName.Companion.left: PropertyName<Left>
+    get() = unsafeCast("left")
 
-        @JsValue("lighting-color")
-        val lightingColor: PropertyName<LightingColor>
+inline val PropertyName.Companion.letterSpacing: PropertyName<LetterSpacing>
+    get() = unsafeCast("letter-spacing")
 
-        @JsValue("line-break")
-        val lineBreak: PropertyName<LineBreak>
+inline val PropertyName.Companion.lightingColor: PropertyName<LightingColor>
+    get() = unsafeCast("lighting-color")
 
-        @JsValue("line-clamp")
-        val lineClamp: PropertyName<LineClamp>
+inline val PropertyName.Companion.lineBreak: PropertyName<LineBreak>
+    get() = unsafeCast("line-break")
 
-        @JsValue("line-height")
-        val lineHeight: PropertyName<LineHeight>
+inline val PropertyName.Companion.lineClamp: PropertyName<LineClamp>
+    get() = unsafeCast("line-clamp")
 
-        @JsValue("line-height-step")
-        val lineHeightStep: PropertyName<LineHeightStep>
+inline val PropertyName.Companion.lineHeight: PropertyName<LineHeight>
+    get() = unsafeCast("line-height")
 
-        @JsValue("link-parameters")
-        val linkParameters: PropertyName<LinkParameters>
+inline val PropertyName.Companion.lineHeightStep: PropertyName<LineHeightStep>
+    get() = unsafeCast("line-height-step")
 
-        @JsValue("list-style")
-        val listStyle: PropertyName<ListStyle>
+inline val PropertyName.Companion.linkParameters: PropertyName<LinkParameters>
+    get() = unsafeCast("link-parameters")
 
-        @JsValue("list-style-image")
-        val listStyleImage: PropertyName<ListStyleImage>
+inline val PropertyName.Companion.listStyle: PropertyName<ListStyle>
+    get() = unsafeCast("list-style")
 
-        @JsValue("list-style-position")
-        val listStylePosition: PropertyName<ListStylePosition>
+inline val PropertyName.Companion.listStyleImage: PropertyName<ListStyleImage>
+    get() = unsafeCast("list-style-image")
 
-        @JsValue("list-style-type")
-        val listStyleType: PropertyName<ListStyleType>
+inline val PropertyName.Companion.listStylePosition: PropertyName<ListStylePosition>
+    get() = unsafeCast("list-style-position")
 
-        @JsValue("margin")
-        val margin: PropertyName<Margin>
+inline val PropertyName.Companion.listStyleType: PropertyName<ListStyleType>
+    get() = unsafeCast("list-style-type")
 
-        @JsValue("margin-block")
-        val marginBlock: PropertyName<MarginBlock>
+inline val PropertyName.Companion.margin: PropertyName<Margin>
+    get() = unsafeCast("margin")
 
-        @JsValue("margin-block-end")
-        val marginBlockEnd: PropertyName<MarginBlockEnd>
+inline val PropertyName.Companion.marginBlock: PropertyName<MarginBlock>
+    get() = unsafeCast("margin-block")
 
-        @JsValue("margin-block-start")
-        val marginBlockStart: PropertyName<MarginBlockStart>
+inline val PropertyName.Companion.marginBlockEnd: PropertyName<MarginBlockEnd>
+    get() = unsafeCast("margin-block-end")
 
-        @JsValue("margin-bottom")
-        val marginBottom: PropertyName<MarginBottom>
+inline val PropertyName.Companion.marginBlockStart: PropertyName<MarginBlockStart>
+    get() = unsafeCast("margin-block-start")
 
-        @JsValue("margin-inline")
-        val marginInline: PropertyName<MarginInline>
+inline val PropertyName.Companion.marginBottom: PropertyName<MarginBottom>
+    get() = unsafeCast("margin-bottom")
 
-        @JsValue("margin-inline-end")
-        val marginInlineEnd: PropertyName<MarginInlineEnd>
+inline val PropertyName.Companion.marginInline: PropertyName<MarginInline>
+    get() = unsafeCast("margin-inline")
 
-        @JsValue("margin-inline-start")
-        val marginInlineStart: PropertyName<MarginInlineStart>
+inline val PropertyName.Companion.marginInlineEnd: PropertyName<MarginInlineEnd>
+    get() = unsafeCast("margin-inline-end")
 
-        @JsValue("margin-left")
-        val marginLeft: PropertyName<MarginLeft>
+inline val PropertyName.Companion.marginInlineStart: PropertyName<MarginInlineStart>
+    get() = unsafeCast("margin-inline-start")
 
-        @JsValue("margin-right")
-        val marginRight: PropertyName<MarginRight>
+inline val PropertyName.Companion.marginLeft: PropertyName<MarginLeft>
+    get() = unsafeCast("margin-left")
 
-        @JsValue("margin-top")
-        val marginTop: PropertyName<MarginTop>
+inline val PropertyName.Companion.marginRight: PropertyName<MarginRight>
+    get() = unsafeCast("margin-right")
 
-        @JsValue("margin-trim")
-        val marginTrim: PropertyName<MarginTrim>
+inline val PropertyName.Companion.marginTop: PropertyName<MarginTop>
+    get() = unsafeCast("margin-top")
 
-        @JsValue("marker")
-        val marker: PropertyName<Marker>
+inline val PropertyName.Companion.marginTrim: PropertyName<MarginTrim>
+    get() = unsafeCast("margin-trim")
 
-        @JsValue("marker-end")
-        val markerEnd: PropertyName<MarkerEnd>
+inline val PropertyName.Companion.marker: PropertyName<Marker>
+    get() = unsafeCast("marker")
 
-        @JsValue("marker-mid")
-        val markerMid: PropertyName<MarkerMid>
+inline val PropertyName.Companion.markerEnd: PropertyName<MarkerEnd>
+    get() = unsafeCast("marker-end")
 
-        @JsValue("marker-start")
-        val markerStart: PropertyName<MarkerStart>
+inline val PropertyName.Companion.markerMid: PropertyName<MarkerMid>
+    get() = unsafeCast("marker-mid")
 
-        @JsValue("mask")
-        val mask: PropertyName<Mask>
+inline val PropertyName.Companion.markerStart: PropertyName<MarkerStart>
+    get() = unsafeCast("marker-start")
 
-        @JsValue("mask-border")
-        val maskBorder: PropertyName<MaskBorder>
+inline val PropertyName.Companion.mask: PropertyName<Mask>
+    get() = unsafeCast("mask")
 
-        @JsValue("mask-border-mode")
-        val maskBorderMode: PropertyName<MaskBorderMode>
+inline val PropertyName.Companion.maskBorder: PropertyName<MaskBorder>
+    get() = unsafeCast("mask-border")
 
-        @JsValue("mask-border-outset")
-        val maskBorderOutset: PropertyName<MaskBorderOutset>
+inline val PropertyName.Companion.maskBorderMode: PropertyName<MaskBorderMode>
+    get() = unsafeCast("mask-border-mode")
 
-        @JsValue("mask-border-repeat")
-        val maskBorderRepeat: PropertyName<MaskBorderRepeat>
+inline val PropertyName.Companion.maskBorderOutset: PropertyName<MaskBorderOutset>
+    get() = unsafeCast("mask-border-outset")
 
-        @JsValue("mask-border-slice")
-        val maskBorderSlice: PropertyName<MaskBorderSlice>
+inline val PropertyName.Companion.maskBorderRepeat: PropertyName<MaskBorderRepeat>
+    get() = unsafeCast("mask-border-repeat")
 
-        @JsValue("mask-border-source")
-        val maskBorderSource: PropertyName<MaskBorderSource>
+inline val PropertyName.Companion.maskBorderSlice: PropertyName<MaskBorderSlice>
+    get() = unsafeCast("mask-border-slice")
 
-        @JsValue("mask-border-width")
-        val maskBorderWidth: PropertyName<MaskBorderWidth>
+inline val PropertyName.Companion.maskBorderSource: PropertyName<MaskBorderSource>
+    get() = unsafeCast("mask-border-source")
 
-        @JsValue("mask-clip")
-        val maskClip: PropertyName<MaskClip>
+inline val PropertyName.Companion.maskBorderWidth: PropertyName<MaskBorderWidth>
+    get() = unsafeCast("mask-border-width")
 
-        @JsValue("mask-composite")
-        val maskComposite: PropertyName<MaskComposite>
+inline val PropertyName.Companion.maskClip: PropertyName<MaskClip>
+    get() = unsafeCast("mask-clip")
 
-        @JsValue("mask-image")
-        val maskImage: PropertyName<MaskImage>
+inline val PropertyName.Companion.maskComposite: PropertyName<MaskComposite>
+    get() = unsafeCast("mask-composite")
 
-        @JsValue("mask-mode")
-        val maskMode: PropertyName<MaskMode>
+inline val PropertyName.Companion.maskImage: PropertyName<MaskImage>
+    get() = unsafeCast("mask-image")
 
-        @JsValue("mask-origin")
-        val maskOrigin: PropertyName<MaskOrigin>
+inline val PropertyName.Companion.maskMode: PropertyName<MaskMode>
+    get() = unsafeCast("mask-mode")
 
-        @JsValue("mask-position")
-        val maskPosition: PropertyName<MaskPosition>
+inline val PropertyName.Companion.maskOrigin: PropertyName<MaskOrigin>
+    get() = unsafeCast("mask-origin")
 
-        @JsValue("mask-repeat")
-        val maskRepeat: PropertyName<MaskRepeat>
+inline val PropertyName.Companion.maskPosition: PropertyName<MaskPosition>
+    get() = unsafeCast("mask-position")
 
-        @JsValue("mask-size")
-        val maskSize: PropertyName<MaskSize>
+inline val PropertyName.Companion.maskRepeat: PropertyName<MaskRepeat>
+    get() = unsafeCast("mask-repeat")
 
-        @JsValue("mask-type")
-        val maskType: PropertyName<MaskType>
+inline val PropertyName.Companion.maskSize: PropertyName<MaskSize>
+    get() = unsafeCast("mask-size")
 
-        @JsValue("masonry-auto-flow")
-        val masonryAutoFlow: PropertyName<MasonryAutoFlow>
+inline val PropertyName.Companion.maskType: PropertyName<MaskType>
+    get() = unsafeCast("mask-type")
 
-        @JsValue("math-depth")
-        val mathDepth: PropertyName<MathDepth>
+inline val PropertyName.Companion.masonryAutoFlow: PropertyName<MasonryAutoFlow>
+    get() = unsafeCast("masonry-auto-flow")
 
-        @JsValue("math-shift")
-        val mathShift: PropertyName<MathShift>
+inline val PropertyName.Companion.mathDepth: PropertyName<MathDepth>
+    get() = unsafeCast("math-depth")
 
-        @JsValue("math-style")
-        val mathStyle: PropertyName<MathStyle>
+inline val PropertyName.Companion.mathShift: PropertyName<MathShift>
+    get() = unsafeCast("math-shift")
 
-        @JsValue("max-block-size")
-        val maxBlockSize: PropertyName<MaxBlockSize>
+inline val PropertyName.Companion.mathStyle: PropertyName<MathStyle>
+    get() = unsafeCast("math-style")
 
-        @JsValue("max-height")
-        val maxHeight: PropertyName<MaxHeight>
+inline val PropertyName.Companion.maxBlockSize: PropertyName<MaxBlockSize>
+    get() = unsafeCast("max-block-size")
 
-        @JsValue("max-inline-size")
-        val maxInlineSize: PropertyName<MaxInlineSize>
+inline val PropertyName.Companion.maxHeight: PropertyName<MaxHeight>
+    get() = unsafeCast("max-height")
 
-        @JsValue("max-lines")
-        val maxLines: PropertyName<MaxLines>
+inline val PropertyName.Companion.maxInlineSize: PropertyName<MaxInlineSize>
+    get() = unsafeCast("max-inline-size")
 
-        @JsValue("max-width")
-        val maxWidth: PropertyName<MaxWidth>
+inline val PropertyName.Companion.maxLines: PropertyName<MaxLines>
+    get() = unsafeCast("max-lines")
 
-        @JsValue("min-block-size")
-        val minBlockSize: PropertyName<MinBlockSize>
+inline val PropertyName.Companion.maxWidth: PropertyName<MaxWidth>
+    get() = unsafeCast("max-width")
 
-        @JsValue("min-height")
-        val minHeight: PropertyName<MinHeight>
+inline val PropertyName.Companion.minBlockSize: PropertyName<MinBlockSize>
+    get() = unsafeCast("min-block-size")
 
-        @JsValue("min-inline-size")
-        val minInlineSize: PropertyName<MinInlineSize>
+inline val PropertyName.Companion.minHeight: PropertyName<MinHeight>
+    get() = unsafeCast("min-height")
 
-        @JsValue("min-width")
-        val minWidth: PropertyName<MinWidth>
+inline val PropertyName.Companion.minInlineSize: PropertyName<MinInlineSize>
+    get() = unsafeCast("min-inline-size")
 
-        @JsValue("mix-blend-mode")
-        val mixBlendMode: PropertyName<MixBlendMode>
+inline val PropertyName.Companion.minWidth: PropertyName<MinWidth>
+    get() = unsafeCast("min-width")
 
-        @JsValue("motion")
-        val motion: PropertyName<Offset>
+inline val PropertyName.Companion.mixBlendMode: PropertyName<MixBlendMode>
+    get() = unsafeCast("mix-blend-mode")
 
-        @JsValue("motion-distance")
-        val motionDistance: PropertyName<Offset>
+inline val PropertyName.Companion.motion: PropertyName<Offset>
+    get() = unsafeCast("motion")
 
-        @JsValue("motion-path")
-        val motionPath: PropertyName<OffsetPath>
+inline val PropertyName.Companion.motionDistance: PropertyName<Offset>
+    get() = unsafeCast("motion-distance")
 
-        @JsValue("motion-rotation")
-        val motionRotation: PropertyName<OffsetRotate>
+inline val PropertyName.Companion.motionPath: PropertyName<OffsetPath>
+    get() = unsafeCast("motion-path")
 
-        @JsValue("object-fit")
-        val objectFit: PropertyName<ObjectFit>
+inline val PropertyName.Companion.motionRotation: PropertyName<OffsetRotate>
+    get() = unsafeCast("motion-rotation")
 
-        @JsValue("object-position")
-        val objectPosition: PropertyName<ObjectPosition>
+inline val PropertyName.Companion.objectFit: PropertyName<ObjectFit>
+    get() = unsafeCast("object-fit")
 
-        @JsValue("object-view-box")
-        val objectViewBox: PropertyName<ObjectViewBox>
+inline val PropertyName.Companion.objectPosition: PropertyName<ObjectPosition>
+    get() = unsafeCast("object-position")
 
-        @JsValue("offset")
-        val offset: PropertyName<Offset>
+inline val PropertyName.Companion.objectViewBox: PropertyName<ObjectViewBox>
+    get() = unsafeCast("object-view-box")
 
-        @JsValue("offset-anchor")
-        val offsetAnchor: PropertyName<OffsetAnchor>
+inline val PropertyName.Companion.offset: PropertyName<Offset>
+    get() = unsafeCast("offset")
 
-        @JsValue("offset-distance")
-        val offsetDistance: PropertyName<OffsetDistance>
+inline val PropertyName.Companion.offsetAnchor: PropertyName<OffsetAnchor>
+    get() = unsafeCast("offset-anchor")
 
-        @JsValue("offset-path")
-        val offsetPath: PropertyName<OffsetPath>
+inline val PropertyName.Companion.offsetDistance: PropertyName<OffsetDistance>
+    get() = unsafeCast("offset-distance")
 
-        @JsValue("offset-position")
-        val offsetPosition: PropertyName<OffsetPosition>
+inline val PropertyName.Companion.offsetPath: PropertyName<OffsetPath>
+    get() = unsafeCast("offset-path")
 
-        @JsValue("offset-rotate")
-        val offsetRotate: PropertyName<OffsetRotate>
+inline val PropertyName.Companion.offsetPosition: PropertyName<OffsetPosition>
+    get() = unsafeCast("offset-position")
 
-        @JsValue("offset-rotation")
-        val offsetRotation: PropertyName<OffsetRotate>
+inline val PropertyName.Companion.offsetRotate: PropertyName<OffsetRotate>
+    get() = unsafeCast("offset-rotate")
 
-        @JsValue("opacity")
-        val opacity: PropertyName<Opacity>
+inline val PropertyName.Companion.offsetRotation: PropertyName<OffsetRotate>
+    get() = unsafeCast("offset-rotation")
 
-        @JsValue("order")
-        val order: PropertyName<Order>
+inline val PropertyName.Companion.opacity: PropertyName<Opacity>
+    get() = unsafeCast("opacity")
 
-        @JsValue("orphans")
-        val orphans: PropertyName<Orphans>
+inline val PropertyName.Companion.order: PropertyName<Order>
+    get() = unsafeCast("order")
 
-        @JsValue("outline")
-        val outline: PropertyName<Outline>
+inline val PropertyName.Companion.orphans: PropertyName<Orphans>
+    get() = unsafeCast("orphans")
 
-        @JsValue("outline-color")
-        val outlineColor: PropertyName<OutlineColor>
+inline val PropertyName.Companion.outline: PropertyName<Outline>
+    get() = unsafeCast("outline")
 
-        @JsValue("outline-offset")
-        val outlineOffset: PropertyName<OutlineOffset>
+inline val PropertyName.Companion.outlineColor: PropertyName<OutlineColor>
+    get() = unsafeCast("outline-color")
 
-        @JsValue("outline-style")
-        val outlineStyle: PropertyName<OutlineStyle>
+inline val PropertyName.Companion.outlineOffset: PropertyName<OutlineOffset>
+    get() = unsafeCast("outline-offset")
 
-        @JsValue("outline-width")
-        val outlineWidth: PropertyName<OutlineWidth>
+inline val PropertyName.Companion.outlineStyle: PropertyName<OutlineStyle>
+    get() = unsafeCast("outline-style")
 
-        @JsValue("overflow")
-        val overflow: PropertyName<Overflow>
+inline val PropertyName.Companion.outlineWidth: PropertyName<OutlineWidth>
+    get() = unsafeCast("outline-width")
 
-        @JsValue("overflow-anchor")
-        val overflowAnchor: PropertyName<OverflowAnchor>
+inline val PropertyName.Companion.overflow: PropertyName<Overflow>
+    get() = unsafeCast("overflow")
 
-        @JsValue("overflow-block")
-        val overflowBlock: PropertyName<Overflow>
+inline val PropertyName.Companion.overflowAnchor: PropertyName<OverflowAnchor>
+    get() = unsafeCast("overflow-anchor")
 
-        @JsValue("overflow-clip-box")
-        val overflowClipBox: PropertyName<OverflowClipBox>
+inline val PropertyName.Companion.overflowBlock: PropertyName<Overflow>
+    get() = unsafeCast("overflow-block")
 
-        @JsValue("overflow-clip-margin")
-        val overflowClipMargin: PropertyName<OverflowClipMargin>
+inline val PropertyName.Companion.overflowClipBox: PropertyName<OverflowClipBox>
+    get() = unsafeCast("overflow-clip-box")
 
-        @JsValue("overflow-inline")
-        val overflowInline: PropertyName<Overflow>
+inline val PropertyName.Companion.overflowClipMargin: PropertyName<OverflowClipMargin>
+    get() = unsafeCast("overflow-clip-margin")
 
-        @JsValue("overflow-wrap")
-        val overflowWrap: PropertyName<OverflowWrap>
+inline val PropertyName.Companion.overflowInline: PropertyName<Overflow>
+    get() = unsafeCast("overflow-inline")
 
-        @JsValue("overflow-x")
-        val overflowX: PropertyName<Overflow>
+inline val PropertyName.Companion.overflowWrap: PropertyName<OverflowWrap>
+    get() = unsafeCast("overflow-wrap")
 
-        @JsValue("overflow-y")
-        val overflowY: PropertyName<Overflow>
+inline val PropertyName.Companion.overflowX: PropertyName<Overflow>
+    get() = unsafeCast("overflow-x")
 
-        @JsValue("overlay")
-        val overlay: PropertyName<Overlay>
+inline val PropertyName.Companion.overflowY: PropertyName<Overflow>
+    get() = unsafeCast("overflow-y")
 
-        @JsValue("overscroll-behavior")
-        val overscrollBehavior: PropertyName<OverscrollBehavior>
+inline val PropertyName.Companion.overlay: PropertyName<Overlay>
+    get() = unsafeCast("overlay")
 
-        @JsValue("overscroll-behavior-block")
-        val overscrollBehaviorBlock: PropertyName<OverscrollBehavior>
+inline val PropertyName.Companion.overscrollBehavior: PropertyName<OverscrollBehavior>
+    get() = unsafeCast("overscroll-behavior")
 
-        @JsValue("overscroll-behavior-inline")
-        val overscrollBehaviorInline: PropertyName<OverscrollBehavior>
+inline val PropertyName.Companion.overscrollBehaviorBlock: PropertyName<OverscrollBehavior>
+    get() = unsafeCast("overscroll-behavior-block")
 
-        @JsValue("overscroll-behavior-x")
-        val overscrollBehaviorX: PropertyName<OverscrollBehavior>
+inline val PropertyName.Companion.overscrollBehaviorInline: PropertyName<OverscrollBehavior>
+    get() = unsafeCast("overscroll-behavior-inline")
 
-        @JsValue("overscroll-behavior-y")
-        val overscrollBehaviorY: PropertyName<OverscrollBehavior>
+inline val PropertyName.Companion.overscrollBehaviorX: PropertyName<OverscrollBehavior>
+    get() = unsafeCast("overscroll-behavior-x")
 
-        @JsValue("padding")
-        val padding: PropertyName<Padding>
+inline val PropertyName.Companion.overscrollBehaviorY: PropertyName<OverscrollBehavior>
+    get() = unsafeCast("overscroll-behavior-y")
 
-        @JsValue("padding-block")
-        val paddingBlock: PropertyName<PaddingBlock>
+inline val PropertyName.Companion.padding: PropertyName<Padding>
+    get() = unsafeCast("padding")
 
-        @JsValue("padding-block-end")
-        val paddingBlockEnd: PropertyName<PaddingBlockEnd>
+inline val PropertyName.Companion.paddingBlock: PropertyName<PaddingBlock>
+    get() = unsafeCast("padding-block")
 
-        @JsValue("padding-block-start")
-        val paddingBlockStart: PropertyName<PaddingBlockStart>
+inline val PropertyName.Companion.paddingBlockEnd: PropertyName<PaddingBlockEnd>
+    get() = unsafeCast("padding-block-end")
 
-        @JsValue("padding-bottom")
-        val paddingBottom: PropertyName<PaddingBottom>
+inline val PropertyName.Companion.paddingBlockStart: PropertyName<PaddingBlockStart>
+    get() = unsafeCast("padding-block-start")
 
-        @JsValue("padding-inline")
-        val paddingInline: PropertyName<PaddingInline>
+inline val PropertyName.Companion.paddingBottom: PropertyName<PaddingBottom>
+    get() = unsafeCast("padding-bottom")
 
-        @JsValue("padding-inline-end")
-        val paddingInlineEnd: PropertyName<PaddingInlineEnd>
+inline val PropertyName.Companion.paddingInline: PropertyName<PaddingInline>
+    get() = unsafeCast("padding-inline")
 
-        @JsValue("padding-inline-start")
-        val paddingInlineStart: PropertyName<PaddingInlineStart>
+inline val PropertyName.Companion.paddingInlineEnd: PropertyName<PaddingInlineEnd>
+    get() = unsafeCast("padding-inline-end")
 
-        @JsValue("padding-left")
-        val paddingLeft: PropertyName<PaddingLeft>
+inline val PropertyName.Companion.paddingInlineStart: PropertyName<PaddingInlineStart>
+    get() = unsafeCast("padding-inline-start")
 
-        @JsValue("padding-right")
-        val paddingRight: PropertyName<PaddingRight>
+inline val PropertyName.Companion.paddingLeft: PropertyName<PaddingLeft>
+    get() = unsafeCast("padding-left")
 
-        @JsValue("padding-top")
-        val paddingTop: PropertyName<PaddingTop>
+inline val PropertyName.Companion.paddingRight: PropertyName<PaddingRight>
+    get() = unsafeCast("padding-right")
 
-        @JsValue("page")
-        val page: PropertyName<Page>
+inline val PropertyName.Companion.paddingTop: PropertyName<PaddingTop>
+    get() = unsafeCast("padding-top")
 
-        @JsValue("paint-order")
-        val paintOrder: PropertyName<PaintOrder>
+inline val PropertyName.Companion.page: PropertyName<Page>
+    get() = unsafeCast("page")
 
-        @JsValue("path-length")
-        val pathLength: PropertyName<PathLength>
+inline val PropertyName.Companion.paintOrder: PropertyName<PaintOrder>
+    get() = unsafeCast("paint-order")
 
-        @JsValue("perspective")
-        val perspective: PropertyName<Perspective>
+inline val PropertyName.Companion.pathLength: PropertyName<PathLength>
+    get() = unsafeCast("path-length")
 
-        @JsValue("perspective-origin")
-        val perspectiveOrigin: PropertyName<PerspectiveOrigin>
+inline val PropertyName.Companion.perspective: PropertyName<Perspective>
+    get() = unsafeCast("perspective")
 
-        @JsValue("place-content")
-        val placeContent: PropertyName<PlaceContent>
+inline val PropertyName.Companion.perspectiveOrigin: PropertyName<PerspectiveOrigin>
+    get() = unsafeCast("perspective-origin")
 
-        @JsValue("place-items")
-        val placeItems: PropertyName<PlaceItems>
+inline val PropertyName.Companion.placeContent: PropertyName<PlaceContent>
+    get() = unsafeCast("place-content")
 
-        @JsValue("place-self")
-        val placeSelf: PropertyName<PlaceSelf>
+inline val PropertyName.Companion.placeItems: PropertyName<PlaceItems>
+    get() = unsafeCast("place-items")
 
-        @JsValue("pointer-events")
-        val pointerEvents: PropertyName<PointerEvents>
+inline val PropertyName.Companion.placeSelf: PropertyName<PlaceSelf>
+    get() = unsafeCast("place-self")
 
-        @JsValue("position")
-        val position: PropertyName<Position>
+inline val PropertyName.Companion.pointerEvents: PropertyName<PointerEvents>
+    get() = unsafeCast("pointer-events")
 
-        @JsValue("position-anchor")
-        val positionAnchor: PropertyName<PositionAnchor>
+inline val PropertyName.Companion.position: PropertyName<Position>
+    get() = unsafeCast("position")
 
-        @JsValue("position-area")
-        val positionArea: PropertyName<PositionArea>
+inline val PropertyName.Companion.positionAnchor: PropertyName<PositionAnchor>
+    get() = unsafeCast("position-anchor")
 
-        @JsValue("position-try")
-        val positionTry: PropertyName<PositionTry>
+inline val PropertyName.Companion.positionArea: PropertyName<PositionArea>
+    get() = unsafeCast("position-area")
 
-        @JsValue("position-try-fallbacks")
-        val positionTryFallbacks: PropertyName<PositionTryFallbacks>
+inline val PropertyName.Companion.positionTry: PropertyName<PositionTry>
+    get() = unsafeCast("position-try")
 
-        @JsValue("position-try-order")
-        val positionTryOrder: PropertyName<PositionTryOrder>
+inline val PropertyName.Companion.positionTryFallbacks: PropertyName<PositionTryFallbacks>
+    get() = unsafeCast("position-try-fallbacks")
 
-        @JsValue("position-visibility")
-        val positionVisibility: PropertyName<PositionVisibility>
+inline val PropertyName.Companion.positionTryOrder: PropertyName<PositionTryOrder>
+    get() = unsafeCast("position-try-order")
 
-        @JsValue("print-color-adjust")
-        val printColorAdjust: PropertyName<PrintColorAdjust>
+inline val PropertyName.Companion.positionVisibility: PropertyName<PositionVisibility>
+    get() = unsafeCast("position-visibility")
 
-        @JsValue("quotes")
-        val quotes: PropertyName<Quotes>
+inline val PropertyName.Companion.printColorAdjust: PropertyName<PrintColorAdjust>
+    get() = unsafeCast("print-color-adjust")
 
-        @JsValue("r")
-        val r: PropertyName<R>
+inline val PropertyName.Companion.quotes: PropertyName<Quotes>
+    get() = unsafeCast("quotes")
 
-        @JsValue("reading-flow")
-        val readingFlow: PropertyName<ReadingFlow>
+inline val PropertyName.Companion.r: PropertyName<R>
+    get() = unsafeCast("r")
 
-        @JsValue("reading-order")
-        val readingOrder: PropertyName<ReadingOrder>
+inline val PropertyName.Companion.readingFlow: PropertyName<ReadingFlow>
+    get() = unsafeCast("reading-flow")
 
-        @JsValue("resize")
-        val resize: PropertyName<Resize>
+inline val PropertyName.Companion.readingOrder: PropertyName<ReadingOrder>
+    get() = unsafeCast("reading-order")
 
-        @JsValue("right")
-        val right: PropertyName<Right>
+inline val PropertyName.Companion.resize: PropertyName<Resize>
+    get() = unsafeCast("resize")
 
-        @JsValue("rotate")
-        val rotate: PropertyName<Rotate>
+inline val PropertyName.Companion.right: PropertyName<Right>
+    get() = unsafeCast("right")
 
-        @JsValue("row-gap")
-        val rowGap: PropertyName<RowGap>
+inline val PropertyName.Companion.rotate: PropertyName<Rotate>
+    get() = unsafeCast("rotate")
 
-        @JsValue("ruby-align")
-        val rubyAlign: PropertyName<RubyAlign>
+inline val PropertyName.Companion.rowGap: PropertyName<RowGap>
+    get() = unsafeCast("row-gap")
 
-        @JsValue("ruby-merge")
-        val rubyMerge: PropertyName<RubyMerge>
+inline val PropertyName.Companion.rubyAlign: PropertyName<RubyAlign>
+    get() = unsafeCast("ruby-align")
 
-        @JsValue("ruby-overhang")
-        val rubyOverhang: PropertyName<RubyOverhang>
+inline val PropertyName.Companion.rubyMerge: PropertyName<RubyMerge>
+    get() = unsafeCast("ruby-merge")
 
-        @JsValue("ruby-position")
-        val rubyPosition: PropertyName<RubyPosition>
+inline val PropertyName.Companion.rubyOverhang: PropertyName<RubyOverhang>
+    get() = unsafeCast("ruby-overhang")
 
-        @JsValue("rx")
-        val rx: PropertyName<Rx>
+inline val PropertyName.Companion.rubyPosition: PropertyName<RubyPosition>
+    get() = unsafeCast("ruby-position")
 
-        @JsValue("ry")
-        val ry: PropertyName<Ry>
+inline val PropertyName.Companion.rx: PropertyName<Rx>
+    get() = unsafeCast("rx")
 
-        @JsValue("scale")
-        val scale: PropertyName<Scale>
+inline val PropertyName.Companion.ry: PropertyName<Ry>
+    get() = unsafeCast("ry")
 
-        @JsValue("scroll-axis-lock")
-        val scrollAxisLock: PropertyName<ScrollAxisLock>
+inline val PropertyName.Companion.scale: PropertyName<Scale>
+    get() = unsafeCast("scale")
 
-        @JsValue("scroll-behavior")
-        val scrollBehavior: PropertyName<ScrollBehavior>
+inline val PropertyName.Companion.scrollAxisLock: PropertyName<ScrollAxisLock>
+    get() = unsafeCast("scroll-axis-lock")
 
-        @JsValue("scroll-initial-target")
-        val scrollInitialTarget: PropertyName<ScrollInitialTarget>
+inline val PropertyName.Companion.scrollBehavior: PropertyName<ScrollBehavior>
+    get() = unsafeCast("scroll-behavior")
 
-        @JsValue("scroll-margin")
-        val scrollMargin: PropertyName<ScrollMargin>
+inline val PropertyName.Companion.scrollInitialTarget: PropertyName<ScrollInitialTarget>
+    get() = unsafeCast("scroll-initial-target")
 
-        @JsValue("scroll-margin-block")
-        val scrollMarginBlock: PropertyName<ScrollMarginBlock>
+inline val PropertyName.Companion.scrollMargin: PropertyName<ScrollMargin>
+    get() = unsafeCast("scroll-margin")
 
-        @JsValue("scroll-margin-block-end")
-        val scrollMarginBlockEnd: PropertyName<ScrollMarginBlockEnd>
+inline val PropertyName.Companion.scrollMarginBlock: PropertyName<ScrollMarginBlock>
+    get() = unsafeCast("scroll-margin-block")
 
-        @JsValue("scroll-margin-block-start")
-        val scrollMarginBlockStart: PropertyName<ScrollMarginBlockStart>
+inline val PropertyName.Companion.scrollMarginBlockEnd: PropertyName<ScrollMarginBlockEnd>
+    get() = unsafeCast("scroll-margin-block-end")
 
-        @JsValue("scroll-margin-bottom")
-        val scrollMarginBottom: PropertyName<ScrollMarginBottom>
+inline val PropertyName.Companion.scrollMarginBlockStart: PropertyName<ScrollMarginBlockStart>
+    get() = unsafeCast("scroll-margin-block-start")
 
-        @JsValue("scroll-margin-inline")
-        val scrollMarginInline: PropertyName<ScrollMarginInline>
+inline val PropertyName.Companion.scrollMarginBottom: PropertyName<ScrollMarginBottom>
+    get() = unsafeCast("scroll-margin-bottom")
 
-        @JsValue("scroll-margin-inline-end")
-        val scrollMarginInlineEnd: PropertyName<ScrollMarginInlineEnd>
+inline val PropertyName.Companion.scrollMarginInline: PropertyName<ScrollMarginInline>
+    get() = unsafeCast("scroll-margin-inline")
 
-        @JsValue("scroll-margin-inline-start")
-        val scrollMarginInlineStart: PropertyName<ScrollMarginInlineStart>
+inline val PropertyName.Companion.scrollMarginInlineEnd: PropertyName<ScrollMarginInlineEnd>
+    get() = unsafeCast("scroll-margin-inline-end")
 
-        @JsValue("scroll-margin-left")
-        val scrollMarginLeft: PropertyName<ScrollMarginLeft>
+inline val PropertyName.Companion.scrollMarginInlineStart: PropertyName<ScrollMarginInlineStart>
+    get() = unsafeCast("scroll-margin-inline-start")
 
-        @JsValue("scroll-margin-right")
-        val scrollMarginRight: PropertyName<ScrollMarginRight>
+inline val PropertyName.Companion.scrollMarginLeft: PropertyName<ScrollMarginLeft>
+    get() = unsafeCast("scroll-margin-left")
 
-        @JsValue("scroll-margin-top")
-        val scrollMarginTop: PropertyName<ScrollMarginTop>
+inline val PropertyName.Companion.scrollMarginRight: PropertyName<ScrollMarginRight>
+    get() = unsafeCast("scroll-margin-right")
 
-        @JsValue("scroll-marker-group")
-        val scrollMarkerGroup: PropertyName<ScrollMarkerGroup>
+inline val PropertyName.Companion.scrollMarginTop: PropertyName<ScrollMarginTop>
+    get() = unsafeCast("scroll-margin-top")
 
-        @JsValue("scroll-padding")
-        val scrollPadding: PropertyName<ScrollPadding>
+inline val PropertyName.Companion.scrollMarkerGroup: PropertyName<ScrollMarkerGroup>
+    get() = unsafeCast("scroll-marker-group")
 
-        @JsValue("scroll-padding-block")
-        val scrollPaddingBlock: PropertyName<ScrollPaddingBlock>
+inline val PropertyName.Companion.scrollPadding: PropertyName<ScrollPadding>
+    get() = unsafeCast("scroll-padding")
 
-        @JsValue("scroll-padding-block-end")
-        val scrollPaddingBlockEnd: PropertyName<ScrollPaddingBlockEnd>
+inline val PropertyName.Companion.scrollPaddingBlock: PropertyName<ScrollPaddingBlock>
+    get() = unsafeCast("scroll-padding-block")
 
-        @JsValue("scroll-padding-block-start")
-        val scrollPaddingBlockStart: PropertyName<ScrollPaddingBlockStart>
+inline val PropertyName.Companion.scrollPaddingBlockEnd: PropertyName<ScrollPaddingBlockEnd>
+    get() = unsafeCast("scroll-padding-block-end")
 
-        @JsValue("scroll-padding-bottom")
-        val scrollPaddingBottom: PropertyName<ScrollPaddingBottom>
+inline val PropertyName.Companion.scrollPaddingBlockStart: PropertyName<ScrollPaddingBlockStart>
+    get() = unsafeCast("scroll-padding-block-start")
 
-        @JsValue("scroll-padding-inline")
-        val scrollPaddingInline: PropertyName<ScrollPaddingInline>
+inline val PropertyName.Companion.scrollPaddingBottom: PropertyName<ScrollPaddingBottom>
+    get() = unsafeCast("scroll-padding-bottom")
 
-        @JsValue("scroll-padding-inline-end")
-        val scrollPaddingInlineEnd: PropertyName<ScrollPaddingInlineEnd>
+inline val PropertyName.Companion.scrollPaddingInline: PropertyName<ScrollPaddingInline>
+    get() = unsafeCast("scroll-padding-inline")
 
-        @JsValue("scroll-padding-inline-start")
-        val scrollPaddingInlineStart: PropertyName<ScrollPaddingInlineStart>
+inline val PropertyName.Companion.scrollPaddingInlineEnd: PropertyName<ScrollPaddingInlineEnd>
+    get() = unsafeCast("scroll-padding-inline-end")
 
-        @JsValue("scroll-padding-left")
-        val scrollPaddingLeft: PropertyName<ScrollPaddingLeft>
+inline val PropertyName.Companion.scrollPaddingInlineStart: PropertyName<ScrollPaddingInlineStart>
+    get() = unsafeCast("scroll-padding-inline-start")
 
-        @JsValue("scroll-padding-right")
-        val scrollPaddingRight: PropertyName<ScrollPaddingRight>
+inline val PropertyName.Companion.scrollPaddingLeft: PropertyName<ScrollPaddingLeft>
+    get() = unsafeCast("scroll-padding-left")
 
-        @JsValue("scroll-padding-top")
-        val scrollPaddingTop: PropertyName<ScrollPaddingTop>
+inline val PropertyName.Companion.scrollPaddingRight: PropertyName<ScrollPaddingRight>
+    get() = unsafeCast("scroll-padding-right")
 
-        @JsValue("scroll-snap-align")
-        val scrollSnapAlign: PropertyName<ScrollSnapAlign>
+inline val PropertyName.Companion.scrollPaddingTop: PropertyName<ScrollPaddingTop>
+    get() = unsafeCast("scroll-padding-top")
 
-        @JsValue("scroll-snap-margin")
-        val scrollSnapMargin: PropertyName<ScrollMargin>
+inline val PropertyName.Companion.scrollSnapAlign: PropertyName<ScrollSnapAlign>
+    get() = unsafeCast("scroll-snap-align")
 
-        @JsValue("scroll-snap-margin-bottom")
-        val scrollSnapMarginBottom: PropertyName<ScrollMarginBottom>
+inline val PropertyName.Companion.scrollSnapMargin: PropertyName<ScrollMargin>
+    get() = unsafeCast("scroll-snap-margin")
 
-        @JsValue("scroll-snap-margin-left")
-        val scrollSnapMarginLeft: PropertyName<ScrollMarginLeft>
+inline val PropertyName.Companion.scrollSnapMarginBottom: PropertyName<ScrollMarginBottom>
+    get() = unsafeCast("scroll-snap-margin-bottom")
 
-        @JsValue("scroll-snap-margin-right")
-        val scrollSnapMarginRight: PropertyName<ScrollMarginRight>
+inline val PropertyName.Companion.scrollSnapMarginLeft: PropertyName<ScrollMarginLeft>
+    get() = unsafeCast("scroll-snap-margin-left")
 
-        @JsValue("scroll-snap-margin-top")
-        val scrollSnapMarginTop: PropertyName<ScrollMarginTop>
+inline val PropertyName.Companion.scrollSnapMarginRight: PropertyName<ScrollMarginRight>
+    get() = unsafeCast("scroll-snap-margin-right")
 
-        @JsValue("scroll-snap-stop")
-        val scrollSnapStop: PropertyName<ScrollSnapStop>
+inline val PropertyName.Companion.scrollSnapMarginTop: PropertyName<ScrollMarginTop>
+    get() = unsafeCast("scroll-snap-margin-top")
 
-        @JsValue("scroll-snap-type")
-        val scrollSnapType: PropertyName<ScrollSnapType>
+inline val PropertyName.Companion.scrollSnapStop: PropertyName<ScrollSnapStop>
+    get() = unsafeCast("scroll-snap-stop")
 
-        @JsValue("scroll-target-group")
-        val scrollTargetGroup: PropertyName<ScrollTargetGroup>
+inline val PropertyName.Companion.scrollSnapType: PropertyName<ScrollSnapType>
+    get() = unsafeCast("scroll-snap-type")
 
-        @JsValue("scroll-timeline")
-        val scrollTimeline: PropertyName<ScrollTimeline>
+inline val PropertyName.Companion.scrollTargetGroup: PropertyName<ScrollTargetGroup>
+    get() = unsafeCast("scroll-target-group")
 
-        @JsValue("scroll-timeline-axis")
-        val scrollTimelineAxis: PropertyName<ScrollTimelineAxis>
+inline val PropertyName.Companion.scrollTimeline: PropertyName<ScrollTimeline>
+    get() = unsafeCast("scroll-timeline")
 
-        @JsValue("scroll-timeline-name")
-        val scrollTimelineName: PropertyName<ScrollTimelineName>
+inline val PropertyName.Companion.scrollTimelineAxis: PropertyName<ScrollTimelineAxis>
+    get() = unsafeCast("scroll-timeline-axis")
 
-        @JsValue("scrollbar-color")
-        val scrollbarColor: PropertyName<ScrollbarColor>
+inline val PropertyName.Companion.scrollTimelineName: PropertyName<ScrollTimelineName>
+    get() = unsafeCast("scroll-timeline-name")
 
-        @JsValue("scrollbar-gutter")
-        val scrollbarGutter: PropertyName<ScrollbarGutter>
+inline val PropertyName.Companion.scrollbarColor: PropertyName<ScrollbarColor>
+    get() = unsafeCast("scrollbar-color")
 
-        @JsValue("scrollbar-width")
-        val scrollbarWidth: PropertyName<ScrollbarWidth>
+inline val PropertyName.Companion.scrollbarGutter: PropertyName<ScrollbarGutter>
+    get() = unsafeCast("scrollbar-gutter")
 
-        @JsValue("shape-image-threshold")
-        val shapeImageThreshold: PropertyName<ShapeImageThreshold>
+inline val PropertyName.Companion.scrollbarWidth: PropertyName<ScrollbarWidth>
+    get() = unsafeCast("scrollbar-width")
 
-        @JsValue("shape-margin")
-        val shapeMargin: PropertyName<ShapeMargin>
+inline val PropertyName.Companion.shapeImageThreshold: PropertyName<ShapeImageThreshold>
+    get() = unsafeCast("shape-image-threshold")
 
-        @JsValue("shape-outside")
-        val shapeOutside: PropertyName<ShapeOutside>
+inline val PropertyName.Companion.shapeMargin: PropertyName<ShapeMargin>
+    get() = unsafeCast("shape-margin")
 
-        @JsValue("shape-rendering")
-        val shapeRendering: PropertyName<ShapeRendering>
+inline val PropertyName.Companion.shapeOutside: PropertyName<ShapeOutside>
+    get() = unsafeCast("shape-outside")
 
-        @JsValue("speak-as")
-        val speakAs: PropertyName<SpeakAs>
+inline val PropertyName.Companion.shapeRendering: PropertyName<ShapeRendering>
+    get() = unsafeCast("shape-rendering")
 
-        @JsValue("stop-color")
-        val stopColor: PropertyName<StopColor>
+inline val PropertyName.Companion.speakAs: PropertyName<SpeakAs>
+    get() = unsafeCast("speak-as")
 
-        @JsValue("stop-opacity")
-        val stopOpacity: PropertyName<StopOpacity>
+inline val PropertyName.Companion.stopColor: PropertyName<StopColor>
+    get() = unsafeCast("stop-color")
 
-        @JsValue("stroke")
-        val stroke: PropertyName<Stroke>
+inline val PropertyName.Companion.stopOpacity: PropertyName<StopOpacity>
+    get() = unsafeCast("stop-opacity")
 
-        @JsValue("stroke-color")
-        val strokeColor: PropertyName<StrokeColor>
+inline val PropertyName.Companion.stroke: PropertyName<Stroke>
+    get() = unsafeCast("stroke")
 
-        @JsValue("stroke-dasharray")
-        val strokeDasharray: PropertyName<StrokeDasharray>
+inline val PropertyName.Companion.strokeColor: PropertyName<StrokeColor>
+    get() = unsafeCast("stroke-color")
 
-        @JsValue("stroke-dashoffset")
-        val strokeDashoffset: PropertyName<StrokeDashoffset>
+inline val PropertyName.Companion.strokeDasharray: PropertyName<StrokeDasharray>
+    get() = unsafeCast("stroke-dasharray")
 
-        @JsValue("stroke-linecap")
-        val strokeLinecap: PropertyName<StrokeLinecap>
+inline val PropertyName.Companion.strokeDashoffset: PropertyName<StrokeDashoffset>
+    get() = unsafeCast("stroke-dashoffset")
 
-        @JsValue("stroke-linejoin")
-        val strokeLinejoin: PropertyName<StrokeLinejoin>
+inline val PropertyName.Companion.strokeLinecap: PropertyName<StrokeLinecap>
+    get() = unsafeCast("stroke-linecap")
 
-        @JsValue("stroke-miterlimit")
-        val strokeMiterlimit: PropertyName<StrokeMiterlimit>
+inline val PropertyName.Companion.strokeLinejoin: PropertyName<StrokeLinejoin>
+    get() = unsafeCast("stroke-linejoin")
 
-        @JsValue("stroke-opacity")
-        val strokeOpacity: PropertyName<StrokeOpacity>
+inline val PropertyName.Companion.strokeMiterlimit: PropertyName<StrokeMiterlimit>
+    get() = unsafeCast("stroke-miterlimit")
 
-        @JsValue("stroke-width")
-        val strokeWidth: PropertyName<StrokeWidth>
+inline val PropertyName.Companion.strokeOpacity: PropertyName<StrokeOpacity>
+    get() = unsafeCast("stroke-opacity")
 
-        @JsValue("tab-size")
-        val tabSize: PropertyName<TabSize>
+inline val PropertyName.Companion.strokeWidth: PropertyName<StrokeWidth>
+    get() = unsafeCast("stroke-width")
 
-        @JsValue("table-layout")
-        val tableLayout: PropertyName<TableLayout>
+inline val PropertyName.Companion.tabSize: PropertyName<TabSize>
+    get() = unsafeCast("tab-size")
 
-        @JsValue("text-align")
-        val textAlign: PropertyName<TextAlign>
+inline val PropertyName.Companion.tableLayout: PropertyName<TableLayout>
+    get() = unsafeCast("table-layout")
 
-        @JsValue("text-align-last")
-        val textAlignLast: PropertyName<TextAlignLast>
+inline val PropertyName.Companion.textAlign: PropertyName<TextAlign>
+    get() = unsafeCast("text-align")
 
-        @JsValue("text-anchor")
-        val textAnchor: PropertyName<TextAnchor>
+inline val PropertyName.Companion.textAlignLast: PropertyName<TextAlignLast>
+    get() = unsafeCast("text-align-last")
 
-        @JsValue("text-autospace")
-        val textAutospace: PropertyName<TextAutospace>
+inline val PropertyName.Companion.textAnchor: PropertyName<TextAnchor>
+    get() = unsafeCast("text-anchor")
 
-        @JsValue("text-box")
-        val textBox: PropertyName<TextBox>
+inline val PropertyName.Companion.textAutospace: PropertyName<TextAutospace>
+    get() = unsafeCast("text-autospace")
 
-        @JsValue("text-box-edge")
-        val textBoxEdge: PropertyName<TextBoxEdge>
+inline val PropertyName.Companion.textBox: PropertyName<TextBox>
+    get() = unsafeCast("text-box")
 
-        @JsValue("text-box-trim")
-        val textBoxTrim: PropertyName<TextBoxTrim>
+inline val PropertyName.Companion.textBoxEdge: PropertyName<TextBoxEdge>
+    get() = unsafeCast("text-box-edge")
 
-        @JsValue("text-combine-upright")
-        val textCombineUpright: PropertyName<TextCombineUpright>
+inline val PropertyName.Companion.textBoxTrim: PropertyName<TextBoxTrim>
+    get() = unsafeCast("text-box-trim")
 
-        @JsValue("text-decoration")
-        val textDecoration: PropertyName<TextDecoration>
+inline val PropertyName.Companion.textCombineUpright: PropertyName<TextCombineUpright>
+    get() = unsafeCast("text-combine-upright")
 
-        @JsValue("text-decoration-color")
-        val textDecorationColor: PropertyName<TextDecorationColor>
+inline val PropertyName.Companion.textDecoration: PropertyName<TextDecoration>
+    get() = unsafeCast("text-decoration")
 
-        @JsValue("text-decoration-inset")
-        val textDecorationInset: PropertyName<TextDecorationInset>
+inline val PropertyName.Companion.textDecorationColor: PropertyName<TextDecorationColor>
+    get() = unsafeCast("text-decoration-color")
 
-        @JsValue("text-decoration-line")
-        val textDecorationLine: PropertyName<TextDecorationLine>
+inline val PropertyName.Companion.textDecorationInset: PropertyName<TextDecorationInset>
+    get() = unsafeCast("text-decoration-inset")
 
-        @JsValue("text-decoration-skip-ink")
-        val textDecorationSkipInk: PropertyName<TextDecorationSkipInk>
+inline val PropertyName.Companion.textDecorationLine: PropertyName<TextDecorationLine>
+    get() = unsafeCast("text-decoration-line")
 
-        @JsValue("text-decoration-style")
-        val textDecorationStyle: PropertyName<TextDecorationStyle>
+inline val PropertyName.Companion.textDecorationSkipInk: PropertyName<TextDecorationSkipInk>
+    get() = unsafeCast("text-decoration-skip-ink")
 
-        @JsValue("text-decoration-thickness")
-        val textDecorationThickness: PropertyName<TextDecorationThickness>
+inline val PropertyName.Companion.textDecorationStyle: PropertyName<TextDecorationStyle>
+    get() = unsafeCast("text-decoration-style")
 
-        @JsValue("text-emphasis")
-        val textEmphasis: PropertyName<TextEmphasis>
+inline val PropertyName.Companion.textDecorationThickness: PropertyName<TextDecorationThickness>
+    get() = unsafeCast("text-decoration-thickness")
 
-        @JsValue("text-emphasis-color")
-        val textEmphasisColor: PropertyName<TextEmphasisColor>
+inline val PropertyName.Companion.textEmphasis: PropertyName<TextEmphasis>
+    get() = unsafeCast("text-emphasis")
 
-        @JsValue("text-emphasis-position")
-        val textEmphasisPosition: PropertyName<TextEmphasisPosition>
+inline val PropertyName.Companion.textEmphasisColor: PropertyName<TextEmphasisColor>
+    get() = unsafeCast("text-emphasis-color")
 
-        @JsValue("text-emphasis-style")
-        val textEmphasisStyle: PropertyName<TextEmphasisStyle>
+inline val PropertyName.Companion.textEmphasisPosition: PropertyName<TextEmphasisPosition>
+    get() = unsafeCast("text-emphasis-position")
 
-        @JsValue("text-fit")
-        val textFit: PropertyName<TextFit>
+inline val PropertyName.Companion.textEmphasisStyle: PropertyName<TextEmphasisStyle>
+    get() = unsafeCast("text-emphasis-style")
 
-        @JsValue("text-indent")
-        val textIndent: PropertyName<TextIndent>
+inline val PropertyName.Companion.textFit: PropertyName<TextFit>
+    get() = unsafeCast("text-fit")
 
-        @JsValue("text-justify")
-        val textJustify: PropertyName<TextJustify>
+inline val PropertyName.Companion.textIndent: PropertyName<TextIndent>
+    get() = unsafeCast("text-indent")
 
-        @JsValue("text-orientation")
-        val textOrientation: PropertyName<TextOrientation>
+inline val PropertyName.Companion.textJustify: PropertyName<TextJustify>
+    get() = unsafeCast("text-justify")
 
-        @JsValue("text-overflow")
-        val textOverflow: PropertyName<TextOverflow>
+inline val PropertyName.Companion.textOrientation: PropertyName<TextOrientation>
+    get() = unsafeCast("text-orientation")
 
-        @JsValue("text-rendering")
-        val textRendering: PropertyName<TextRendering>
+inline val PropertyName.Companion.textOverflow: PropertyName<TextOverflow>
+    get() = unsafeCast("text-overflow")
 
-        @JsValue("text-shadow")
-        val textShadow: PropertyName<TextShadow>
+inline val PropertyName.Companion.textRendering: PropertyName<TextRendering>
+    get() = unsafeCast("text-rendering")
 
-        @JsValue("text-size-adjust")
-        val textSizeAdjust: PropertyName<TextSizeAdjust>
+inline val PropertyName.Companion.textShadow: PropertyName<TextShadow>
+    get() = unsafeCast("text-shadow")
 
-        @JsValue("text-spacing-trim")
-        val textSpacingTrim: PropertyName<TextSpacingTrim>
+inline val PropertyName.Companion.textSizeAdjust: PropertyName<TextSizeAdjust>
+    get() = unsafeCast("text-size-adjust")
 
-        @JsValue("text-transform")
-        val textTransform: PropertyName<TextTransform>
+inline val PropertyName.Companion.textSpacingTrim: PropertyName<TextSpacingTrim>
+    get() = unsafeCast("text-spacing-trim")
 
-        @JsValue("text-underline-offset")
-        val textUnderlineOffset: PropertyName<TextUnderlineOffset>
+inline val PropertyName.Companion.textTransform: PropertyName<TextTransform>
+    get() = unsafeCast("text-transform")
 
-        @JsValue("text-underline-position")
-        val textUnderlinePosition: PropertyName<TextUnderlinePosition>
+inline val PropertyName.Companion.textUnderlineOffset: PropertyName<TextUnderlineOffset>
+    get() = unsafeCast("text-underline-offset")
 
-        @JsValue("text-wrap")
-        val textWrap: PropertyName<TextWrap>
+inline val PropertyName.Companion.textUnderlinePosition: PropertyName<TextUnderlinePosition>
+    get() = unsafeCast("text-underline-position")
 
-        @JsValue("text-wrap-mode")
-        val textWrapMode: PropertyName<TextWrapMode>
+inline val PropertyName.Companion.textWrap: PropertyName<TextWrap>
+    get() = unsafeCast("text-wrap")
 
-        @JsValue("text-wrap-style")
-        val textWrapStyle: PropertyName<TextWrapStyle>
+inline val PropertyName.Companion.textWrapMode: PropertyName<TextWrapMode>
+    get() = unsafeCast("text-wrap-mode")
 
-        @JsValue("timeline-scope")
-        val timelineScope: PropertyName<TimelineScope>
+inline val PropertyName.Companion.textWrapStyle: PropertyName<TextWrapStyle>
+    get() = unsafeCast("text-wrap-style")
 
-        @JsValue("timeline-trigger")
-        val timelineTrigger: PropertyName<TimelineTrigger>
+inline val PropertyName.Companion.timelineScope: PropertyName<TimelineScope>
+    get() = unsafeCast("timeline-scope")
 
-        @JsValue("timeline-trigger-activation-range")
-        val timelineTriggerActivationRange: PropertyName<TimelineTriggerActivationRange>
+inline val PropertyName.Companion.timelineTrigger: PropertyName<TimelineTrigger>
+    get() = unsafeCast("timeline-trigger")
 
-        @JsValue("timeline-trigger-activation-range-end")
-        val timelineTriggerActivationRangeEnd: PropertyName<TimelineTriggerActivationRangeEnd>
+inline val PropertyName.Companion.timelineTriggerActivationRange: PropertyName<TimelineTriggerActivationRange>
+    get() = unsafeCast("timeline-trigger-activation-range")
 
-        @JsValue("timeline-trigger-activation-range-start")
-        val timelineTriggerActivationRangeStart: PropertyName<TimelineTriggerActivationRangeStart>
+inline val PropertyName.Companion.timelineTriggerActivationRangeEnd: PropertyName<TimelineTriggerActivationRangeEnd>
+    get() = unsafeCast("timeline-trigger-activation-range-end")
 
-        @JsValue("timeline-trigger-active-range")
-        val timelineTriggerActiveRange: PropertyName<TimelineTriggerActiveRange>
+inline val PropertyName.Companion.timelineTriggerActivationRangeStart: PropertyName<TimelineTriggerActivationRangeStart>
+    get() = unsafeCast("timeline-trigger-activation-range-start")
 
-        @JsValue("timeline-trigger-active-range-end")
-        val timelineTriggerActiveRangeEnd: PropertyName<TimelineTriggerActiveRangeEnd>
+inline val PropertyName.Companion.timelineTriggerActiveRange: PropertyName<TimelineTriggerActiveRange>
+    get() = unsafeCast("timeline-trigger-active-range")
 
-        @JsValue("timeline-trigger-active-range-start")
-        val timelineTriggerActiveRangeStart: PropertyName<TimelineTriggerActiveRangeStart>
+inline val PropertyName.Companion.timelineTriggerActiveRangeEnd: PropertyName<TimelineTriggerActiveRangeEnd>
+    get() = unsafeCast("timeline-trigger-active-range-end")
 
-        @JsValue("timeline-trigger-name")
-        val timelineTriggerName: PropertyName<TimelineTriggerName>
+inline val PropertyName.Companion.timelineTriggerActiveRangeStart: PropertyName<TimelineTriggerActiveRangeStart>
+    get() = unsafeCast("timeline-trigger-active-range-start")
 
-        @JsValue("timeline-trigger-source")
-        val timelineTriggerSource: PropertyName<TimelineTriggerSource>
+inline val PropertyName.Companion.timelineTriggerName: PropertyName<TimelineTriggerName>
+    get() = unsafeCast("timeline-trigger-name")
 
-        @JsValue("top")
-        val top: PropertyName<Top>
+inline val PropertyName.Companion.timelineTriggerSource: PropertyName<TimelineTriggerSource>
+    get() = unsafeCast("timeline-trigger-source")
 
-        @JsValue("touch-action")
-        val touchAction: PropertyName<TouchAction>
+inline val PropertyName.Companion.top: PropertyName<Top>
+    get() = unsafeCast("top")
 
-        @JsValue("transform")
-        val transform: PropertyName<Transform>
+inline val PropertyName.Companion.touchAction: PropertyName<TouchAction>
+    get() = unsafeCast("touch-action")
 
-        @JsValue("transform-box")
-        val transformBox: PropertyName<TransformBox>
+inline val PropertyName.Companion.transform: PropertyName<Transform>
+    get() = unsafeCast("transform")
 
-        @JsValue("transform-origin")
-        val transformOrigin: PropertyName<TransformOrigin>
+inline val PropertyName.Companion.transformBox: PropertyName<TransformBox>
+    get() = unsafeCast("transform-box")
 
-        @JsValue("transform-style")
-        val transformStyle: PropertyName<TransformStyle>
+inline val PropertyName.Companion.transformOrigin: PropertyName<TransformOrigin>
+    get() = unsafeCast("transform-origin")
 
-        @JsValue("transition")
-        val transition: PropertyName<Transition>
+inline val PropertyName.Companion.transformStyle: PropertyName<TransformStyle>
+    get() = unsafeCast("transform-style")
 
-        @JsValue("transition-behavior")
-        val transitionBehavior: PropertyName<TransitionBehavior>
+inline val PropertyName.Companion.transition: PropertyName<Transition>
+    get() = unsafeCast("transition")
 
-        @JsValue("transition-delay")
-        val transitionDelay: PropertyName<TransitionDelay>
+inline val PropertyName.Companion.transitionBehavior: PropertyName<TransitionBehavior>
+    get() = unsafeCast("transition-behavior")
 
-        @JsValue("transition-duration")
-        val transitionDuration: PropertyName<TransitionDuration>
+inline val PropertyName.Companion.transitionDelay: PropertyName<TransitionDelay>
+    get() = unsafeCast("transition-delay")
 
-        @JsValue("transition-property")
-        val transitionProperty: PropertyName<TransitionProperty>
+inline val PropertyName.Companion.transitionDuration: PropertyName<TransitionDuration>
+    get() = unsafeCast("transition-duration")
 
-        @JsValue("transition-timing-function")
-        val transitionTimingFunction: PropertyName<TransitionTimingFunction>
+inline val PropertyName.Companion.transitionProperty: PropertyName<TransitionProperty>
+    get() = unsafeCast("transition-property")
 
-        @JsValue("translate")
-        val translate: PropertyName<Translate>
+inline val PropertyName.Companion.transitionTimingFunction: PropertyName<TransitionTimingFunction>
+    get() = unsafeCast("transition-timing-function")
 
-        @JsValue("trigger-scope")
-        val triggerScope: PropertyName<TriggerScope>
+inline val PropertyName.Companion.translate: PropertyName<Translate>
+    get() = unsafeCast("translate")
 
-        @JsValue("unicode-bidi")
-        val unicodeBidi: PropertyName<UnicodeBidi>
+inline val PropertyName.Companion.triggerScope: PropertyName<TriggerScope>
+    get() = unsafeCast("trigger-scope")
 
-        @JsValue("user-select")
-        val userSelect: PropertyName<UserSelect>
+inline val PropertyName.Companion.unicodeBidi: PropertyName<UnicodeBidi>
+    get() = unsafeCast("unicode-bidi")
 
-        @JsValue("vector-effect")
-        val vectorEffect: PropertyName<VectorEffect>
+inline val PropertyName.Companion.userSelect: PropertyName<UserSelect>
+    get() = unsafeCast("user-select")
 
-        @JsValue("vertical-align")
-        val verticalAlign: PropertyName<VerticalAlign>
+inline val PropertyName.Companion.vectorEffect: PropertyName<VectorEffect>
+    get() = unsafeCast("vector-effect")
 
-        @JsValue("view-timeline")
-        val viewTimeline: PropertyName<ViewTimeline>
+inline val PropertyName.Companion.verticalAlign: PropertyName<VerticalAlign>
+    get() = unsafeCast("vertical-align")
 
-        @JsValue("view-timeline-axis")
-        val viewTimelineAxis: PropertyName<ViewTimelineAxis>
+inline val PropertyName.Companion.viewTimeline: PropertyName<ViewTimeline>
+    get() = unsafeCast("view-timeline")
 
-        @JsValue("view-timeline-inset")
-        val viewTimelineInset: PropertyName<ViewTimelineInset>
+inline val PropertyName.Companion.viewTimelineAxis: PropertyName<ViewTimelineAxis>
+    get() = unsafeCast("view-timeline-axis")
 
-        @JsValue("view-timeline-name")
-        val viewTimelineName: PropertyName<ViewTimelineName>
+inline val PropertyName.Companion.viewTimelineInset: PropertyName<ViewTimelineInset>
+    get() = unsafeCast("view-timeline-inset")
 
-        @JsValue("view-transition-class")
-        val viewTransitionClass: PropertyName<ViewTransitionClass>
+inline val PropertyName.Companion.viewTimelineName: PropertyName<ViewTimelineName>
+    get() = unsafeCast("view-timeline-name")
 
-        @JsValue("view-transition-name")
-        val viewTransitionName: PropertyName<ViewTransitionName>
+inline val PropertyName.Companion.viewTransitionClass: PropertyName<ViewTransitionClass>
+    get() = unsafeCast("view-transition-class")
 
-        @JsValue("view-transition-scope")
-        val viewTransitionScope: PropertyName<ViewTransitionScope>
+inline val PropertyName.Companion.viewTransitionName: PropertyName<ViewTransitionName>
+    get() = unsafeCast("view-transition-name")
 
-        @JsValue("visibility")
-        val visibility: PropertyName<Visibility>
+inline val PropertyName.Companion.viewTransitionScope: PropertyName<ViewTransitionScope>
+    get() = unsafeCast("view-transition-scope")
 
-        @JsValue("white-space")
-        val whiteSpace: PropertyName<WhiteSpace>
+inline val PropertyName.Companion.visibility: PropertyName<Visibility>
+    get() = unsafeCast("visibility")
 
-        @JsValue("white-space-collapse")
-        val whiteSpaceCollapse: PropertyName<WhiteSpaceCollapse>
+inline val PropertyName.Companion.whiteSpace: PropertyName<WhiteSpace>
+    get() = unsafeCast("white-space")
 
-        @JsValue("widows")
-        val widows: PropertyName<Widows>
+inline val PropertyName.Companion.whiteSpaceCollapse: PropertyName<WhiteSpaceCollapse>
+    get() = unsafeCast("white-space-collapse")
 
-        @JsValue("width")
-        val width: PropertyName<Width>
+inline val PropertyName.Companion.widows: PropertyName<Widows>
+    get() = unsafeCast("widows")
 
-        @JsValue("will-change")
-        val willChange: PropertyName<WillChange>
+inline val PropertyName.Companion.width: PropertyName<Width>
+    get() = unsafeCast("width")
 
-        @JsValue("window-drag")
-        val windowDrag: PropertyName<WindowDrag>
+inline val PropertyName.Companion.willChange: PropertyName<WillChange>
+    get() = unsafeCast("will-change")
 
-        @JsValue("word-break")
-        val wordBreak: PropertyName<WordBreak>
+inline val PropertyName.Companion.windowDrag: PropertyName<WindowDrag>
+    get() = unsafeCast("window-drag")
 
-        @JsValue("word-spacing")
-        val wordSpacing: PropertyName<WordSpacing>
+inline val PropertyName.Companion.wordBreak: PropertyName<WordBreak>
+    get() = unsafeCast("word-break")
 
-        @JsValue("word-wrap")
-        val wordWrap: PropertyName<WordWrap>
+inline val PropertyName.Companion.wordSpacing: PropertyName<WordSpacing>
+    get() = unsafeCast("word-spacing")
 
-        @JsValue("writing-mode")
-        val writingMode: PropertyName<WritingMode>
+inline val PropertyName.Companion.wordWrap: PropertyName<WordWrap>
+    get() = unsafeCast("word-wrap")
 
-        @JsValue("x")
-        val x: PropertyName<X>
+inline val PropertyName.Companion.writingMode: PropertyName<WritingMode>
+    get() = unsafeCast("writing-mode")
 
-        @JsValue("y")
-        val y: PropertyName<Y>
+inline val PropertyName.Companion.x: PropertyName<X>
+    get() = unsafeCast("x")
 
-        @JsValue("z-index")
-        val zIndex: PropertyName<ZIndex>
+inline val PropertyName.Companion.y: PropertyName<Y>
+    get() = unsafeCast("y")
 
-        @JsValue("zoom")
-        val zoom: PropertyName<Zoom>
-    }
-}
+inline val PropertyName.Companion.zIndex: PropertyName<ZIndex>
+    get() = unsafeCast("z-index")
+
+inline val PropertyName.Companion.zoom: PropertyName<Zoom>
+    get() = unsafeCast("zoom")
