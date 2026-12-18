@@ -5,10 +5,7 @@ import example.theme.Theme
 import react.FC
 import react.dom.html.ReactHTML.a
 import react.dom.html.ReactHTML.div
-import web.cssom.FontWeight
-import web.cssom.Overflow
-import web.cssom.Padding
-import web.cssom.px
+import web.cssom.*
 
 val Header = FC {
     div {

@@ -16,10 +16,6 @@ import react.dom.html.ReactHTML.tr
 import tanstack.react.table.renderCell
 import tanstack.react.table.renderHeader
 import web.cssom.*
-import web.cssom.Auto.Companion.auto
-import web.cssom.LineStyle.Companion.solid
-import web.cssom.None.Companion.none
-import web.cssom.Normal.Companion.normal
 
 internal external interface SimpleTableProps<D : Any> : PropsWithValue<TableInstance<D>> {
     var onRowClick: (value: D) -> Unit
@@ -38,7 +34,7 @@ private fun <D : Any> ChildrenBuilder.SimpleTable(props: SimpleTableProps<D>) {
             borderSpacing = 0.px
             borderCollapse = BorderCollapse.collapse
             whiteSpace = WhiteSpace.nowrap
-            border = Border(2.px, solid, Theme.Stroke.Gray)
+            border = Border(2.px, LineStyle.solid, Theme.Stroke.Gray)
             margin = auto
         }
 
@@ -60,8 +56,8 @@ private fun <D : Any> ChildrenBuilder.SimpleTable(props: SimpleTableProps<D>) {
                             css {
                                 fontWeight = normal
                                 padding = Padding(4.px, 12.px)
-                                borderRight = Border(1.px, solid, Theme.Stroke.Gray)
-                                borderBottom = Border(1.px, solid, Theme.Stroke.Gray)
+                                borderRight = Border(1.px, LineStyle.solid, Theme.Stroke.Gray)
+                                borderBottom = Border(1.px, LineStyle.solid, Theme.Stroke.Gray)
 
                                 `:last-child` {
                                     borderRight = none
@@ -89,7 +85,7 @@ private fun <D : Any> ChildrenBuilder.SimpleTable(props: SimpleTableProps<D>) {
                     css {
                         fontSize = 16.px
                         cursor = Cursor.pointer
-                        borderBottom = Border(1.px, solid, Theme.Stroke.LightGray)
+                        borderBottom = Border(1.px, LineStyle.solid, Theme.Stroke.LightGray)
 
                         `:hover` {
                             backgroundColor = Theme.Background.Gray

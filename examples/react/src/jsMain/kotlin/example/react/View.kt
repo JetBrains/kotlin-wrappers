@@ -11,6 +11,7 @@ import react.dom.html.ReactHTML.span
 import react.useEffect
 import react.useState
 import web.cssom.Display
+import web.cssom.flex
 import web.cssom.px
 
 internal val View = FC {

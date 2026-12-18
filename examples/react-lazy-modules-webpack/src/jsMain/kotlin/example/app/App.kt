@@ -8,6 +8,7 @@ import react.FC
 import react.Suspense
 import react.dom.html.ReactHTML.div
 import web.cssom.Display
+import web.cssom.grid
 
 val App = FC {
     div {

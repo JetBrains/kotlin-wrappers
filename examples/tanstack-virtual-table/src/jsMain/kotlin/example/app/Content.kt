@@ -5,9 +5,7 @@ import example.components.LoadingIndicator
 import example.table.PhotoTable
 import react.FC
 import react.dom.html.ReactHTML.div
-import web.cssom.Display
-import web.cssom.GridAutoFlow
-import web.cssom.px
+import web.cssom.*
 
 val Content = FC {
     val loading = useIsLoading()

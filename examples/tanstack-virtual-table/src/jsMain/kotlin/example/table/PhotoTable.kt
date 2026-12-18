@@ -14,9 +14,6 @@ import react.dom.html.ReactHTML.th
 import react.dom.html.ReactHTML.thead
 import react.dom.html.ReactHTML.tr
 import web.cssom.*
-import web.cssom.Auto.Companion.auto
-import web.cssom.LineStyle.Companion.solid
-import web.cssom.Normal.Companion.normal
 
 internal val PhotoTable = FC {
     val table = usePhotoTable()
@@ -34,7 +31,7 @@ private val Table = TableBase.styled {
     borderSpacing = 0.px
     borderCollapse = BorderCollapse.collapse
     whiteSpace = WhiteSpace.nowrap
-    border = Border(2.px, solid, Theme.Stroke.Gray)
+    border = Border(2.px, LineStyle.solid, Theme.Stroke.Gray)
     margin = auto
 
     thead {
@@ -46,11 +43,11 @@ private val Table = TableBase.styled {
             th {
                 fontWeight = normal
                 padding = Padding(4.px, 12.px)
-                borderRight = Border(1.px, solid, Theme.Stroke.Gray)
-                borderBottom = Border(1.px, solid, Theme.Stroke.Gray)
+                borderRight = Border(1.px, LineStyle.solid, Theme.Stroke.Gray)
+                borderBottom = Border(1.px, LineStyle.solid, Theme.Stroke.Gray)
 
                 `:last-child` {
-                    borderRight = None.none
+                    borderRight = none
                 }
             }
         }
@@ -64,7 +61,7 @@ private val Table = TableBase.styled {
         tr {
             fontSize = 16.px
             cursor = Cursor.pointer
-            borderBottom = Border(1.px, solid, Theme.Stroke.LightGray)
+            borderBottom = Border(1.px, LineStyle.solid, Theme.Stroke.LightGray)
 
             `:hover` {
                 backgroundColor = Theme.Background.Gray
