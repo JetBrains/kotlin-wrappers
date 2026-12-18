@@ -5,9 +5,9 @@ import mui.material.Typography
 import mui.material.styles.TypographyVariant
 import mui.system.sx
 import react.FC
-import react.Key
 import react.PropsWithValue
 import web.cssom.*
+import web.cssom.colors.white
 
 external interface DetailItemProps :
     PropsWithValue<String?> {
@@ -38,7 +38,7 @@ internal val DetailItem = FC<DetailItemProps> { props ->
             Typography {
                 sx {
                     fontWeight = FontWeight.bold
-                    color = NamedColor.white
+                    color = white
                 }
 
                 variant = TypographyVariant.body1
