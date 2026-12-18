@@ -28,30 +28,30 @@ fun generateKotlinDeclarations(
     writeDeclarations(
         declarations = convertDefinitions(definitionsFile),
         sourceDir = sourceDir,
-        getPkg = { "web.cssom" },
-        getImports = { COMMON_IMPORTS },
+        pkg = "web.cssom",
+        imports = COMMON_IMPORTS,
     )
 
     writeDeclarations(
         declarations = mediaTypes(),
         sourceDir = sourceDir,
-        getPkg = { "web.cssom.atrule" },
-        getImports = { MEDIA_IMPORTS + "\n" + COMMON_IMPORTS },
+        pkg = "web.cssom.atrule",
+        imports = MEDIA_IMPORTS + "\n" + COMMON_IMPORTS,
     )
 
     writeDeclarations(
         declarations = sequenceOf(NonStandardPseudos()),
         sourceDir = sourceDir,
-        getPkg = { "web.cssom" },
-        getImports = { "" },
+        pkg = "web.cssom",
+        imports = "",
     )
 }
 
 private fun writeDeclarations(
     declarations: Sequence<ConversionResult>,
     sourceDir: File,
-    getPkg: (name: String) -> String,
-    getImports: (name: String) -> String,
+    pkg: String,
+    imports: String,
 ) {
     for ((name, body) in declarations) {
         val suppresses = buildList {
@@ -66,8 +66,6 @@ private fun writeDeclarations(
 
         val annotations = fileSuppress(suppresses)
 
-        val pkg = getPkg(name)
-        val imports = getImports(name)
         val targetDir = sourceDir
             .resolve(pkg.replace(".", "/"))
             .also { it.mkdirs() }
