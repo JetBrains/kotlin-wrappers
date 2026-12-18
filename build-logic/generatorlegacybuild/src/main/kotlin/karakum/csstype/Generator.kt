@@ -19,6 +19,7 @@ import js.reflect.unsafeCast
 import js.union.JsUnion
 import seskar.js.JsRawValue
 import seskar.js.JsValue
+import web.cssom.Color
 """.trimIndent()
 
 private val CONSTANTS_IMPORTS = """
@@ -82,6 +83,7 @@ private fun writeDeclarations(
             .resolve(pkg.replace(".", "/"))
             .also { it.mkdirs() }
 
+        val finalPackage = if (name.endsWith(".colors")) "$pkg.colors" else pkg
         targetDir.resolve("$name.kt")
             .also { check(!it.exists()) { "Duplicated file: ${it.name}" } }
             .writeCode(
@@ -89,7 +91,7 @@ private fun writeDeclarations(
                     annotations = annotations,
                     imports = imports,
                     body = body,
-                    pkg = pkg,
+                    pkg = finalPackage,
                 ),
             )
     }

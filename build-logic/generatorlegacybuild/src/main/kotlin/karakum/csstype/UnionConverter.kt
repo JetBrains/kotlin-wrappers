@@ -3,8 +3,6 @@ package karakum.csstype
 import karakum.common.CommonUnionConverter.sealedUnionBody
 import karakum.common.ConversionResult
 import karakum.common.JsUnionConverter
-import karakum.common.JsUnionConverter.unionBodyByConstants
-import karakum.common.UnionConstant
 
 private const val AUTO_VALUE = "\"auto\""
 private const val NORMAL_VALUE = "\"normal\""
@@ -86,14 +84,16 @@ internal fun tryToUnion(
         if (!items.all { it.startsWith('"') })
             return null
 
-        val enumBody = if (name == NAMED_COLOR) {
+        if (name == NAMED_COLOR) {
             val constants = items.toUnionValues()
-                .map { UnionConstant(it, NAMED_COLOR_MAP.getValue(it)) }
+                .map { inlineConstant(name = it, value = NAMED_COLOR_MAP.getValue(it), type = COLOR) }
+                .joinToString("\n\n")
 
-            unionBodyByConstants(COLOR, constants)
-                .replaceFirst(COLOR, NAMED_COLOR)
-            // TODO: extract constants
-        } else if (name == "Globals") {
+            return ConversionResult("named.colors", constants)
+        }
+
+        // TODO: extract constants
+        val enumBody = if (name == "Globals") {
             JsUnionConverter.sealedUnionBody(name, items.toUnionValues())
         } else {
             sealedUnionBody(name, items.toUnionValues())

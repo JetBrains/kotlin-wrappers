@@ -16,9 +16,16 @@ internal class Constant(
     fun constant(): ConversionResult =
         ConversionResult(
             name = (if (value.length > 1) value else type.lowercase()) + ".val",
-            body = """
-                inline val ${unionName(value)}: $type
-                    get() = unsafeCast("$value")
-                """.trimIndent(),
+            body = inlineConstant(name = unionName(value), value = value, type = type),
         )
 }
+
+internal fun inlineConstant(
+    name: String,
+    value: String,
+    type: String,
+): String =
+    """
+    inline val $name: $type
+        get() = unsafeCast("$value")
+    """.trimIndent()
