@@ -1,19 +1,16 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface ClipRule {
-    companion object {
-        @JsValue("evenodd")
-        val evenodd: ClipRule
+@JsUnion
+sealed /* union */
+external interface ClipRule
 
-        @JsValue("nonzero")
-        val nonzero: ClipRule
-    }
-}
+inline val ClipRule.Companion.evenodd: ClipRule
+    get() = unsafeCast("evenodd")
+
+inline val ClipRule.Companion.nonzero: ClipRule
+    get() = unsafeCast("nonzero")

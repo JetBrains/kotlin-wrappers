@@ -1,34 +1,31 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface Contain {
-    companion object {
-        @JsValue("content")
-        val content: Contain
+@JsUnion
+sealed /* union */
+external interface Contain
 
-        @JsValue("inline-size")
-        val inlineSize: Contain
+inline val Contain.Companion.content: Contain
+    get() = unsafeCast("content")
 
-        @JsValue("layout")
-        val layout: Contain
+inline val Contain.Companion.inlineSize: Contain
+    get() = unsafeCast("inline-size")
 
-        @JsValue("paint")
-        val paint: Contain
+inline val Contain.Companion.layout: Contain
+    get() = unsafeCast("layout")
 
-        @JsValue("size")
-        val size: Contain
+inline val Contain.Companion.paint: Contain
+    get() = unsafeCast("paint")
 
-        @JsValue("strict")
-        val strict: Contain
+inline val Contain.Companion.size: Contain
+    get() = unsafeCast("size")
 
-        @JsValue("style")
-        val style: Contain
-    }
-}
+inline val Contain.Companion.strict: Contain
+    get() = unsafeCast("strict")
+
+inline val Contain.Companion.style: Contain
+    get() = unsafeCast("style")

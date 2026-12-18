@@ -1,25 +1,22 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface RubyAlign {
-    companion object {
-        @JsValue("center")
-        val center: RubyAlign
+@JsUnion
+sealed /* union */
+external interface RubyAlign
 
-        @JsValue("space-around")
-        val spaceAround: RubyAlign
+inline val RubyAlign.Companion.center: RubyAlign
+    get() = unsafeCast("center")
 
-        @JsValue("space-between")
-        val spaceBetween: RubyAlign
+inline val RubyAlign.Companion.spaceAround: RubyAlign
+    get() = unsafeCast("space-around")
 
-        @JsValue("start")
-        val start: RubyAlign
-    }
-}
+inline val RubyAlign.Companion.spaceBetween: RubyAlign
+    get() = unsafeCast("space-between")
+
+inline val RubyAlign.Companion.start: RubyAlign
+    get() = unsafeCast("start")

@@ -1,31 +1,28 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface TextTransform {
-    companion object {
-        @JsValue("capitalize")
-        val capitalize: TextTransform
+@JsUnion
+sealed /* union */
+external interface TextTransform
 
-        @JsValue("full-size-kana")
-        val fullSizeKana: TextTransform
+inline val TextTransform.Companion.capitalize: TextTransform
+    get() = unsafeCast("capitalize")
 
-        @JsValue("full-width")
-        val fullWidth: TextTransform
+inline val TextTransform.Companion.fullSizeKana: TextTransform
+    get() = unsafeCast("full-size-kana")
 
-        @JsValue("lowercase")
-        val lowercase: TextTransform
+inline val TextTransform.Companion.fullWidth: TextTransform
+    get() = unsafeCast("full-width")
 
-        @JsValue("math-auto")
-        val mathAuto: TextTransform
+inline val TextTransform.Companion.lowercase: TextTransform
+    get() = unsafeCast("lowercase")
 
-        @JsValue("uppercase")
-        val uppercase: TextTransform
-    }
-}
+inline val TextTransform.Companion.mathAuto: TextTransform
+    get() = unsafeCast("math-auto")
+
+inline val TextTransform.Companion.uppercase: TextTransform
+    get() = unsafeCast("uppercase")

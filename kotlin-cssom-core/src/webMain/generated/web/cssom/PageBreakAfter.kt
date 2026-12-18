@@ -1,31 +1,28 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface PageBreakAfter {
-    companion object {
-        @JsValue("always")
-        val always: PageBreakAfter
+@JsUnion
+sealed /* union */
+external interface PageBreakAfter
 
-        @JsValue("avoid")
-        val avoid: PageBreakAfter
+inline val PageBreakAfter.Companion.always: PageBreakAfter
+    get() = unsafeCast("always")
 
-        @JsValue("left")
-        val left: PageBreakAfter
+inline val PageBreakAfter.Companion.avoid: PageBreakAfter
+    get() = unsafeCast("avoid")
 
-        @JsValue("recto")
-        val recto: PageBreakAfter
+inline val PageBreakAfter.Companion.left: PageBreakAfter
+    get() = unsafeCast("left")
 
-        @JsValue("right")
-        val right: PageBreakAfter
+inline val PageBreakAfter.Companion.recto: PageBreakAfter
+    get() = unsafeCast("recto")
 
-        @JsValue("verso")
-        val verso: PageBreakAfter
-    }
-}
+inline val PageBreakAfter.Companion.right: PageBreakAfter
+    get() = unsafeCast("right")
+
+inline val PageBreakAfter.Companion.verso: PageBreakAfter
+    get() = unsafeCast("verso")

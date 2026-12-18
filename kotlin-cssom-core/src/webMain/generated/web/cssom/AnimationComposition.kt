@@ -1,22 +1,19 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface AnimationComposition {
-    companion object {
-        @JsValue("accumulate")
-        val accumulate: AnimationComposition
+@JsUnion
+sealed /* union */
+external interface AnimationComposition
 
-        @JsValue("add")
-        val add: AnimationComposition
+inline val AnimationComposition.Companion.accumulate: AnimationComposition
+    get() = unsafeCast("accumulate")
 
-        @JsValue("replace")
-        val replace: AnimationComposition
-    }
-}
+inline val AnimationComposition.Companion.add: AnimationComposition
+    get() = unsafeCast("add")
+
+inline val AnimationComposition.Companion.replace: AnimationComposition
+    get() = unsafeCast("replace")

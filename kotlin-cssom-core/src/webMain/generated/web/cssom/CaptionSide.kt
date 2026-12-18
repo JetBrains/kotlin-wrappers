@@ -1,19 +1,16 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface CaptionSide {
-    companion object {
-        @JsValue("bottom")
-        val bottom: CaptionSide
+@JsUnion
+sealed /* union */
+external interface CaptionSide
 
-        @JsValue("top")
-        val top: CaptionSide
-    }
-}
+inline val CaptionSide.Companion.bottom: CaptionSide
+    get() = unsafeCast("bottom")
+
+inline val CaptionSide.Companion.top: CaptionSide
+    get() = unsafeCast("top")

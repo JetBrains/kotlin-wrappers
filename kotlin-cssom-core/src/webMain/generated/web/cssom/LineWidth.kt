@@ -1,23 +1,20 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface LineWidth :
-    LineWidthProperty {
-    companion object {
-        @JsValue("medium")
-        val medium: LineWidth
+@JsUnion
+sealed /* union */
+external interface LineWidth :
+    LineWidthProperty
 
-        @JsValue("thick")
-        val thick: LineWidth
+inline val LineWidth.Companion.medium: LineWidth
+    get() = unsafeCast("medium")
 
-        @JsValue("thin")
-        val thin: LineWidth
-    }
-}
+inline val LineWidth.Companion.thick: LineWidth
+    get() = unsafeCast("thick")
+
+inline val LineWidth.Companion.thin: LineWidth
+    get() = unsafeCast("thin")

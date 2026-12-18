@@ -1,19 +1,16 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface FieldSizing {
-    companion object {
-        @JsValue("content")
-        val content: FieldSizing
+@JsUnion
+sealed /* union */
+external interface FieldSizing
 
-        @JsValue("fixed")
-        val fixed: FieldSizing
-    }
-}
+inline val FieldSizing.Companion.content: FieldSizing
+    get() = unsafeCast("content")
+
+inline val FieldSizing.Companion.fixed: FieldSizing
+    get() = unsafeCast("fixed")

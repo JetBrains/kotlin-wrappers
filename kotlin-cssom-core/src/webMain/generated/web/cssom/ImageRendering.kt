@@ -1,22 +1,19 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface ImageRendering {
-    companion object {
-        @JsValue("crisp-edges")
-        val crispEdges: ImageRendering
+@JsUnion
+sealed /* union */
+external interface ImageRendering
 
-        @JsValue("pixelated")
-        val pixelated: ImageRendering
+inline val ImageRendering.Companion.crispEdges: ImageRendering
+    get() = unsafeCast("crisp-edges")
 
-        @JsValue("smooth")
-        val smooth: ImageRendering
-    }
-}
+inline val ImageRendering.Companion.pixelated: ImageRendering
+    get() = unsafeCast("pixelated")
+
+inline val ImageRendering.Companion.smooth: ImageRendering
+    get() = unsafeCast("smooth")

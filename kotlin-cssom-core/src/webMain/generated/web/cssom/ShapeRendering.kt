@@ -1,22 +1,19 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface ShapeRendering {
-    companion object {
-        @JsValue("crispEdges")
-        val crispEdges: ShapeRendering
+@JsUnion
+sealed /* union */
+external interface ShapeRendering
 
-        @JsValue("geometricPrecision")
-        val geometricPrecision: ShapeRendering
+inline val ShapeRendering.Companion.crispEdges: ShapeRendering
+    get() = unsafeCast("crispEdges")
 
-        @JsValue("optimizeSpeed")
-        val optimizeSpeed: ShapeRendering
-    }
-}
+inline val ShapeRendering.Companion.geometricPrecision: ShapeRendering
+    get() = unsafeCast("geometricPrecision")
+
+inline val ShapeRendering.Companion.optimizeSpeed: ShapeRendering
+    get() = unsafeCast("optimizeSpeed")

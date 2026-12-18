@@ -1,31 +1,28 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface TextDecorationSkip {
-    companion object {
-        @JsValue("box-decoration")
-        val boxDecoration: TextDecorationSkip
+@JsUnion
+sealed /* union */
+external interface TextDecorationSkip
 
-        @JsValue("edges")
-        val edges: TextDecorationSkip
+inline val TextDecorationSkip.Companion.boxDecoration: TextDecorationSkip
+    get() = unsafeCast("box-decoration")
 
-        @JsValue("leading-spaces")
-        val leadingSpaces: TextDecorationSkip
+inline val TextDecorationSkip.Companion.edges: TextDecorationSkip
+    get() = unsafeCast("edges")
 
-        @JsValue("objects")
-        val objects: TextDecorationSkip
+inline val TextDecorationSkip.Companion.leadingSpaces: TextDecorationSkip
+    get() = unsafeCast("leading-spaces")
 
-        @JsValue("spaces")
-        val spaces: TextDecorationSkip
+inline val TextDecorationSkip.Companion.objects: TextDecorationSkip
+    get() = unsafeCast("objects")
 
-        @JsValue("trailing-spaces")
-        val trailingSpaces: TextDecorationSkip
-    }
-}
+inline val TextDecorationSkip.Companion.spaces: TextDecorationSkip
+    get() = unsafeCast("spaces")
+
+inline val TextDecorationSkip.Companion.trailingSpaces: TextDecorationSkip
+    get() = unsafeCast("trailing-spaces")

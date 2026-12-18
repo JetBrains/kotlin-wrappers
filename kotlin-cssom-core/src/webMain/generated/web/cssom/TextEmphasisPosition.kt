@@ -1,19 +1,16 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface TextEmphasisPosition {
-    companion object {
-        @JsValue("over")
-        val over: TextEmphasisPosition
+@JsUnion
+sealed /* union */
+external interface TextEmphasisPosition
 
-        @JsValue("under")
-        val under: TextEmphasisPosition
-    }
-}
+inline val TextEmphasisPosition.Companion.over: TextEmphasisPosition
+    get() = unsafeCast("over")
+
+inline val TextEmphasisPosition.Companion.under: TextEmphasisPosition
+    get() = unsafeCast("under")

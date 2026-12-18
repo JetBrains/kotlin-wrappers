@@ -1,19 +1,16 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface InterpolateSize {
-    companion object {
-        @JsValue("allow-keywords")
-        val allowKeywords: InterpolateSize
+@JsUnion
+sealed /* union */
+external interface InterpolateSize
 
-        @JsValue("numeric-only")
-        val numericOnly: InterpolateSize
-    }
-}
+inline val InterpolateSize.Companion.allowKeywords: InterpolateSize
+    get() = unsafeCast("allow-keywords")
+
+inline val InterpolateSize.Companion.numericOnly: InterpolateSize
+    get() = unsafeCast("numeric-only")

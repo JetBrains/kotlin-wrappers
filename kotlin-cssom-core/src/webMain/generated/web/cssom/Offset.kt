@@ -1,46 +1,43 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface Offset {
-    companion object {
-        @JsValue("bottom")
-        val bottom: Offset
+@JsUnion
+sealed /* union */
+external interface Offset
 
-        @JsValue("center")
-        val center: Offset
+inline val Offset.Companion.bottom: Offset
+    get() = unsafeCast("bottom")
 
-        @JsValue("left")
-        val left: Offset
+inline val Offset.Companion.center: Offset
+    get() = unsafeCast("center")
 
-        @JsValue("right")
-        val right: Offset
+inline val Offset.Companion.left: Offset
+    get() = unsafeCast("left")
 
-        @JsValue("top")
-        val top: Offset
+inline val Offset.Companion.right: Offset
+    get() = unsafeCast("right")
 
-        @JsValue("border-box")
-        val borderBox: Offset
+inline val Offset.Companion.top: Offset
+    get() = unsafeCast("top")
 
-        @JsValue("content-box")
-        val contentBox: Offset
+inline val Offset.Companion.borderBox: Offset
+    get() = unsafeCast("border-box")
 
-        @JsValue("padding-box")
-        val paddingBox: Offset
+inline val Offset.Companion.contentBox: Offset
+    get() = unsafeCast("content-box")
 
-        @JsValue("fill-box")
-        val fillBox: Offset
+inline val Offset.Companion.paddingBox: Offset
+    get() = unsafeCast("padding-box")
 
-        @JsValue("stroke-box")
-        val strokeBox: Offset
+inline val Offset.Companion.fillBox: Offset
+    get() = unsafeCast("fill-box")
 
-        @JsValue("view-box")
-        val viewBox: Offset
-    }
-}
+inline val Offset.Companion.strokeBox: Offset
+    get() = unsafeCast("stroke-box")
+
+inline val Offset.Companion.viewBox: Offset
+    get() = unsafeCast("view-box")

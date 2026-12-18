@@ -1,31 +1,28 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface System {
-    companion object {
-        @JsValue("additive")
-        val additive: System
+@JsUnion
+sealed /* union */
+external interface System
 
-        @JsValue("alphabetic")
-        val alphabetic: System
+inline val System.Companion.additive: System
+    get() = unsafeCast("additive")
 
-        @JsValue("cyclic")
-        val cyclic: System
+inline val System.Companion.alphabetic: System
+    get() = unsafeCast("alphabetic")
 
-        @JsValue("fixed")
-        val fixed: System
+inline val System.Companion.cyclic: System
+    get() = unsafeCast("cyclic")
 
-        @JsValue("numeric")
-        val numeric: System
+inline val System.Companion.fixed: System
+    get() = unsafeCast("fixed")
 
-        @JsValue("symbolic")
-        val symbolic: System
-    }
-}
+inline val System.Companion.numeric: System
+    get() = unsafeCast("numeric")
+
+inline val System.Companion.symbolic: System
+    get() = unsafeCast("symbolic")

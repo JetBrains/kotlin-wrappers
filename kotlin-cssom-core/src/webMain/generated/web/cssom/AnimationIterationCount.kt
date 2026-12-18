@@ -1,16 +1,13 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface AnimationIterationCount {
-    companion object {
-        @JsValue("infinite")
-        val infinite: AnimationIterationCount
-    }
-}
+@JsUnion
+sealed /* union */
+external interface AnimationIterationCount
+
+inline val AnimationIterationCount.Companion.infinite: AnimationIterationCount
+    get() = unsafeCast("infinite")

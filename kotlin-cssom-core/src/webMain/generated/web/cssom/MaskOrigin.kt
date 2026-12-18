@@ -1,31 +1,28 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface MaskOrigin {
-    companion object {
-        @JsValue("border-box")
-        val borderBox: MaskOrigin
+@JsUnion
+sealed /* union */
+external interface MaskOrigin
 
-        @JsValue("content-box")
-        val contentBox: MaskOrigin
+inline val MaskOrigin.Companion.borderBox: MaskOrigin
+    get() = unsafeCast("border-box")
 
-        @JsValue("padding-box")
-        val paddingBox: MaskOrigin
+inline val MaskOrigin.Companion.contentBox: MaskOrigin
+    get() = unsafeCast("content-box")
 
-        @JsValue("fill-box")
-        val fillBox: MaskOrigin
+inline val MaskOrigin.Companion.paddingBox: MaskOrigin
+    get() = unsafeCast("padding-box")
 
-        @JsValue("stroke-box")
-        val strokeBox: MaskOrigin
+inline val MaskOrigin.Companion.fillBox: MaskOrigin
+    get() = unsafeCast("fill-box")
 
-        @JsValue("view-box")
-        val viewBox: MaskOrigin
-    }
-}
+inline val MaskOrigin.Companion.strokeBox: MaskOrigin
+    get() = unsafeCast("stroke-box")
+
+inline val MaskOrigin.Companion.viewBox: MaskOrigin
+    get() = unsafeCast("view-box")

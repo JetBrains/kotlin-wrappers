@@ -1,25 +1,22 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface PositionTryOrder {
-    companion object {
-        @JsValue("most-block-size")
-        val mostBlockSize: PositionTryOrder
+@JsUnion
+sealed /* union */
+external interface PositionTryOrder
 
-        @JsValue("most-height")
-        val mostHeight: PositionTryOrder
+inline val PositionTryOrder.Companion.mostBlockSize: PositionTryOrder
+    get() = unsafeCast("most-block-size")
 
-        @JsValue("most-inline-size")
-        val mostInlineSize: PositionTryOrder
+inline val PositionTryOrder.Companion.mostHeight: PositionTryOrder
+    get() = unsafeCast("most-height")
 
-        @JsValue("most-width")
-        val mostWidth: PositionTryOrder
-    }
-}
+inline val PositionTryOrder.Companion.mostInlineSize: PositionTryOrder
+    get() = unsafeCast("most-inline-size")
+
+inline val PositionTryOrder.Companion.mostWidth: PositionTryOrder
+    get() = unsafeCast("most-width")

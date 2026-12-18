@@ -1,34 +1,31 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface TextEmphasis {
-    companion object {
-        @JsValue("circle")
-        val circle: TextEmphasis
+@JsUnion
+sealed /* union */
+external interface TextEmphasis
 
-        @JsValue("dot")
-        val dot: TextEmphasis
+inline val TextEmphasis.Companion.circle: TextEmphasis
+    get() = unsafeCast("circle")
 
-        @JsValue("double-circle")
-        val doubleCircle: TextEmphasis
+inline val TextEmphasis.Companion.dot: TextEmphasis
+    get() = unsafeCast("dot")
 
-        @JsValue("filled")
-        val filled: TextEmphasis
+inline val TextEmphasis.Companion.doubleCircle: TextEmphasis
+    get() = unsafeCast("double-circle")
 
-        @JsValue("open")
-        val open: TextEmphasis
+inline val TextEmphasis.Companion.filled: TextEmphasis
+    get() = unsafeCast("filled")
 
-        @JsValue("sesame")
-        val sesame: TextEmphasis
+inline val TextEmphasis.Companion.open: TextEmphasis
+    get() = unsafeCast("open")
 
-        @JsValue("triangle")
-        val triangle: TextEmphasis
-    }
-}
+inline val TextEmphasis.Companion.sesame: TextEmphasis
+    get() = unsafeCast("sesame")
+
+inline val TextEmphasis.Companion.triangle: TextEmphasis
+    get() = unsafeCast("triangle")

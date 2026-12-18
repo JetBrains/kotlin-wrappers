@@ -1,25 +1,22 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface FontDisplay {
-    companion object {
-        @JsValue("block")
-        val block: FontDisplay
+@JsUnion
+sealed /* union */
+external interface FontDisplay
 
-        @JsValue("fallback")
-        val fallback: FontDisplay
+inline val FontDisplay.Companion.block: FontDisplay
+    get() = unsafeCast("block")
 
-        @JsValue("optional")
-        val optional: FontDisplay
+inline val FontDisplay.Companion.fallback: FontDisplay
+    get() = unsafeCast("fallback")
 
-        @JsValue("swap")
-        val swap: FontDisplay
-    }
-}
+inline val FontDisplay.Companion.optional: FontDisplay
+    get() = unsafeCast("optional")
+
+inline val FontDisplay.Companion.swap: FontDisplay
+    get() = unsafeCast("swap")

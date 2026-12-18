@@ -1,16 +1,13 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface OverscrollBehavior {
-    companion object {
-        @JsValue("contain")
-        val contain: OverscrollBehavior
-    }
-}
+@JsUnion
+sealed /* union */
+external interface OverscrollBehavior
+
+inline val OverscrollBehavior.Companion.contain: OverscrollBehavior
+    get() = unsafeCast("contain")

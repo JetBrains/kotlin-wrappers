@@ -1,19 +1,16 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface BackgroundSize {
-    companion object {
-        @JsValue("contain")
-        val contain: BackgroundSize
+@JsUnion
+sealed /* union */
+external interface BackgroundSize
 
-        @JsValue("cover")
-        val cover: BackgroundSize
-    }
-}
+inline val BackgroundSize.Companion.contain: BackgroundSize
+    get() = unsafeCast("contain")
+
+inline val BackgroundSize.Companion.cover: BackgroundSize
+    get() = unsafeCast("cover")

@@ -1,16 +1,13 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface AnchorScope {
-    companion object {
-        @JsValue("all")
-        val all: AnchorScope
-    }
-}
+@JsUnion
+sealed /* union */
+external interface AnchorScope
+
+inline val AnchorScope.Companion.all: AnchorScope
+    get() = unsafeCast("all")

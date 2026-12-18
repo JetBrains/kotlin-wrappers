@@ -1,19 +1,16 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface BoxDecorationBreak {
-    companion object {
-        @JsValue("clone")
-        val clone: BoxDecorationBreak
+@JsUnion
+sealed /* union */
+external interface BoxDecorationBreak
 
-        @JsValue("slice")
-        val slice: BoxDecorationBreak
-    }
-}
+inline val BoxDecorationBreak.Companion.clone: BoxDecorationBreak
+    get() = unsafeCast("clone")
+
+inline val BoxDecorationBreak.Companion.slice: BoxDecorationBreak
+    get() = unsafeCast("slice")

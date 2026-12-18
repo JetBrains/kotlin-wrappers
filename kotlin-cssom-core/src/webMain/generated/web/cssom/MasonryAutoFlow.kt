@@ -1,25 +1,22 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface MasonryAutoFlow {
-    companion object {
-        @JsValue("definite-first")
-        val definiteFirst: MasonryAutoFlow
+@JsUnion
+sealed /* union */
+external interface MasonryAutoFlow
 
-        @JsValue("next")
-        val next: MasonryAutoFlow
+inline val MasonryAutoFlow.Companion.definiteFirst: MasonryAutoFlow
+    get() = unsafeCast("definite-first")
 
-        @JsValue("ordered")
-        val ordered: MasonryAutoFlow
+inline val MasonryAutoFlow.Companion.next: MasonryAutoFlow
+    get() = unsafeCast("next")
 
-        @JsValue("pack")
-        val pack: MasonryAutoFlow
-    }
-}
+inline val MasonryAutoFlow.Companion.ordered: MasonryAutoFlow
+    get() = unsafeCast("ordered")
+
+inline val MasonryAutoFlow.Companion.pack: MasonryAutoFlow
+    get() = unsafeCast("pack")

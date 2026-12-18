@@ -1,37 +1,34 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface TouchAction {
-    companion object {
-        @JsValue("manipulation")
-        val manipulation: TouchAction
+@JsUnion
+sealed /* union */
+external interface TouchAction
 
-        @JsValue("pan-down")
-        val panDown: TouchAction
+inline val TouchAction.Companion.manipulation: TouchAction
+    get() = unsafeCast("manipulation")
 
-        @JsValue("pan-left")
-        val panLeft: TouchAction
+inline val TouchAction.Companion.panDown: TouchAction
+    get() = unsafeCast("pan-down")
 
-        @JsValue("pan-right")
-        val panRight: TouchAction
+inline val TouchAction.Companion.panLeft: TouchAction
+    get() = unsafeCast("pan-left")
 
-        @JsValue("pan-up")
-        val panUp: TouchAction
+inline val TouchAction.Companion.panRight: TouchAction
+    get() = unsafeCast("pan-right")
 
-        @JsValue("pan-x")
-        val panX: TouchAction
+inline val TouchAction.Companion.panUp: TouchAction
+    get() = unsafeCast("pan-up")
 
-        @JsValue("pan-y")
-        val panY: TouchAction
+inline val TouchAction.Companion.panX: TouchAction
+    get() = unsafeCast("pan-x")
 
-        @JsValue("pinch-zoom")
-        val pinchZoom: TouchAction
-    }
-}
+inline val TouchAction.Companion.panY: TouchAction
+    get() = unsafeCast("pan-y")
+
+inline val TouchAction.Companion.pinchZoom: TouchAction
+    get() = unsafeCast("pinch-zoom")

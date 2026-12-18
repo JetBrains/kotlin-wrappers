@@ -1,22 +1,19 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface TextAnchor {
-    companion object {
-        @JsValue("end")
-        val end: TextAnchor
+@JsUnion
+sealed /* union */
+external interface TextAnchor
 
-        @JsValue("middle")
-        val middle: TextAnchor
+inline val TextAnchor.Companion.end: TextAnchor
+    get() = unsafeCast("end")
 
-        @JsValue("start")
-        val start: TextAnchor
-    }
-}
+inline val TextAnchor.Companion.middle: TextAnchor
+    get() = unsafeCast("middle")
+
+inline val TextAnchor.Companion.start: TextAnchor
+    get() = unsafeCast("start")

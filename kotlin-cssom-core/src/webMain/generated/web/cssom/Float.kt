@@ -1,25 +1,22 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface Float {
-    companion object {
-        @JsValue("inline-end")
-        val inlineEnd: Float
+@JsUnion
+sealed /* union */
+external interface Float
 
-        @JsValue("inline-start")
-        val inlineStart: Float
+inline val Float.Companion.inlineEnd: Float
+    get() = unsafeCast("inline-end")
 
-        @JsValue("left")
-        val left: Float
+inline val Float.Companion.inlineStart: Float
+    get() = unsafeCast("inline-start")
 
-        @JsValue("right")
-        val right: Float
-    }
-}
+inline val Float.Companion.left: Float
+    get() = unsafeCast("left")
+
+inline val Float.Companion.right: Float
+    get() = unsafeCast("right")

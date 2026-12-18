@@ -1,19 +1,16 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface OverflowWrap {
-    companion object {
-        @JsValue("anywhere")
-        val anywhere: OverflowWrap
+@JsUnion
+sealed /* union */
+external interface OverflowWrap
 
-        @JsValue("break-word")
-        val breakWord: OverflowWrap
-    }
-}
+inline val OverflowWrap.Companion.anywhere: OverflowWrap
+    get() = unsafeCast("anywhere")
+
+inline val OverflowWrap.Companion.breakWord: OverflowWrap
+    get() = unsafeCast("break-word")

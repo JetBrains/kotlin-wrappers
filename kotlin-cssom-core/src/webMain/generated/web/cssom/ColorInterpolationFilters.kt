@@ -1,19 +1,16 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface ColorInterpolationFilters {
-    companion object {
-        @JsValue("linearRGB")
-        val linearRGB: ColorInterpolationFilters
+@JsUnion
+sealed /* union */
+external interface ColorInterpolationFilters
 
-        @JsValue("sRGB")
-        val sRGB: ColorInterpolationFilters
-    }
-}
+inline val ColorInterpolationFilters.Companion.linearRGB: ColorInterpolationFilters
+    get() = unsafeCast("linearRGB")
+
+inline val ColorInterpolationFilters.Companion.sRGB: ColorInterpolationFilters
+    get() = unsafeCast("sRGB")

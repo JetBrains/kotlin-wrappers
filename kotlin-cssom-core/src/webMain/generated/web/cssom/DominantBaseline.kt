@@ -1,37 +1,34 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface DominantBaseline {
-    companion object {
-        @JsValue("alphabetic")
-        val alphabetic: DominantBaseline
+@JsUnion
+sealed /* union */
+external interface DominantBaseline
 
-        @JsValue("central")
-        val central: DominantBaseline
+inline val DominantBaseline.Companion.alphabetic: DominantBaseline
+    get() = unsafeCast("alphabetic")
 
-        @JsValue("hanging")
-        val hanging: DominantBaseline
+inline val DominantBaseline.Companion.central: DominantBaseline
+    get() = unsafeCast("central")
 
-        @JsValue("ideographic")
-        val ideographic: DominantBaseline
+inline val DominantBaseline.Companion.hanging: DominantBaseline
+    get() = unsafeCast("hanging")
 
-        @JsValue("mathematical")
-        val mathematical: DominantBaseline
+inline val DominantBaseline.Companion.ideographic: DominantBaseline
+    get() = unsafeCast("ideographic")
 
-        @JsValue("middle")
-        val middle: DominantBaseline
+inline val DominantBaseline.Companion.mathematical: DominantBaseline
+    get() = unsafeCast("mathematical")
 
-        @JsValue("text-bottom")
-        val textBottom: DominantBaseline
+inline val DominantBaseline.Companion.middle: DominantBaseline
+    get() = unsafeCast("middle")
 
-        @JsValue("text-top")
-        val textTop: DominantBaseline
-    }
-}
+inline val DominantBaseline.Companion.textBottom: DominantBaseline
+    get() = unsafeCast("text-bottom")
+
+inline val DominantBaseline.Companion.textTop: DominantBaseline
+    get() = unsafeCast("text-top")

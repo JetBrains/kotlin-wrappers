@@ -1,22 +1,19 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface OverflowClipMargin {
-    companion object {
-        @JsValue("border-box")
-        val borderBox: OverflowClipMargin
+@JsUnion
+sealed /* union */
+external interface OverflowClipMargin
 
-        @JsValue("content-box")
-        val contentBox: OverflowClipMargin
+inline val OverflowClipMargin.Companion.borderBox: OverflowClipMargin
+    get() = unsafeCast("border-box")
 
-        @JsValue("padding-box")
-        val paddingBox: OverflowClipMargin
-    }
-}
+inline val OverflowClipMargin.Companion.contentBox: OverflowClipMargin
+    get() = unsafeCast("content-box")
+
+inline val OverflowClipMargin.Companion.paddingBox: OverflowClipMargin
+    get() = unsafeCast("padding-box")

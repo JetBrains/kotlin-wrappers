@@ -1,19 +1,16 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface FontStyle {
-    companion object {
-        @JsValue("italic")
-        val italic: FontStyle
+@JsUnion
+sealed /* union */
+external interface FontStyle
 
-        @JsValue("oblique")
-        val oblique: FontStyle
-    }
-}
+inline val FontStyle.Companion.italic: FontStyle
+    get() = unsafeCast("italic")
+
+inline val FontStyle.Companion.oblique: FontStyle
+    get() = unsafeCast("oblique")

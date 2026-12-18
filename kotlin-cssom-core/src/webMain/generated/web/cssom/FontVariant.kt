@@ -1,109 +1,106 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface FontVariant {
-    companion object {
-        @JsValue("jis04")
-        val jis04: FontVariant
+@JsUnion
+sealed /* union */
+external interface FontVariant
 
-        @JsValue("jis78")
-        val jis78: FontVariant
+inline val FontVariant.Companion.jis04: FontVariant
+    get() = unsafeCast("jis04")
 
-        @JsValue("jis83")
-        val jis83: FontVariant
+inline val FontVariant.Companion.jis78: FontVariant
+    get() = unsafeCast("jis78")
 
-        @JsValue("jis90")
-        val jis90: FontVariant
+inline val FontVariant.Companion.jis83: FontVariant
+    get() = unsafeCast("jis83")
 
-        @JsValue("simplified")
-        val simplified: FontVariant
+inline val FontVariant.Companion.jis90: FontVariant
+    get() = unsafeCast("jis90")
 
-        @JsValue("traditional")
-        val traditional: FontVariant
+inline val FontVariant.Companion.simplified: FontVariant
+    get() = unsafeCast("simplified")
 
-        @JsValue("all-petite-caps")
-        val allPetiteCaps: FontVariant
+inline val FontVariant.Companion.traditional: FontVariant
+    get() = unsafeCast("traditional")
 
-        @JsValue("all-small-caps")
-        val allSmallCaps: FontVariant
+inline val FontVariant.Companion.allPetiteCaps: FontVariant
+    get() = unsafeCast("all-petite-caps")
 
-        @JsValue("common-ligatures")
-        val commonLigatures: FontVariant
+inline val FontVariant.Companion.allSmallCaps: FontVariant
+    get() = unsafeCast("all-small-caps")
 
-        @JsValue("contextual")
-        val contextual: FontVariant
+inline val FontVariant.Companion.commonLigatures: FontVariant
+    get() = unsafeCast("common-ligatures")
 
-        @JsValue("diagonal-fractions")
-        val diagonalFractions: FontVariant
+inline val FontVariant.Companion.contextual: FontVariant
+    get() = unsafeCast("contextual")
 
-        @JsValue("discretionary-ligatures")
-        val discretionaryLigatures: FontVariant
+inline val FontVariant.Companion.diagonalFractions: FontVariant
+    get() = unsafeCast("diagonal-fractions")
 
-        @JsValue("full-width")
-        val fullWidth: FontVariant
+inline val FontVariant.Companion.discretionaryLigatures: FontVariant
+    get() = unsafeCast("discretionary-ligatures")
 
-        @JsValue("historical-forms")
-        val historicalForms: FontVariant
+inline val FontVariant.Companion.fullWidth: FontVariant
+    get() = unsafeCast("full-width")
 
-        @JsValue("historical-ligatures")
-        val historicalLigatures: FontVariant
+inline val FontVariant.Companion.historicalForms: FontVariant
+    get() = unsafeCast("historical-forms")
 
-        @JsValue("lining-nums")
-        val liningNums: FontVariant
+inline val FontVariant.Companion.historicalLigatures: FontVariant
+    get() = unsafeCast("historical-ligatures")
 
-        @JsValue("no-common-ligatures")
-        val noCommonLigatures: FontVariant
+inline val FontVariant.Companion.liningNums: FontVariant
+    get() = unsafeCast("lining-nums")
 
-        @JsValue("no-contextual")
-        val noContextual: FontVariant
+inline val FontVariant.Companion.noCommonLigatures: FontVariant
+    get() = unsafeCast("no-common-ligatures")
 
-        @JsValue("no-discretionary-ligatures")
-        val noDiscretionaryLigatures: FontVariant
+inline val FontVariant.Companion.noContextual: FontVariant
+    get() = unsafeCast("no-contextual")
 
-        @JsValue("no-historical-ligatures")
-        val noHistoricalLigatures: FontVariant
+inline val FontVariant.Companion.noDiscretionaryLigatures: FontVariant
+    get() = unsafeCast("no-discretionary-ligatures")
 
-        @JsValue("oldstyle-nums")
-        val oldstyleNums: FontVariant
+inline val FontVariant.Companion.noHistoricalLigatures: FontVariant
+    get() = unsafeCast("no-historical-ligatures")
 
-        @JsValue("ordinal")
-        val ordinal: FontVariant
+inline val FontVariant.Companion.oldstyleNums: FontVariant
+    get() = unsafeCast("oldstyle-nums")
 
-        @JsValue("petite-caps")
-        val petiteCaps: FontVariant
+inline val FontVariant.Companion.ordinal: FontVariant
+    get() = unsafeCast("ordinal")
 
-        @JsValue("proportional-nums")
-        val proportionalNums: FontVariant
+inline val FontVariant.Companion.petiteCaps: FontVariant
+    get() = unsafeCast("petite-caps")
 
-        @JsValue("proportional-width")
-        val proportionalWidth: FontVariant
+inline val FontVariant.Companion.proportionalNums: FontVariant
+    get() = unsafeCast("proportional-nums")
 
-        @JsValue("ruby")
-        val ruby: FontVariant
+inline val FontVariant.Companion.proportionalWidth: FontVariant
+    get() = unsafeCast("proportional-width")
 
-        @JsValue("slashed-zero")
-        val slashedZero: FontVariant
+inline val FontVariant.Companion.ruby: FontVariant
+    get() = unsafeCast("ruby")
 
-        @JsValue("small-caps")
-        val smallCaps: FontVariant
+inline val FontVariant.Companion.slashedZero: FontVariant
+    get() = unsafeCast("slashed-zero")
 
-        @JsValue("stacked-fractions")
-        val stackedFractions: FontVariant
+inline val FontVariant.Companion.smallCaps: FontVariant
+    get() = unsafeCast("small-caps")
 
-        @JsValue("tabular-nums")
-        val tabularNums: FontVariant
+inline val FontVariant.Companion.stackedFractions: FontVariant
+    get() = unsafeCast("stacked-fractions")
 
-        @JsValue("titling-caps")
-        val titlingCaps: FontVariant
+inline val FontVariant.Companion.tabularNums: FontVariant
+    get() = unsafeCast("tabular-nums")
 
-        @JsValue("unicase")
-        val unicase: FontVariant
-    }
-}
+inline val FontVariant.Companion.titlingCaps: FontVariant
+    get() = unsafeCast("titling-caps")
+
+inline val FontVariant.Companion.unicase: FontVariant
+    get() = unsafeCast("unicase")

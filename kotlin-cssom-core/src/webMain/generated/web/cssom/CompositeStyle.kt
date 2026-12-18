@@ -1,46 +1,43 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface CompositeStyle {
-    companion object {
-        @JsValue("clear")
-        val clear: CompositeStyle
+@JsUnion
+sealed /* union */
+external interface CompositeStyle
 
-        @JsValue("copy")
-        val copy: CompositeStyle
+inline val CompositeStyle.Companion.clear: CompositeStyle
+    get() = unsafeCast("clear")
 
-        @JsValue("destination-atop")
-        val destinationAtop: CompositeStyle
+inline val CompositeStyle.Companion.copy: CompositeStyle
+    get() = unsafeCast("copy")
 
-        @JsValue("destination-in")
-        val destinationIn: CompositeStyle
+inline val CompositeStyle.Companion.destinationAtop: CompositeStyle
+    get() = unsafeCast("destination-atop")
 
-        @JsValue("destination-out")
-        val destinationOut: CompositeStyle
+inline val CompositeStyle.Companion.destinationIn: CompositeStyle
+    get() = unsafeCast("destination-in")
 
-        @JsValue("destination-over")
-        val destinationOver: CompositeStyle
+inline val CompositeStyle.Companion.destinationOut: CompositeStyle
+    get() = unsafeCast("destination-out")
 
-        @JsValue("source-atop")
-        val sourceAtop: CompositeStyle
+inline val CompositeStyle.Companion.destinationOver: CompositeStyle
+    get() = unsafeCast("destination-over")
 
-        @JsValue("source-in")
-        val sourceIn: CompositeStyle
+inline val CompositeStyle.Companion.sourceAtop: CompositeStyle
+    get() = unsafeCast("source-atop")
 
-        @JsValue("source-out")
-        val sourceOut: CompositeStyle
+inline val CompositeStyle.Companion.sourceIn: CompositeStyle
+    get() = unsafeCast("source-in")
 
-        @JsValue("source-over")
-        val sourceOver: CompositeStyle
+inline val CompositeStyle.Companion.sourceOut: CompositeStyle
+    get() = unsafeCast("source-out")
 
-        @JsValue("xor")
-        val xor: CompositeStyle
-    }
-}
+inline val CompositeStyle.Companion.sourceOver: CompositeStyle
+    get() = unsafeCast("source-over")
+
+inline val CompositeStyle.Companion.xor: CompositeStyle
+    get() = unsafeCast("xor")

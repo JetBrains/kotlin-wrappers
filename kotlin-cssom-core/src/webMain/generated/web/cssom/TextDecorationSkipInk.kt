@@ -1,16 +1,13 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface TextDecorationSkipInk {
-    companion object {
-        @JsValue("all")
-        val all: TextDecorationSkipInk
-    }
-}
+@JsUnion
+sealed /* union */
+external interface TextDecorationSkipInk
+
+inline val TextDecorationSkipInk.Companion.all: TextDecorationSkipInk
+    get() = unsafeCast("all")

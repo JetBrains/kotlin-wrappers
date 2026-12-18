@@ -1,37 +1,34 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface TextBox {
-    companion object {
-        @JsValue("cap")
-        val cap: TextBox
+@JsUnion
+sealed /* union */
+external interface TextBox
 
-        @JsValue("ex")
-        val ex: TextBox
+inline val TextBox.Companion.cap: TextBox
+    get() = unsafeCast("cap")
 
-        @JsValue("ideographic")
-        val ideographic: TextBox
+inline val TextBox.Companion.ex: TextBox
+    get() = unsafeCast("ex")
 
-        @JsValue("ideographic-ink")
-        val ideographicInk: TextBox
+inline val TextBox.Companion.ideographic: TextBox
+    get() = unsafeCast("ideographic")
 
-        @JsValue("text")
-        val text: TextBox
+inline val TextBox.Companion.ideographicInk: TextBox
+    get() = unsafeCast("ideographic-ink")
 
-        @JsValue("trim-both")
-        val trimBoth: TextBox
+inline val TextBox.Companion.text: TextBox
+    get() = unsafeCast("text")
 
-        @JsValue("trim-end")
-        val trimEnd: TextBox
+inline val TextBox.Companion.trimBoth: TextBox
+    get() = unsafeCast("trim-both")
 
-        @JsValue("trim-start")
-        val trimStart: TextBox
-    }
-}
+inline val TextBox.Companion.trimEnd: TextBox
+    get() = unsafeCast("trim-end")
+
+inline val TextBox.Companion.trimStart: TextBox
+    get() = unsafeCast("trim-start")

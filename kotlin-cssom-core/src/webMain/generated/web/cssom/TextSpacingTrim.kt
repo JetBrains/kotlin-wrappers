@@ -1,22 +1,19 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface TextSpacingTrim {
-    companion object {
-        @JsValue("space-all")
-        val spaceAll: TextSpacingTrim
+@JsUnion
+sealed /* union */
+external interface TextSpacingTrim
 
-        @JsValue("space-first")
-        val spaceFirst: TextSpacingTrim
+inline val TextSpacingTrim.Companion.spaceAll: TextSpacingTrim
+    get() = unsafeCast("space-all")
 
-        @JsValue("trim-start")
-        val trimStart: TextSpacingTrim
-    }
-}
+inline val TextSpacingTrim.Companion.spaceFirst: TextSpacingTrim
+    get() = unsafeCast("space-first")
+
+inline val TextSpacingTrim.Companion.trimStart: TextSpacingTrim
+    get() = unsafeCast("trim-start")

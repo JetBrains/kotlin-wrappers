@@ -1,16 +1,13 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface TextDecorationThickness {
-    companion object {
-        @JsValue("from-font")
-        val fromFont: TextDecorationThickness
-    }
-}
+@JsUnion
+sealed /* union */
+external interface TextDecorationThickness
+
+inline val TextDecorationThickness.Companion.fromFont: TextDecorationThickness
+    get() = unsafeCast("from-font")

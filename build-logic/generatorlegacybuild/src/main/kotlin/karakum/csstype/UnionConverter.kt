@@ -1,7 +1,8 @@
 package karakum.csstype
 
+import karakum.common.CommonUnionConverter.sealedUnionBody
 import karakum.common.ConversionResult
-import karakum.common.JsUnionConverter.sealedUnionBody
+import karakum.common.JsUnionConverter
 import karakum.common.JsUnionConverter.unionBodyByConstants
 import karakum.common.UnionConstant
 
@@ -91,6 +92,9 @@ internal fun tryToUnion(
 
             unionBodyByConstants(COLOR, constants)
                 .replaceFirst(COLOR, NAMED_COLOR)
+            // TODO: extract constants
+        } else if (name == "Globals") {
+            JsUnionConverter.sealedUnionBody(name, items.toUnionValues())
         } else {
             sealedUnionBody(name, items.toUnionValues())
         }
@@ -180,13 +184,9 @@ internal fun tryToUnion(
         )
 
     var content = sealedUnionBody(name, items.toUnionValues())
+    // TODO: extract constants
     if (name == COLOR) {
-        content = COLOR_COMMENT +
-                "\n\n" +
-                content.replace(
-                    "sealed external interface $COLOR",
-                    "external class $COLOR\nprivate constructor()",
-                )
+        content = JsUnionConverter.sealedUnionBody(name, items.toUnionValues())
     }
 
     return ConversionResult(

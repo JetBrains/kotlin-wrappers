@@ -1,31 +1,28 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface AnimationRange {
-    companion object {
-        @JsValue("contain")
-        val contain: AnimationRange
+@JsUnion
+sealed /* union */
+external interface AnimationRange
 
-        @JsValue("cover")
-        val cover: AnimationRange
+inline val AnimationRange.Companion.contain: AnimationRange
+    get() = unsafeCast("contain")
 
-        @JsValue("entry")
-        val entry: AnimationRange
+inline val AnimationRange.Companion.cover: AnimationRange
+    get() = unsafeCast("cover")
 
-        @JsValue("entry-crossing")
-        val entryCrossing: AnimationRange
+inline val AnimationRange.Companion.entry: AnimationRange
+    get() = unsafeCast("entry")
 
-        @JsValue("exit")
-        val exit: AnimationRange
+inline val AnimationRange.Companion.entryCrossing: AnimationRange
+    get() = unsafeCast("entry-crossing")
 
-        @JsValue("exit-crossing")
-        val exitCrossing: AnimationRange
-    }
-}
+inline val AnimationRange.Companion.exit: AnimationRange
+    get() = unsafeCast("exit")
+
+inline val AnimationRange.Companion.exitCrossing: AnimationRange
+    get() = unsafeCast("exit-crossing")

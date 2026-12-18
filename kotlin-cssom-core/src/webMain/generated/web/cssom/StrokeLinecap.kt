@@ -1,22 +1,19 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface StrokeLinecap {
-    companion object {
-        @JsValue("butt")
-        val butt: StrokeLinecap
+@JsUnion
+sealed /* union */
+external interface StrokeLinecap
 
-        @JsValue("round")
-        val round: StrokeLinecap
+inline val StrokeLinecap.Companion.butt: StrokeLinecap
+    get() = unsafeCast("butt")
 
-        @JsValue("square")
-        val square: StrokeLinecap
-    }
-}
+inline val StrokeLinecap.Companion.round: StrokeLinecap
+    get() = unsafeCast("round")
+
+inline val StrokeLinecap.Companion.square: StrokeLinecap
+    get() = unsafeCast("square")

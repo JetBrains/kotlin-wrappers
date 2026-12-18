@@ -1,16 +1,13 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface ColumnFill {
-    companion object {
-        @JsValue("balance")
-        val balance: ColumnFill
-    }
-}
+@JsUnion
+sealed /* union */
+external interface ColumnFill
+
+inline val ColumnFill.Companion.balance: ColumnFill
+    get() = unsafeCast("balance")

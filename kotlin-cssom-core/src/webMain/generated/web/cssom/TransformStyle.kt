@@ -1,19 +1,16 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface TransformStyle {
-    companion object {
-        @JsValue("flat")
-        val flat: TransformStyle
+@JsUnion
+sealed /* union */
+external interface TransformStyle
 
-        @JsValue("preserve-3d")
-        val preserve3d: TransformStyle
-    }
-}
+inline val TransformStyle.Companion.flat: TransformStyle
+    get() = unsafeCast("flat")
+
+inline val TransformStyle.Companion.preserve3d: TransformStyle
+    get() = unsafeCast("preserve-3d")

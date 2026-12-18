@@ -1,19 +1,16 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface MarginTrim {
-    companion object {
-        @JsValue("all")
-        val all: MarginTrim
+@JsUnion
+sealed /* union */
+external interface MarginTrim
 
-        @JsValue("in-flow")
-        val inFlow: MarginTrim
-    }
-}
+inline val MarginTrim.Companion.all: MarginTrim
+    get() = unsafeCast("all")
+
+inline val MarginTrim.Companion.inFlow: MarginTrim
+    get() = unsafeCast("in-flow")

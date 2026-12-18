@@ -1,28 +1,25 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface Resize {
-    companion object {
-        @JsValue("block")
-        val block: Resize
+@JsUnion
+sealed /* union */
+external interface Resize
 
-        @JsValue("both")
-        val both: Resize
+inline val Resize.Companion.block: Resize
+    get() = unsafeCast("block")
 
-        @JsValue("horizontal")
-        val horizontal: Resize
+inline val Resize.Companion.both: Resize
+    get() = unsafeCast("both")
 
-        @JsValue("inline")
-        val inline: Resize
+inline val Resize.Companion.horizontal: Resize
+    get() = unsafeCast("horizontal")
 
-        @JsValue("vertical")
-        val vertical: Resize
-    }
-}
+inline val Resize.Companion.inline: Resize
+    get() = unsafeCast("inline")
+
+inline val Resize.Companion.vertical: Resize
+    get() = unsafeCast("vertical")

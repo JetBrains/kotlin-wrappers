@@ -1,44 +1,40 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
 import js.reflect.unsafeCast
-import seskar.js.JsValue
+import js.union.JsUnion
 
-sealed external interface Transition {
-    companion object {
-        @JsValue("ease")
-        val ease: Transition
+@JsUnion
+sealed /* union */
+external interface Transition
 
-        @JsValue("ease-in")
-        val easeIn: Transition
+inline val Transition.Companion.ease: Transition
+    get() = unsafeCast("ease")
 
-        @JsValue("ease-in-out")
-        val easeInOut: Transition
+inline val Transition.Companion.easeIn: Transition
+    get() = unsafeCast("ease-in")
 
-        @JsValue("ease-out")
-        val easeOut: Transition
+inline val Transition.Companion.easeInOut: Transition
+    get() = unsafeCast("ease-in-out")
 
-        @JsValue("step-end")
-        val stepEnd: Transition
+inline val Transition.Companion.easeOut: Transition
+    get() = unsafeCast("ease-out")
 
-        @JsValue("step-start")
-        val stepStart: Transition
+inline val Transition.Companion.stepEnd: Transition
+    get() = unsafeCast("step-end")
 
-        @JsValue("linear")
-        val linear: Transition
+inline val Transition.Companion.stepStart: Transition
+    get() = unsafeCast("step-start")
 
-        @JsValue("all")
-        val all: Transition
+inline val Transition.Companion.linear: Transition
+    get() = unsafeCast("linear")
 
-        @JsValue("allow-discrete")
-        val allowDiscrete: Transition
-    }
-}
+inline val Transition.Companion.all: Transition
+    get() = unsafeCast("all")
+
+inline val Transition.Companion.allowDiscrete: Transition
+    get() = unsafeCast("allow-discrete")
 
 inline fun Transition(
     property: TransitionProperty,

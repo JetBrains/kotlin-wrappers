@@ -1,34 +1,31 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface ClipPath {
-    companion object {
-        @JsValue("border-box")
-        val borderBox: ClipPath
+@JsUnion
+sealed /* union */
+external interface ClipPath
 
-        @JsValue("content-box")
-        val contentBox: ClipPath
+inline val ClipPath.Companion.borderBox: ClipPath
+    get() = unsafeCast("border-box")
 
-        @JsValue("padding-box")
-        val paddingBox: ClipPath
+inline val ClipPath.Companion.contentBox: ClipPath
+    get() = unsafeCast("content-box")
 
-        @JsValue("fill-box")
-        val fillBox: ClipPath
+inline val ClipPath.Companion.paddingBox: ClipPath
+    get() = unsafeCast("padding-box")
 
-        @JsValue("margin-box")
-        val marginBox: ClipPath
+inline val ClipPath.Companion.fillBox: ClipPath
+    get() = unsafeCast("fill-box")
 
-        @JsValue("stroke-box")
-        val strokeBox: ClipPath
+inline val ClipPath.Companion.marginBox: ClipPath
+    get() = unsafeCast("margin-box")
 
-        @JsValue("view-box")
-        val viewBox: ClipPath
-    }
-}
+inline val ClipPath.Companion.strokeBox: ClipPath
+    get() = unsafeCast("stroke-box")
+
+inline val ClipPath.Companion.viewBox: ClipPath
+    get() = unsafeCast("view-box")

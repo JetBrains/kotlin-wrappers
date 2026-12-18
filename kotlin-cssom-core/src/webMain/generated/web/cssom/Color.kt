@@ -1,19 +1,15 @@
 // Automatically generated - do not modify!
 
+@file:Suppress(
+    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
+)
+
 package web.cssom
 
 import seskar.js.JsValue
 
-/*
- * `Color` declared as class for better multiplatform support
- * - Java - `java.awt.Color`
- * - iOS - `platform.UIKit.UIColor`
- *
- * [K2 issue](https://youtrack.jetbrains.com/issue/KT-60856)
- */
-
-external class Color
-private constructor() : ColorType {
+sealed external interface Color :
+    ColorType {
     companion object {
         @JsValue("transparent")
         val transparent: Color

@@ -1,46 +1,43 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface FontSize {
-    companion object {
-        @JsValue("large")
-        val large: FontSize
+@JsUnion
+sealed /* union */
+external interface FontSize
 
-        @JsValue("medium")
-        val medium: FontSize
+inline val FontSize.Companion.large: FontSize
+    get() = unsafeCast("large")
 
-        @JsValue("small")
-        val small: FontSize
+inline val FontSize.Companion.medium: FontSize
+    get() = unsafeCast("medium")
 
-        @JsValue("x-large")
-        val xLarge: FontSize
+inline val FontSize.Companion.small: FontSize
+    get() = unsafeCast("small")
 
-        @JsValue("x-small")
-        val xSmall: FontSize
+inline val FontSize.Companion.xLarge: FontSize
+    get() = unsafeCast("x-large")
 
-        @JsValue("xx-large")
-        val xxLarge: FontSize
+inline val FontSize.Companion.xSmall: FontSize
+    get() = unsafeCast("x-small")
 
-        @JsValue("xx-small")
-        val xxSmall: FontSize
+inline val FontSize.Companion.xxLarge: FontSize
+    get() = unsafeCast("xx-large")
 
-        @JsValue("xxx-large")
-        val xxxLarge: FontSize
+inline val FontSize.Companion.xxSmall: FontSize
+    get() = unsafeCast("xx-small")
 
-        @JsValue("larger")
-        val larger: FontSize
+inline val FontSize.Companion.xxxLarge: FontSize
+    get() = unsafeCast("xxx-large")
 
-        @JsValue("math")
-        val math: FontSize
+inline val FontSize.Companion.larger: FontSize
+    get() = unsafeCast("larger")
 
-        @JsValue("smaller")
-        val smaller: FontSize
-    }
-}
+inline val FontSize.Companion.math: FontSize
+    get() = unsafeCast("math")
+
+inline val FontSize.Companion.smaller: FontSize
+    get() = unsafeCast("smaller")

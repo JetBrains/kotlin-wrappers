@@ -1,25 +1,22 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface SpeakAs {
-    companion object {
-        @JsValue("digits")
-        val digits: SpeakAs
+@JsUnion
+sealed /* union */
+external interface SpeakAs
 
-        @JsValue("literal-punctuation")
-        val literalPunctuation: SpeakAs
+inline val SpeakAs.Companion.digits: SpeakAs
+    get() = unsafeCast("digits")
 
-        @JsValue("no-punctuation")
-        val noPunctuation: SpeakAs
+inline val SpeakAs.Companion.literalPunctuation: SpeakAs
+    get() = unsafeCast("literal-punctuation")
 
-        @JsValue("spell-out")
-        val spellOut: SpeakAs
-    }
-}
+inline val SpeakAs.Companion.noPunctuation: SpeakAs
+    get() = unsafeCast("no-punctuation")
+
+inline val SpeakAs.Companion.spellOut: SpeakAs
+    get() = unsafeCast("spell-out")

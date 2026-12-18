@@ -1,16 +1,13 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface PositionAnchor {
-    companion object {
-        @JsValue("match-parent")
-        val matchParent: PositionAnchor
-    }
-}
+@JsUnion
+sealed /* union */
+external interface PositionAnchor
+
+inline val PositionAnchor.Companion.matchParent: PositionAnchor
+    get() = unsafeCast("match-parent")

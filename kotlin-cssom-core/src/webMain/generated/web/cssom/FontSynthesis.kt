@@ -1,25 +1,22 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface FontSynthesis {
-    companion object {
-        @JsValue("position")
-        val position: FontSynthesis
+@JsUnion
+sealed /* union */
+external interface FontSynthesis
 
-        @JsValue("small-caps")
-        val smallCaps: FontSynthesis
+inline val FontSynthesis.Companion.position: FontSynthesis
+    get() = unsafeCast("position")
 
-        @JsValue("style")
-        val style: FontSynthesis
+inline val FontSynthesis.Companion.smallCaps: FontSynthesis
+    get() = unsafeCast("small-caps")
 
-        @JsValue("weight")
-        val weight: FontSynthesis
-    }
-}
+inline val FontSynthesis.Companion.style: FontSynthesis
+    get() = unsafeCast("style")
+
+inline val FontSynthesis.Companion.weight: FontSynthesis
+    get() = unsafeCast("weight")

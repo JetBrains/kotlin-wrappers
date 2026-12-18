@@ -1,22 +1,19 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface FontVariantEmoji {
-    companion object {
-        @JsValue("emoji")
-        val emoji: FontVariantEmoji
+@JsUnion
+sealed /* union */
+external interface FontVariantEmoji
 
-        @JsValue("text")
-        val text: FontVariantEmoji
+inline val FontVariantEmoji.Companion.emoji: FontVariantEmoji
+    get() = unsafeCast("emoji")
 
-        @JsValue("unicode")
-        val unicode: FontVariantEmoji
-    }
-}
+inline val FontVariantEmoji.Companion.text: FontVariantEmoji
+    get() = unsafeCast("text")
+
+inline val FontVariantEmoji.Companion.unicode: FontVariantEmoji
+    get() = unsafeCast("unicode")

@@ -1,19 +1,16 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface WillChange {
-    companion object {
-        @JsValue("contents")
-        val contents: WillChange
+@JsUnion
+sealed /* union */
+external interface WillChange
 
-        @JsValue("scroll-position")
-        val scrollPosition: WillChange
-    }
-}
+inline val WillChange.Companion.contents: WillChange
+    get() = unsafeCast("contents")
+
+inline val WillChange.Companion.scrollPosition: WillChange
+    get() = unsafeCast("scroll-position")

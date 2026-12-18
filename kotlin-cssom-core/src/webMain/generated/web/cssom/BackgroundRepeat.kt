@@ -1,31 +1,28 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface BackgroundRepeat {
-    companion object {
-        @JsValue("no-repeat")
-        val noRepeat: BackgroundRepeat
+@JsUnion
+sealed /* union */
+external interface BackgroundRepeat
 
-        @JsValue("repeat")
-        val repeat: BackgroundRepeat
+inline val BackgroundRepeat.Companion.noRepeat: BackgroundRepeat
+    get() = unsafeCast("no-repeat")
 
-        @JsValue("repeat-x")
-        val repeatX: BackgroundRepeat
+inline val BackgroundRepeat.Companion.repeat: BackgroundRepeat
+    get() = unsafeCast("repeat")
 
-        @JsValue("repeat-y")
-        val repeatY: BackgroundRepeat
+inline val BackgroundRepeat.Companion.repeatX: BackgroundRepeat
+    get() = unsafeCast("repeat-x")
 
-        @JsValue("round")
-        val round: BackgroundRepeat
+inline val BackgroundRepeat.Companion.repeatY: BackgroundRepeat
+    get() = unsafeCast("repeat-y")
 
-        @JsValue("space")
-        val space: BackgroundRepeat
-    }
-}
+inline val BackgroundRepeat.Companion.round: BackgroundRepeat
+    get() = unsafeCast("round")
+
+inline val BackgroundRepeat.Companion.space: BackgroundRepeat
+    get() = unsafeCast("space")

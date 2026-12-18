@@ -1,22 +1,19 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface TextJustify {
-    companion object {
-        @JsValue("distribute")
-        val distribute: TextJustify
+@JsUnion
+sealed /* union */
+external interface TextJustify
 
-        @JsValue("inter-character")
-        val interCharacter: TextJustify
+inline val TextJustify.Companion.distribute: TextJustify
+    get() = unsafeCast("distribute")
 
-        @JsValue("inter-word")
-        val interWord: TextJustify
-    }
-}
+inline val TextJustify.Companion.interCharacter: TextJustify
+    get() = unsafeCast("inter-character")
+
+inline val TextJustify.Companion.interWord: TextJustify
+    get() = unsafeCast("inter-word")

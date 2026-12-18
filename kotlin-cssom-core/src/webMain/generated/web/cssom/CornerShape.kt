@@ -1,31 +1,28 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface CornerShape {
-    companion object {
-        @JsValue("bevel")
-        val bevel: CornerShape
+@JsUnion
+sealed /* union */
+external interface CornerShape
 
-        @JsValue("notch")
-        val notch: CornerShape
+inline val CornerShape.Companion.bevel: CornerShape
+    get() = unsafeCast("bevel")
 
-        @JsValue("round")
-        val round: CornerShape
+inline val CornerShape.Companion.notch: CornerShape
+    get() = unsafeCast("notch")
 
-        @JsValue("scoop")
-        val scoop: CornerShape
+inline val CornerShape.Companion.round: CornerShape
+    get() = unsafeCast("round")
 
-        @JsValue("square")
-        val square: CornerShape
+inline val CornerShape.Companion.scoop: CornerShape
+    get() = unsafeCast("scoop")
 
-        @JsValue("squircle")
-        val squircle: CornerShape
-    }
-}
+inline val CornerShape.Companion.square: CornerShape
+    get() = unsafeCast("square")
+
+inline val CornerShape.Companion.squircle: CornerShape
+    get() = unsafeCast("squircle")

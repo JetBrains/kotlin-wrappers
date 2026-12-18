@@ -1,25 +1,22 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface FlexDirection {
-    companion object {
-        @JsValue("column")
-        val column: FlexDirection
+@JsUnion
+sealed /* union */
+external interface FlexDirection
 
-        @JsValue("column-reverse")
-        val columnReverse: FlexDirection
+inline val FlexDirection.Companion.column: FlexDirection
+    get() = unsafeCast("column")
 
-        @JsValue("row")
-        val row: FlexDirection
+inline val FlexDirection.Companion.columnReverse: FlexDirection
+    get() = unsafeCast("column-reverse")
 
-        @JsValue("row-reverse")
-        val rowReverse: FlexDirection
-    }
-}
+inline val FlexDirection.Companion.row: FlexDirection
+    get() = unsafeCast("row")
+
+inline val FlexDirection.Companion.rowReverse: FlexDirection
+    get() = unsafeCast("row-reverse")

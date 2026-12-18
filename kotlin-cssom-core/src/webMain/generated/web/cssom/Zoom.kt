@@ -1,16 +1,13 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface Zoom {
-    companion object {
-        @JsValue("reset")
-        val reset: Zoom
-    }
-}
+@JsUnion
+sealed /* union */
+external interface Zoom
+
+inline val Zoom.Companion.reset: Zoom
+    get() = unsafeCast("reset")

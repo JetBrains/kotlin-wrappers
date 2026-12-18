@@ -1,19 +1,16 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface FontVariantPosition {
-    companion object {
-        @JsValue("sub")
-        val sub: FontVariantPosition
+@JsUnion
+sealed /* union */
+external interface FontVariantPosition
 
-        @JsValue("super")
-        val `super`: FontVariantPosition
-    }
-}
+inline val FontVariantPosition.Companion.sub: FontVariantPosition
+    get() = unsafeCast("sub")
+
+inline val FontVariantPosition.Companion.`super`: FontVariantPosition
+    get() = unsafeCast("super")

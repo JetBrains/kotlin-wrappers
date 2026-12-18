@@ -1,19 +1,16 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface BoxSizing {
-    companion object {
-        @JsValue("border-box")
-        val borderBox: BoxSizing
+@JsUnion
+sealed /* union */
+external interface BoxSizing
 
-        @JsValue("content-box")
-        val contentBox: BoxSizing
-    }
-}
+inline val BoxSizing.Companion.borderBox: BoxSizing
+    get() = unsafeCast("border-box")
+
+inline val BoxSizing.Companion.contentBox: BoxSizing
+    get() = unsafeCast("content-box")

@@ -1,25 +1,22 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface FlexBasis {
-    companion object {
-        @JsValue("content")
-        val content: FlexBasis
+@JsUnion
+sealed /* union */
+external interface FlexBasis
 
-        @JsValue("fit-content")
-        val fitContent: FlexBasis
+inline val FlexBasis.Companion.content: FlexBasis
+    get() = unsafeCast("content")
 
-        @JsValue("max-content")
-        val maxContent: FlexBasis
+inline val FlexBasis.Companion.fitContent: FlexBasis
+    get() = unsafeCast("fit-content")
 
-        @JsValue("min-content")
-        val minContent: FlexBasis
-    }
-}
+inline val FlexBasis.Companion.maxContent: FlexBasis
+    get() = unsafeCast("max-content")
+
+inline val FlexBasis.Companion.minContent: FlexBasis
+    get() = unsafeCast("min-content")

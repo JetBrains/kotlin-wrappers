@@ -1,19 +1,16 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface PrintColorAdjust {
-    companion object {
-        @JsValue("economy")
-        val economy: PrintColorAdjust
+@JsUnion
+sealed /* union */
+external interface PrintColorAdjust
 
-        @JsValue("exact")
-        val exact: PrintColorAdjust
-    }
-}
+inline val PrintColorAdjust.Companion.economy: PrintColorAdjust
+    get() = unsafeCast("economy")
+
+inline val PrintColorAdjust.Companion.exact: PrintColorAdjust
+    get() = unsafeCast("exact")

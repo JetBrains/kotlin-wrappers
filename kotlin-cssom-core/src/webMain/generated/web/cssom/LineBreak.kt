@@ -1,22 +1,19 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface LineBreak {
-    companion object {
-        @JsValue("anywhere")
-        val anywhere: LineBreak
+@JsUnion
+sealed /* union */
+external interface LineBreak
 
-        @JsValue("loose")
-        val loose: LineBreak
+inline val LineBreak.Companion.anywhere: LineBreak
+    get() = unsafeCast("anywhere")
 
-        @JsValue("strict")
-        val strict: LineBreak
-    }
-}
+inline val LineBreak.Companion.loose: LineBreak
+    get() = unsafeCast("loose")
+
+inline val LineBreak.Companion.strict: LineBreak
+    get() = unsafeCast("strict")

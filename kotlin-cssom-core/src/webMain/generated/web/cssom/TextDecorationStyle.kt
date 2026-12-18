@@ -1,28 +1,25 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface TextDecorationStyle {
-    companion object {
-        @JsValue("dashed")
-        val dashed: TextDecorationStyle
+@JsUnion
+sealed /* union */
+external interface TextDecorationStyle
 
-        @JsValue("dotted")
-        val dotted: TextDecorationStyle
+inline val TextDecorationStyle.Companion.dashed: TextDecorationStyle
+    get() = unsafeCast("dashed")
 
-        @JsValue("double")
-        val double: TextDecorationStyle
+inline val TextDecorationStyle.Companion.dotted: TextDecorationStyle
+    get() = unsafeCast("dotted")
 
-        @JsValue("solid")
-        val solid: TextDecorationStyle
+inline val TextDecorationStyle.Companion.double: TextDecorationStyle
+    get() = unsafeCast("double")
 
-        @JsValue("wavy")
-        val wavy: TextDecorationStyle
-    }
-}
+inline val TextDecorationStyle.Companion.solid: TextDecorationStyle
+    get() = unsafeCast("solid")
+
+inline val TextDecorationStyle.Companion.wavy: TextDecorationStyle
+    get() = unsafeCast("wavy")

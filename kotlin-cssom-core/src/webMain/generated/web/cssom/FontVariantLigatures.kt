@@ -1,37 +1,34 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface FontVariantLigatures {
-    companion object {
-        @JsValue("common-ligatures")
-        val commonLigatures: FontVariantLigatures
+@JsUnion
+sealed /* union */
+external interface FontVariantLigatures
 
-        @JsValue("contextual")
-        val contextual: FontVariantLigatures
+inline val FontVariantLigatures.Companion.commonLigatures: FontVariantLigatures
+    get() = unsafeCast("common-ligatures")
 
-        @JsValue("discretionary-ligatures")
-        val discretionaryLigatures: FontVariantLigatures
+inline val FontVariantLigatures.Companion.contextual: FontVariantLigatures
+    get() = unsafeCast("contextual")
 
-        @JsValue("historical-ligatures")
-        val historicalLigatures: FontVariantLigatures
+inline val FontVariantLigatures.Companion.discretionaryLigatures: FontVariantLigatures
+    get() = unsafeCast("discretionary-ligatures")
 
-        @JsValue("no-common-ligatures")
-        val noCommonLigatures: FontVariantLigatures
+inline val FontVariantLigatures.Companion.historicalLigatures: FontVariantLigatures
+    get() = unsafeCast("historical-ligatures")
 
-        @JsValue("no-contextual")
-        val noContextual: FontVariantLigatures
+inline val FontVariantLigatures.Companion.noCommonLigatures: FontVariantLigatures
+    get() = unsafeCast("no-common-ligatures")
 
-        @JsValue("no-discretionary-ligatures")
-        val noDiscretionaryLigatures: FontVariantLigatures
+inline val FontVariantLigatures.Companion.noContextual: FontVariantLigatures
+    get() = unsafeCast("no-contextual")
 
-        @JsValue("no-historical-ligatures")
-        val noHistoricalLigatures: FontVariantLigatures
-    }
-}
+inline val FontVariantLigatures.Companion.noDiscretionaryLigatures: FontVariantLigatures
+    get() = unsafeCast("no-discretionary-ligatures")
+
+inline val FontVariantLigatures.Companion.noHistoricalLigatures: FontVariantLigatures
+    get() = unsafeCast("no-historical-ligatures")

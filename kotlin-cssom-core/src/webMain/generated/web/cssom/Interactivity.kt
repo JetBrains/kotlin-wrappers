@@ -1,16 +1,13 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface Interactivity {
-    companion object {
-        @JsValue("inert")
-        val inert: Interactivity
-    }
-}
+@JsUnion
+sealed /* union */
+external interface Interactivity
+
+inline val Interactivity.Companion.inert: Interactivity
+    get() = unsafeCast("inert")

@@ -1,46 +1,43 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface JustifyTracks {
-    companion object {
-        @JsValue("space-around")
-        val spaceAround: JustifyTracks
+@JsUnion
+sealed /* union */
+external interface JustifyTracks
 
-        @JsValue("space-between")
-        val spaceBetween: JustifyTracks
+inline val JustifyTracks.Companion.spaceAround: JustifyTracks
+    get() = unsafeCast("space-around")
 
-        @JsValue("space-evenly")
-        val spaceEvenly: JustifyTracks
+inline val JustifyTracks.Companion.spaceBetween: JustifyTracks
+    get() = unsafeCast("space-between")
 
-        @JsValue("stretch")
-        val stretch: JustifyTracks
+inline val JustifyTracks.Companion.spaceEvenly: JustifyTracks
+    get() = unsafeCast("space-evenly")
 
-        @JsValue("center")
-        val center: JustifyTracks
+inline val JustifyTracks.Companion.stretch: JustifyTracks
+    get() = unsafeCast("stretch")
 
-        @JsValue("end")
-        val end: JustifyTracks
+inline val JustifyTracks.Companion.center: JustifyTracks
+    get() = unsafeCast("center")
 
-        @JsValue("flex-end")
-        val flexEnd: JustifyTracks
+inline val JustifyTracks.Companion.end: JustifyTracks
+    get() = unsafeCast("end")
 
-        @JsValue("flex-start")
-        val flexStart: JustifyTracks
+inline val JustifyTracks.Companion.flexEnd: JustifyTracks
+    get() = unsafeCast("flex-end")
 
-        @JsValue("start")
-        val start: JustifyTracks
+inline val JustifyTracks.Companion.flexStart: JustifyTracks
+    get() = unsafeCast("flex-start")
 
-        @JsValue("left")
-        val left: JustifyTracks
+inline val JustifyTracks.Companion.start: JustifyTracks
+    get() = unsafeCast("start")
 
-        @JsValue("right")
-        val right: JustifyTracks
-    }
-}
+inline val JustifyTracks.Companion.left: JustifyTracks
+    get() = unsafeCast("left")
+
+inline val JustifyTracks.Companion.right: JustifyTracks
+    get() = unsafeCast("right")

@@ -1,19 +1,16 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface ListStyle {
-    companion object {
-        @JsValue("inside")
-        val inside: ListStyle
+@JsUnion
+sealed /* union */
+external interface ListStyle
 
-        @JsValue("outside")
-        val outside: ListStyle
-    }
-}
+inline val ListStyle.Companion.inside: ListStyle
+    get() = unsafeCast("inside")
+
+inline val ListStyle.Companion.outside: ListStyle
+    get() = unsafeCast("outside")

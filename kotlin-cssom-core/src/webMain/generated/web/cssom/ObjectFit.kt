@@ -1,25 +1,22 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface ObjectFit {
-    companion object {
-        @JsValue("contain")
-        val contain: ObjectFit
+@JsUnion
+sealed /* union */
+external interface ObjectFit
 
-        @JsValue("cover")
-        val cover: ObjectFit
+inline val ObjectFit.Companion.contain: ObjectFit
+    get() = unsafeCast("contain")
 
-        @JsValue("fill")
-        val fill: ObjectFit
+inline val ObjectFit.Companion.cover: ObjectFit
+    get() = unsafeCast("cover")
 
-        @JsValue("scale-down")
-        val scaleDown: ObjectFit
-    }
-}
+inline val ObjectFit.Companion.fill: ObjectFit
+    get() = unsafeCast("fill")
+
+inline val ObjectFit.Companion.scaleDown: ObjectFit
+    get() = unsafeCast("scale-down")

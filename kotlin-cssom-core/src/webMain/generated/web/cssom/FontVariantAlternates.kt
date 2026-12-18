@@ -1,16 +1,13 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface FontVariantAlternates {
-    companion object {
-        @JsValue("historical-forms")
-        val historicalForms: FontVariantAlternates
-    }
-}
+@JsUnion
+sealed /* union */
+external interface FontVariantAlternates
+
+inline val FontVariantAlternates.Companion.historicalForms: FontVariantAlternates
+    get() = unsafeCast("historical-forms")

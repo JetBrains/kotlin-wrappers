@@ -1,49 +1,46 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface TextDecoration {
-    companion object {
-        @JsValue("blink")
-        val blink: TextDecoration
+@JsUnion
+sealed /* union */
+external interface TextDecoration
 
-        @JsValue("dashed")
-        val dashed: TextDecoration
+inline val TextDecoration.Companion.blink: TextDecoration
+    get() = unsafeCast("blink")
 
-        @JsValue("dotted")
-        val dotted: TextDecoration
+inline val TextDecoration.Companion.dashed: TextDecoration
+    get() = unsafeCast("dashed")
 
-        @JsValue("double")
-        val double: TextDecoration
+inline val TextDecoration.Companion.dotted: TextDecoration
+    get() = unsafeCast("dotted")
 
-        @JsValue("from-font")
-        val fromFont: TextDecoration
+inline val TextDecoration.Companion.double: TextDecoration
+    get() = unsafeCast("double")
 
-        @JsValue("grammar-error")
-        val grammarError: TextDecoration
+inline val TextDecoration.Companion.fromFont: TextDecoration
+    get() = unsafeCast("from-font")
 
-        @JsValue("line-through")
-        val lineThrough: TextDecoration
+inline val TextDecoration.Companion.grammarError: TextDecoration
+    get() = unsafeCast("grammar-error")
 
-        @JsValue("overline")
-        val overline: TextDecoration
+inline val TextDecoration.Companion.lineThrough: TextDecoration
+    get() = unsafeCast("line-through")
 
-        @JsValue("solid")
-        val solid: TextDecoration
+inline val TextDecoration.Companion.overline: TextDecoration
+    get() = unsafeCast("overline")
 
-        @JsValue("spelling-error")
-        val spellingError: TextDecoration
+inline val TextDecoration.Companion.solid: TextDecoration
+    get() = unsafeCast("solid")
 
-        @JsValue("underline")
-        val underline: TextDecoration
+inline val TextDecoration.Companion.spellingError: TextDecoration
+    get() = unsafeCast("spelling-error")
 
-        @JsValue("wavy")
-        val wavy: TextDecoration
-    }
-}
+inline val TextDecoration.Companion.underline: TextDecoration
+    get() = unsafeCast("underline")
+
+inline val TextDecoration.Companion.wavy: TextDecoration
+    get() = unsafeCast("wavy")

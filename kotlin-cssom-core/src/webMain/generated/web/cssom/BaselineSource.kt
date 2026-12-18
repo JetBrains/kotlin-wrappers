@@ -1,19 +1,16 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface BaselineSource {
-    companion object {
-        @JsValue("first")
-        val first: BaselineSource
+@JsUnion
+sealed /* union */
+external interface BaselineSource
 
-        @JsValue("last")
-        val last: BaselineSource
-    }
-}
+inline val BaselineSource.Companion.first: BaselineSource
+    get() = unsafeCast("first")
+
+inline val BaselineSource.Companion.last: BaselineSource
+    get() = unsafeCast("last")

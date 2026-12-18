@@ -1,55 +1,52 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface FontFamily {
-    companion object {
-        @JsValue("-apple-system")
-        val appleSystem: FontFamily
+@JsUnion
+sealed /* union */
+external interface FontFamily
 
-        @JsValue("cursive")
-        val cursive: FontFamily
+inline val FontFamily.Companion.appleSystem: FontFamily
+    get() = unsafeCast("-apple-system")
 
-        @JsValue("fantasy")
-        val fantasy: FontFamily
+inline val FontFamily.Companion.cursive: FontFamily
+    get() = unsafeCast("cursive")
 
-        @JsValue("math")
-        val math: FontFamily
+inline val FontFamily.Companion.fantasy: FontFamily
+    get() = unsafeCast("fantasy")
 
-        @JsValue("monospace")
-        val monospace: FontFamily
+inline val FontFamily.Companion.math: FontFamily
+    get() = unsafeCast("math")
 
-        @JsValue("sans-serif")
-        val sansSerif: FontFamily
+inline val FontFamily.Companion.monospace: FontFamily
+    get() = unsafeCast("monospace")
 
-        @JsValue("serif")
-        val serif: FontFamily
+inline val FontFamily.Companion.sansSerif: FontFamily
+    get() = unsafeCast("sans-serif")
 
-        @JsValue("system-ui")
-        val systemUi: FontFamily
+inline val FontFamily.Companion.serif: FontFamily
+    get() = unsafeCast("serif")
 
-        @JsValue("ui-monospace")
-        val uiMonospace: FontFamily
+inline val FontFamily.Companion.systemUi: FontFamily
+    get() = unsafeCast("system-ui")
 
-        @JsValue("ui-rounded")
-        val uiRounded: FontFamily
+inline val FontFamily.Companion.uiMonospace: FontFamily
+    get() = unsafeCast("ui-monospace")
 
-        @JsValue("ui-sans-serif")
-        val uiSansSerif: FontFamily
+inline val FontFamily.Companion.uiRounded: FontFamily
+    get() = unsafeCast("ui-rounded")
 
-        @JsValue("ui-serif")
-        val uiSerif: FontFamily
+inline val FontFamily.Companion.uiSansSerif: FontFamily
+    get() = unsafeCast("ui-sans-serif")
 
-        @JsValue("emoji")
-        val emoji: FontFamily
+inline val FontFamily.Companion.uiSerif: FontFamily
+    get() = unsafeCast("ui-serif")
 
-        @JsValue("fangsong")
-        val fangsong: FontFamily
-    }
-}
+inline val FontFamily.Companion.emoji: FontFamily
+    get() = unsafeCast("emoji")
+
+inline val FontFamily.Companion.fangsong: FontFamily
+    get() = unsafeCast("fangsong")

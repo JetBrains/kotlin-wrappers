@@ -1,28 +1,25 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface TextBoxEdge {
-    companion object {
-        @JsValue("cap")
-        val cap: TextBoxEdge
+@JsUnion
+sealed /* union */
+external interface TextBoxEdge
 
-        @JsValue("ex")
-        val ex: TextBoxEdge
+inline val TextBoxEdge.Companion.cap: TextBoxEdge
+    get() = unsafeCast("cap")
 
-        @JsValue("ideographic")
-        val ideographic: TextBoxEdge
+inline val TextBoxEdge.Companion.ex: TextBoxEdge
+    get() = unsafeCast("ex")
 
-        @JsValue("ideographic-ink")
-        val ideographicInk: TextBoxEdge
+inline val TextBoxEdge.Companion.ideographic: TextBoxEdge
+    get() = unsafeCast("ideographic")
 
-        @JsValue("text")
-        val text: TextBoxEdge
-    }
-}
+inline val TextBoxEdge.Companion.ideographicInk: TextBoxEdge
+    get() = unsafeCast("ideographic-ink")
+
+inline val TextBoxEdge.Companion.text: TextBoxEdge
+    get() = unsafeCast("text")

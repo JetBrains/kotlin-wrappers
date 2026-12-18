@@ -1,37 +1,34 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface FontWidth {
-    companion object {
-        @JsValue("condensed")
-        val condensed: FontWidth
+@JsUnion
+sealed /* union */
+external interface FontWidth
 
-        @JsValue("expanded")
-        val expanded: FontWidth
+inline val FontWidth.Companion.condensed: FontWidth
+    get() = unsafeCast("condensed")
 
-        @JsValue("extra-condensed")
-        val extraCondensed: FontWidth
+inline val FontWidth.Companion.expanded: FontWidth
+    get() = unsafeCast("expanded")
 
-        @JsValue("extra-expanded")
-        val extraExpanded: FontWidth
+inline val FontWidth.Companion.extraCondensed: FontWidth
+    get() = unsafeCast("extra-condensed")
 
-        @JsValue("semi-condensed")
-        val semiCondensed: FontWidth
+inline val FontWidth.Companion.extraExpanded: FontWidth
+    get() = unsafeCast("extra-expanded")
 
-        @JsValue("semi-expanded")
-        val semiExpanded: FontWidth
+inline val FontWidth.Companion.semiCondensed: FontWidth
+    get() = unsafeCast("semi-condensed")
 
-        @JsValue("ultra-condensed")
-        val ultraCondensed: FontWidth
+inline val FontWidth.Companion.semiExpanded: FontWidth
+    get() = unsafeCast("semi-expanded")
 
-        @JsValue("ultra-expanded")
-        val ultraExpanded: FontWidth
-    }
-}
+inline val FontWidth.Companion.ultraCondensed: FontWidth
+    get() = unsafeCast("ultra-condensed")
+
+inline val FontWidth.Companion.ultraExpanded: FontWidth
+    get() = unsafeCast("ultra-expanded")

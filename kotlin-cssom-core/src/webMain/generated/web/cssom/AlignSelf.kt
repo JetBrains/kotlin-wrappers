@@ -1,43 +1,40 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface AlignSelf {
-    companion object {
-        @JsValue("center")
-        val center: AlignSelf
+@JsUnion
+sealed /* union */
+external interface AlignSelf
 
-        @JsValue("end")
-        val end: AlignSelf
+inline val AlignSelf.Companion.center: AlignSelf
+    get() = unsafeCast("center")
 
-        @JsValue("flex-end")
-        val flexEnd: AlignSelf
+inline val AlignSelf.Companion.end: AlignSelf
+    get() = unsafeCast("end")
 
-        @JsValue("flex-start")
-        val flexStart: AlignSelf
+inline val AlignSelf.Companion.flexEnd: AlignSelf
+    get() = unsafeCast("flex-end")
 
-        @JsValue("self-end")
-        val selfEnd: AlignSelf
+inline val AlignSelf.Companion.flexStart: AlignSelf
+    get() = unsafeCast("flex-start")
 
-        @JsValue("self-start")
-        val selfStart: AlignSelf
+inline val AlignSelf.Companion.selfEnd: AlignSelf
+    get() = unsafeCast("self-end")
 
-        @JsValue("start")
-        val start: AlignSelf
+inline val AlignSelf.Companion.selfStart: AlignSelf
+    get() = unsafeCast("self-start")
 
-        @JsValue("anchor-center")
-        val anchorCenter: AlignSelf
+inline val AlignSelf.Companion.start: AlignSelf
+    get() = unsafeCast("start")
 
-        @JsValue("baseline")
-        val baseline: AlignSelf
+inline val AlignSelf.Companion.anchorCenter: AlignSelf
+    get() = unsafeCast("anchor-center")
 
-        @JsValue("stretch")
-        val stretch: AlignSelf
-    }
-}
+inline val AlignSelf.Companion.baseline: AlignSelf
+    get() = unsafeCast("baseline")
+
+inline val AlignSelf.Companion.stretch: AlignSelf
+    get() = unsafeCast("stretch")

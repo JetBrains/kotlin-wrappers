@@ -1,22 +1,19 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface AnimationDirection {
-    companion object {
-        @JsValue("alternate")
-        val alternate: AnimationDirection
+@JsUnion
+sealed /* union */
+external interface AnimationDirection
 
-        @JsValue("alternate-reverse")
-        val alternateReverse: AnimationDirection
+inline val AnimationDirection.Companion.alternate: AnimationDirection
+    get() = unsafeCast("alternate")
 
-        @JsValue("reverse")
-        val reverse: AnimationDirection
-    }
-}
+inline val AnimationDirection.Companion.alternateReverse: AnimationDirection
+    get() = unsafeCast("alternate-reverse")
+
+inline val AnimationDirection.Companion.reverse: AnimationDirection
+    get() = unsafeCast("reverse")

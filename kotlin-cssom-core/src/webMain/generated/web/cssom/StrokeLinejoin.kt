@@ -1,28 +1,25 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface StrokeLinejoin {
-    companion object {
-        @JsValue("arcs")
-        val arcs: StrokeLinejoin
+@JsUnion
+sealed /* union */
+external interface StrokeLinejoin
 
-        @JsValue("bevel")
-        val bevel: StrokeLinejoin
+inline val StrokeLinejoin.Companion.arcs: StrokeLinejoin
+    get() = unsafeCast("arcs")
 
-        @JsValue("miter")
-        val miter: StrokeLinejoin
+inline val StrokeLinejoin.Companion.bevel: StrokeLinejoin
+    get() = unsafeCast("bevel")
 
-        @JsValue("miter-clip")
-        val miterClip: StrokeLinejoin
+inline val StrokeLinejoin.Companion.miter: StrokeLinejoin
+    get() = unsafeCast("miter")
 
-        @JsValue("round")
-        val round: StrokeLinejoin
-    }
-}
+inline val StrokeLinejoin.Companion.miterClip: StrokeLinejoin
+    get() = unsafeCast("miter-clip")
+
+inline val StrokeLinejoin.Companion.round: StrokeLinejoin
+    get() = unsafeCast("round")

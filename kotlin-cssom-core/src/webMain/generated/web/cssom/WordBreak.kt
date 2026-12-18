@@ -1,25 +1,22 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface WordBreak {
-    companion object {
-        @JsValue("auto-phrase")
-        val autoPhrase: WordBreak
+@JsUnion
+sealed /* union */
+external interface WordBreak
 
-        @JsValue("break-all")
-        val breakAll: WordBreak
+inline val WordBreak.Companion.autoPhrase: WordBreak
+    get() = unsafeCast("auto-phrase")
 
-        @JsValue("break-word")
-        val breakWord: WordBreak
+inline val WordBreak.Companion.breakAll: WordBreak
+    get() = unsafeCast("break-all")
 
-        @JsValue("keep-all")
-        val keepAll: WordBreak
-    }
-}
+inline val WordBreak.Companion.breakWord: WordBreak
+    get() = unsafeCast("break-word")
+
+inline val WordBreak.Companion.keepAll: WordBreak
+    get() = unsafeCast("keep-all")

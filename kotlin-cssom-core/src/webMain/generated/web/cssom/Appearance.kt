@@ -1,46 +1,43 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface Appearance {
-    companion object {
-        @JsValue("button")
-        val button: Appearance
+@JsUnion
+sealed /* union */
+external interface Appearance
 
-        @JsValue("checkbox")
-        val checkbox: Appearance
+inline val Appearance.Companion.button: Appearance
+    get() = unsafeCast("button")
 
-        @JsValue("listbox")
-        val listbox: Appearance
+inline val Appearance.Companion.checkbox: Appearance
+    get() = unsafeCast("checkbox")
 
-        @JsValue("menulist")
-        val menulist: Appearance
+inline val Appearance.Companion.listbox: Appearance
+    get() = unsafeCast("listbox")
 
-        @JsValue("meter")
-        val meter: Appearance
+inline val Appearance.Companion.menulist: Appearance
+    get() = unsafeCast("menulist")
 
-        @JsValue("progress-bar")
-        val progressBar: Appearance
+inline val Appearance.Companion.meter: Appearance
+    get() = unsafeCast("meter")
 
-        @JsValue("radio")
-        val radio: Appearance
+inline val Appearance.Companion.progressBar: Appearance
+    get() = unsafeCast("progress-bar")
 
-        @JsValue("searchfield")
-        val searchfield: Appearance
+inline val Appearance.Companion.radio: Appearance
+    get() = unsafeCast("radio")
 
-        @JsValue("textarea")
-        val textarea: Appearance
+inline val Appearance.Companion.searchfield: Appearance
+    get() = unsafeCast("searchfield")
 
-        @JsValue("menulist-button")
-        val menulistButton: Appearance
+inline val Appearance.Companion.textarea: Appearance
+    get() = unsafeCast("textarea")
 
-        @JsValue("textfield")
-        val textfield: Appearance
-    }
-}
+inline val Appearance.Companion.menulistButton: Appearance
+    get() = unsafeCast("menulist-button")
+
+inline val Appearance.Companion.textfield: Appearance
+    get() = unsafeCast("textfield")

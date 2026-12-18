@@ -1,16 +1,13 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface ScrollBehavior {
-    companion object {
-        @JsValue("smooth")
-        val smooth: ScrollBehavior
-    }
-}
+@JsUnion
+sealed /* union */
+external interface ScrollBehavior
+
+inline val ScrollBehavior.Companion.smooth: ScrollBehavior
+    get() = unsafeCast("smooth")

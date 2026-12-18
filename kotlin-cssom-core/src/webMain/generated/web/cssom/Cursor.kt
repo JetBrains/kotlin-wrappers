@@ -1,115 +1,112 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface Cursor {
-    companion object {
-        @JsValue("alias")
-        val alias: Cursor
+@JsUnion
+sealed /* union */
+external interface Cursor
 
-        @JsValue("all-scroll")
-        val allScroll: Cursor
+inline val Cursor.Companion.alias: Cursor
+    get() = unsafeCast("alias")
 
-        @JsValue("cell")
-        val cell: Cursor
+inline val Cursor.Companion.allScroll: Cursor
+    get() = unsafeCast("all-scroll")
 
-        @JsValue("col-resize")
-        val colResize: Cursor
+inline val Cursor.Companion.cell: Cursor
+    get() = unsafeCast("cell")
 
-        @JsValue("context-menu")
-        val contextMenu: Cursor
+inline val Cursor.Companion.colResize: Cursor
+    get() = unsafeCast("col-resize")
 
-        @JsValue("copy")
-        val copy: Cursor
+inline val Cursor.Companion.contextMenu: Cursor
+    get() = unsafeCast("context-menu")
 
-        @JsValue("crosshair")
-        val crosshair: Cursor
+inline val Cursor.Companion.copy: Cursor
+    get() = unsafeCast("copy")
 
-        @JsValue("default")
-        val default: Cursor
+inline val Cursor.Companion.crosshair: Cursor
+    get() = unsafeCast("crosshair")
 
-        @JsValue("e-resize")
-        val eResize: Cursor
+inline val Cursor.Companion.default: Cursor
+    get() = unsafeCast("default")
 
-        @JsValue("ew-resize")
-        val ewResize: Cursor
+inline val Cursor.Companion.eResize: Cursor
+    get() = unsafeCast("e-resize")
 
-        @JsValue("grab")
-        val grab: Cursor
+inline val Cursor.Companion.ewResize: Cursor
+    get() = unsafeCast("ew-resize")
 
-        @JsValue("grabbing")
-        val grabbing: Cursor
+inline val Cursor.Companion.grab: Cursor
+    get() = unsafeCast("grab")
 
-        @JsValue("help")
-        val help: Cursor
+inline val Cursor.Companion.grabbing: Cursor
+    get() = unsafeCast("grabbing")
 
-        @JsValue("move")
-        val move: Cursor
+inline val Cursor.Companion.help: Cursor
+    get() = unsafeCast("help")
 
-        @JsValue("n-resize")
-        val nResize: Cursor
+inline val Cursor.Companion.move: Cursor
+    get() = unsafeCast("move")
 
-        @JsValue("ne-resize")
-        val neResize: Cursor
+inline val Cursor.Companion.nResize: Cursor
+    get() = unsafeCast("n-resize")
 
-        @JsValue("nesw-resize")
-        val neswResize: Cursor
+inline val Cursor.Companion.neResize: Cursor
+    get() = unsafeCast("ne-resize")
 
-        @JsValue("no-drop")
-        val noDrop: Cursor
+inline val Cursor.Companion.neswResize: Cursor
+    get() = unsafeCast("nesw-resize")
 
-        @JsValue("not-allowed")
-        val notAllowed: Cursor
+inline val Cursor.Companion.noDrop: Cursor
+    get() = unsafeCast("no-drop")
 
-        @JsValue("ns-resize")
-        val nsResize: Cursor
+inline val Cursor.Companion.notAllowed: Cursor
+    get() = unsafeCast("not-allowed")
 
-        @JsValue("nw-resize")
-        val nwResize: Cursor
+inline val Cursor.Companion.nsResize: Cursor
+    get() = unsafeCast("ns-resize")
 
-        @JsValue("nwse-resize")
-        val nwseResize: Cursor
+inline val Cursor.Companion.nwResize: Cursor
+    get() = unsafeCast("nw-resize")
 
-        @JsValue("pointer")
-        val pointer: Cursor
+inline val Cursor.Companion.nwseResize: Cursor
+    get() = unsafeCast("nwse-resize")
 
-        @JsValue("progress")
-        val progress: Cursor
+inline val Cursor.Companion.pointer: Cursor
+    get() = unsafeCast("pointer")
 
-        @JsValue("row-resize")
-        val rowResize: Cursor
+inline val Cursor.Companion.progress: Cursor
+    get() = unsafeCast("progress")
 
-        @JsValue("s-resize")
-        val sResize: Cursor
+inline val Cursor.Companion.rowResize: Cursor
+    get() = unsafeCast("row-resize")
 
-        @JsValue("se-resize")
-        val seResize: Cursor
+inline val Cursor.Companion.sResize: Cursor
+    get() = unsafeCast("s-resize")
 
-        @JsValue("sw-resize")
-        val swResize: Cursor
+inline val Cursor.Companion.seResize: Cursor
+    get() = unsafeCast("se-resize")
 
-        @JsValue("text")
-        val text: Cursor
+inline val Cursor.Companion.swResize: Cursor
+    get() = unsafeCast("sw-resize")
 
-        @JsValue("vertical-text")
-        val verticalText: Cursor
+inline val Cursor.Companion.text: Cursor
+    get() = unsafeCast("text")
 
-        @JsValue("w-resize")
-        val wResize: Cursor
+inline val Cursor.Companion.verticalText: Cursor
+    get() = unsafeCast("vertical-text")
 
-        @JsValue("wait")
-        val wait: Cursor
+inline val Cursor.Companion.wResize: Cursor
+    get() = unsafeCast("w-resize")
 
-        @JsValue("zoom-in")
-        val zoomIn: Cursor
+inline val Cursor.Companion.wait: Cursor
+    get() = unsafeCast("wait")
 
-        @JsValue("zoom-out")
-        val zoomOut: Cursor
-    }
-}
+inline val Cursor.Companion.zoomIn: Cursor
+    get() = unsafeCast("zoom-in")
+
+inline val Cursor.Companion.zoomOut: Cursor
+    get() = unsafeCast("zoom-out")

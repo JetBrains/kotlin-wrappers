@@ -1,25 +1,22 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface VectorEffect {
-    companion object {
-        @JsValue("fixed-position")
-        val fixedPosition: VectorEffect
+@JsUnion
+sealed /* union */
+external interface VectorEffect
 
-        @JsValue("non-rotation")
-        val nonRotation: VectorEffect
+inline val VectorEffect.Companion.fixedPosition: VectorEffect
+    get() = unsafeCast("fixed-position")
 
-        @JsValue("non-scaling-size")
-        val nonScalingSize: VectorEffect
+inline val VectorEffect.Companion.nonRotation: VectorEffect
+    get() = unsafeCast("non-rotation")
 
-        @JsValue("non-scaling-stroke")
-        val nonScalingStroke: VectorEffect
-    }
-}
+inline val VectorEffect.Companion.nonScalingSize: VectorEffect
+    get() = unsafeCast("non-scaling-size")
+
+inline val VectorEffect.Companion.nonScalingStroke: VectorEffect
+    get() = unsafeCast("non-scaling-stroke")

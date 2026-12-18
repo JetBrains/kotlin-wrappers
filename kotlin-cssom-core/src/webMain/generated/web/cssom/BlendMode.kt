@@ -1,62 +1,59 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface BlendMode :
-    BlendModeProperty {
-    companion object {
-        @JsValue("color")
-        val color: BlendMode
+@JsUnion
+sealed /* union */
+external interface BlendMode :
+    BlendModeProperty
 
-        @JsValue("color-burn")
-        val colorBurn: BlendMode
+inline val BlendMode.Companion.color: BlendMode
+    get() = unsafeCast("color")
 
-        @JsValue("color-dodge")
-        val colorDodge: BlendMode
+inline val BlendMode.Companion.colorBurn: BlendMode
+    get() = unsafeCast("color-burn")
 
-        @JsValue("darken")
-        val darken: BlendMode
+inline val BlendMode.Companion.colorDodge: BlendMode
+    get() = unsafeCast("color-dodge")
 
-        @JsValue("difference")
-        val difference: BlendMode
+inline val BlendMode.Companion.darken: BlendMode
+    get() = unsafeCast("darken")
 
-        @JsValue("exclusion")
-        val exclusion: BlendMode
+inline val BlendMode.Companion.difference: BlendMode
+    get() = unsafeCast("difference")
 
-        @JsValue("hard-light")
-        val hardLight: BlendMode
+inline val BlendMode.Companion.exclusion: BlendMode
+    get() = unsafeCast("exclusion")
 
-        @JsValue("hue")
-        val hue: BlendMode
+inline val BlendMode.Companion.hardLight: BlendMode
+    get() = unsafeCast("hard-light")
 
-        @JsValue("lighten")
-        val lighten: BlendMode
+inline val BlendMode.Companion.hue: BlendMode
+    get() = unsafeCast("hue")
 
-        @JsValue("luminosity")
-        val luminosity: BlendMode
+inline val BlendMode.Companion.lighten: BlendMode
+    get() = unsafeCast("lighten")
 
-        @JsValue("multiply")
-        val multiply: BlendMode
+inline val BlendMode.Companion.luminosity: BlendMode
+    get() = unsafeCast("luminosity")
 
-        @JsValue("normal")
-        val normal: BlendMode
+inline val BlendMode.Companion.multiply: BlendMode
+    get() = unsafeCast("multiply")
 
-        @JsValue("overlay")
-        val overlay: BlendMode
+inline val BlendMode.Companion.normal: BlendMode
+    get() = unsafeCast("normal")
 
-        @JsValue("saturation")
-        val saturation: BlendMode
+inline val BlendMode.Companion.overlay: BlendMode
+    get() = unsafeCast("overlay")
 
-        @JsValue("screen")
-        val screen: BlendMode
+inline val BlendMode.Companion.saturation: BlendMode
+    get() = unsafeCast("saturation")
 
-        @JsValue("soft-light")
-        val softLight: BlendMode
-    }
-}
+inline val BlendMode.Companion.screen: BlendMode
+    get() = unsafeCast("screen")
+
+inline val BlendMode.Companion.softLight: BlendMode
+    get() = unsafeCast("soft-light")

@@ -1,22 +1,19 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface GridAutoFlow {
-    companion object {
-        @JsValue("column")
-        val column: GridAutoFlow
+@JsUnion
+sealed /* union */
+external interface GridAutoFlow
 
-        @JsValue("dense")
-        val dense: GridAutoFlow
+inline val GridAutoFlow.Companion.column: GridAutoFlow
+    get() = unsafeCast("column")
 
-        @JsValue("row")
-        val row: GridAutoFlow
-    }
-}
+inline val GridAutoFlow.Companion.dense: GridAutoFlow
+    get() = unsafeCast("dense")
+
+inline val GridAutoFlow.Companion.row: GridAutoFlow
+    get() = unsafeCast("row")

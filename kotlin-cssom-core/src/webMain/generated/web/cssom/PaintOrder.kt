@@ -1,22 +1,19 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface PaintOrder {
-    companion object {
-        @JsValue("fill")
-        val fill: PaintOrder
+@JsUnion
+sealed /* union */
+external interface PaintOrder
 
-        @JsValue("markers")
-        val markers: PaintOrder
+inline val PaintOrder.Companion.fill: PaintOrder
+    get() = unsafeCast("fill")
 
-        @JsValue("stroke")
-        val stroke: PaintOrder
-    }
-}
+inline val PaintOrder.Companion.markers: PaintOrder
+    get() = unsafeCast("markers")
+
+inline val PaintOrder.Companion.stroke: PaintOrder
+    get() = unsafeCast("stroke")

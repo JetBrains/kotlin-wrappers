@@ -1,22 +1,19 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface ContainerType {
-    companion object {
-        @JsValue("inline-size")
-        val inlineSize: ContainerType
+@JsUnion
+sealed /* union */
+external interface ContainerType
 
-        @JsValue("scroll-state")
-        val scrollState: ContainerType
+inline val ContainerType.Companion.inlineSize: ContainerType
+    get() = unsafeCast("inline-size")
 
-        @JsValue("size")
-        val size: ContainerType
-    }
-}
+inline val ContainerType.Companion.scrollState: ContainerType
+    get() = unsafeCast("scroll-state")
+
+inline val ContainerType.Companion.size: ContainerType
+    get() = unsafeCast("size")

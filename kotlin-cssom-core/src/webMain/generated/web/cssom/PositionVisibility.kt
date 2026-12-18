@@ -1,25 +1,22 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface PositionVisibility {
-    companion object {
-        @JsValue("always")
-        val always: PositionVisibility
+@JsUnion
+sealed /* union */
+external interface PositionVisibility
 
-        @JsValue("anchors-valid")
-        val anchorsValid: PositionVisibility
+inline val PositionVisibility.Companion.always: PositionVisibility
+    get() = unsafeCast("always")
 
-        @JsValue("anchors-visible")
-        val anchorsVisible: PositionVisibility
+inline val PositionVisibility.Companion.anchorsValid: PositionVisibility
+    get() = unsafeCast("anchors-valid")
 
-        @JsValue("no-overflow")
-        val noOverflow: PositionVisibility
-    }
-}
+inline val PositionVisibility.Companion.anchorsVisible: PositionVisibility
+    get() = unsafeCast("anchors-visible")
+
+inline val PositionVisibility.Companion.noOverflow: PositionVisibility
+    get() = unsafeCast("no-overflow")

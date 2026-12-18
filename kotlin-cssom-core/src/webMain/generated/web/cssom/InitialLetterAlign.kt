@@ -1,22 +1,19 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface InitialLetterAlign {
-    companion object {
-        @JsValue("alphabetic")
-        val alphabetic: InitialLetterAlign
+@JsUnion
+sealed /* union */
+external interface InitialLetterAlign
 
-        @JsValue("hanging")
-        val hanging: InitialLetterAlign
+inline val InitialLetterAlign.Companion.alphabetic: InitialLetterAlign
+    get() = unsafeCast("alphabetic")
 
-        @JsValue("ideographic")
-        val ideographic: InitialLetterAlign
-    }
-}
+inline val InitialLetterAlign.Companion.hanging: InitialLetterAlign
+    get() = unsafeCast("hanging")
+
+inline val InitialLetterAlign.Companion.ideographic: InitialLetterAlign
+    get() = unsafeCast("ideographic")

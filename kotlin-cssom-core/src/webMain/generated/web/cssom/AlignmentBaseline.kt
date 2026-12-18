@@ -1,37 +1,34 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface AlignmentBaseline {
-    companion object {
-        @JsValue("alphabetic")
-        val alphabetic: AlignmentBaseline
+@JsUnion
+sealed /* union */
+external interface AlignmentBaseline
 
-        @JsValue("baseline")
-        val baseline: AlignmentBaseline
+inline val AlignmentBaseline.Companion.alphabetic: AlignmentBaseline
+    get() = unsafeCast("alphabetic")
 
-        @JsValue("central")
-        val central: AlignmentBaseline
+inline val AlignmentBaseline.Companion.baseline: AlignmentBaseline
+    get() = unsafeCast("baseline")
 
-        @JsValue("ideographic")
-        val ideographic: AlignmentBaseline
+inline val AlignmentBaseline.Companion.central: AlignmentBaseline
+    get() = unsafeCast("central")
 
-        @JsValue("mathematical")
-        val mathematical: AlignmentBaseline
+inline val AlignmentBaseline.Companion.ideographic: AlignmentBaseline
+    get() = unsafeCast("ideographic")
 
-        @JsValue("middle")
-        val middle: AlignmentBaseline
+inline val AlignmentBaseline.Companion.mathematical: AlignmentBaseline
+    get() = unsafeCast("mathematical")
 
-        @JsValue("text-after-edge")
-        val textAfterEdge: AlignmentBaseline
+inline val AlignmentBaseline.Companion.middle: AlignmentBaseline
+    get() = unsafeCast("middle")
 
-        @JsValue("text-before-edge")
-        val textBeforeEdge: AlignmentBaseline
-    }
-}
+inline val AlignmentBaseline.Companion.textAfterEdge: AlignmentBaseline
+    get() = unsafeCast("text-after-edge")
+
+inline val AlignmentBaseline.Companion.textBeforeEdge: AlignmentBaseline
+    get() = unsafeCast("text-before-edge")

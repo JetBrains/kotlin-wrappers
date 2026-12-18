@@ -1,25 +1,22 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface FrameSizing {
-    companion object {
-        @JsValue("content-block-size")
-        val contentBlockSize: FrameSizing
+@JsUnion
+sealed /* union */
+external interface FrameSizing
 
-        @JsValue("content-height")
-        val contentHeight: FrameSizing
+inline val FrameSizing.Companion.contentBlockSize: FrameSizing
+    get() = unsafeCast("content-block-size")
 
-        @JsValue("content-inline-size")
-        val contentInlineSize: FrameSizing
+inline val FrameSizing.Companion.contentHeight: FrameSizing
+    get() = unsafeCast("content-height")
 
-        @JsValue("content-width")
-        val contentWidth: FrameSizing
-    }
-}
+inline val FrameSizing.Companion.contentInlineSize: FrameSizing
+    get() = unsafeCast("content-inline-size")
+
+inline val FrameSizing.Companion.contentWidth: FrameSizing
+    get() = unsafeCast("content-width")

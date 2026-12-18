@@ -1,19 +1,16 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface TextOverflow {
-    companion object {
-        @JsValue("clip")
-        val clip: TextOverflow
+@JsUnion
+sealed /* union */
+external interface TextOverflow
 
-        @JsValue("ellipsis")
-        val ellipsis: TextOverflow
-    }
-}
+inline val TextOverflow.Companion.clip: TextOverflow
+    get() = unsafeCast("clip")
+
+inline val TextOverflow.Companion.ellipsis: TextOverflow
+    get() = unsafeCast("ellipsis")

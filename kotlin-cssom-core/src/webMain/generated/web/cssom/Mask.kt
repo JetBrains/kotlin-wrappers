@@ -1,91 +1,88 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface Mask {
-    companion object {
-        @JsValue("bottom")
-        val bottom: Mask
+@JsUnion
+sealed /* union */
+external interface Mask
 
-        @JsValue("center")
-        val center: Mask
+inline val Mask.Companion.bottom: Mask
+    get() = unsafeCast("bottom")
 
-        @JsValue("left")
-        val left: Mask
+inline val Mask.Companion.center: Mask
+    get() = unsafeCast("center")
 
-        @JsValue("right")
-        val right: Mask
+inline val Mask.Companion.left: Mask
+    get() = unsafeCast("left")
 
-        @JsValue("top")
-        val top: Mask
+inline val Mask.Companion.right: Mask
+    get() = unsafeCast("right")
 
-        @JsValue("no-repeat")
-        val noRepeat: Mask
+inline val Mask.Companion.top: Mask
+    get() = unsafeCast("top")
 
-        @JsValue("repeat")
-        val repeat: Mask
+inline val Mask.Companion.noRepeat: Mask
+    get() = unsafeCast("no-repeat")
 
-        @JsValue("repeat-x")
-        val repeatX: Mask
+inline val Mask.Companion.repeat: Mask
+    get() = unsafeCast("repeat")
 
-        @JsValue("repeat-y")
-        val repeatY: Mask
+inline val Mask.Companion.repeatX: Mask
+    get() = unsafeCast("repeat-x")
 
-        @JsValue("round")
-        val round: Mask
+inline val Mask.Companion.repeatY: Mask
+    get() = unsafeCast("repeat-y")
 
-        @JsValue("space")
-        val space: Mask
+inline val Mask.Companion.round: Mask
+    get() = unsafeCast("round")
 
-        @JsValue("border-box")
-        val borderBox: Mask
+inline val Mask.Companion.space: Mask
+    get() = unsafeCast("space")
 
-        @JsValue("content-box")
-        val contentBox: Mask
+inline val Mask.Companion.borderBox: Mask
+    get() = unsafeCast("border-box")
 
-        @JsValue("padding-box")
-        val paddingBox: Mask
+inline val Mask.Companion.contentBox: Mask
+    get() = unsafeCast("content-box")
 
-        @JsValue("fill-box")
-        val fillBox: Mask
+inline val Mask.Companion.paddingBox: Mask
+    get() = unsafeCast("padding-box")
 
-        @JsValue("margin-box")
-        val marginBox: Mask
+inline val Mask.Companion.fillBox: Mask
+    get() = unsafeCast("fill-box")
 
-        @JsValue("stroke-box")
-        val strokeBox: Mask
+inline val Mask.Companion.marginBox: Mask
+    get() = unsafeCast("margin-box")
 
-        @JsValue("view-box")
-        val viewBox: Mask
+inline val Mask.Companion.strokeBox: Mask
+    get() = unsafeCast("stroke-box")
 
-        @JsValue("add")
-        val add: Mask
+inline val Mask.Companion.viewBox: Mask
+    get() = unsafeCast("view-box")
 
-        @JsValue("exclude")
-        val exclude: Mask
+inline val Mask.Companion.add: Mask
+    get() = unsafeCast("add")
 
-        @JsValue("intersect")
-        val intersect: Mask
+inline val Mask.Companion.exclude: Mask
+    get() = unsafeCast("exclude")
 
-        @JsValue("subtract")
-        val subtract: Mask
+inline val Mask.Companion.intersect: Mask
+    get() = unsafeCast("intersect")
 
-        @JsValue("alpha")
-        val alpha: Mask
+inline val Mask.Companion.subtract: Mask
+    get() = unsafeCast("subtract")
 
-        @JsValue("luminance")
-        val luminance: Mask
+inline val Mask.Companion.alpha: Mask
+    get() = unsafeCast("alpha")
 
-        @JsValue("match-source")
-        val matchSource: Mask
+inline val Mask.Companion.luminance: Mask
+    get() = unsafeCast("luminance")
 
-        @JsValue("no-clip")
-        val noClip: Mask
-    }
-}
+inline val Mask.Companion.matchSource: Mask
+    get() = unsafeCast("match-source")
+
+inline val Mask.Companion.noClip: Mask
+    get() = unsafeCast("no-clip")

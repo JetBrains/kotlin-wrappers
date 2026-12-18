@@ -1,19 +1,16 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface ScrollMarkerGroup {
-    companion object {
-        @JsValue("after")
-        val after: ScrollMarkerGroup
+@JsUnion
+sealed /* union */
+external interface ScrollMarkerGroup
 
-        @JsValue("before")
-        val before: ScrollMarkerGroup
-    }
-}
+inline val ScrollMarkerGroup.Companion.after: ScrollMarkerGroup
+    get() = unsafeCast("after")
+
+inline val ScrollMarkerGroup.Companion.before: ScrollMarkerGroup
+    get() = unsafeCast("before")

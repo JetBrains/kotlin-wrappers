@@ -1,43 +1,40 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface FontSmooth {
-    companion object {
-        @JsValue("large")
-        val large: FontSmooth
+@JsUnion
+sealed /* union */
+external interface FontSmooth
 
-        @JsValue("medium")
-        val medium: FontSmooth
+inline val FontSmooth.Companion.large: FontSmooth
+    get() = unsafeCast("large")
 
-        @JsValue("small")
-        val small: FontSmooth
+inline val FontSmooth.Companion.medium: FontSmooth
+    get() = unsafeCast("medium")
 
-        @JsValue("x-large")
-        val xLarge: FontSmooth
+inline val FontSmooth.Companion.small: FontSmooth
+    get() = unsafeCast("small")
 
-        @JsValue("x-small")
-        val xSmall: FontSmooth
+inline val FontSmooth.Companion.xLarge: FontSmooth
+    get() = unsafeCast("x-large")
 
-        @JsValue("xx-large")
-        val xxLarge: FontSmooth
+inline val FontSmooth.Companion.xSmall: FontSmooth
+    get() = unsafeCast("x-small")
 
-        @JsValue("xx-small")
-        val xxSmall: FontSmooth
+inline val FontSmooth.Companion.xxLarge: FontSmooth
+    get() = unsafeCast("xx-large")
 
-        @JsValue("xxx-large")
-        val xxxLarge: FontSmooth
+inline val FontSmooth.Companion.xxSmall: FontSmooth
+    get() = unsafeCast("xx-small")
 
-        @JsValue("always")
-        val always: FontSmooth
+inline val FontSmooth.Companion.xxxLarge: FontSmooth
+    get() = unsafeCast("xxx-large")
 
-        @JsValue("never")
-        val never: FontSmooth
-    }
-}
+inline val FontSmooth.Companion.always: FontSmooth
+    get() = unsafeCast("always")
+
+inline val FontSmooth.Companion.never: FontSmooth
+    get() = unsafeCast("never")

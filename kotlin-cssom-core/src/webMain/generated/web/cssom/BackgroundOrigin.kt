@@ -1,22 +1,19 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface BackgroundOrigin {
-    companion object {
-        @JsValue("border-box")
-        val borderBox: BackgroundOrigin
+@JsUnion
+sealed /* union */
+external interface BackgroundOrigin
 
-        @JsValue("content-box")
-        val contentBox: BackgroundOrigin
+inline val BackgroundOrigin.Companion.borderBox: BackgroundOrigin
+    get() = unsafeCast("border-box")
 
-        @JsValue("padding-box")
-        val paddingBox: BackgroundOrigin
-    }
-}
+inline val BackgroundOrigin.Companion.contentBox: BackgroundOrigin
+    get() = unsafeCast("content-box")
+
+inline val BackgroundOrigin.Companion.paddingBox: BackgroundOrigin
+    get() = unsafeCast("padding-box")

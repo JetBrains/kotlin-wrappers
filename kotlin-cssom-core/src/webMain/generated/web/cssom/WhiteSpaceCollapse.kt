@@ -1,28 +1,25 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface WhiteSpaceCollapse {
-    companion object {
-        @JsValue("break-spaces")
-        val breakSpaces: WhiteSpaceCollapse
+@JsUnion
+sealed /* union */
+external interface WhiteSpaceCollapse
 
-        @JsValue("collapse")
-        val collapse: WhiteSpaceCollapse
+inline val WhiteSpaceCollapse.Companion.breakSpaces: WhiteSpaceCollapse
+    get() = unsafeCast("break-spaces")
 
-        @JsValue("preserve")
-        val preserve: WhiteSpaceCollapse
+inline val WhiteSpaceCollapse.Companion.collapse: WhiteSpaceCollapse
+    get() = unsafeCast("collapse")
 
-        @JsValue("preserve-breaks")
-        val preserveBreaks: WhiteSpaceCollapse
+inline val WhiteSpaceCollapse.Companion.preserve: WhiteSpaceCollapse
+    get() = unsafeCast("preserve")
 
-        @JsValue("preserve-spaces")
-        val preserveSpaces: WhiteSpaceCollapse
-    }
-}
+inline val WhiteSpaceCollapse.Companion.preserveBreaks: WhiteSpaceCollapse
+    get() = unsafeCast("preserve-breaks")
+
+inline val WhiteSpaceCollapse.Companion.preserveSpaces: WhiteSpaceCollapse
+    get() = unsafeCast("preserve-spaces")

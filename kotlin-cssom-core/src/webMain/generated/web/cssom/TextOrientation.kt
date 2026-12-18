@@ -1,25 +1,22 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface TextOrientation {
-    companion object {
-        @JsValue("mixed")
-        val mixed: TextOrientation
+@JsUnion
+sealed /* union */
+external interface TextOrientation
 
-        @JsValue("sideways")
-        val sideways: TextOrientation
+inline val TextOrientation.Companion.mixed: TextOrientation
+    get() = unsafeCast("mixed")
 
-        @JsValue("sideways-right")
-        val sidewaysRight: TextOrientation
+inline val TextOrientation.Companion.sideways: TextOrientation
+    get() = unsafeCast("sideways")
 
-        @JsValue("upright")
-        val upright: TextOrientation
-    }
-}
+inline val TextOrientation.Companion.sidewaysRight: TextOrientation
+    get() = unsafeCast("sideways-right")
+
+inline val TextOrientation.Companion.upright: TextOrientation
+    get() = unsafeCast("upright")

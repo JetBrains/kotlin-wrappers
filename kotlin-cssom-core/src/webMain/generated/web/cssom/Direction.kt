@@ -1,19 +1,16 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface Direction {
-    companion object {
-        @JsValue("ltr")
-        val ltr: Direction
+@JsUnion
+sealed /* union */
+external interface Direction
 
-        @JsValue("rtl")
-        val rtl: Direction
-    }
-}
+inline val Direction.Companion.ltr: Direction
+    get() = unsafeCast("ltr")
+
+inline val Direction.Companion.rtl: Direction
+    get() = unsafeCast("rtl")

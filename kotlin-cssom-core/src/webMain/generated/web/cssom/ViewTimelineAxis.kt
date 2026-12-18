@@ -1,25 +1,22 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface ViewTimelineAxis {
-    companion object {
-        @JsValue("block")
-        val block: ViewTimelineAxis
+@JsUnion
+sealed /* union */
+external interface ViewTimelineAxis
 
-        @JsValue("inline")
-        val inline: ViewTimelineAxis
+inline val ViewTimelineAxis.Companion.block: ViewTimelineAxis
+    get() = unsafeCast("block")
 
-        @JsValue("x")
-        val x: ViewTimelineAxis
+inline val ViewTimelineAxis.Companion.inline: ViewTimelineAxis
+    get() = unsafeCast("inline")
 
-        @JsValue("y")
-        val y: ViewTimelineAxis
-    }
-}
+inline val ViewTimelineAxis.Companion.x: ViewTimelineAxis
+    get() = unsafeCast("x")
+
+inline val ViewTimelineAxis.Companion.y: ViewTimelineAxis
+    get() = unsafeCast("y")

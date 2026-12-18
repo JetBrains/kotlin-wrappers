@@ -1,37 +1,34 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface FlexFlow {
-    companion object {
-        @JsValue("balance")
-        val balance: FlexFlow
+@JsUnion
+sealed /* union */
+external interface FlexFlow
 
-        @JsValue("column")
-        val column: FlexFlow
+inline val FlexFlow.Companion.balance: FlexFlow
+    get() = unsafeCast("balance")
 
-        @JsValue("column-reverse")
-        val columnReverse: FlexFlow
+inline val FlexFlow.Companion.column: FlexFlow
+    get() = unsafeCast("column")
 
-        @JsValue("nowrap")
-        val nowrap: FlexFlow
+inline val FlexFlow.Companion.columnReverse: FlexFlow
+    get() = unsafeCast("column-reverse")
 
-        @JsValue("row")
-        val row: FlexFlow
+inline val FlexFlow.Companion.nowrap: FlexFlow
+    get() = unsafeCast("nowrap")
 
-        @JsValue("row-reverse")
-        val rowReverse: FlexFlow
+inline val FlexFlow.Companion.row: FlexFlow
+    get() = unsafeCast("row")
 
-        @JsValue("wrap")
-        val wrap: FlexFlow
+inline val FlexFlow.Companion.rowReverse: FlexFlow
+    get() = unsafeCast("row-reverse")
 
-        @JsValue("wrap-reverse")
-        val wrapReverse: FlexFlow
-    }
-}
+inline val FlexFlow.Companion.wrap: FlexFlow
+    get() = unsafeCast("wrap")
+
+inline val FlexFlow.Companion.wrapReverse: FlexFlow
+    get() = unsafeCast("wrap-reverse")

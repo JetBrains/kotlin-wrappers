@@ -1,52 +1,49 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface BreakAfter {
-    companion object {
-        @JsValue("all")
-        val all: BreakAfter
+@JsUnion
+sealed /* union */
+external interface BreakAfter
 
-        @JsValue("always")
-        val always: BreakAfter
+inline val BreakAfter.Companion.all: BreakAfter
+    get() = unsafeCast("all")
 
-        @JsValue("avoid")
-        val avoid: BreakAfter
+inline val BreakAfter.Companion.always: BreakAfter
+    get() = unsafeCast("always")
 
-        @JsValue("avoid-column")
-        val avoidColumn: BreakAfter
+inline val BreakAfter.Companion.avoid: BreakAfter
+    get() = unsafeCast("avoid")
 
-        @JsValue("avoid-page")
-        val avoidPage: BreakAfter
+inline val BreakAfter.Companion.avoidColumn: BreakAfter
+    get() = unsafeCast("avoid-column")
 
-        @JsValue("avoid-region")
-        val avoidRegion: BreakAfter
+inline val BreakAfter.Companion.avoidPage: BreakAfter
+    get() = unsafeCast("avoid-page")
 
-        @JsValue("column")
-        val column: BreakAfter
+inline val BreakAfter.Companion.avoidRegion: BreakAfter
+    get() = unsafeCast("avoid-region")
 
-        @JsValue("left")
-        val left: BreakAfter
+inline val BreakAfter.Companion.column: BreakAfter
+    get() = unsafeCast("column")
 
-        @JsValue("page")
-        val page: BreakAfter
+inline val BreakAfter.Companion.left: BreakAfter
+    get() = unsafeCast("left")
 
-        @JsValue("recto")
-        val recto: BreakAfter
+inline val BreakAfter.Companion.page: BreakAfter
+    get() = unsafeCast("page")
 
-        @JsValue("region")
-        val region: BreakAfter
+inline val BreakAfter.Companion.recto: BreakAfter
+    get() = unsafeCast("recto")
 
-        @JsValue("right")
-        val right: BreakAfter
+inline val BreakAfter.Companion.region: BreakAfter
+    get() = unsafeCast("region")
 
-        @JsValue("verso")
-        val verso: BreakAfter
-    }
-}
+inline val BreakAfter.Companion.right: BreakAfter
+    get() = unsafeCast("right")
+
+inline val BreakAfter.Companion.verso: BreakAfter
+    get() = unsafeCast("verso")

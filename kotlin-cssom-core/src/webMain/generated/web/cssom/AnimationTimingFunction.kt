@@ -1,34 +1,31 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface AnimationTimingFunction {
-    companion object {
-        @JsValue("ease")
-        val ease: AnimationTimingFunction
+@JsUnion
+sealed /* union */
+external interface AnimationTimingFunction
 
-        @JsValue("ease-in")
-        val easeIn: AnimationTimingFunction
+inline val AnimationTimingFunction.Companion.ease: AnimationTimingFunction
+    get() = unsafeCast("ease")
 
-        @JsValue("ease-in-out")
-        val easeInOut: AnimationTimingFunction
+inline val AnimationTimingFunction.Companion.easeIn: AnimationTimingFunction
+    get() = unsafeCast("ease-in")
 
-        @JsValue("ease-out")
-        val easeOut: AnimationTimingFunction
+inline val AnimationTimingFunction.Companion.easeInOut: AnimationTimingFunction
+    get() = unsafeCast("ease-in-out")
 
-        @JsValue("step-end")
-        val stepEnd: AnimationTimingFunction
+inline val AnimationTimingFunction.Companion.easeOut: AnimationTimingFunction
+    get() = unsafeCast("ease-out")
 
-        @JsValue("step-start")
-        val stepStart: AnimationTimingFunction
+inline val AnimationTimingFunction.Companion.stepEnd: AnimationTimingFunction
+    get() = unsafeCast("step-end")
 
-        @JsValue("linear")
-        val linear: AnimationTimingFunction
-    }
-}
+inline val AnimationTimingFunction.Companion.stepStart: AnimationTimingFunction
+    get() = unsafeCast("step-start")
+
+inline val AnimationTimingFunction.Companion.linear: AnimationTimingFunction
+    get() = unsafeCast("linear")

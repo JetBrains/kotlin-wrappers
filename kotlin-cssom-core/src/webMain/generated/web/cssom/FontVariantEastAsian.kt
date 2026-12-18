@@ -1,40 +1,37 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface FontVariantEastAsian {
-    companion object {
-        @JsValue("jis04")
-        val jis04: FontVariantEastAsian
+@JsUnion
+sealed /* union */
+external interface FontVariantEastAsian
 
-        @JsValue("jis78")
-        val jis78: FontVariantEastAsian
+inline val FontVariantEastAsian.Companion.jis04: FontVariantEastAsian
+    get() = unsafeCast("jis04")
 
-        @JsValue("jis83")
-        val jis83: FontVariantEastAsian
+inline val FontVariantEastAsian.Companion.jis78: FontVariantEastAsian
+    get() = unsafeCast("jis78")
 
-        @JsValue("jis90")
-        val jis90: FontVariantEastAsian
+inline val FontVariantEastAsian.Companion.jis83: FontVariantEastAsian
+    get() = unsafeCast("jis83")
 
-        @JsValue("simplified")
-        val simplified: FontVariantEastAsian
+inline val FontVariantEastAsian.Companion.jis90: FontVariantEastAsian
+    get() = unsafeCast("jis90")
 
-        @JsValue("traditional")
-        val traditional: FontVariantEastAsian
+inline val FontVariantEastAsian.Companion.simplified: FontVariantEastAsian
+    get() = unsafeCast("simplified")
 
-        @JsValue("full-width")
-        val fullWidth: FontVariantEastAsian
+inline val FontVariantEastAsian.Companion.traditional: FontVariantEastAsian
+    get() = unsafeCast("traditional")
 
-        @JsValue("proportional-width")
-        val proportionalWidth: FontVariantEastAsian
+inline val FontVariantEastAsian.Companion.fullWidth: FontVariantEastAsian
+    get() = unsafeCast("full-width")
 
-        @JsValue("ruby")
-        val ruby: FontVariantEastAsian
-    }
-}
+inline val FontVariantEastAsian.Companion.proportionalWidth: FontVariantEastAsian
+    get() = unsafeCast("proportional-width")
+
+inline val FontVariantEastAsian.Companion.ruby: FontVariantEastAsian
+    get() = unsafeCast("ruby")

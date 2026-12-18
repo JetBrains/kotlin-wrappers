@@ -1,163 +1,160 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface PositionArea {
-    companion object {
-        @JsValue("block-end")
-        val blockEnd: PositionArea
+@JsUnion
+sealed /* union */
+external interface PositionArea
 
-        @JsValue("block-start")
-        val blockStart: PositionArea
+inline val PositionArea.Companion.blockEnd: PositionArea
+    get() = unsafeCast("block-end")
 
-        @JsValue("bottom")
-        val bottom: PositionArea
+inline val PositionArea.Companion.blockStart: PositionArea
+    get() = unsafeCast("block-start")
 
-        @JsValue("center")
-        val center: PositionArea
+inline val PositionArea.Companion.bottom: PositionArea
+    get() = unsafeCast("bottom")
 
-        @JsValue("end")
-        val end: PositionArea
+inline val PositionArea.Companion.center: PositionArea
+    get() = unsafeCast("center")
 
-        @JsValue("inline-end")
-        val inlineEnd: PositionArea
+inline val PositionArea.Companion.end: PositionArea
+    get() = unsafeCast("end")
 
-        @JsValue("inline-start")
-        val inlineStart: PositionArea
+inline val PositionArea.Companion.inlineEnd: PositionArea
+    get() = unsafeCast("inline-end")
 
-        @JsValue("left")
-        val left: PositionArea
+inline val PositionArea.Companion.inlineStart: PositionArea
+    get() = unsafeCast("inline-start")
 
-        @JsValue("right")
-        val right: PositionArea
+inline val PositionArea.Companion.left: PositionArea
+    get() = unsafeCast("left")
 
-        @JsValue("self-block-end")
-        val selfBlockEnd: PositionArea
+inline val PositionArea.Companion.right: PositionArea
+    get() = unsafeCast("right")
 
-        @JsValue("self-block-start")
-        val selfBlockStart: PositionArea
+inline val PositionArea.Companion.selfBlockEnd: PositionArea
+    get() = unsafeCast("self-block-end")
 
-        @JsValue("self-end")
-        val selfEnd: PositionArea
+inline val PositionArea.Companion.selfBlockStart: PositionArea
+    get() = unsafeCast("self-block-start")
 
-        @JsValue("self-inline-end")
-        val selfInlineEnd: PositionArea
+inline val PositionArea.Companion.selfEnd: PositionArea
+    get() = unsafeCast("self-end")
 
-        @JsValue("self-inline-start")
-        val selfInlineStart: PositionArea
+inline val PositionArea.Companion.selfInlineEnd: PositionArea
+    get() = unsafeCast("self-inline-end")
 
-        @JsValue("self-start")
-        val selfStart: PositionArea
+inline val PositionArea.Companion.selfInlineStart: PositionArea
+    get() = unsafeCast("self-inline-start")
 
-        @JsValue("span-all")
-        val spanAll: PositionArea
+inline val PositionArea.Companion.selfStart: PositionArea
+    get() = unsafeCast("self-start")
 
-        @JsValue("span-block-end")
-        val spanBlockEnd: PositionArea
+inline val PositionArea.Companion.spanAll: PositionArea
+    get() = unsafeCast("span-all")
 
-        @JsValue("span-block-start")
-        val spanBlockStart: PositionArea
+inline val PositionArea.Companion.spanBlockEnd: PositionArea
+    get() = unsafeCast("span-block-end")
 
-        @JsValue("span-bottom")
-        val spanBottom: PositionArea
+inline val PositionArea.Companion.spanBlockStart: PositionArea
+    get() = unsafeCast("span-block-start")
 
-        @JsValue("span-end")
-        val spanEnd: PositionArea
+inline val PositionArea.Companion.spanBottom: PositionArea
+    get() = unsafeCast("span-bottom")
 
-        @JsValue("span-inline-end")
-        val spanInlineEnd: PositionArea
+inline val PositionArea.Companion.spanEnd: PositionArea
+    get() = unsafeCast("span-end")
 
-        @JsValue("span-inline-start")
-        val spanInlineStart: PositionArea
+inline val PositionArea.Companion.spanInlineEnd: PositionArea
+    get() = unsafeCast("span-inline-end")
 
-        @JsValue("span-left")
-        val spanLeft: PositionArea
+inline val PositionArea.Companion.spanInlineStart: PositionArea
+    get() = unsafeCast("span-inline-start")
 
-        @JsValue("span-right")
-        val spanRight: PositionArea
+inline val PositionArea.Companion.spanLeft: PositionArea
+    get() = unsafeCast("span-left")
 
-        @JsValue("span-self-block-end")
-        val spanSelfBlockEnd: PositionArea
+inline val PositionArea.Companion.spanRight: PositionArea
+    get() = unsafeCast("span-right")
 
-        @JsValue("span-self-block-start")
-        val spanSelfBlockStart: PositionArea
+inline val PositionArea.Companion.spanSelfBlockEnd: PositionArea
+    get() = unsafeCast("span-self-block-end")
 
-        @JsValue("span-self-end")
-        val spanSelfEnd: PositionArea
+inline val PositionArea.Companion.spanSelfBlockStart: PositionArea
+    get() = unsafeCast("span-self-block-start")
 
-        @JsValue("span-self-inline-end")
-        val spanSelfInlineEnd: PositionArea
+inline val PositionArea.Companion.spanSelfEnd: PositionArea
+    get() = unsafeCast("span-self-end")
 
-        @JsValue("span-self-inline-start")
-        val spanSelfInlineStart: PositionArea
+inline val PositionArea.Companion.spanSelfInlineEnd: PositionArea
+    get() = unsafeCast("span-self-inline-end")
 
-        @JsValue("span-self-start")
-        val spanSelfStart: PositionArea
+inline val PositionArea.Companion.spanSelfInlineStart: PositionArea
+    get() = unsafeCast("span-self-inline-start")
 
-        @JsValue("span-start")
-        val spanStart: PositionArea
+inline val PositionArea.Companion.spanSelfStart: PositionArea
+    get() = unsafeCast("span-self-start")
 
-        @JsValue("span-top")
-        val spanTop: PositionArea
+inline val PositionArea.Companion.spanStart: PositionArea
+    get() = unsafeCast("span-start")
 
-        @JsValue("span-x-end")
-        val spanXEnd: PositionArea
+inline val PositionArea.Companion.spanTop: PositionArea
+    get() = unsafeCast("span-top")
 
-        @JsValue("span-x-self-end")
-        val spanXSelfEnd: PositionArea
+inline val PositionArea.Companion.spanXEnd: PositionArea
+    get() = unsafeCast("span-x-end")
 
-        @JsValue("span-x-self-start")
-        val spanXSelfStart: PositionArea
+inline val PositionArea.Companion.spanXSelfEnd: PositionArea
+    get() = unsafeCast("span-x-self-end")
 
-        @JsValue("span-x-start")
-        val spanXStart: PositionArea
+inline val PositionArea.Companion.spanXSelfStart: PositionArea
+    get() = unsafeCast("span-x-self-start")
 
-        @JsValue("span-y-end")
-        val spanYEnd: PositionArea
+inline val PositionArea.Companion.spanXStart: PositionArea
+    get() = unsafeCast("span-x-start")
 
-        @JsValue("span-y-self-end")
-        val spanYSelfEnd: PositionArea
+inline val PositionArea.Companion.spanYEnd: PositionArea
+    get() = unsafeCast("span-y-end")
 
-        @JsValue("span-y-self-start")
-        val spanYSelfStart: PositionArea
+inline val PositionArea.Companion.spanYSelfEnd: PositionArea
+    get() = unsafeCast("span-y-self-end")
 
-        @JsValue("span-y-start")
-        val spanYStart: PositionArea
+inline val PositionArea.Companion.spanYSelfStart: PositionArea
+    get() = unsafeCast("span-y-self-start")
 
-        @JsValue("start")
-        val start: PositionArea
+inline val PositionArea.Companion.spanYStart: PositionArea
+    get() = unsafeCast("span-y-start")
 
-        @JsValue("top")
-        val top: PositionArea
+inline val PositionArea.Companion.start: PositionArea
+    get() = unsafeCast("start")
 
-        @JsValue("x-end")
-        val xEnd: PositionArea
+inline val PositionArea.Companion.top: PositionArea
+    get() = unsafeCast("top")
 
-        @JsValue("x-self-end")
-        val xSelfEnd: PositionArea
+inline val PositionArea.Companion.xEnd: PositionArea
+    get() = unsafeCast("x-end")
 
-        @JsValue("x-self-start")
-        val xSelfStart: PositionArea
+inline val PositionArea.Companion.xSelfEnd: PositionArea
+    get() = unsafeCast("x-self-end")
 
-        @JsValue("x-start")
-        val xStart: PositionArea
+inline val PositionArea.Companion.xSelfStart: PositionArea
+    get() = unsafeCast("x-self-start")
 
-        @JsValue("y-end")
-        val yEnd: PositionArea
+inline val PositionArea.Companion.xStart: PositionArea
+    get() = unsafeCast("x-start")
 
-        @JsValue("y-self-end")
-        val ySelfEnd: PositionArea
+inline val PositionArea.Companion.yEnd: PositionArea
+    get() = unsafeCast("y-end")
 
-        @JsValue("y-self-start")
-        val ySelfStart: PositionArea
+inline val PositionArea.Companion.ySelfEnd: PositionArea
+    get() = unsafeCast("y-self-end")
 
-        @JsValue("y-start")
-        val yStart: PositionArea
-    }
-}
+inline val PositionArea.Companion.ySelfStart: PositionArea
+    get() = unsafeCast("y-self-start")
+
+inline val PositionArea.Companion.yStart: PositionArea
+    get() = unsafeCast("y-start")

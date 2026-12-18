@@ -1,25 +1,22 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface FlexWrap {
-    companion object {
-        @JsValue("balance")
-        val balance: FlexWrap
+@JsUnion
+sealed /* union */
+external interface FlexWrap
 
-        @JsValue("nowrap")
-        val nowrap: FlexWrap
+inline val FlexWrap.Companion.balance: FlexWrap
+    get() = unsafeCast("balance")
 
-        @JsValue("wrap")
-        val wrap: FlexWrap
+inline val FlexWrap.Companion.nowrap: FlexWrap
+    get() = unsafeCast("nowrap")
 
-        @JsValue("wrap-reverse")
-        val wrapReverse: FlexWrap
-    }
-}
+inline val FlexWrap.Companion.wrap: FlexWrap
+    get() = unsafeCast("wrap")
+
+inline val FlexWrap.Companion.wrapReverse: FlexWrap
+    get() = unsafeCast("wrap-reverse")

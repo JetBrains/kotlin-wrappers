@@ -1,31 +1,28 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface ReadingFlow {
-    companion object {
-        @JsValue("flex-flow")
-        val flexFlow: ReadingFlow
+@JsUnion
+sealed /* union */
+external interface ReadingFlow
 
-        @JsValue("flex-visual")
-        val flexVisual: ReadingFlow
+inline val ReadingFlow.Companion.flexFlow: ReadingFlow
+    get() = unsafeCast("flex-flow")
 
-        @JsValue("grid-columns")
-        val gridColumns: ReadingFlow
+inline val ReadingFlow.Companion.flexVisual: ReadingFlow
+    get() = unsafeCast("flex-visual")
 
-        @JsValue("grid-order")
-        val gridOrder: ReadingFlow
+inline val ReadingFlow.Companion.gridColumns: ReadingFlow
+    get() = unsafeCast("grid-columns")
 
-        @JsValue("grid-rows")
-        val gridRows: ReadingFlow
+inline val ReadingFlow.Companion.gridOrder: ReadingFlow
+    get() = unsafeCast("grid-order")
 
-        @JsValue("source-order")
-        val sourceOrder: ReadingFlow
-    }
-}
+inline val ReadingFlow.Companion.gridRows: ReadingFlow
+    get() = unsafeCast("grid-rows")
+
+inline val ReadingFlow.Companion.sourceOrder: ReadingFlow
+    get() = unsafeCast("source-order")

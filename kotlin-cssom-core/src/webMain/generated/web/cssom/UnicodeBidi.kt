@@ -1,28 +1,25 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface UnicodeBidi {
-    companion object {
-        @JsValue("bidi-override")
-        val bidiOverride: UnicodeBidi
+@JsUnion
+sealed /* union */
+external interface UnicodeBidi
 
-        @JsValue("embed")
-        val embed: UnicodeBidi
+inline val UnicodeBidi.Companion.bidiOverride: UnicodeBidi
+    get() = unsafeCast("bidi-override")
 
-        @JsValue("isolate")
-        val isolate: UnicodeBidi
+inline val UnicodeBidi.Companion.embed: UnicodeBidi
+    get() = unsafeCast("embed")
 
-        @JsValue("isolate-override")
-        val isolateOverride: UnicodeBidi
+inline val UnicodeBidi.Companion.isolate: UnicodeBidi
+    get() = unsafeCast("isolate")
 
-        @JsValue("plaintext")
-        val plaintext: UnicodeBidi
-    }
-}
+inline val UnicodeBidi.Companion.isolateOverride: UnicodeBidi
+    get() = unsafeCast("isolate-override")
+
+inline val UnicodeBidi.Companion.plaintext: UnicodeBidi
+    get() = unsafeCast("plaintext")

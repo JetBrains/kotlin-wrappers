@@ -1,19 +1,16 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface AnimationPlayState {
-    companion object {
-        @JsValue("paused")
-        val paused: AnimationPlayState
+@JsUnion
+sealed /* union */
+external interface AnimationPlayState
 
-        @JsValue("running")
-        val running: AnimationPlayState
-    }
-}
+inline val AnimationPlayState.Companion.paused: AnimationPlayState
+    get() = unsafeCast("paused")
+
+inline val AnimationPlayState.Companion.running: AnimationPlayState
+    get() = unsafeCast("running")

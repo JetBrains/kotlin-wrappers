@@ -1,172 +1,169 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface PositionTryFallbacks {
-    companion object {
-        @JsValue("flip-block")
-        val flipBlock: PositionTryFallbacks
+@JsUnion
+sealed /* union */
+external interface PositionTryFallbacks
 
-        @JsValue("flip-inline")
-        val flipInline: PositionTryFallbacks
+inline val PositionTryFallbacks.Companion.flipBlock: PositionTryFallbacks
+    get() = unsafeCast("flip-block")
 
-        @JsValue("flip-start")
-        val flipStart: PositionTryFallbacks
+inline val PositionTryFallbacks.Companion.flipInline: PositionTryFallbacks
+    get() = unsafeCast("flip-inline")
 
-        @JsValue("block-end")
-        val blockEnd: PositionTryFallbacks
+inline val PositionTryFallbacks.Companion.flipStart: PositionTryFallbacks
+    get() = unsafeCast("flip-start")
 
-        @JsValue("block-start")
-        val blockStart: PositionTryFallbacks
+inline val PositionTryFallbacks.Companion.blockEnd: PositionTryFallbacks
+    get() = unsafeCast("block-end")
 
-        @JsValue("bottom")
-        val bottom: PositionTryFallbacks
+inline val PositionTryFallbacks.Companion.blockStart: PositionTryFallbacks
+    get() = unsafeCast("block-start")
 
-        @JsValue("center")
-        val center: PositionTryFallbacks
+inline val PositionTryFallbacks.Companion.bottom: PositionTryFallbacks
+    get() = unsafeCast("bottom")
 
-        @JsValue("end")
-        val end: PositionTryFallbacks
+inline val PositionTryFallbacks.Companion.center: PositionTryFallbacks
+    get() = unsafeCast("center")
 
-        @JsValue("inline-end")
-        val inlineEnd: PositionTryFallbacks
+inline val PositionTryFallbacks.Companion.end: PositionTryFallbacks
+    get() = unsafeCast("end")
 
-        @JsValue("inline-start")
-        val inlineStart: PositionTryFallbacks
+inline val PositionTryFallbacks.Companion.inlineEnd: PositionTryFallbacks
+    get() = unsafeCast("inline-end")
 
-        @JsValue("left")
-        val left: PositionTryFallbacks
+inline val PositionTryFallbacks.Companion.inlineStart: PositionTryFallbacks
+    get() = unsafeCast("inline-start")
 
-        @JsValue("right")
-        val right: PositionTryFallbacks
+inline val PositionTryFallbacks.Companion.left: PositionTryFallbacks
+    get() = unsafeCast("left")
 
-        @JsValue("self-block-end")
-        val selfBlockEnd: PositionTryFallbacks
+inline val PositionTryFallbacks.Companion.right: PositionTryFallbacks
+    get() = unsafeCast("right")
 
-        @JsValue("self-block-start")
-        val selfBlockStart: PositionTryFallbacks
+inline val PositionTryFallbacks.Companion.selfBlockEnd: PositionTryFallbacks
+    get() = unsafeCast("self-block-end")
 
-        @JsValue("self-end")
-        val selfEnd: PositionTryFallbacks
+inline val PositionTryFallbacks.Companion.selfBlockStart: PositionTryFallbacks
+    get() = unsafeCast("self-block-start")
 
-        @JsValue("self-inline-end")
-        val selfInlineEnd: PositionTryFallbacks
+inline val PositionTryFallbacks.Companion.selfEnd: PositionTryFallbacks
+    get() = unsafeCast("self-end")
 
-        @JsValue("self-inline-start")
-        val selfInlineStart: PositionTryFallbacks
+inline val PositionTryFallbacks.Companion.selfInlineEnd: PositionTryFallbacks
+    get() = unsafeCast("self-inline-end")
 
-        @JsValue("self-start")
-        val selfStart: PositionTryFallbacks
+inline val PositionTryFallbacks.Companion.selfInlineStart: PositionTryFallbacks
+    get() = unsafeCast("self-inline-start")
 
-        @JsValue("span-all")
-        val spanAll: PositionTryFallbacks
+inline val PositionTryFallbacks.Companion.selfStart: PositionTryFallbacks
+    get() = unsafeCast("self-start")
 
-        @JsValue("span-block-end")
-        val spanBlockEnd: PositionTryFallbacks
+inline val PositionTryFallbacks.Companion.spanAll: PositionTryFallbacks
+    get() = unsafeCast("span-all")
 
-        @JsValue("span-block-start")
-        val spanBlockStart: PositionTryFallbacks
+inline val PositionTryFallbacks.Companion.spanBlockEnd: PositionTryFallbacks
+    get() = unsafeCast("span-block-end")
 
-        @JsValue("span-bottom")
-        val spanBottom: PositionTryFallbacks
+inline val PositionTryFallbacks.Companion.spanBlockStart: PositionTryFallbacks
+    get() = unsafeCast("span-block-start")
 
-        @JsValue("span-end")
-        val spanEnd: PositionTryFallbacks
+inline val PositionTryFallbacks.Companion.spanBottom: PositionTryFallbacks
+    get() = unsafeCast("span-bottom")
 
-        @JsValue("span-inline-end")
-        val spanInlineEnd: PositionTryFallbacks
+inline val PositionTryFallbacks.Companion.spanEnd: PositionTryFallbacks
+    get() = unsafeCast("span-end")
 
-        @JsValue("span-inline-start")
-        val spanInlineStart: PositionTryFallbacks
+inline val PositionTryFallbacks.Companion.spanInlineEnd: PositionTryFallbacks
+    get() = unsafeCast("span-inline-end")
 
-        @JsValue("span-left")
-        val spanLeft: PositionTryFallbacks
+inline val PositionTryFallbacks.Companion.spanInlineStart: PositionTryFallbacks
+    get() = unsafeCast("span-inline-start")
 
-        @JsValue("span-right")
-        val spanRight: PositionTryFallbacks
+inline val PositionTryFallbacks.Companion.spanLeft: PositionTryFallbacks
+    get() = unsafeCast("span-left")
 
-        @JsValue("span-self-block-end")
-        val spanSelfBlockEnd: PositionTryFallbacks
+inline val PositionTryFallbacks.Companion.spanRight: PositionTryFallbacks
+    get() = unsafeCast("span-right")
 
-        @JsValue("span-self-block-start")
-        val spanSelfBlockStart: PositionTryFallbacks
+inline val PositionTryFallbacks.Companion.spanSelfBlockEnd: PositionTryFallbacks
+    get() = unsafeCast("span-self-block-end")
 
-        @JsValue("span-self-end")
-        val spanSelfEnd: PositionTryFallbacks
+inline val PositionTryFallbacks.Companion.spanSelfBlockStart: PositionTryFallbacks
+    get() = unsafeCast("span-self-block-start")
 
-        @JsValue("span-self-inline-end")
-        val spanSelfInlineEnd: PositionTryFallbacks
+inline val PositionTryFallbacks.Companion.spanSelfEnd: PositionTryFallbacks
+    get() = unsafeCast("span-self-end")
 
-        @JsValue("span-self-inline-start")
-        val spanSelfInlineStart: PositionTryFallbacks
+inline val PositionTryFallbacks.Companion.spanSelfInlineEnd: PositionTryFallbacks
+    get() = unsafeCast("span-self-inline-end")
 
-        @JsValue("span-self-start")
-        val spanSelfStart: PositionTryFallbacks
+inline val PositionTryFallbacks.Companion.spanSelfInlineStart: PositionTryFallbacks
+    get() = unsafeCast("span-self-inline-start")
 
-        @JsValue("span-start")
-        val spanStart: PositionTryFallbacks
+inline val PositionTryFallbacks.Companion.spanSelfStart: PositionTryFallbacks
+    get() = unsafeCast("span-self-start")
 
-        @JsValue("span-top")
-        val spanTop: PositionTryFallbacks
+inline val PositionTryFallbacks.Companion.spanStart: PositionTryFallbacks
+    get() = unsafeCast("span-start")
 
-        @JsValue("span-x-end")
-        val spanXEnd: PositionTryFallbacks
+inline val PositionTryFallbacks.Companion.spanTop: PositionTryFallbacks
+    get() = unsafeCast("span-top")
 
-        @JsValue("span-x-self-end")
-        val spanXSelfEnd: PositionTryFallbacks
+inline val PositionTryFallbacks.Companion.spanXEnd: PositionTryFallbacks
+    get() = unsafeCast("span-x-end")
 
-        @JsValue("span-x-self-start")
-        val spanXSelfStart: PositionTryFallbacks
+inline val PositionTryFallbacks.Companion.spanXSelfEnd: PositionTryFallbacks
+    get() = unsafeCast("span-x-self-end")
 
-        @JsValue("span-x-start")
-        val spanXStart: PositionTryFallbacks
+inline val PositionTryFallbacks.Companion.spanXSelfStart: PositionTryFallbacks
+    get() = unsafeCast("span-x-self-start")
 
-        @JsValue("span-y-end")
-        val spanYEnd: PositionTryFallbacks
+inline val PositionTryFallbacks.Companion.spanXStart: PositionTryFallbacks
+    get() = unsafeCast("span-x-start")
 
-        @JsValue("span-y-self-end")
-        val spanYSelfEnd: PositionTryFallbacks
+inline val PositionTryFallbacks.Companion.spanYEnd: PositionTryFallbacks
+    get() = unsafeCast("span-y-end")
 
-        @JsValue("span-y-self-start")
-        val spanYSelfStart: PositionTryFallbacks
+inline val PositionTryFallbacks.Companion.spanYSelfEnd: PositionTryFallbacks
+    get() = unsafeCast("span-y-self-end")
 
-        @JsValue("span-y-start")
-        val spanYStart: PositionTryFallbacks
+inline val PositionTryFallbacks.Companion.spanYSelfStart: PositionTryFallbacks
+    get() = unsafeCast("span-y-self-start")
 
-        @JsValue("start")
-        val start: PositionTryFallbacks
+inline val PositionTryFallbacks.Companion.spanYStart: PositionTryFallbacks
+    get() = unsafeCast("span-y-start")
 
-        @JsValue("top")
-        val top: PositionTryFallbacks
+inline val PositionTryFallbacks.Companion.start: PositionTryFallbacks
+    get() = unsafeCast("start")
 
-        @JsValue("x-end")
-        val xEnd: PositionTryFallbacks
+inline val PositionTryFallbacks.Companion.top: PositionTryFallbacks
+    get() = unsafeCast("top")
 
-        @JsValue("x-self-end")
-        val xSelfEnd: PositionTryFallbacks
+inline val PositionTryFallbacks.Companion.xEnd: PositionTryFallbacks
+    get() = unsafeCast("x-end")
 
-        @JsValue("x-self-start")
-        val xSelfStart: PositionTryFallbacks
+inline val PositionTryFallbacks.Companion.xSelfEnd: PositionTryFallbacks
+    get() = unsafeCast("x-self-end")
 
-        @JsValue("x-start")
-        val xStart: PositionTryFallbacks
+inline val PositionTryFallbacks.Companion.xSelfStart: PositionTryFallbacks
+    get() = unsafeCast("x-self-start")
 
-        @JsValue("y-end")
-        val yEnd: PositionTryFallbacks
+inline val PositionTryFallbacks.Companion.xStart: PositionTryFallbacks
+    get() = unsafeCast("x-start")
 
-        @JsValue("y-self-end")
-        val ySelfEnd: PositionTryFallbacks
+inline val PositionTryFallbacks.Companion.yEnd: PositionTryFallbacks
+    get() = unsafeCast("y-end")
 
-        @JsValue("y-self-start")
-        val ySelfStart: PositionTryFallbacks
+inline val PositionTryFallbacks.Companion.ySelfEnd: PositionTryFallbacks
+    get() = unsafeCast("y-self-end")
 
-        @JsValue("y-start")
-        val yStart: PositionTryFallbacks
-    }
-}
+inline val PositionTryFallbacks.Companion.ySelfStart: PositionTryFallbacks
+    get() = unsafeCast("y-self-start")
+
+inline val PositionTryFallbacks.Companion.yStart: PositionTryFallbacks
+    get() = unsafeCast("y-start")

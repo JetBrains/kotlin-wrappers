@@ -1,19 +1,16 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface OverflowClipBox {
-    companion object {
-        @JsValue("content-box")
-        val contentBox: OverflowClipBox
+@JsUnion
+sealed /* union */
+external interface OverflowClipBox
 
-        @JsValue("padding-box")
-        val paddingBox: OverflowClipBox
-    }
-}
+inline val OverflowClipBox.Companion.contentBox: OverflowClipBox
+    get() = unsafeCast("content-box")
+
+inline val OverflowClipBox.Companion.paddingBox: OverflowClipBox
+    get() = unsafeCast("padding-box")

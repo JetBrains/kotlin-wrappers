@@ -1,28 +1,25 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface BackgroundClip {
-    companion object {
-        @JsValue("border-box")
-        val borderBox: BackgroundClip
+@JsUnion
+sealed /* union */
+external interface BackgroundClip
 
-        @JsValue("content-box")
-        val contentBox: BackgroundClip
+inline val BackgroundClip.Companion.borderBox: BackgroundClip
+    get() = unsafeCast("border-box")
 
-        @JsValue("padding-box")
-        val paddingBox: BackgroundClip
+inline val BackgroundClip.Companion.contentBox: BackgroundClip
+    get() = unsafeCast("content-box")
 
-        @JsValue("border-area")
-        val borderArea: BackgroundClip
+inline val BackgroundClip.Companion.paddingBox: BackgroundClip
+    get() = unsafeCast("padding-box")
 
-        @JsValue("text")
-        val text: BackgroundClip
-    }
-}
+inline val BackgroundClip.Companion.borderArea: BackgroundClip
+    get() = unsafeCast("border-area")
+
+inline val BackgroundClip.Companion.text: BackgroundClip
+    get() = unsafeCast("text")

@@ -1,22 +1,19 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface ScrollSnapAlign {
-    companion object {
-        @JsValue("center")
-        val center: ScrollSnapAlign
+@JsUnion
+sealed /* union */
+external interface ScrollSnapAlign
 
-        @JsValue("end")
-        val end: ScrollSnapAlign
+inline val ScrollSnapAlign.Companion.center: ScrollSnapAlign
+    get() = unsafeCast("center")
 
-        @JsValue("start")
-        val start: ScrollSnapAlign
-    }
-}
+inline val ScrollSnapAlign.Companion.end: ScrollSnapAlign
+    get() = unsafeCast("end")
+
+inline val ScrollSnapAlign.Companion.start: ScrollSnapAlign
+    get() = unsafeCast("start")

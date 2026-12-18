@@ -1,28 +1,25 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface WritingMode {
-    companion object {
-        @JsValue("horizontal-tb")
-        val horizontalTb: WritingMode
+@JsUnion
+sealed /* union */
+external interface WritingMode
 
-        @JsValue("sideways-lr")
-        val sidewaysLr: WritingMode
+inline val WritingMode.Companion.horizontalTb: WritingMode
+    get() = unsafeCast("horizontal-tb")
 
-        @JsValue("sideways-rl")
-        val sidewaysRl: WritingMode
+inline val WritingMode.Companion.sidewaysLr: WritingMode
+    get() = unsafeCast("sideways-lr")
 
-        @JsValue("vertical-lr")
-        val verticalLr: WritingMode
+inline val WritingMode.Companion.sidewaysRl: WritingMode
+    get() = unsafeCast("sideways-rl")
 
-        @JsValue("vertical-rl")
-        val verticalRl: WritingMode
-    }
-}
+inline val WritingMode.Companion.verticalLr: WritingMode
+    get() = unsafeCast("vertical-lr")
+
+inline val WritingMode.Companion.verticalRl: WritingMode
+    get() = unsafeCast("vertical-rl")

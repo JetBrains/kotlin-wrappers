@@ -1,25 +1,22 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface Content {
-    companion object {
-        @JsValue("close-quote")
-        val closeQuote: Content
+@JsUnion
+sealed /* union */
+external interface Content
 
-        @JsValue("no-close-quote")
-        val noCloseQuote: Content
+inline val Content.Companion.closeQuote: Content
+    get() = unsafeCast("close-quote")
 
-        @JsValue("no-open-quote")
-        val noOpenQuote: Content
+inline val Content.Companion.noCloseQuote: Content
+    get() = unsafeCast("no-close-quote")
 
-        @JsValue("open-quote")
-        val openQuote: Content
-    }
-}
+inline val Content.Companion.noOpenQuote: Content
+    get() = unsafeCast("no-open-quote")
+
+inline val Content.Companion.openQuote: Content
+    get() = unsafeCast("open-quote")

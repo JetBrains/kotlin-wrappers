@@ -1,16 +1,13 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface OffsetRotate {
-    companion object {
-        @JsValue("reverse")
-        val reverse: OffsetRotate
-    }
-}
+@JsUnion
+sealed /* union */
+external interface OffsetRotate
+
+inline val OffsetRotate.Companion.reverse: OffsetRotate
+    get() = unsafeCast("reverse")

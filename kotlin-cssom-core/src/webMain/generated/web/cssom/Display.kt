@@ -1,97 +1,94 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface Display {
-    companion object {
-        @JsValue("block")
-        val block: Display
+@JsUnion
+sealed /* union */
+external interface Display
 
-        @JsValue("inline")
-        val inline: Display
+inline val Display.Companion.block: Display
+    get() = unsafeCast("block")
 
-        @JsValue("run-in")
-        val runIn: Display
+inline val Display.Companion.inline: Display
+    get() = unsafeCast("inline")
 
-        @JsValue("flex")
-        val flex: Display
+inline val Display.Companion.runIn: Display
+    get() = unsafeCast("run-in")
 
-        @JsValue("flow")
-        val flow: Display
+inline val Display.Companion.flex: Display
+    get() = unsafeCast("flex")
 
-        @JsValue("flow-root")
-        val flowRoot: Display
+inline val Display.Companion.flow: Display
+    get() = unsafeCast("flow")
 
-        @JsValue("grid")
-        val grid: Display
+inline val Display.Companion.flowRoot: Display
+    get() = unsafeCast("flow-root")
 
-        @JsValue("ruby")
-        val ruby: Display
+inline val Display.Companion.grid: Display
+    get() = unsafeCast("grid")
 
-        @JsValue("table")
-        val table: Display
+inline val Display.Companion.ruby: Display
+    get() = unsafeCast("ruby")
 
-        @JsValue("ruby-base")
-        val rubyBase: Display
+inline val Display.Companion.table: Display
+    get() = unsafeCast("table")
 
-        @JsValue("ruby-base-container")
-        val rubyBaseContainer: Display
+inline val Display.Companion.rubyBase: Display
+    get() = unsafeCast("ruby-base")
 
-        @JsValue("ruby-text")
-        val rubyText: Display
+inline val Display.Companion.rubyBaseContainer: Display
+    get() = unsafeCast("ruby-base-container")
 
-        @JsValue("ruby-text-container")
-        val rubyTextContainer: Display
+inline val Display.Companion.rubyText: Display
+    get() = unsafeCast("ruby-text")
 
-        @JsValue("table-caption")
-        val tableCaption: Display
+inline val Display.Companion.rubyTextContainer: Display
+    get() = unsafeCast("ruby-text-container")
 
-        @JsValue("table-cell")
-        val tableCell: Display
+inline val Display.Companion.tableCaption: Display
+    get() = unsafeCast("table-caption")
 
-        @JsValue("table-column")
-        val tableColumn: Display
+inline val Display.Companion.tableCell: Display
+    get() = unsafeCast("table-cell")
 
-        @JsValue("table-column-group")
-        val tableColumnGroup: Display
+inline val Display.Companion.tableColumn: Display
+    get() = unsafeCast("table-column")
 
-        @JsValue("table-footer-group")
-        val tableFooterGroup: Display
+inline val Display.Companion.tableColumnGroup: Display
+    get() = unsafeCast("table-column-group")
 
-        @JsValue("table-header-group")
-        val tableHeaderGroup: Display
+inline val Display.Companion.tableFooterGroup: Display
+    get() = unsafeCast("table-footer-group")
 
-        @JsValue("table-row")
-        val tableRow: Display
+inline val Display.Companion.tableHeaderGroup: Display
+    get() = unsafeCast("table-header-group")
 
-        @JsValue("table-row-group")
-        val tableRowGroup: Display
+inline val Display.Companion.tableRow: Display
+    get() = unsafeCast("table-row")
 
-        @JsValue("inline-block")
-        val inlineBlock: Display
+inline val Display.Companion.tableRowGroup: Display
+    get() = unsafeCast("table-row-group")
 
-        @JsValue("inline-flex")
-        val inlineFlex: Display
+inline val Display.Companion.inlineBlock: Display
+    get() = unsafeCast("inline-block")
 
-        @JsValue("inline-grid")
-        val inlineGrid: Display
+inline val Display.Companion.inlineFlex: Display
+    get() = unsafeCast("inline-flex")
 
-        @JsValue("inline-list-item")
-        val inlineListItem: Display
+inline val Display.Companion.inlineGrid: Display
+    get() = unsafeCast("inline-grid")
 
-        @JsValue("inline-table")
-        val inlineTable: Display
+inline val Display.Companion.inlineListItem: Display
+    get() = unsafeCast("inline-list-item")
 
-        @JsValue("contents")
-        val contents: Display
+inline val Display.Companion.inlineTable: Display
+    get() = unsafeCast("inline-table")
 
-        @JsValue("list-item")
-        val listItem: Display
-    }
-}
+inline val Display.Companion.contents: Display
+    get() = unsafeCast("contents")
+
+inline val Display.Companion.listItem: Display
+    get() = unsafeCast("list-item")

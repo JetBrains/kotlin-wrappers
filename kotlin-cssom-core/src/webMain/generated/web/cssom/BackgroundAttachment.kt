@@ -1,22 +1,19 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface BackgroundAttachment {
-    companion object {
-        @JsValue("fixed")
-        val fixed: BackgroundAttachment
+@JsUnion
+sealed /* union */
+external interface BackgroundAttachment
 
-        @JsValue("local")
-        val local: BackgroundAttachment
+inline val BackgroundAttachment.Companion.fixed: BackgroundAttachment
+    get() = unsafeCast("fixed")
 
-        @JsValue("scroll")
-        val scroll: BackgroundAttachment
-    }
-}
+inline val BackgroundAttachment.Companion.local: BackgroundAttachment
+    get() = unsafeCast("local")
+
+inline val BackgroundAttachment.Companion.scroll: BackgroundAttachment
+    get() = unsafeCast("scroll")

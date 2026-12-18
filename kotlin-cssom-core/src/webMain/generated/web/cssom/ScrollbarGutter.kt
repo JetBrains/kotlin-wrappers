@@ -1,16 +1,13 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface ScrollbarGutter {
-    companion object {
-        @JsValue("stable")
-        val stable: ScrollbarGutter
-    }
-}
+@JsUnion
+sealed /* union */
+external interface ScrollbarGutter
+
+inline val ScrollbarGutter.Companion.stable: ScrollbarGutter
+    get() = unsafeCast("stable")

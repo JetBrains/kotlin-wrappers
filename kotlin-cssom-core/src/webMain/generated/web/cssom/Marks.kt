@@ -1,19 +1,16 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface Marks {
-    companion object {
-        @JsValue("crop")
-        val crop: Marks
+@JsUnion
+sealed /* union */
+external interface Marks
 
-        @JsValue("cross")
-        val cross: Marks
-    }
-}
+inline val Marks.Companion.crop: Marks
+    get() = unsafeCast("crop")
+
+inline val Marks.Companion.cross: Marks
+    get() = unsafeCast("cross")

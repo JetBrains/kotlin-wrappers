@@ -1,16 +1,13 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface WordWrap {
-    companion object {
-        @JsValue("break-word")
-        val breakWord: WordWrap
-    }
-}
+@JsUnion
+sealed /* union */
+external interface WordWrap
+
+inline val WordWrap.Companion.breakWord: WordWrap
+    get() = unsafeCast("break-word")

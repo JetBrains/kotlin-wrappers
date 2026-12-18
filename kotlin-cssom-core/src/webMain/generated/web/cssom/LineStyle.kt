@@ -1,41 +1,38 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface LineStyle :
-    LineStyleProperty {
-    companion object {
-        @JsValue("dashed")
-        val dashed: LineStyle
+@JsUnion
+sealed /* union */
+external interface LineStyle :
+    LineStyleProperty
 
-        @JsValue("dotted")
-        val dotted: LineStyle
+inline val LineStyle.Companion.dashed: LineStyle
+    get() = unsafeCast("dashed")
 
-        @JsValue("double")
-        val double: LineStyle
+inline val LineStyle.Companion.dotted: LineStyle
+    get() = unsafeCast("dotted")
 
-        @JsValue("groove")
-        val groove: LineStyle
+inline val LineStyle.Companion.double: LineStyle
+    get() = unsafeCast("double")
 
-        @JsValue("hidden")
-        val hidden: LineStyle
+inline val LineStyle.Companion.groove: LineStyle
+    get() = unsafeCast("groove")
 
-        @JsValue("inset")
-        val inset: LineStyle
+inline val LineStyle.Companion.hidden: LineStyle
+    get() = unsafeCast("hidden")
 
-        @JsValue("outset")
-        val outset: LineStyle
+inline val LineStyle.Companion.inset: LineStyle
+    get() = unsafeCast("inset")
 
-        @JsValue("ridge")
-        val ridge: LineStyle
+inline val LineStyle.Companion.outset: LineStyle
+    get() = unsafeCast("outset")
 
-        @JsValue("solid")
-        val solid: LineStyle
-    }
-}
+inline val LineStyle.Companion.ridge: LineStyle
+    get() = unsafeCast("ridge")
+
+inline val LineStyle.Companion.solid: LineStyle
+    get() = unsafeCast("solid")

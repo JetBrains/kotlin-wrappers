@@ -1,22 +1,19 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface TextBoxTrim {
-    companion object {
-        @JsValue("trim-both")
-        val trimBoth: TextBoxTrim
+@JsUnion
+sealed /* union */
+external interface TextBoxTrim
 
-        @JsValue("trim-end")
-        val trimEnd: TextBoxTrim
+inline val TextBoxTrim.Companion.trimBoth: TextBoxTrim
+    get() = unsafeCast("trim-both")
 
-        @JsValue("trim-start")
-        val trimStart: TextBoxTrim
-    }
-}
+inline val TextBoxTrim.Companion.trimEnd: TextBoxTrim
+    get() = unsafeCast("trim-end")
+
+inline val TextBoxTrim.Companion.trimStart: TextBoxTrim
+    get() = unsafeCast("trim-start")

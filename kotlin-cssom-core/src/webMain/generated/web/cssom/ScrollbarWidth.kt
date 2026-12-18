@@ -1,16 +1,13 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface ScrollbarWidth {
-    companion object {
-        @JsValue("thin")
-        val thin: ScrollbarWidth
-    }
-}
+@JsUnion
+sealed /* union */
+external interface ScrollbarWidth
+
+inline val ScrollbarWidth.Companion.thin: ScrollbarWidth
+    get() = unsafeCast("thin")

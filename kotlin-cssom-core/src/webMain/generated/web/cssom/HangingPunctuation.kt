@@ -1,25 +1,22 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface HangingPunctuation {
-    companion object {
-        @JsValue("allow-end")
-        val allowEnd: HangingPunctuation
+@JsUnion
+sealed /* union */
+external interface HangingPunctuation
 
-        @JsValue("first")
-        val first: HangingPunctuation
+inline val HangingPunctuation.Companion.allowEnd: HangingPunctuation
+    get() = unsafeCast("allow-end")
 
-        @JsValue("force-end")
-        val forceEnd: HangingPunctuation
+inline val HangingPunctuation.Companion.first: HangingPunctuation
+    get() = unsafeCast("first")
 
-        @JsValue("last")
-        val last: HangingPunctuation
-    }
-}
+inline val HangingPunctuation.Companion.forceEnd: HangingPunctuation
+    get() = unsafeCast("force-end")
+
+inline val HangingPunctuation.Companion.last: HangingPunctuation
+    get() = unsafeCast("last")

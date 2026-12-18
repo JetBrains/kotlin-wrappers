@@ -1,43 +1,40 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface WhiteSpace {
-    companion object {
-        @JsValue("break-spaces")
-        val breakSpaces: WhiteSpace
+@JsUnion
+sealed /* union */
+external interface WhiteSpace
 
-        @JsValue("collapse")
-        val collapse: WhiteSpace
+inline val WhiteSpace.Companion.breakSpaces: WhiteSpace
+    get() = unsafeCast("break-spaces")
 
-        @JsValue("nowrap")
-        val nowrap: WhiteSpace
+inline val WhiteSpace.Companion.collapse: WhiteSpace
+    get() = unsafeCast("collapse")
 
-        @JsValue("pre")
-        val pre: WhiteSpace
+inline val WhiteSpace.Companion.nowrap: WhiteSpace
+    get() = unsafeCast("nowrap")
 
-        @JsValue("pre-line")
-        val preLine: WhiteSpace
+inline val WhiteSpace.Companion.pre: WhiteSpace
+    get() = unsafeCast("pre")
 
-        @JsValue("pre-wrap")
-        val preWrap: WhiteSpace
+inline val WhiteSpace.Companion.preLine: WhiteSpace
+    get() = unsafeCast("pre-line")
 
-        @JsValue("preserve")
-        val preserve: WhiteSpace
+inline val WhiteSpace.Companion.preWrap: WhiteSpace
+    get() = unsafeCast("pre-wrap")
 
-        @JsValue("preserve-breaks")
-        val preserveBreaks: WhiteSpace
+inline val WhiteSpace.Companion.preserve: WhiteSpace
+    get() = unsafeCast("preserve")
 
-        @JsValue("preserve-spaces")
-        val preserveSpaces: WhiteSpace
+inline val WhiteSpace.Companion.preserveBreaks: WhiteSpace
+    get() = unsafeCast("preserve-breaks")
 
-        @JsValue("wrap")
-        val wrap: WhiteSpace
-    }
-}
+inline val WhiteSpace.Companion.preserveSpaces: WhiteSpace
+    get() = unsafeCast("preserve-spaces")
+
+inline val WhiteSpace.Companion.wrap: WhiteSpace
+    get() = unsafeCast("wrap")

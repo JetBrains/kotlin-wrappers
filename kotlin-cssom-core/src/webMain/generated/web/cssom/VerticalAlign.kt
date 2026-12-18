@@ -1,37 +1,34 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface VerticalAlign {
-    companion object {
-        @JsValue("baseline")
-        val baseline: VerticalAlign
+@JsUnion
+sealed /* union */
+external interface VerticalAlign
 
-        @JsValue("bottom")
-        val bottom: VerticalAlign
+inline val VerticalAlign.Companion.baseline: VerticalAlign
+    get() = unsafeCast("baseline")
 
-        @JsValue("middle")
-        val middle: VerticalAlign
+inline val VerticalAlign.Companion.bottom: VerticalAlign
+    get() = unsafeCast("bottom")
 
-        @JsValue("sub")
-        val sub: VerticalAlign
+inline val VerticalAlign.Companion.middle: VerticalAlign
+    get() = unsafeCast("middle")
 
-        @JsValue("super")
-        val `super`: VerticalAlign
+inline val VerticalAlign.Companion.sub: VerticalAlign
+    get() = unsafeCast("sub")
 
-        @JsValue("text-bottom")
-        val textBottom: VerticalAlign
+inline val VerticalAlign.Companion.`super`: VerticalAlign
+    get() = unsafeCast("super")
 
-        @JsValue("text-top")
-        val textTop: VerticalAlign
+inline val VerticalAlign.Companion.textBottom: VerticalAlign
+    get() = unsafeCast("text-bottom")
 
-        @JsValue("top")
-        val top: VerticalAlign
-    }
-}
+inline val VerticalAlign.Companion.textTop: VerticalAlign
+    get() = unsafeCast("text-top")
+
+inline val VerticalAlign.Companion.top: VerticalAlign
+    get() = unsafeCast("top")

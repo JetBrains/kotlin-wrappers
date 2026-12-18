@@ -1,19 +1,16 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface FillRule {
-    companion object {
-        @JsValue("evenodd")
-        val evenodd: FillRule
+@JsUnion
+sealed /* union */
+external interface FillRule
 
-        @JsValue("nonzero")
-        val nonzero: FillRule
-    }
-}
+inline val FillRule.Companion.evenodd: FillRule
+    get() = unsafeCast("evenodd")
+
+inline val FillRule.Companion.nonzero: FillRule
+    get() = unsafeCast("nonzero")

@@ -1,16 +1,13 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface ViewTransitionName {
-    companion object {
-        @JsValue("match-element")
-        val matchElement: ViewTransitionName
-    }
-}
+@JsUnion
+sealed /* union */
+external interface ViewTransitionName
+
+inline val ViewTransitionName.Companion.matchElement: ViewTransitionName
+    get() = unsafeCast("match-element")

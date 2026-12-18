@@ -1,25 +1,22 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface RubyPosition {
-    companion object {
-        @JsValue("alternate")
-        val alternate: RubyPosition
+@JsUnion
+sealed /* union */
+external interface RubyPosition
 
-        @JsValue("inter-character")
-        val interCharacter: RubyPosition
+inline val RubyPosition.Companion.alternate: RubyPosition
+    get() = unsafeCast("alternate")
 
-        @JsValue("over")
-        val over: RubyPosition
+inline val RubyPosition.Companion.interCharacter: RubyPosition
+    get() = unsafeCast("inter-character")
 
-        @JsValue("under")
-        val under: RubyPosition
-    }
-}
+inline val RubyPosition.Companion.over: RubyPosition
+    get() = unsafeCast("over")
+
+inline val RubyPosition.Companion.under: RubyPosition
+    get() = unsafeCast("under")

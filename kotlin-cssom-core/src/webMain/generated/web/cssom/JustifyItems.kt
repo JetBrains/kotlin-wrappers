@@ -1,52 +1,49 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface JustifyItems {
-    companion object {
-        @JsValue("center")
-        val center: JustifyItems
+@JsUnion
+sealed /* union */
+external interface JustifyItems
 
-        @JsValue("end")
-        val end: JustifyItems
+inline val JustifyItems.Companion.center: JustifyItems
+    get() = unsafeCast("center")
 
-        @JsValue("flex-end")
-        val flexEnd: JustifyItems
+inline val JustifyItems.Companion.end: JustifyItems
+    get() = unsafeCast("end")
 
-        @JsValue("flex-start")
-        val flexStart: JustifyItems
+inline val JustifyItems.Companion.flexEnd: JustifyItems
+    get() = unsafeCast("flex-end")
 
-        @JsValue("self-end")
-        val selfEnd: JustifyItems
+inline val JustifyItems.Companion.flexStart: JustifyItems
+    get() = unsafeCast("flex-start")
 
-        @JsValue("self-start")
-        val selfStart: JustifyItems
+inline val JustifyItems.Companion.selfEnd: JustifyItems
+    get() = unsafeCast("self-end")
 
-        @JsValue("start")
-        val start: JustifyItems
+inline val JustifyItems.Companion.selfStart: JustifyItems
+    get() = unsafeCast("self-start")
 
-        @JsValue("anchor-center")
-        val anchorCenter: JustifyItems
+inline val JustifyItems.Companion.start: JustifyItems
+    get() = unsafeCast("start")
 
-        @JsValue("baseline")
-        val baseline: JustifyItems
+inline val JustifyItems.Companion.anchorCenter: JustifyItems
+    get() = unsafeCast("anchor-center")
 
-        @JsValue("left")
-        val left: JustifyItems
+inline val JustifyItems.Companion.baseline: JustifyItems
+    get() = unsafeCast("baseline")
 
-        @JsValue("legacy")
-        val legacy: JustifyItems
+inline val JustifyItems.Companion.left: JustifyItems
+    get() = unsafeCast("left")
 
-        @JsValue("right")
-        val right: JustifyItems
+inline val JustifyItems.Companion.legacy: JustifyItems
+    get() = unsafeCast("legacy")
 
-        @JsValue("stretch")
-        val stretch: JustifyItems
-    }
-}
+inline val JustifyItems.Companion.right: JustifyItems
+    get() = unsafeCast("right")
+
+inline val JustifyItems.Companion.stretch: JustifyItems
+    get() = unsafeCast("stretch")

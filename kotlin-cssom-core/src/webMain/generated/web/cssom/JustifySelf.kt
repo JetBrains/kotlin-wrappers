@@ -1,49 +1,46 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface JustifySelf {
-    companion object {
-        @JsValue("center")
-        val center: JustifySelf
+@JsUnion
+sealed /* union */
+external interface JustifySelf
 
-        @JsValue("end")
-        val end: JustifySelf
+inline val JustifySelf.Companion.center: JustifySelf
+    get() = unsafeCast("center")
 
-        @JsValue("flex-end")
-        val flexEnd: JustifySelf
+inline val JustifySelf.Companion.end: JustifySelf
+    get() = unsafeCast("end")
 
-        @JsValue("flex-start")
-        val flexStart: JustifySelf
+inline val JustifySelf.Companion.flexEnd: JustifySelf
+    get() = unsafeCast("flex-end")
 
-        @JsValue("self-end")
-        val selfEnd: JustifySelf
+inline val JustifySelf.Companion.flexStart: JustifySelf
+    get() = unsafeCast("flex-start")
 
-        @JsValue("self-start")
-        val selfStart: JustifySelf
+inline val JustifySelf.Companion.selfEnd: JustifySelf
+    get() = unsafeCast("self-end")
 
-        @JsValue("start")
-        val start: JustifySelf
+inline val JustifySelf.Companion.selfStart: JustifySelf
+    get() = unsafeCast("self-start")
 
-        @JsValue("anchor-center")
-        val anchorCenter: JustifySelf
+inline val JustifySelf.Companion.start: JustifySelf
+    get() = unsafeCast("start")
 
-        @JsValue("baseline")
-        val baseline: JustifySelf
+inline val JustifySelf.Companion.anchorCenter: JustifySelf
+    get() = unsafeCast("anchor-center")
 
-        @JsValue("left")
-        val left: JustifySelf
+inline val JustifySelf.Companion.baseline: JustifySelf
+    get() = unsafeCast("baseline")
 
-        @JsValue("right")
-        val right: JustifySelf
+inline val JustifySelf.Companion.left: JustifySelf
+    get() = unsafeCast("left")
 
-        @JsValue("stretch")
-        val stretch: JustifySelf
-    }
-}
+inline val JustifySelf.Companion.right: JustifySelf
+    get() = unsafeCast("right")
+
+inline val JustifySelf.Companion.stretch: JustifySelf
+    get() = unsafeCast("stretch")

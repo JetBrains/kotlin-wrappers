@@ -1,34 +1,31 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface TransitionTimingFunction {
-    companion object {
-        @JsValue("ease")
-        val ease: TransitionTimingFunction
+@JsUnion
+sealed /* union */
+external interface TransitionTimingFunction
 
-        @JsValue("ease-in")
-        val easeIn: TransitionTimingFunction
+inline val TransitionTimingFunction.Companion.ease: TransitionTimingFunction
+    get() = unsafeCast("ease")
 
-        @JsValue("ease-in-out")
-        val easeInOut: TransitionTimingFunction
+inline val TransitionTimingFunction.Companion.easeIn: TransitionTimingFunction
+    get() = unsafeCast("ease-in")
 
-        @JsValue("ease-out")
-        val easeOut: TransitionTimingFunction
+inline val TransitionTimingFunction.Companion.easeInOut: TransitionTimingFunction
+    get() = unsafeCast("ease-in-out")
 
-        @JsValue("step-end")
-        val stepEnd: TransitionTimingFunction
+inline val TransitionTimingFunction.Companion.easeOut: TransitionTimingFunction
+    get() = unsafeCast("ease-out")
 
-        @JsValue("step-start")
-        val stepStart: TransitionTimingFunction
+inline val TransitionTimingFunction.Companion.stepEnd: TransitionTimingFunction
+    get() = unsafeCast("step-end")
 
-        @JsValue("linear")
-        val linear: TransitionTimingFunction
-    }
-}
+inline val TransitionTimingFunction.Companion.stepStart: TransitionTimingFunction
+    get() = unsafeCast("step-start")
+
+inline val TransitionTimingFunction.Companion.linear: TransitionTimingFunction
+    get() = unsafeCast("linear")

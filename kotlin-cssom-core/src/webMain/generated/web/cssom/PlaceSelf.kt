@@ -1,43 +1,40 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface PlaceSelf {
-    companion object {
-        @JsValue("center")
-        val center: PlaceSelf
+@JsUnion
+sealed /* union */
+external interface PlaceSelf
 
-        @JsValue("end")
-        val end: PlaceSelf
+inline val PlaceSelf.Companion.center: PlaceSelf
+    get() = unsafeCast("center")
 
-        @JsValue("flex-end")
-        val flexEnd: PlaceSelf
+inline val PlaceSelf.Companion.end: PlaceSelf
+    get() = unsafeCast("end")
 
-        @JsValue("flex-start")
-        val flexStart: PlaceSelf
+inline val PlaceSelf.Companion.flexEnd: PlaceSelf
+    get() = unsafeCast("flex-end")
 
-        @JsValue("self-end")
-        val selfEnd: PlaceSelf
+inline val PlaceSelf.Companion.flexStart: PlaceSelf
+    get() = unsafeCast("flex-start")
 
-        @JsValue("self-start")
-        val selfStart: PlaceSelf
+inline val PlaceSelf.Companion.selfEnd: PlaceSelf
+    get() = unsafeCast("self-end")
 
-        @JsValue("start")
-        val start: PlaceSelf
+inline val PlaceSelf.Companion.selfStart: PlaceSelf
+    get() = unsafeCast("self-start")
 
-        @JsValue("anchor-center")
-        val anchorCenter: PlaceSelf
+inline val PlaceSelf.Companion.start: PlaceSelf
+    get() = unsafeCast("start")
 
-        @JsValue("baseline")
-        val baseline: PlaceSelf
+inline val PlaceSelf.Companion.anchorCenter: PlaceSelf
+    get() = unsafeCast("anchor-center")
 
-        @JsValue("stretch")
-        val stretch: PlaceSelf
-    }
-}
+inline val PlaceSelf.Companion.baseline: PlaceSelf
+    get() = unsafeCast("baseline")
+
+inline val PlaceSelf.Companion.stretch: PlaceSelf
+    get() = unsafeCast("stretch")

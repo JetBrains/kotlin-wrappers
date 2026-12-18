@@ -1,25 +1,22 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface TextUnderlinePosition {
-    companion object {
-        @JsValue("from-font")
-        val fromFont: TextUnderlinePosition
+@JsUnion
+sealed /* union */
+external interface TextUnderlinePosition
 
-        @JsValue("left")
-        val left: TextUnderlinePosition
+inline val TextUnderlinePosition.Companion.fromFont: TextUnderlinePosition
+    get() = unsafeCast("from-font")
 
-        @JsValue("right")
-        val right: TextUnderlinePosition
+inline val TextUnderlinePosition.Companion.left: TextUnderlinePosition
+    get() = unsafeCast("left")
 
-        @JsValue("under")
-        val under: TextUnderlinePosition
-    }
-}
+inline val TextUnderlinePosition.Companion.right: TextUnderlinePosition
+    get() = unsafeCast("right")
+
+inline val TextUnderlinePosition.Companion.under: TextUnderlinePosition
+    get() = unsafeCast("under")

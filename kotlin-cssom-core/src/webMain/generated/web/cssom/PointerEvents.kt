@@ -1,37 +1,34 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface PointerEvents {
-    companion object {
-        @JsValue("all")
-        val all: PointerEvents
+@JsUnion
+sealed /* union */
+external interface PointerEvents
 
-        @JsValue("fill")
-        val fill: PointerEvents
+inline val PointerEvents.Companion.all: PointerEvents
+    get() = unsafeCast("all")
 
-        @JsValue("painted")
-        val painted: PointerEvents
+inline val PointerEvents.Companion.fill: PointerEvents
+    get() = unsafeCast("fill")
 
-        @JsValue("stroke")
-        val stroke: PointerEvents
+inline val PointerEvents.Companion.painted: PointerEvents
+    get() = unsafeCast("painted")
 
-        @JsValue("visible")
-        val visible: PointerEvents
+inline val PointerEvents.Companion.stroke: PointerEvents
+    get() = unsafeCast("stroke")
 
-        @JsValue("visibleFill")
-        val visibleFill: PointerEvents
+inline val PointerEvents.Companion.visible: PointerEvents
+    get() = unsafeCast("visible")
 
-        @JsValue("visiblePainted")
-        val visiblePainted: PointerEvents
+inline val PointerEvents.Companion.visibleFill: PointerEvents
+    get() = unsafeCast("visibleFill")
 
-        @JsValue("visibleStroke")
-        val visibleStroke: PointerEvents
-    }
-}
+inline val PointerEvents.Companion.visiblePainted: PointerEvents
+    get() = unsafeCast("visiblePainted")
+
+inline val PointerEvents.Companion.visibleStroke: PointerEvents
+    get() = unsafeCast("visibleStroke")

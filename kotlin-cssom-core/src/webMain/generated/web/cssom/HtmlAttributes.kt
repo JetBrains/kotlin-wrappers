@@ -1,697 +1,694 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface HtmlAttributes {
-    companion object {
-        @JsValue("[abbr]")
-        val abbr: HtmlAttributes
+@JsUnion
+sealed /* union */
+external interface HtmlAttributes
 
-        @JsValue("[accept-charset]")
-        val acceptCharset: HtmlAttributes
+inline val HtmlAttributes.Companion.abbr: HtmlAttributes
+    get() = unsafeCast("[abbr]")
 
-        @JsValue("[accept]")
-        val accept: HtmlAttributes
+inline val HtmlAttributes.Companion.acceptCharset: HtmlAttributes
+    get() = unsafeCast("[accept-charset]")
 
-        @JsValue("[accesskey]")
-        val accesskey: HtmlAttributes
+inline val HtmlAttributes.Companion.accept: HtmlAttributes
+    get() = unsafeCast("[accept]")
 
-        @JsValue("[action]")
-        val action: HtmlAttributes
+inline val HtmlAttributes.Companion.accesskey: HtmlAttributes
+    get() = unsafeCast("[accesskey]")
 
-        @JsValue("[align]")
-        val align: HtmlAttributes
+inline val HtmlAttributes.Companion.action: HtmlAttributes
+    get() = unsafeCast("[action]")
 
-        @JsValue("[alink]")
-        val alink: HtmlAttributes
+inline val HtmlAttributes.Companion.align: HtmlAttributes
+    get() = unsafeCast("[align]")
 
-        @JsValue("[allow]")
-        val allow: HtmlAttributes
+inline val HtmlAttributes.Companion.alink: HtmlAttributes
+    get() = unsafeCast("[alink]")
 
-        @JsValue("[allowfullscreen]")
-        val allowfullscreen: HtmlAttributes
+inline val HtmlAttributes.Companion.allow: HtmlAttributes
+    get() = unsafeCast("[allow]")
 
-        @JsValue("[allowpaymentrequest]")
-        val allowpaymentrequest: HtmlAttributes
+inline val HtmlAttributes.Companion.allowfullscreen: HtmlAttributes
+    get() = unsafeCast("[allowfullscreen]")
 
-        @JsValue("[alpha]")
-        val alpha: HtmlAttributes
+inline val HtmlAttributes.Companion.allowpaymentrequest: HtmlAttributes
+    get() = unsafeCast("[allowpaymentrequest]")
 
-        @JsValue("[alt]")
-        val alt: HtmlAttributes
+inline val HtmlAttributes.Companion.alpha: HtmlAttributes
+    get() = unsafeCast("[alpha]")
 
-        @JsValue("[anchor]")
-        val anchor: HtmlAttributes
+inline val HtmlAttributes.Companion.alt: HtmlAttributes
+    get() = unsafeCast("[alt]")
 
-        @JsValue("[archive]")
-        val archive: HtmlAttributes
+inline val HtmlAttributes.Companion.anchor: HtmlAttributes
+    get() = unsafeCast("[anchor]")
 
-        @JsValue("[as]")
-        val `as`: HtmlAttributes
+inline val HtmlAttributes.Companion.archive: HtmlAttributes
+    get() = unsafeCast("[archive]")
 
-        @JsValue("[async]")
-        val async: HtmlAttributes
+inline val HtmlAttributes.Companion.`as`: HtmlAttributes
+    get() = unsafeCast("[as]")
 
-        @JsValue("[attributionsourceid]")
-        val attributionsourceid: HtmlAttributes
+inline val HtmlAttributes.Companion.async: HtmlAttributes
+    get() = unsafeCast("[async]")
 
-        @JsValue("[attributionsrc]")
-        val attributionsrc: HtmlAttributes
+inline val HtmlAttributes.Companion.attributionsourceid: HtmlAttributes
+    get() = unsafeCast("[attributionsourceid]")
 
-        @JsValue("[autobuffer]")
-        val autobuffer: HtmlAttributes
+inline val HtmlAttributes.Companion.attributionsrc: HtmlAttributes
+    get() = unsafeCast("[attributionsrc]")
 
-        @JsValue("[autocapitalize]")
-        val autocapitalize: HtmlAttributes
+inline val HtmlAttributes.Companion.autobuffer: HtmlAttributes
+    get() = unsafeCast("[autobuffer]")
 
-        @JsValue("[autocomplete]")
-        val autocomplete: HtmlAttributes
+inline val HtmlAttributes.Companion.autocapitalize: HtmlAttributes
+    get() = unsafeCast("[autocapitalize]")
 
-        @JsValue("[autocorrect]")
-        val autocorrect: HtmlAttributes
+inline val HtmlAttributes.Companion.autocomplete: HtmlAttributes
+    get() = unsafeCast("[autocomplete]")
 
-        @JsValue("[autofocus]")
-        val autofocus: HtmlAttributes
+inline val HtmlAttributes.Companion.autocorrect: HtmlAttributes
+    get() = unsafeCast("[autocorrect]")
 
-        @JsValue("[autolocate]")
-        val autolocate: HtmlAttributes
+inline val HtmlAttributes.Companion.autofocus: HtmlAttributes
+    get() = unsafeCast("[autofocus]")
 
-        @JsValue("[autoplay]")
-        val autoplay: HtmlAttributes
+inline val HtmlAttributes.Companion.autolocate: HtmlAttributes
+    get() = unsafeCast("[autolocate]")
 
-        @JsValue("[axis]")
-        val axis: HtmlAttributes
+inline val HtmlAttributes.Companion.autoplay: HtmlAttributes
+    get() = unsafeCast("[autoplay]")
 
-        @JsValue("[background]")
-        val background: HtmlAttributes
+inline val HtmlAttributes.Companion.axis: HtmlAttributes
+    get() = unsafeCast("[axis]")
 
-        @JsValue("[behavior]")
-        val behavior: HtmlAttributes
+inline val HtmlAttributes.Companion.background: HtmlAttributes
+    get() = unsafeCast("[background]")
 
-        @JsValue("[bgcolor]")
-        val bgcolor: HtmlAttributes
+inline val HtmlAttributes.Companion.behavior: HtmlAttributes
+    get() = unsafeCast("[behavior]")
 
-        @JsValue("[blocking]")
-        val blocking: HtmlAttributes
+inline val HtmlAttributes.Companion.bgcolor: HtmlAttributes
+    get() = unsafeCast("[bgcolor]")
 
-        @JsValue("[border]")
-        val border: HtmlAttributes
+inline val HtmlAttributes.Companion.blocking: HtmlAttributes
+    get() = unsafeCast("[blocking]")
 
-        @JsValue("[bottommargin]")
-        val bottommargin: HtmlAttributes
+inline val HtmlAttributes.Companion.border: HtmlAttributes
+    get() = unsafeCast("[border]")
 
-        @JsValue("[browsingtopics]")
-        val browsingtopics: HtmlAttributes
+inline val HtmlAttributes.Companion.bottommargin: HtmlAttributes
+    get() = unsafeCast("[bottommargin]")
 
-        @JsValue("[capture]")
-        val capture: HtmlAttributes
+inline val HtmlAttributes.Companion.browsingtopics: HtmlAttributes
+    get() = unsafeCast("[browsingtopics]")
 
-        @JsValue("[cellpadding]")
-        val cellpadding: HtmlAttributes
+inline val HtmlAttributes.Companion.capture: HtmlAttributes
+    get() = unsafeCast("[capture]")
 
-        @JsValue("[cellspacing]")
-        val cellspacing: HtmlAttributes
+inline val HtmlAttributes.Companion.cellpadding: HtmlAttributes
+    get() = unsafeCast("[cellpadding]")
 
-        @JsValue("[char]")
-        val char: HtmlAttributes
+inline val HtmlAttributes.Companion.cellspacing: HtmlAttributes
+    get() = unsafeCast("[cellspacing]")
 
-        @JsValue("[charoff]")
-        val charoff: HtmlAttributes
+inline val HtmlAttributes.Companion.char: HtmlAttributes
+    get() = unsafeCast("[char]")
 
-        @JsValue("[charset]")
-        val charset: HtmlAttributes
+inline val HtmlAttributes.Companion.charoff: HtmlAttributes
+    get() = unsafeCast("[charoff]")
 
-        @JsValue("[checked]")
-        val checked: HtmlAttributes
+inline val HtmlAttributes.Companion.charset: HtmlAttributes
+    get() = unsafeCast("[charset]")
 
-        @JsValue("[cite]")
-        val cite: HtmlAttributes
+inline val HtmlAttributes.Companion.checked: HtmlAttributes
+    get() = unsafeCast("[checked]")
 
-        @JsValue("[class]")
-        val `class`: HtmlAttributes
+inline val HtmlAttributes.Companion.cite: HtmlAttributes
+    get() = unsafeCast("[cite]")
 
-        @JsValue("[classid]")
-        val classid: HtmlAttributes
+inline val HtmlAttributes.Companion.`class`: HtmlAttributes
+    get() = unsafeCast("[class]")
 
-        @JsValue("[clear]")
-        val clear: HtmlAttributes
+inline val HtmlAttributes.Companion.classid: HtmlAttributes
+    get() = unsafeCast("[classid]")
 
-        @JsValue("[closedby]")
-        val closedby: HtmlAttributes
+inline val HtmlAttributes.Companion.clear: HtmlAttributes
+    get() = unsafeCast("[clear]")
 
-        @JsValue("[codebase]")
-        val codebase: HtmlAttributes
+inline val HtmlAttributes.Companion.closedby: HtmlAttributes
+    get() = unsafeCast("[closedby]")
 
-        @JsValue("[codetype]")
-        val codetype: HtmlAttributes
+inline val HtmlAttributes.Companion.codebase: HtmlAttributes
+    get() = unsafeCast("[codebase]")
 
-        @JsValue("[color]")
-        val color: HtmlAttributes
+inline val HtmlAttributes.Companion.codetype: HtmlAttributes
+    get() = unsafeCast("[codetype]")
 
-        @JsValue("[colorspace]")
-        val colorspace: HtmlAttributes
+inline val HtmlAttributes.Companion.color: HtmlAttributes
+    get() = unsafeCast("[color]")
 
-        @JsValue("[cols]")
-        val cols: HtmlAttributes
+inline val HtmlAttributes.Companion.colorspace: HtmlAttributes
+    get() = unsafeCast("[colorspace]")
 
-        @JsValue("[colspan]")
-        val colspan: HtmlAttributes
+inline val HtmlAttributes.Companion.cols: HtmlAttributes
+    get() = unsafeCast("[cols]")
 
-        @JsValue("[command]")
-        val command: HtmlAttributes
+inline val HtmlAttributes.Companion.colspan: HtmlAttributes
+    get() = unsafeCast("[colspan]")
 
-        @JsValue("[commandfor]")
-        val commandfor: HtmlAttributes
+inline val HtmlAttributes.Companion.command: HtmlAttributes
+    get() = unsafeCast("[command]")
 
-        @JsValue("[compact]")
-        val compact: HtmlAttributes
+inline val HtmlAttributes.Companion.commandfor: HtmlAttributes
+    get() = unsafeCast("[commandfor]")
 
-        @JsValue("[containertiming]")
-        val containertiming: HtmlAttributes
+inline val HtmlAttributes.Companion.compact: HtmlAttributes
+    get() = unsafeCast("[compact]")
 
-        @JsValue("[containertimingignore]")
-        val containertimingignore: HtmlAttributes
+inline val HtmlAttributes.Companion.containertiming: HtmlAttributes
+    get() = unsafeCast("[containertiming]")
 
-        @JsValue("[content]")
-        val content: HtmlAttributes
+inline val HtmlAttributes.Companion.containertimingignore: HtmlAttributes
+    get() = unsafeCast("[containertimingignore]")
 
-        @JsValue("[contenteditable]")
-        val contenteditable: HtmlAttributes
+inline val HtmlAttributes.Companion.content: HtmlAttributes
+    get() = unsafeCast("[content]")
 
-        @JsValue("[controls]")
-        val controls: HtmlAttributes
+inline val HtmlAttributes.Companion.contenteditable: HtmlAttributes
+    get() = unsafeCast("[contenteditable]")
 
-        @JsValue("[controlslist]")
-        val controlslist: HtmlAttributes
+inline val HtmlAttributes.Companion.controls: HtmlAttributes
+    get() = unsafeCast("[controls]")
 
-        @JsValue("[coords]")
-        val coords: HtmlAttributes
+inline val HtmlAttributes.Companion.controlslist: HtmlAttributes
+    get() = unsafeCast("[controlslist]")
 
-        @JsValue("[credentialless]")
-        val credentialless: HtmlAttributes
+inline val HtmlAttributes.Companion.coords: HtmlAttributes
+    get() = unsafeCast("[coords]")
 
-        @JsValue("[cross-origin-top-navigation-by-user-activation]")
-        val crossOriginTopNavigationByUserActivation: HtmlAttributes
+inline val HtmlAttributes.Companion.credentialless: HtmlAttributes
+    get() = unsafeCast("[credentialless]")
 
-        @JsValue("[crossorigin]")
-        val crossorigin: HtmlAttributes
+inline val HtmlAttributes.Companion.crossOriginTopNavigationByUserActivation: HtmlAttributes
+    get() = unsafeCast("[cross-origin-top-navigation-by-user-activation]")
 
-        @JsValue("[csp]")
-        val csp: HtmlAttributes
+inline val HtmlAttributes.Companion.crossorigin: HtmlAttributes
+    get() = unsafeCast("[crossorigin]")
 
-        @JsValue("[data]")
-        val data: HtmlAttributes
+inline val HtmlAttributes.Companion.csp: HtmlAttributes
+    get() = unsafeCast("[csp]")
 
-        @JsValue("[datetime]")
-        val datetime: HtmlAttributes
+inline val HtmlAttributes.Companion.data: HtmlAttributes
+    get() = unsafeCast("[data]")
 
-        @JsValue("[declare]")
-        val declare: HtmlAttributes
+inline val HtmlAttributes.Companion.datetime: HtmlAttributes
+    get() = unsafeCast("[datetime]")
 
-        @JsValue("[decoding]")
-        val decoding: HtmlAttributes
+inline val HtmlAttributes.Companion.declare: HtmlAttributes
+    get() = unsafeCast("[declare]")
 
-        @JsValue("[default]")
-        val default: HtmlAttributes
+inline val HtmlAttributes.Companion.decoding: HtmlAttributes
+    get() = unsafeCast("[decoding]")
 
-        @JsValue("[defer]")
-        val defer: HtmlAttributes
+inline val HtmlAttributes.Companion.default: HtmlAttributes
+    get() = unsafeCast("[default]")
 
-        @JsValue("[dir]")
-        val dir: HtmlAttributes
+inline val HtmlAttributes.Companion.defer: HtmlAttributes
+    get() = unsafeCast("[defer]")
 
-        @JsValue("[direction]")
-        val direction: HtmlAttributes
+inline val HtmlAttributes.Companion.dir: HtmlAttributes
+    get() = unsafeCast("[dir]")
 
-        @JsValue("[dirname]")
-        val dirname: HtmlAttributes
+inline val HtmlAttributes.Companion.direction: HtmlAttributes
+    get() = unsafeCast("[direction]")
 
-        @JsValue("[disabled]")
-        val disabled: HtmlAttributes
+inline val HtmlAttributes.Companion.dirname: HtmlAttributes
+    get() = unsafeCast("[dirname]")
 
-        @JsValue("[disablepictureinpicture]")
-        val disablepictureinpicture: HtmlAttributes
+inline val HtmlAttributes.Companion.disabled: HtmlAttributes
+    get() = unsafeCast("[disabled]")
 
-        @JsValue("[disableremoteplayback]")
-        val disableremoteplayback: HtmlAttributes
+inline val HtmlAttributes.Companion.disablepictureinpicture: HtmlAttributes
+    get() = unsafeCast("[disablepictureinpicture]")
 
-        @JsValue("[download]")
-        val download: HtmlAttributes
+inline val HtmlAttributes.Companion.disableremoteplayback: HtmlAttributes
+    get() = unsafeCast("[disableremoteplayback]")
 
-        @JsValue("[draggable]")
-        val draggable: HtmlAttributes
+inline val HtmlAttributes.Companion.download: HtmlAttributes
+    get() = unsafeCast("[download]")
 
-        @JsValue("[drawable]")
-        val drawable: HtmlAttributes
+inline val HtmlAttributes.Companion.draggable: HtmlAttributes
+    get() = unsafeCast("[draggable]")
 
-        @JsValue("[elementtiming]")
-        val elementtiming: HtmlAttributes
+inline val HtmlAttributes.Companion.drawable: HtmlAttributes
+    get() = unsafeCast("[drawable]")
 
-        @JsValue("[enctype]")
-        val enctype: HtmlAttributes
+inline val HtmlAttributes.Companion.elementtiming: HtmlAttributes
+    get() = unsafeCast("[elementtiming]")
 
-        @JsValue("[enterkeyhint]")
-        val enterkeyhint: HtmlAttributes
+inline val HtmlAttributes.Companion.enctype: HtmlAttributes
+    get() = unsafeCast("[enctype]")
 
-        @JsValue("[exportparts]")
-        val exportparts: HtmlAttributes
+inline val HtmlAttributes.Companion.enterkeyhint: HtmlAttributes
+    get() = unsafeCast("[enterkeyhint]")
 
-        @JsValue("[face]")
-        val face: HtmlAttributes
+inline val HtmlAttributes.Companion.exportparts: HtmlAttributes
+    get() = unsafeCast("[exportparts]")
 
-        @JsValue("[fetchpriority]")
-        val fetchpriority: HtmlAttributes
+inline val HtmlAttributes.Companion.face: HtmlAttributes
+    get() = unsafeCast("[face]")
 
-        @JsValue("[focusgroup]")
-        val focusgroup: HtmlAttributes
+inline val HtmlAttributes.Companion.fetchpriority: HtmlAttributes
+    get() = unsafeCast("[fetchpriority]")
 
-        @JsValue("[focusgroupstart]")
-        val focusgroupstart: HtmlAttributes
+inline val HtmlAttributes.Companion.focusgroup: HtmlAttributes
+    get() = unsafeCast("[focusgroup]")
 
-        @JsValue("[for]")
-        val `for`: HtmlAttributes
+inline val HtmlAttributes.Companion.focusgroupstart: HtmlAttributes
+    get() = unsafeCast("[focusgroupstart]")
 
-        @JsValue("[form]")
-        val form: HtmlAttributes
+inline val HtmlAttributes.Companion.`for`: HtmlAttributes
+    get() = unsafeCast("[for]")
 
-        @JsValue("[formaction]")
-        val formaction: HtmlAttributes
+inline val HtmlAttributes.Companion.form: HtmlAttributes
+    get() = unsafeCast("[form]")
 
-        @JsValue("[formenctype]")
-        val formenctype: HtmlAttributes
+inline val HtmlAttributes.Companion.formaction: HtmlAttributes
+    get() = unsafeCast("[formaction]")
 
-        @JsValue("[formmethod]")
-        val formmethod: HtmlAttributes
+inline val HtmlAttributes.Companion.formenctype: HtmlAttributes
+    get() = unsafeCast("[formenctype]")
 
-        @JsValue("[formnovalidate]")
-        val formnovalidate: HtmlAttributes
+inline val HtmlAttributes.Companion.formmethod: HtmlAttributes
+    get() = unsafeCast("[formmethod]")
 
-        @JsValue("[formtarget]")
-        val formtarget: HtmlAttributes
+inline val HtmlAttributes.Companion.formnovalidate: HtmlAttributes
+    get() = unsafeCast("[formnovalidate]")
 
-        @JsValue("[frame]")
-        val frame: HtmlAttributes
+inline val HtmlAttributes.Companion.formtarget: HtmlAttributes
+    get() = unsafeCast("[formtarget]")
 
-        @JsValue("[frameborder]")
-        val frameborder: HtmlAttributes
+inline val HtmlAttributes.Companion.frame: HtmlAttributes
+    get() = unsafeCast("[frame]")
 
-        @JsValue("[headers]")
-        val headers: HtmlAttributes
+inline val HtmlAttributes.Companion.frameborder: HtmlAttributes
+    get() = unsafeCast("[frameborder]")
 
-        @JsValue("[headingoffset]")
-        val headingoffset: HtmlAttributes
+inline val HtmlAttributes.Companion.headers: HtmlAttributes
+    get() = unsafeCast("[headers]")
 
-        @JsValue("[headingreset]")
-        val headingreset: HtmlAttributes
+inline val HtmlAttributes.Companion.headingoffset: HtmlAttributes
+    get() = unsafeCast("[headingoffset]")
 
-        @JsValue("[height]")
-        val height: HtmlAttributes
+inline val HtmlAttributes.Companion.headingreset: HtmlAttributes
+    get() = unsafeCast("[headingreset]")
 
-        @JsValue("[hidden]")
-        val hidden: HtmlAttributes
+inline val HtmlAttributes.Companion.height: HtmlAttributes
+    get() = unsafeCast("[height]")
 
-        @JsValue("[high]")
-        val high: HtmlAttributes
+inline val HtmlAttributes.Companion.hidden: HtmlAttributes
+    get() = unsafeCast("[hidden]")
 
-        @JsValue("[href]")
-        val href: HtmlAttributes
+inline val HtmlAttributes.Companion.high: HtmlAttributes
+    get() = unsafeCast("[high]")
 
-        @JsValue("[hreflang]")
-        val hreflang: HtmlAttributes
+inline val HtmlAttributes.Companion.href: HtmlAttributes
+    get() = unsafeCast("[href]")
 
-        @JsValue("[hreftranslate]")
-        val hreftranslate: HtmlAttributes
+inline val HtmlAttributes.Companion.hreflang: HtmlAttributes
+    get() = unsafeCast("[hreflang]")
 
-        @JsValue("[hspace]")
-        val hspace: HtmlAttributes
+inline val HtmlAttributes.Companion.hreftranslate: HtmlAttributes
+    get() = unsafeCast("[hreftranslate]")
 
-        @JsValue("[http-equiv]")
-        val httpEquiv: HtmlAttributes
+inline val HtmlAttributes.Companion.hspace: HtmlAttributes
+    get() = unsafeCast("[hspace]")
 
-        @JsValue("[id]")
-        val id: HtmlAttributes
+inline val HtmlAttributes.Companion.httpEquiv: HtmlAttributes
+    get() = unsafeCast("[http-equiv]")
 
-        @JsValue("[imagesizes]")
-        val imagesizes: HtmlAttributes
+inline val HtmlAttributes.Companion.id: HtmlAttributes
+    get() = unsafeCast("[id]")
 
-        @JsValue("[imagesrcset]")
-        val imagesrcset: HtmlAttributes
+inline val HtmlAttributes.Companion.imagesizes: HtmlAttributes
+    get() = unsafeCast("[imagesizes]")
 
-        @JsValue("[inert]")
-        val inert: HtmlAttributes
+inline val HtmlAttributes.Companion.imagesrcset: HtmlAttributes
+    get() = unsafeCast("[imagesrcset]")
 
-        @JsValue("[inputmode]")
-        val inputmode: HtmlAttributes
+inline val HtmlAttributes.Companion.inert: HtmlAttributes
+    get() = unsafeCast("[inert]")
 
-        @JsValue("[integrity]")
-        val integrity: HtmlAttributes
+inline val HtmlAttributes.Companion.inputmode: HtmlAttributes
+    get() = unsafeCast("[inputmode]")
 
-        @JsValue("[interestfor]")
-        val interestfor: HtmlAttributes
+inline val HtmlAttributes.Companion.integrity: HtmlAttributes
+    get() = unsafeCast("[integrity]")
 
-        @JsValue("[is]")
-        val `is`: HtmlAttributes
+inline val HtmlAttributes.Companion.interestfor: HtmlAttributes
+    get() = unsafeCast("[interestfor]")
 
-        @JsValue("[ismap]")
-        val ismap: HtmlAttributes
+inline val HtmlAttributes.Companion.`is`: HtmlAttributes
+    get() = unsafeCast("[is]")
 
-        @JsValue("[kind]")
-        val kind: HtmlAttributes
+inline val HtmlAttributes.Companion.ismap: HtmlAttributes
+    get() = unsafeCast("[ismap]")
 
-        @JsValue("[label]")
-        val label: HtmlAttributes
+inline val HtmlAttributes.Companion.kind: HtmlAttributes
+    get() = unsafeCast("[kind]")
 
-        @JsValue("[lang]")
-        val lang: HtmlAttributes
+inline val HtmlAttributes.Companion.label: HtmlAttributes
+    get() = unsafeCast("[label]")
 
-        @JsValue("[leftmargin]")
-        val leftmargin: HtmlAttributes
+inline val HtmlAttributes.Companion.lang: HtmlAttributes
+    get() = unsafeCast("[lang]")
 
-        @JsValue("[link]")
-        val link: HtmlAttributes
+inline val HtmlAttributes.Companion.leftmargin: HtmlAttributes
+    get() = unsafeCast("[leftmargin]")
 
-        @JsValue("[list]")
-        val list: HtmlAttributes
+inline val HtmlAttributes.Companion.link: HtmlAttributes
+    get() = unsafeCast("[link]")
 
-        @JsValue("[loading]")
-        val loading: HtmlAttributes
+inline val HtmlAttributes.Companion.list: HtmlAttributes
+    get() = unsafeCast("[list]")
 
-        @JsValue("[longdesc]")
-        val longdesc: HtmlAttributes
+inline val HtmlAttributes.Companion.loading: HtmlAttributes
+    get() = unsafeCast("[loading]")
 
-        @JsValue("[loop]")
-        val loop: HtmlAttributes
+inline val HtmlAttributes.Companion.longdesc: HtmlAttributes
+    get() = unsafeCast("[longdesc]")
 
-        @JsValue("[low]")
-        val low: HtmlAttributes
+inline val HtmlAttributes.Companion.loop: HtmlAttributes
+    get() = unsafeCast("[loop]")
 
-        @JsValue("[manifestId]")
-        val manifestId: HtmlAttributes
+inline val HtmlAttributes.Companion.low: HtmlAttributes
+    get() = unsafeCast("[low]")
 
-        @JsValue("[manifest]")
-        val manifest: HtmlAttributes
+inline val HtmlAttributes.Companion.manifestId: HtmlAttributes
+    get() = unsafeCast("[manifestId]")
 
-        @JsValue("[marginheight]")
-        val marginheight: HtmlAttributes
+inline val HtmlAttributes.Companion.manifest: HtmlAttributes
+    get() = unsafeCast("[manifest]")
 
-        @JsValue("[marginwidth]")
-        val marginwidth: HtmlAttributes
+inline val HtmlAttributes.Companion.marginheight: HtmlAttributes
+    get() = unsafeCast("[marginheight]")
 
-        @JsValue("[max]")
-        val max: HtmlAttributes
+inline val HtmlAttributes.Companion.marginwidth: HtmlAttributes
+    get() = unsafeCast("[marginwidth]")
 
-        @JsValue("[maxlength]")
-        val maxlength: HtmlAttributes
+inline val HtmlAttributes.Companion.max: HtmlAttributes
+    get() = unsafeCast("[max]")
 
-        @JsValue("[media]")
-        val media: HtmlAttributes
+inline val HtmlAttributes.Companion.maxlength: HtmlAttributes
+    get() = unsafeCast("[maxlength]")
 
-        @JsValue("[method]")
-        val method: HtmlAttributes
+inline val HtmlAttributes.Companion.media: HtmlAttributes
+    get() = unsafeCast("[media]")
 
-        @JsValue("[min]")
-        val min: HtmlAttributes
+inline val HtmlAttributes.Companion.method: HtmlAttributes
+    get() = unsafeCast("[method]")
 
-        @JsValue("[minlength]")
-        val minlength: HtmlAttributes
+inline val HtmlAttributes.Companion.min: HtmlAttributes
+    get() = unsafeCast("[min]")
 
-        @JsValue("[moz-opaque]")
-        val mozOpaque: HtmlAttributes
+inline val HtmlAttributes.Companion.minlength: HtmlAttributes
+    get() = unsafeCast("[minlength]")
 
-        @JsValue("[mozallowfullscreen]")
-        val mozallowfullscreen: HtmlAttributes
+inline val HtmlAttributes.Companion.mozOpaque: HtmlAttributes
+    get() = unsafeCast("[moz-opaque]")
 
-        @JsValue("[msallowfullscreen]")
-        val msallowfullscreen: HtmlAttributes
+inline val HtmlAttributes.Companion.mozallowfullscreen: HtmlAttributes
+    get() = unsafeCast("[mozallowfullscreen]")
 
-        @JsValue("[multiple]")
-        val multiple: HtmlAttributes
+inline val HtmlAttributes.Companion.msallowfullscreen: HtmlAttributes
+    get() = unsafeCast("[msallowfullscreen]")
 
-        @JsValue("[muted]")
-        val muted: HtmlAttributes
+inline val HtmlAttributes.Companion.multiple: HtmlAttributes
+    get() = unsafeCast("[multiple]")
 
-        @JsValue("[name]")
-        val name: HtmlAttributes
+inline val HtmlAttributes.Companion.muted: HtmlAttributes
+    get() = unsafeCast("[muted]")
 
-        @JsValue("[nohref]")
-        val nohref: HtmlAttributes
+inline val HtmlAttributes.Companion.name: HtmlAttributes
+    get() = unsafeCast("[name]")
 
-        @JsValue("[nomodule]")
-        val nomodule: HtmlAttributes
+inline val HtmlAttributes.Companion.nohref: HtmlAttributes
+    get() = unsafeCast("[nohref]")
 
-        @JsValue("[nonce]")
-        val nonce: HtmlAttributes
+inline val HtmlAttributes.Companion.nomodule: HtmlAttributes
+    get() = unsafeCast("[nomodule]")
 
-        @JsValue("[noresize]")
-        val noresize: HtmlAttributes
+inline val HtmlAttributes.Companion.nonce: HtmlAttributes
+    get() = unsafeCast("[nonce]")
 
-        @JsValue("[noshade]")
-        val noshade: HtmlAttributes
+inline val HtmlAttributes.Companion.noresize: HtmlAttributes
+    get() = unsafeCast("[noresize]")
 
-        @JsValue("[novalidate]")
-        val novalidate: HtmlAttributes
+inline val HtmlAttributes.Companion.noshade: HtmlAttributes
+    get() = unsafeCast("[noshade]")
 
-        @JsValue("[open]")
-        val open: HtmlAttributes
+inline val HtmlAttributes.Companion.novalidate: HtmlAttributes
+    get() = unsafeCast("[novalidate]")
 
-        @JsValue("[optimum]")
-        val optimum: HtmlAttributes
+inline val HtmlAttributes.Companion.open: HtmlAttributes
+    get() = unsafeCast("[open]")
 
-        @JsValue("[part]")
-        val part: HtmlAttributes
+inline val HtmlAttributes.Companion.optimum: HtmlAttributes
+    get() = unsafeCast("[optimum]")
 
-        @JsValue("[pattern]")
-        val pattern: HtmlAttributes
+inline val HtmlAttributes.Companion.part: HtmlAttributes
+    get() = unsafeCast("[part]")
 
-        @JsValue("[ping]")
-        val ping: HtmlAttributes
+inline val HtmlAttributes.Companion.pattern: HtmlAttributes
+    get() = unsafeCast("[pattern]")
 
-        @JsValue("[placeholder]")
-        val placeholder: HtmlAttributes
+inline val HtmlAttributes.Companion.ping: HtmlAttributes
+    get() = unsafeCast("[ping]")
 
-        @JsValue("[playsinline]")
-        val playsinline: HtmlAttributes
+inline val HtmlAttributes.Companion.placeholder: HtmlAttributes
+    get() = unsafeCast("[placeholder]")
 
-        @JsValue("[popover]")
-        val popover: HtmlAttributes
+inline val HtmlAttributes.Companion.playsinline: HtmlAttributes
+    get() = unsafeCast("[playsinline]")
 
-        @JsValue("[popovertarget]")
-        val popovertarget: HtmlAttributes
+inline val HtmlAttributes.Companion.popover: HtmlAttributes
+    get() = unsafeCast("[popover]")
 
-        @JsValue("[popovertargetaction]")
-        val popovertargetaction: HtmlAttributes
+inline val HtmlAttributes.Companion.popovertarget: HtmlAttributes
+    get() = unsafeCast("[popovertarget]")
 
-        @JsValue("[poster]")
-        val poster: HtmlAttributes
+inline val HtmlAttributes.Companion.popovertargetaction: HtmlAttributes
+    get() = unsafeCast("[popovertargetaction]")
 
-        @JsValue("[preload]")
-        val preload: HtmlAttributes
+inline val HtmlAttributes.Companion.poster: HtmlAttributes
+    get() = unsafeCast("[poster]")
 
-        @JsValue("[privateToken]")
-        val privateToken: HtmlAttributes
+inline val HtmlAttributes.Companion.preload: HtmlAttributes
+    get() = unsafeCast("[preload]")
 
-        @JsValue("[readonly]")
-        val readonly: HtmlAttributes
+inline val HtmlAttributes.Companion.privateToken: HtmlAttributes
+    get() = unsafeCast("[privateToken]")
 
-        @JsValue("[referrerpolicy]")
-        val referrerpolicy: HtmlAttributes
+inline val HtmlAttributes.Companion.readonly: HtmlAttributes
+    get() = unsafeCast("[readonly]")
 
-        @JsValue("[rel]")
-        val rel: HtmlAttributes
+inline val HtmlAttributes.Companion.referrerpolicy: HtmlAttributes
+    get() = unsafeCast("[referrerpolicy]")
 
-        @JsValue("[required]")
-        val required: HtmlAttributes
+inline val HtmlAttributes.Companion.rel: HtmlAttributes
+    get() = unsafeCast("[rel]")
 
-        @JsValue("[rev]")
-        val rev: HtmlAttributes
+inline val HtmlAttributes.Companion.required: HtmlAttributes
+    get() = unsafeCast("[required]")
 
-        @JsValue("[reversed]")
-        val reversed: HtmlAttributes
+inline val HtmlAttributes.Companion.rev: HtmlAttributes
+    get() = unsafeCast("[rev]")
 
-        @JsValue("[rightmargin]")
-        val rightmargin: HtmlAttributes
+inline val HtmlAttributes.Companion.reversed: HtmlAttributes
+    get() = unsafeCast("[reversed]")
 
-        @JsValue("[rows]")
-        val rows: HtmlAttributes
+inline val HtmlAttributes.Companion.rightmargin: HtmlAttributes
+    get() = unsafeCast("[rightmargin]")
 
-        @JsValue("[rowspan]")
-        val rowspan: HtmlAttributes
+inline val HtmlAttributes.Companion.rows: HtmlAttributes
+    get() = unsafeCast("[rows]")
 
-        @JsValue("[rules]")
-        val rules: HtmlAttributes
+inline val HtmlAttributes.Companion.rowspan: HtmlAttributes
+    get() = unsafeCast("[rowspan]")
 
-        @JsValue("[sandbox]")
-        val sandbox: HtmlAttributes
+inline val HtmlAttributes.Companion.rules: HtmlAttributes
+    get() = unsafeCast("[rules]")
 
-        @JsValue("[scheme]")
-        val scheme: HtmlAttributes
+inline val HtmlAttributes.Companion.sandbox: HtmlAttributes
+    get() = unsafeCast("[sandbox]")
 
-        @JsValue("[scope]")
-        val scope: HtmlAttributes
+inline val HtmlAttributes.Companion.scheme: HtmlAttributes
+    get() = unsafeCast("[scheme]")
 
-        @JsValue("[scrollamount]")
-        val scrollamount: HtmlAttributes
+inline val HtmlAttributes.Companion.scope: HtmlAttributes
+    get() = unsafeCast("[scope]")
 
-        @JsValue("[scrolldelay]")
-        val scrolldelay: HtmlAttributes
+inline val HtmlAttributes.Companion.scrollamount: HtmlAttributes
+    get() = unsafeCast("[scrollamount]")
 
-        @JsValue("[scrolling]")
-        val scrolling: HtmlAttributes
+inline val HtmlAttributes.Companion.scrolldelay: HtmlAttributes
+    get() = unsafeCast("[scrolldelay]")
 
-        @JsValue("[selected]")
-        val selected: HtmlAttributes
+inline val HtmlAttributes.Companion.scrolling: HtmlAttributes
+    get() = unsafeCast("[scrolling]")
 
-        @JsValue("[shadowroot]")
-        val shadowroot: HtmlAttributes
+inline val HtmlAttributes.Companion.selected: HtmlAttributes
+    get() = unsafeCast("[selected]")
 
-        @JsValue("[shadowrootclonable]")
-        val shadowrootclonable: HtmlAttributes
+inline val HtmlAttributes.Companion.shadowroot: HtmlAttributes
+    get() = unsafeCast("[shadowroot]")
 
-        @JsValue("[shadowrootcustomelementregistry]")
-        val shadowrootcustomelementregistry: HtmlAttributes
+inline val HtmlAttributes.Companion.shadowrootclonable: HtmlAttributes
+    get() = unsafeCast("[shadowrootclonable]")
 
-        @JsValue("[shadowrootdelegatesfocus]")
-        val shadowrootdelegatesfocus: HtmlAttributes
+inline val HtmlAttributes.Companion.shadowrootcustomelementregistry: HtmlAttributes
+    get() = unsafeCast("[shadowrootcustomelementregistry]")
 
-        @JsValue("[shadowrootmode]")
-        val shadowrootmode: HtmlAttributes
+inline val HtmlAttributes.Companion.shadowrootdelegatesfocus: HtmlAttributes
+    get() = unsafeCast("[shadowrootdelegatesfocus]")
 
-        @JsValue("[shadowrootreferencetarget]")
-        val shadowrootreferencetarget: HtmlAttributes
+inline val HtmlAttributes.Companion.shadowrootmode: HtmlAttributes
+    get() = unsafeCast("[shadowrootmode]")
 
-        @JsValue("[shadowrootserializable]")
-        val shadowrootserializable: HtmlAttributes
+inline val HtmlAttributes.Companion.shadowrootreferencetarget: HtmlAttributes
+    get() = unsafeCast("[shadowrootreferencetarget]")
 
-        @JsValue("[shadowrootslotassignment]")
-        val shadowrootslotassignment: HtmlAttributes
+inline val HtmlAttributes.Companion.shadowrootserializable: HtmlAttributes
+    get() = unsafeCast("[shadowrootserializable]")
 
-        @JsValue("[shape]")
-        val shape: HtmlAttributes
+inline val HtmlAttributes.Companion.shadowrootslotassignment: HtmlAttributes
+    get() = unsafeCast("[shadowrootslotassignment]")
 
-        @JsValue("[size]")
-        val size: HtmlAttributes
+inline val HtmlAttributes.Companion.shape: HtmlAttributes
+    get() = unsafeCast("[shape]")
 
-        @JsValue("[sizes]")
-        val sizes: HtmlAttributes
+inline val HtmlAttributes.Companion.size: HtmlAttributes
+    get() = unsafeCast("[size]")
 
-        @JsValue("[slot]")
-        val slot: HtmlAttributes
+inline val HtmlAttributes.Companion.sizes: HtmlAttributes
+    get() = unsafeCast("[sizes]")
 
-        @JsValue("[span]")
-        val span: HtmlAttributes
+inline val HtmlAttributes.Companion.slot: HtmlAttributes
+    get() = unsafeCast("[slot]")
 
-        @JsValue("[spellcheck]")
-        val spellcheck: HtmlAttributes
+inline val HtmlAttributes.Companion.span: HtmlAttributes
+    get() = unsafeCast("[span]")
 
-        @JsValue("[src]")
-        val src: HtmlAttributes
+inline val HtmlAttributes.Companion.spellcheck: HtmlAttributes
+    get() = unsafeCast("[spellcheck]")
 
-        @JsValue("[srcdoc]")
-        val srcdoc: HtmlAttributes
+inline val HtmlAttributes.Companion.src: HtmlAttributes
+    get() = unsafeCast("[src]")
 
-        @JsValue("[srclang]")
-        val srclang: HtmlAttributes
+inline val HtmlAttributes.Companion.srcdoc: HtmlAttributes
+    get() = unsafeCast("[srcdoc]")
 
-        @JsValue("[srcset]")
-        val srcset: HtmlAttributes
+inline val HtmlAttributes.Companion.srclang: HtmlAttributes
+    get() = unsafeCast("[srclang]")
 
-        @JsValue("[stagemode]")
-        val stagemode: HtmlAttributes
+inline val HtmlAttributes.Companion.srcset: HtmlAttributes
+    get() = unsafeCast("[srcset]")
 
-        @JsValue("[standby]")
-        val standby: HtmlAttributes
+inline val HtmlAttributes.Companion.stagemode: HtmlAttributes
+    get() = unsafeCast("[stagemode]")
 
-        @JsValue("[start]")
-        val start: HtmlAttributes
+inline val HtmlAttributes.Companion.standby: HtmlAttributes
+    get() = unsafeCast("[standby]")
 
-        @JsValue("[step]")
-        val step: HtmlAttributes
+inline val HtmlAttributes.Companion.start: HtmlAttributes
+    get() = unsafeCast("[start]")
 
-        @JsValue("[style]")
-        val style: HtmlAttributes
+inline val HtmlAttributes.Companion.step: HtmlAttributes
+    get() = unsafeCast("[step]")
 
-        @JsValue("[summary]")
-        val summary: HtmlAttributes
+inline val HtmlAttributes.Companion.style: HtmlAttributes
+    get() = unsafeCast("[style]")
 
-        @JsValue("[switch]")
-        val switch: HtmlAttributes
+inline val HtmlAttributes.Companion.summary: HtmlAttributes
+    get() = unsafeCast("[summary]")
 
-        @JsValue("[tabindex]")
-        val tabindex: HtmlAttributes
+inline val HtmlAttributes.Companion.switch: HtmlAttributes
+    get() = unsafeCast("[switch]")
 
-        @JsValue("[target]")
-        val target: HtmlAttributes
+inline val HtmlAttributes.Companion.tabindex: HtmlAttributes
+    get() = unsafeCast("[tabindex]")
 
-        @JsValue("[text]")
-        val text: HtmlAttributes
+inline val HtmlAttributes.Companion.target: HtmlAttributes
+    get() = unsafeCast("[target]")
 
-        @JsValue("[title]")
-        val title: HtmlAttributes
+inline val HtmlAttributes.Companion.text: HtmlAttributes
+    get() = unsafeCast("[text]")
 
-        @JsValue("[topmargin]")
-        val topmargin: HtmlAttributes
+inline val HtmlAttributes.Companion.title: HtmlAttributes
+    get() = unsafeCast("[title]")
 
-        @JsValue("[translate]")
-        val translate: HtmlAttributes
+inline val HtmlAttributes.Companion.topmargin: HtmlAttributes
+    get() = unsafeCast("[topmargin]")
 
-        @JsValue("[truespeed]")
-        val truespeed: HtmlAttributes
+inline val HtmlAttributes.Companion.translate: HtmlAttributes
+    get() = unsafeCast("[translate]")
 
-        @JsValue("[type]")
-        val type: HtmlAttributes
+inline val HtmlAttributes.Companion.truespeed: HtmlAttributes
+    get() = unsafeCast("[truespeed]")
 
-        @JsValue("[usemap]")
-        val usemap: HtmlAttributes
+inline val HtmlAttributes.Companion.type: HtmlAttributes
+    get() = unsafeCast("[type]")
 
-        @JsValue("[valign]")
-        val valign: HtmlAttributes
+inline val HtmlAttributes.Companion.usemap: HtmlAttributes
+    get() = unsafeCast("[usemap]")
 
-        @JsValue("[value]")
-        val value: HtmlAttributes
+inline val HtmlAttributes.Companion.valign: HtmlAttributes
+    get() = unsafeCast("[valign]")
 
-        @JsValue("[valuetype]")
-        val valuetype: HtmlAttributes
+inline val HtmlAttributes.Companion.value: HtmlAttributes
+    get() = unsafeCast("[value]")
 
-        @JsValue("[version]")
-        val version: HtmlAttributes
+inline val HtmlAttributes.Companion.valuetype: HtmlAttributes
+    get() = unsafeCast("[valuetype]")
 
-        @JsValue("[virtualkeyboardpolicy]")
-        val virtualkeyboardpolicy: HtmlAttributes
+inline val HtmlAttributes.Companion.version: HtmlAttributes
+    get() = unsafeCast("[version]")
 
-        @JsValue("[vlink]")
-        val vlink: HtmlAttributes
+inline val HtmlAttributes.Companion.virtualkeyboardpolicy: HtmlAttributes
+    get() = unsafeCast("[virtualkeyboardpolicy]")
 
-        @JsValue("[vspace]")
-        val vspace: HtmlAttributes
+inline val HtmlAttributes.Companion.vlink: HtmlAttributes
+    get() = unsafeCast("[vlink]")
 
-        @JsValue("[watch]")
-        val watch: HtmlAttributes
+inline val HtmlAttributes.Companion.vspace: HtmlAttributes
+    get() = unsafeCast("[vspace]")
 
-        @JsValue("[webkit-playsinline]")
-        val webkitPlaysinline: HtmlAttributes
+inline val HtmlAttributes.Companion.watch: HtmlAttributes
+    get() = unsafeCast("[watch]")
 
-        @JsValue("[webkitallowfullscreen]")
-        val webkitallowfullscreen: HtmlAttributes
+inline val HtmlAttributes.Companion.webkitPlaysinline: HtmlAttributes
+    get() = unsafeCast("[webkit-playsinline]")
 
-        @JsValue("[webkitdirectory]")
-        val webkitdirectory: HtmlAttributes
+inline val HtmlAttributes.Companion.webkitallowfullscreen: HtmlAttributes
+    get() = unsafeCast("[webkitallowfullscreen]")
 
-        @JsValue("[width]")
-        val width: HtmlAttributes
+inline val HtmlAttributes.Companion.webkitdirectory: HtmlAttributes
+    get() = unsafeCast("[webkitdirectory]")
 
-        @JsValue("[wrap]")
-        val wrap: HtmlAttributes
+inline val HtmlAttributes.Companion.width: HtmlAttributes
+    get() = unsafeCast("[width]")
 
-        @JsValue("[writingsuggestions]")
-        val writingsuggestions: HtmlAttributes
+inline val HtmlAttributes.Companion.wrap: HtmlAttributes
+    get() = unsafeCast("[wrap]")
 
-        @JsValue("[xmlns]")
-        val xmlns: HtmlAttributes
-    }
-}
+inline val HtmlAttributes.Companion.writingsuggestions: HtmlAttributes
+    get() = unsafeCast("[writingsuggestions]")
+
+inline val HtmlAttributes.Companion.xmlns: HtmlAttributes
+    get() = unsafeCast("[xmlns]")

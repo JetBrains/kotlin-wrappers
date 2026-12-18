@@ -1,22 +1,19 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface FontWeight {
-    companion object {
-        @JsValue("bold")
-        val bold: FontWeight
+@JsUnion
+sealed /* union */
+external interface FontWeight
 
-        @JsValue("bolder")
-        val bolder: FontWeight
+inline val FontWeight.Companion.bold: FontWeight
+    get() = unsafeCast("bold")
 
-        @JsValue("lighter")
-        val lighter: FontWeight
-    }
-}
+inline val FontWeight.Companion.bolder: FontWeight
+    get() = unsafeCast("bolder")
+
+inline val FontWeight.Companion.lighter: FontWeight
+    get() = unsafeCast("lighter")

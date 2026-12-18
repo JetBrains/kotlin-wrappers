@@ -1,16 +1,13 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface MathShift {
-    companion object {
-        @JsValue("compact")
-        val compact: MathShift
-    }
-}
+@JsUnion
+sealed /* union */
+external interface MathShift
+
+inline val MathShift.Companion.compact: MathShift
+    get() = unsafeCast("compact")

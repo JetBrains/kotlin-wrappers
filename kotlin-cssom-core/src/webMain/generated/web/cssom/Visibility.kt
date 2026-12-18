@@ -1,22 +1,19 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface Visibility {
-    companion object {
-        @JsValue("collapse")
-        val collapse: Visibility
+@JsUnion
+sealed /* union */
+external interface Visibility
 
-        @JsValue("hidden")
-        val hidden: Visibility
+inline val Visibility.Companion.collapse: Visibility
+    get() = unsafeCast("collapse")
 
-        @JsValue("visible")
-        val visible: Visibility
-    }
-}
+inline val Visibility.Companion.hidden: Visibility
+    get() = unsafeCast("hidden")
+
+inline val Visibility.Companion.visible: Visibility
+    get() = unsafeCast("visible")

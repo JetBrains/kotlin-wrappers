@@ -1,22 +1,19 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface TextRendering {
-    companion object {
-        @JsValue("geometricPrecision")
-        val geometricPrecision: TextRendering
+@JsUnion
+sealed /* union */
+external interface TextRendering
 
-        @JsValue("optimizeLegibility")
-        val optimizeLegibility: TextRendering
+inline val TextRendering.Companion.geometricPrecision: TextRendering
+    get() = unsafeCast("geometricPrecision")
 
-        @JsValue("optimizeSpeed")
-        val optimizeSpeed: TextRendering
-    }
-}
+inline val TextRendering.Companion.optimizeLegibility: TextRendering
+    get() = unsafeCast("optimizeLegibility")
+
+inline val TextRendering.Companion.optimizeSpeed: TextRendering
+    get() = unsafeCast("optimizeSpeed")

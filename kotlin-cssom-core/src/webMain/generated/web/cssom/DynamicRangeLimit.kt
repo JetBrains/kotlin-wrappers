@@ -1,22 +1,19 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface DynamicRangeLimit {
-    companion object {
-        @JsValue("constrained")
-        val constrained: DynamicRangeLimit
+@JsUnion
+sealed /* union */
+external interface DynamicRangeLimit
 
-        @JsValue("no-limit")
-        val noLimit: DynamicRangeLimit
+inline val DynamicRangeLimit.Companion.constrained: DynamicRangeLimit
+    get() = unsafeCast("constrained")
 
-        @JsValue("standard")
-        val standard: DynamicRangeLimit
-    }
-}
+inline val DynamicRangeLimit.Companion.noLimit: DynamicRangeLimit
+    get() = unsafeCast("no-limit")
+
+inline val DynamicRangeLimit.Companion.standard: DynamicRangeLimit
+    get() = unsafeCast("standard")

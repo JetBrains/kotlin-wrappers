@@ -1,64 +1,61 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface Background {
-    companion object {
-        @JsValue("bottom")
-        val bottom: Background
+@JsUnion
+sealed /* union */
+external interface Background
 
-        @JsValue("center")
-        val center: Background
+inline val Background.Companion.bottom: Background
+    get() = unsafeCast("bottom")
 
-        @JsValue("left")
-        val left: Background
+inline val Background.Companion.center: Background
+    get() = unsafeCast("center")
 
-        @JsValue("right")
-        val right: Background
+inline val Background.Companion.left: Background
+    get() = unsafeCast("left")
 
-        @JsValue("top")
-        val top: Background
+inline val Background.Companion.right: Background
+    get() = unsafeCast("right")
 
-        @JsValue("no-repeat")
-        val noRepeat: Background
+inline val Background.Companion.top: Background
+    get() = unsafeCast("top")
 
-        @JsValue("repeat")
-        val repeat: Background
+inline val Background.Companion.noRepeat: Background
+    get() = unsafeCast("no-repeat")
 
-        @JsValue("repeat-x")
-        val repeatX: Background
+inline val Background.Companion.repeat: Background
+    get() = unsafeCast("repeat")
 
-        @JsValue("repeat-y")
-        val repeatY: Background
+inline val Background.Companion.repeatX: Background
+    get() = unsafeCast("repeat-x")
 
-        @JsValue("round")
-        val round: Background
+inline val Background.Companion.repeatY: Background
+    get() = unsafeCast("repeat-y")
 
-        @JsValue("space")
-        val space: Background
+inline val Background.Companion.round: Background
+    get() = unsafeCast("round")
 
-        @JsValue("fixed")
-        val fixed: Background
+inline val Background.Companion.space: Background
+    get() = unsafeCast("space")
 
-        @JsValue("local")
-        val local: Background
+inline val Background.Companion.fixed: Background
+    get() = unsafeCast("fixed")
 
-        @JsValue("scroll")
-        val scroll: Background
+inline val Background.Companion.local: Background
+    get() = unsafeCast("local")
 
-        @JsValue("border-box")
-        val borderBox: Background
+inline val Background.Companion.scroll: Background
+    get() = unsafeCast("scroll")
 
-        @JsValue("content-box")
-        val contentBox: Background
+inline val Background.Companion.borderBox: Background
+    get() = unsafeCast("border-box")
 
-        @JsValue("padding-box")
-        val paddingBox: Background
-    }
-}
+inline val Background.Companion.contentBox: Background
+    get() = unsafeCast("content-box")
+
+inline val Background.Companion.paddingBox: Background
+    get() = unsafeCast("padding-box")

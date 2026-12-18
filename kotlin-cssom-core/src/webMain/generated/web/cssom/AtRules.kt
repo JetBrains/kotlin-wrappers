@@ -1,70 +1,67 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface AtRules {
-    companion object {
-        @JsValue("@charset")
-        val charset: AtRules
+@JsUnion
+sealed /* union */
+external interface AtRules
 
-        @JsValue("@container")
-        val container: AtRules
+inline val AtRules.Companion.charset: AtRules
+    get() = unsafeCast("@charset")
 
-        @JsValue("@counter-style")
-        val counterStyle: AtRules
+inline val AtRules.Companion.container: AtRules
+    get() = unsafeCast("@container")
 
-        @JsValue("@document")
-        val document: AtRules
+inline val AtRules.Companion.counterStyle: AtRules
+    get() = unsafeCast("@counter-style")
 
-        @JsValue("@font-face")
-        val fontFace: AtRules
+inline val AtRules.Companion.document: AtRules
+    get() = unsafeCast("@document")
 
-        @JsValue("@font-feature-values")
-        val fontFeatureValues: AtRules
+inline val AtRules.Companion.fontFace: AtRules
+    get() = unsafeCast("@font-face")
 
-        @JsValue("@font-palette-values")
-        val fontPaletteValues: AtRules
+inline val AtRules.Companion.fontFeatureValues: AtRules
+    get() = unsafeCast("@font-feature-values")
 
-        @JsValue("@import")
-        val import: AtRules
+inline val AtRules.Companion.fontPaletteValues: AtRules
+    get() = unsafeCast("@font-palette-values")
 
-        @JsValue("@keyframes")
-        val keyframes: AtRules
+inline val AtRules.Companion.import: AtRules
+    get() = unsafeCast("@import")
 
-        @JsValue("@layer")
-        val layer: AtRules
+inline val AtRules.Companion.keyframes: AtRules
+    get() = unsafeCast("@keyframes")
 
-        @JsValue("@media")
-        val media: AtRules
+inline val AtRules.Companion.layer: AtRules
+    get() = unsafeCast("@layer")
 
-        @JsValue("@namespace")
-        val namespace: AtRules
+inline val AtRules.Companion.media: AtRules
+    get() = unsafeCast("@media")
 
-        @JsValue("@page")
-        val page: AtRules
+inline val AtRules.Companion.namespace: AtRules
+    get() = unsafeCast("@namespace")
 
-        @JsValue("@position-try")
-        val positionTry: AtRules
+inline val AtRules.Companion.page: AtRules
+    get() = unsafeCast("@page")
 
-        @JsValue("@property")
-        val property: AtRules
+inline val AtRules.Companion.positionTry: AtRules
+    get() = unsafeCast("@position-try")
 
-        @JsValue("@scope")
-        val scope: AtRules
+inline val AtRules.Companion.property: AtRules
+    get() = unsafeCast("@property")
 
-        @JsValue("@starting-style")
-        val startingStyle: AtRules
+inline val AtRules.Companion.scope: AtRules
+    get() = unsafeCast("@scope")
 
-        @JsValue("@supports")
-        val supports: AtRules
+inline val AtRules.Companion.startingStyle: AtRules
+    get() = unsafeCast("@starting-style")
 
-        @JsValue("@view-transition")
-        val viewTransition: AtRules
-    }
-}
+inline val AtRules.Companion.supports: AtRules
+    get() = unsafeCast("@supports")
+
+inline val AtRules.Companion.viewTransition: AtRules
+    get() = unsafeCast("@view-transition")

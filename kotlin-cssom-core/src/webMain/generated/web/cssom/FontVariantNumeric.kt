@@ -1,37 +1,34 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface FontVariantNumeric {
-    companion object {
-        @JsValue("diagonal-fractions")
-        val diagonalFractions: FontVariantNumeric
+@JsUnion
+sealed /* union */
+external interface FontVariantNumeric
 
-        @JsValue("lining-nums")
-        val liningNums: FontVariantNumeric
+inline val FontVariantNumeric.Companion.diagonalFractions: FontVariantNumeric
+    get() = unsafeCast("diagonal-fractions")
 
-        @JsValue("oldstyle-nums")
-        val oldstyleNums: FontVariantNumeric
+inline val FontVariantNumeric.Companion.liningNums: FontVariantNumeric
+    get() = unsafeCast("lining-nums")
 
-        @JsValue("ordinal")
-        val ordinal: FontVariantNumeric
+inline val FontVariantNumeric.Companion.oldstyleNums: FontVariantNumeric
+    get() = unsafeCast("oldstyle-nums")
 
-        @JsValue("proportional-nums")
-        val proportionalNums: FontVariantNumeric
+inline val FontVariantNumeric.Companion.ordinal: FontVariantNumeric
+    get() = unsafeCast("ordinal")
 
-        @JsValue("slashed-zero")
-        val slashedZero: FontVariantNumeric
+inline val FontVariantNumeric.Companion.proportionalNums: FontVariantNumeric
+    get() = unsafeCast("proportional-nums")
 
-        @JsValue("stacked-fractions")
-        val stackedFractions: FontVariantNumeric
+inline val FontVariantNumeric.Companion.slashedZero: FontVariantNumeric
+    get() = unsafeCast("slashed-zero")
 
-        @JsValue("tabular-nums")
-        val tabularNums: FontVariantNumeric
-    }
-}
+inline val FontVariantNumeric.Companion.stackedFractions: FontVariantNumeric
+    get() = unsafeCast("stacked-fractions")
+
+inline val FontVariantNumeric.Companion.tabularNums: FontVariantNumeric
+    get() = unsafeCast("tabular-nums")

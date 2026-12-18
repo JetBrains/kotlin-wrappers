@@ -1,28 +1,25 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface TransformBox {
-    companion object {
-        @JsValue("border-box")
-        val borderBox: TransformBox
+@JsUnion
+sealed /* union */
+external interface TransformBox
 
-        @JsValue("content-box")
-        val contentBox: TransformBox
+inline val TransformBox.Companion.borderBox: TransformBox
+    get() = unsafeCast("border-box")
 
-        @JsValue("fill-box")
-        val fillBox: TransformBox
+inline val TransformBox.Companion.contentBox: TransformBox
+    get() = unsafeCast("content-box")
 
-        @JsValue("stroke-box")
-        val strokeBox: TransformBox
+inline val TransformBox.Companion.fillBox: TransformBox
+    get() = unsafeCast("fill-box")
 
-        @JsValue("view-box")
-        val viewBox: TransformBox
-    }
-}
+inline val TransformBox.Companion.strokeBox: TransformBox
+    get() = unsafeCast("stroke-box")
+
+inline val TransformBox.Companion.viewBox: TransformBox
+    get() = unsafeCast("view-box")

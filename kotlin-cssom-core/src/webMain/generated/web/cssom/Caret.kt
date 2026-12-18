@@ -1,25 +1,22 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface Caret {
-    companion object {
-        @JsValue("bar")
-        val bar: Caret
+@JsUnion
+sealed /* union */
+external interface Caret
 
-        @JsValue("block")
-        val block: Caret
+inline val Caret.Companion.bar: Caret
+    get() = unsafeCast("bar")
 
-        @JsValue("manual")
-        val manual: Caret
+inline val Caret.Companion.block: Caret
+    get() = unsafeCast("block")
 
-        @JsValue("underscore")
-        val underscore: Caret
-    }
-}
+inline val Caret.Companion.manual: Caret
+    get() = unsafeCast("manual")
+
+inline val Caret.Companion.underscore: Caret
+    get() = unsafeCast("underscore")

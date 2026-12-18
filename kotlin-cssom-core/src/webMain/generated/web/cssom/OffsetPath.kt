@@ -1,31 +1,28 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface OffsetPath {
-    companion object {
-        @JsValue("border-box")
-        val borderBox: OffsetPath
+@JsUnion
+sealed /* union */
+external interface OffsetPath
 
-        @JsValue("content-box")
-        val contentBox: OffsetPath
+inline val OffsetPath.Companion.borderBox: OffsetPath
+    get() = unsafeCast("border-box")
 
-        @JsValue("padding-box")
-        val paddingBox: OffsetPath
+inline val OffsetPath.Companion.contentBox: OffsetPath
+    get() = unsafeCast("content-box")
 
-        @JsValue("fill-box")
-        val fillBox: OffsetPath
+inline val OffsetPath.Companion.paddingBox: OffsetPath
+    get() = unsafeCast("padding-box")
 
-        @JsValue("stroke-box")
-        val strokeBox: OffsetPath
+inline val OffsetPath.Companion.fillBox: OffsetPath
+    get() = unsafeCast("fill-box")
 
-        @JsValue("view-box")
-        val viewBox: OffsetPath
-    }
-}
+inline val OffsetPath.Companion.strokeBox: OffsetPath
+    get() = unsafeCast("stroke-box")
+
+inline val OffsetPath.Companion.viewBox: OffsetPath
+    get() = unsafeCast("view-box")

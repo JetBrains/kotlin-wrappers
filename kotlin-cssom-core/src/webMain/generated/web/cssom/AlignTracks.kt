@@ -1,43 +1,40 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface AlignTracks {
-    companion object {
-        @JsValue("space-around")
-        val spaceAround: AlignTracks
+@JsUnion
+sealed /* union */
+external interface AlignTracks
 
-        @JsValue("space-between")
-        val spaceBetween: AlignTracks
+inline val AlignTracks.Companion.spaceAround: AlignTracks
+    get() = unsafeCast("space-around")
 
-        @JsValue("space-evenly")
-        val spaceEvenly: AlignTracks
+inline val AlignTracks.Companion.spaceBetween: AlignTracks
+    get() = unsafeCast("space-between")
 
-        @JsValue("stretch")
-        val stretch: AlignTracks
+inline val AlignTracks.Companion.spaceEvenly: AlignTracks
+    get() = unsafeCast("space-evenly")
 
-        @JsValue("center")
-        val center: AlignTracks
+inline val AlignTracks.Companion.stretch: AlignTracks
+    get() = unsafeCast("stretch")
 
-        @JsValue("end")
-        val end: AlignTracks
+inline val AlignTracks.Companion.center: AlignTracks
+    get() = unsafeCast("center")
 
-        @JsValue("flex-end")
-        val flexEnd: AlignTracks
+inline val AlignTracks.Companion.end: AlignTracks
+    get() = unsafeCast("end")
 
-        @JsValue("flex-start")
-        val flexStart: AlignTracks
+inline val AlignTracks.Companion.flexEnd: AlignTracks
+    get() = unsafeCast("flex-end")
 
-        @JsValue("start")
-        val start: AlignTracks
+inline val AlignTracks.Companion.flexStart: AlignTracks
+    get() = unsafeCast("flex-start")
 
-        @JsValue("baseline")
-        val baseline: AlignTracks
-    }
-}
+inline val AlignTracks.Companion.start: AlignTracks
+    get() = unsafeCast("start")
+
+inline val AlignTracks.Companion.baseline: AlignTracks
+    get() = unsafeCast("baseline")

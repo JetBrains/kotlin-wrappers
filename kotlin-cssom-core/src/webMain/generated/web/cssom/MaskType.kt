@@ -1,19 +1,16 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface MaskType {
-    companion object {
-        @JsValue("alpha")
-        val alpha: MaskType
+@JsUnion
+sealed /* union */
+external interface MaskType
 
-        @JsValue("luminance")
-        val luminance: MaskType
-    }
-}
+inline val MaskType.Companion.alpha: MaskType
+    get() = unsafeCast("alpha")
+
+inline val MaskType.Companion.luminance: MaskType
+    get() = unsafeCast("luminance")

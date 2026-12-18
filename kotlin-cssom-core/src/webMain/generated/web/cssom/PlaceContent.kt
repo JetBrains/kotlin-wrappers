@@ -1,43 +1,40 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface PlaceContent {
-    companion object {
-        @JsValue("space-around")
-        val spaceAround: PlaceContent
+@JsUnion
+sealed /* union */
+external interface PlaceContent
 
-        @JsValue("space-between")
-        val spaceBetween: PlaceContent
+inline val PlaceContent.Companion.spaceAround: PlaceContent
+    get() = unsafeCast("space-around")
 
-        @JsValue("space-evenly")
-        val spaceEvenly: PlaceContent
+inline val PlaceContent.Companion.spaceBetween: PlaceContent
+    get() = unsafeCast("space-between")
 
-        @JsValue("stretch")
-        val stretch: PlaceContent
+inline val PlaceContent.Companion.spaceEvenly: PlaceContent
+    get() = unsafeCast("space-evenly")
 
-        @JsValue("center")
-        val center: PlaceContent
+inline val PlaceContent.Companion.stretch: PlaceContent
+    get() = unsafeCast("stretch")
 
-        @JsValue("end")
-        val end: PlaceContent
+inline val PlaceContent.Companion.center: PlaceContent
+    get() = unsafeCast("center")
 
-        @JsValue("flex-end")
-        val flexEnd: PlaceContent
+inline val PlaceContent.Companion.end: PlaceContent
+    get() = unsafeCast("end")
 
-        @JsValue("flex-start")
-        val flexStart: PlaceContent
+inline val PlaceContent.Companion.flexEnd: PlaceContent
+    get() = unsafeCast("flex-end")
 
-        @JsValue("start")
-        val start: PlaceContent
+inline val PlaceContent.Companion.flexStart: PlaceContent
+    get() = unsafeCast("flex-start")
 
-        @JsValue("baseline")
-        val baseline: PlaceContent
-    }
-}
+inline val PlaceContent.Companion.start: PlaceContent
+    get() = unsafeCast("start")
+
+inline val PlaceContent.Companion.baseline: PlaceContent
+    get() = unsafeCast("baseline")

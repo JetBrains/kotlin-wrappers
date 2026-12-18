@@ -1,16 +1,13 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface TableLayout {
-    companion object {
-        @JsValue("fixed")
-        val fixed: TableLayout
-    }
-}
+@JsUnion
+sealed /* union */
+external interface TableLayout
+
+inline val TableLayout.Companion.fixed: TableLayout
+    get() = unsafeCast("fixed")

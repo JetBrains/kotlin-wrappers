@@ -1,35 +1,31 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
 import js.reflect.unsafeCast
-import seskar.js.JsValue
+import js.union.JsUnion
 
-sealed external interface Font {
-    companion object {
-        @JsValue("caption")
-        val caption: Font
+@JsUnion
+sealed /* union */
+external interface Font
 
-        @JsValue("icon")
-        val icon: Font
+inline val Font.Companion.caption: Font
+    get() = unsafeCast("caption")
 
-        @JsValue("menu")
-        val menu: Font
+inline val Font.Companion.icon: Font
+    get() = unsafeCast("icon")
 
-        @JsValue("message-box")
-        val messageBox: Font
+inline val Font.Companion.menu: Font
+    get() = unsafeCast("menu")
 
-        @JsValue("small-caption")
-        val smallCaption: Font
+inline val Font.Companion.messageBox: Font
+    get() = unsafeCast("message-box")
 
-        @JsValue("status-bar")
-        val statusBar: Font
-    }
-}
+inline val Font.Companion.smallCaption: Font
+    get() = unsafeCast("small-caption")
+
+inline val Font.Companion.statusBar: Font
+    get() = unsafeCast("status-bar")
 
 inline fun Font(
     style: FontStyle,

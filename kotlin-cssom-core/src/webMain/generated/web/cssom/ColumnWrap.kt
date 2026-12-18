@@ -1,19 +1,16 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface ColumnWrap {
-    companion object {
-        @JsValue("nowrap")
-        val nowrap: ColumnWrap
+@JsUnion
+sealed /* union */
+external interface ColumnWrap
 
-        @JsValue("wrap")
-        val wrap: ColumnWrap
-    }
-}
+inline val ColumnWrap.Companion.nowrap: ColumnWrap
+    get() = unsafeCast("nowrap")
+
+inline val ColumnWrap.Companion.wrap: ColumnWrap
+    get() = unsafeCast("wrap")

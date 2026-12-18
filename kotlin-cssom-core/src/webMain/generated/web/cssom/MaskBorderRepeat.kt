@@ -1,25 +1,22 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface MaskBorderRepeat {
-    companion object {
-        @JsValue("repeat")
-        val repeat: MaskBorderRepeat
+@JsUnion
+sealed /* union */
+external interface MaskBorderRepeat
 
-        @JsValue("round")
-        val round: MaskBorderRepeat
+inline val MaskBorderRepeat.Companion.repeat: MaskBorderRepeat
+    get() = unsafeCast("repeat")
 
-        @JsValue("space")
-        val space: MaskBorderRepeat
+inline val MaskBorderRepeat.Companion.round: MaskBorderRepeat
+    get() = unsafeCast("round")
 
-        @JsValue("stretch")
-        val stretch: MaskBorderRepeat
-    }
-}
+inline val MaskBorderRepeat.Companion.space: MaskBorderRepeat
+    get() = unsafeCast("space")
+
+inline val MaskBorderRepeat.Companion.stretch: MaskBorderRepeat
+    get() = unsafeCast("stretch")

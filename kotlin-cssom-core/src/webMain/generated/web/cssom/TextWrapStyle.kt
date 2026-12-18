@@ -1,22 +1,19 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface TextWrapStyle {
-    companion object {
-        @JsValue("balance")
-        val balance: TextWrapStyle
+@JsUnion
+sealed /* union */
+external interface TextWrapStyle
 
-        @JsValue("pretty")
-        val pretty: TextWrapStyle
+inline val TextWrapStyle.Companion.balance: TextWrapStyle
+    get() = unsafeCast("balance")
 
-        @JsValue("stable")
-        val stable: TextWrapStyle
-    }
-}
+inline val TextWrapStyle.Companion.pretty: TextWrapStyle
+    get() = unsafeCast("pretty")
+
+inline val TextWrapStyle.Companion.stable: TextWrapStyle
+    get() = unsafeCast("stable")

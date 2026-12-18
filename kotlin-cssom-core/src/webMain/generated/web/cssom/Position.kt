@@ -1,28 +1,25 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface Position {
-    companion object {
-        @JsValue("absolute")
-        val absolute: Position
+@JsUnion
+sealed /* union */
+external interface Position
 
-        @JsValue("fixed")
-        val fixed: Position
+inline val Position.Companion.absolute: Position
+    get() = unsafeCast("absolute")
 
-        @JsValue("relative")
-        val relative: Position
+inline val Position.Companion.fixed: Position
+    get() = unsafeCast("fixed")
 
-        @JsValue("static")
-        val static: Position
+inline val Position.Companion.relative: Position
+    get() = unsafeCast("relative")
 
-        @JsValue("sticky")
-        val sticky: Position
-    }
-}
+inline val Position.Companion.static: Position
+    get() = unsafeCast("static")
+
+inline val Position.Companion.sticky: Position
+    get() = unsafeCast("sticky")

@@ -1,25 +1,22 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface ScrollTimelineAxis {
-    companion object {
-        @JsValue("block")
-        val block: ScrollTimelineAxis
+@JsUnion
+sealed /* union */
+external interface ScrollTimelineAxis
 
-        @JsValue("inline")
-        val inline: ScrollTimelineAxis
+inline val ScrollTimelineAxis.Companion.block: ScrollTimelineAxis
+    get() = unsafeCast("block")
 
-        @JsValue("x")
-        val x: ScrollTimelineAxis
+inline val ScrollTimelineAxis.Companion.inline: ScrollTimelineAxis
+    get() = unsafeCast("inline")
 
-        @JsValue("y")
-        val y: ScrollTimelineAxis
-    }
-}
+inline val ScrollTimelineAxis.Companion.x: ScrollTimelineAxis
+    get() = unsafeCast("x")
+
+inline val ScrollTimelineAxis.Companion.y: ScrollTimelineAxis
+    get() = unsafeCast("y")

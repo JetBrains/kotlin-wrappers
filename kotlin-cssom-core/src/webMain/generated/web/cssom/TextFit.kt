@@ -1,19 +1,16 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface TextFit {
-    companion object {
-        @JsValue("grow")
-        val grow: TextFit
+@JsUnion
+sealed /* union */
+external interface TextFit
 
-        @JsValue("shrink")
-        val shrink: TextFit
-    }
-}
+inline val TextFit.Companion.grow: TextFit
+    get() = unsafeCast("grow")
+
+inline val TextFit.Companion.shrink: TextFit
+    get() = unsafeCast("shrink")

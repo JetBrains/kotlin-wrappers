@@ -1,28 +1,25 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface BackgroundPositionX {
-    companion object {
-        @JsValue("center")
-        val center: BackgroundPositionX
+@JsUnion
+sealed /* union */
+external interface BackgroundPositionX
 
-        @JsValue("left")
-        val left: BackgroundPositionX
+inline val BackgroundPositionX.Companion.center: BackgroundPositionX
+    get() = unsafeCast("center")
 
-        @JsValue("right")
-        val right: BackgroundPositionX
+inline val BackgroundPositionX.Companion.left: BackgroundPositionX
+    get() = unsafeCast("left")
 
-        @JsValue("x-end")
-        val xEnd: BackgroundPositionX
+inline val BackgroundPositionX.Companion.right: BackgroundPositionX
+    get() = unsafeCast("right")
 
-        @JsValue("x-start")
-        val xStart: BackgroundPositionX
-    }
-}
+inline val BackgroundPositionX.Companion.xEnd: BackgroundPositionX
+    get() = unsafeCast("x-end")
+
+inline val BackgroundPositionX.Companion.xStart: BackgroundPositionX
+    get() = unsafeCast("x-start")

@@ -1,31 +1,28 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface TimelineTriggerActivationRange {
-    companion object {
-        @JsValue("contain")
-        val contain: TimelineTriggerActivationRange
+@JsUnion
+sealed /* union */
+external interface TimelineTriggerActivationRange
 
-        @JsValue("cover")
-        val cover: TimelineTriggerActivationRange
+inline val TimelineTriggerActivationRange.Companion.contain: TimelineTriggerActivationRange
+    get() = unsafeCast("contain")
 
-        @JsValue("entry")
-        val entry: TimelineTriggerActivationRange
+inline val TimelineTriggerActivationRange.Companion.cover: TimelineTriggerActivationRange
+    get() = unsafeCast("cover")
 
-        @JsValue("entry-crossing")
-        val entryCrossing: TimelineTriggerActivationRange
+inline val TimelineTriggerActivationRange.Companion.entry: TimelineTriggerActivationRange
+    get() = unsafeCast("entry")
 
-        @JsValue("exit")
-        val exit: TimelineTriggerActivationRange
+inline val TimelineTriggerActivationRange.Companion.entryCrossing: TimelineTriggerActivationRange
+    get() = unsafeCast("entry-crossing")
 
-        @JsValue("exit-crossing")
-        val exitCrossing: TimelineTriggerActivationRange
-    }
-}
+inline val TimelineTriggerActivationRange.Companion.exit: TimelineTriggerActivationRange
+    get() = unsafeCast("exit")
+
+inline val TimelineTriggerActivationRange.Companion.exitCrossing: TimelineTriggerActivationRange
+    get() = unsafeCast("exit-crossing")

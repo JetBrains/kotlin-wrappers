@@ -1,31 +1,28 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface TextAlignLast {
-    companion object {
-        @JsValue("center")
-        val center: TextAlignLast
+@JsUnion
+sealed /* union */
+external interface TextAlignLast
 
-        @JsValue("end")
-        val end: TextAlignLast
+inline val TextAlignLast.Companion.center: TextAlignLast
+    get() = unsafeCast("center")
 
-        @JsValue("justify")
-        val justify: TextAlignLast
+inline val TextAlignLast.Companion.end: TextAlignLast
+    get() = unsafeCast("end")
 
-        @JsValue("left")
-        val left: TextAlignLast
+inline val TextAlignLast.Companion.justify: TextAlignLast
+    get() = unsafeCast("justify")
 
-        @JsValue("right")
-        val right: TextAlignLast
+inline val TextAlignLast.Companion.left: TextAlignLast
+    get() = unsafeCast("left")
 
-        @JsValue("start")
-        val start: TextAlignLast
-    }
-}
+inline val TextAlignLast.Companion.right: TextAlignLast
+    get() = unsafeCast("right")
+
+inline val TextAlignLast.Companion.start: TextAlignLast
+    get() = unsafeCast("start")

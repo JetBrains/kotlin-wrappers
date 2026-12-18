@@ -1,31 +1,28 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface TextDecorationLine {
-    companion object {
-        @JsValue("blink")
-        val blink: TextDecorationLine
+@JsUnion
+sealed /* union */
+external interface TextDecorationLine
 
-        @JsValue("grammar-error")
-        val grammarError: TextDecorationLine
+inline val TextDecorationLine.Companion.blink: TextDecorationLine
+    get() = unsafeCast("blink")
 
-        @JsValue("line-through")
-        val lineThrough: TextDecorationLine
+inline val TextDecorationLine.Companion.grammarError: TextDecorationLine
+    get() = unsafeCast("grammar-error")
 
-        @JsValue("overline")
-        val overline: TextDecorationLine
+inline val TextDecorationLine.Companion.lineThrough: TextDecorationLine
+    get() = unsafeCast("line-through")
 
-        @JsValue("spelling-error")
-        val spellingError: TextDecorationLine
+inline val TextDecorationLine.Companion.overline: TextDecorationLine
+    get() = unsafeCast("overline")
 
-        @JsValue("underline")
-        val underline: TextDecorationLine
-    }
-}
+inline val TextDecorationLine.Companion.spellingError: TextDecorationLine
+    get() = unsafeCast("spelling-error")
+
+inline val TextDecorationLine.Companion.underline: TextDecorationLine
+    get() = unsafeCast("underline")
