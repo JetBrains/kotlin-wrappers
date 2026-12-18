@@ -1,22 +1,18 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
 import js.reflect.unsafeCast
-import seskar.js.JsValue
+import js.union.JsUnion
 
 sealed external interface BoxShadow
 
-sealed external interface BoxShadowInset {
-    companion object {
-        @JsValue("inset")
-        val inset: BoxShadowInset
-    }
-}
+@JsUnion
+sealed /* union */
+external interface BoxShadowInset
+
+inline val BoxShadowInset.Companion.inset: BoxShadowInset
+    get() = unsafeCast("inset")
 
 inline fun BoxShadow(
     offsetX: Length,
