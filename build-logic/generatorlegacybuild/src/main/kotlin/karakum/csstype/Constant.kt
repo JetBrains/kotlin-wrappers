@@ -1,7 +1,7 @@
 package karakum.csstype
 
 import karakum.common.ConversionResult
-import karakum.common.JsUnionConverter.sealedUnionBody
+import karakum.common.unionName
 
 internal class Constant(
     private val value: String,
@@ -10,6 +10,15 @@ internal class Constant(
     operator fun invoke(): ConversionResult =
         ConversionResult(
             name = type,
-            body = sealedUnionBody(type, listOf(value)),
+            body = "sealed external interface $type",
+        )
+
+    fun constant(): ConversionResult =
+        ConversionResult(
+            name = (if (value.length > 1) value else type.lowercase()) + ".val",
+            body = """
+                inline val ${unionName(value)}: $type
+                    get() = unsafeCast("$value")
+                """.trimIndent(),
         )
 }

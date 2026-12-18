@@ -21,6 +21,11 @@ import seskar.js.JsRawValue
 import seskar.js.JsValue
 """.trimIndent()
 
+private val CONSTANTS_IMPORTS = """
+import js.reflect.unsafeCast
+import web.cssom.*
+""".trimIndent()
+
 fun generateKotlinDeclarations(
     definitionsFile: File,
     sourceDir: File,
@@ -30,6 +35,13 @@ fun generateKotlinDeclarations(
         sourceDir = sourceDir,
         pkg = "web.cssom",
         imports = COMMON_IMPORTS,
+    )
+
+    writeDeclarations(
+        declarations = getConstants(),
+        sourceDir = sourceDir,
+        pkg = "web.cssom.constants",
+        imports = CONSTANTS_IMPORTS,
     )
 
     writeDeclarations(
