@@ -1,7 +1,7 @@
 package karakum.csstype
 
+import karakum.common.CommonUnionConverter.sealedUnionBody
 import karakum.common.ConversionResult
-import karakum.common.JsUnionConverter.sealedUnionBody
 
 internal const val SHAPE_RADIUS = "ShapeRadius"
 private val SHAPE_RADIUS_BODY = sealedUnionBody(

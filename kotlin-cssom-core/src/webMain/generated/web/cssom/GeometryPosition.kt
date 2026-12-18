@@ -1,35 +1,32 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface GeometryPosition :
+@JsUnion
+sealed /* union */
+external interface GeometryPosition :
     BackgroundPosition,
     MaskPosition,
     ObjectPosition,
     OffsetAnchor,
     OffsetPosition,
     PerspectiveOrigin,
-    TransformOrigin {
-    companion object {
-        @JsValue("bottom")
-        val bottom: GeometryPosition
+    TransformOrigin
 
-        @JsValue("center")
-        val center: GeometryPosition
+inline val GeometryPosition.Companion.bottom: GeometryPosition
+    get() = unsafeCast("bottom")
 
-        @JsValue("left")
-        val left: GeometryPosition
+inline val GeometryPosition.Companion.center: GeometryPosition
+    get() = unsafeCast("center")
 
-        @JsValue("right")
-        val right: GeometryPosition
+inline val GeometryPosition.Companion.left: GeometryPosition
+    get() = unsafeCast("left")
 
-        @JsValue("top")
-        val top: GeometryPosition
-    }
-}
+inline val GeometryPosition.Companion.right: GeometryPosition
+    get() = unsafeCast("right")
+
+inline val GeometryPosition.Companion.top: GeometryPosition
+    get() = unsafeCast("top")

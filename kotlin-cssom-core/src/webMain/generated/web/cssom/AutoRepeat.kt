@@ -1,19 +1,16 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface AutoRepeat {
-    companion object {
-        @JsValue("auto-fill")
-        val autoFill: AutoRepeat
+@JsUnion
+sealed /* union */
+external interface AutoRepeat
 
-        @JsValue("auto-fit")
-        val autoFit: AutoRepeat
-    }
-}
+inline val AutoRepeat.Companion.autoFill: AutoRepeat
+    get() = unsafeCast("auto-fill")
+
+inline val AutoRepeat.Companion.autoFit: AutoRepeat
+    get() = unsafeCast("auto-fit")

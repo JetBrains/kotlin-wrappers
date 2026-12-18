@@ -1,19 +1,16 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface ShapeRadius {
-    companion object {
-        @JsValue("closest-side")
-        val closestSide: ShapeRadius
+@JsUnion
+sealed /* union */
+external interface ShapeRadius
 
-        @JsValue("farthest-side")
-        val farthestSide: ShapeRadius
-    }
-}
+inline val ShapeRadius.Companion.closestSide: ShapeRadius
+    get() = unsafeCast("closest-side")
+
+inline val ShapeRadius.Companion.farthestSide: ShapeRadius
+    get() = unsafeCast("farthest-side")

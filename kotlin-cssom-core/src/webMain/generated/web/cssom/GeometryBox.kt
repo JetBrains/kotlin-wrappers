@@ -1,25 +1,22 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface GeometryBox : BasicShape {
-    companion object {
-        @JsValue("border-box")
-        val borderBox: GeometryBox
+@JsUnion
+sealed /* union */
+external interface GeometryBox : BasicShape
 
-        @JsValue("padding-box")
-        val paddingBox: GeometryBox
+inline val GeometryBox.Companion.borderBox: GeometryBox
+    get() = unsafeCast("border-box")
 
-        @JsValue("content-box")
-        val contentBox: GeometryBox
+inline val GeometryBox.Companion.paddingBox: GeometryBox
+    get() = unsafeCast("padding-box")
 
-        @JsValue("margin-box")
-        val marginBox: GeometryBox
-    }
-}
+inline val GeometryBox.Companion.contentBox: GeometryBox
+    get() = unsafeCast("content-box")
+
+inline val GeometryBox.Companion.marginBox: GeometryBox
+    get() = unsafeCast("margin-box")

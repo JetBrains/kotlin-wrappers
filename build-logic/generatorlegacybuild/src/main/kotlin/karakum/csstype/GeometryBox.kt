@@ -1,7 +1,7 @@
 package karakum.csstype
 
+import karakum.common.CommonUnionConverter.sealedUnionBody
 import karakum.common.ConversionResult
-import karakum.common.JsUnionConverter.sealedUnionBody
 
 internal const val GEOMETRY_BOX = "GeometryBox"
 private val GEOMETRY_BOX_BODY = sealedUnionBody(
