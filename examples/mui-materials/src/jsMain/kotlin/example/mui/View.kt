@@ -6,6 +6,7 @@ import mui.material.DividerVariant
 import mui.system.sx
 import react.FC
 import web.cssom.*
+import web.cssom.constants.auto
 
 internal val View = FC {
     Box {

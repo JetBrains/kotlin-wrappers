@@ -14,6 +14,9 @@ import react.dom.html.ReactHTML.th
 import react.dom.html.ReactHTML.thead
 import react.dom.html.ReactHTML.tr
 import web.cssom.*
+import web.cssom.constants.auto
+import web.cssom.constants.none
+import web.cssom.constants.normal
 
 internal val PhotoTable = FC {
     val table = usePhotoTable()

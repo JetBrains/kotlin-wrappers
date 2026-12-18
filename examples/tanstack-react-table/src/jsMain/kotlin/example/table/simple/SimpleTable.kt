@@ -16,6 +16,9 @@ import react.dom.html.ReactHTML.tr
 import tanstack.react.table.renderCell
 import tanstack.react.table.renderHeader
 import web.cssom.*
+import web.cssom.constants.auto
+import web.cssom.constants.none
+import web.cssom.constants.normal
 
 internal external interface SimpleTableProps<D : Any> : PropsWithValue<TableInstance<D>> {
     var onRowClick: (value: D) -> Unit
