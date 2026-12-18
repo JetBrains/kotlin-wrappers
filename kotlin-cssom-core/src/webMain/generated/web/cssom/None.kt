@@ -2,4 +2,5 @@
 
 package web.cssom
 
-sealed external interface None : NoneType
+sealed external interface None :
+    NoneType

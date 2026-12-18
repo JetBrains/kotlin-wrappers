@@ -2,4 +2,5 @@
 
 package web.cssom
 
-sealed external interface Auto : AutoType
+sealed external interface Auto :
+    AutoType

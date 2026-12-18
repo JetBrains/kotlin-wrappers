@@ -8,7 +8,8 @@ package web.cssom
 
 import seskar.js.JsValue
 
-sealed external interface Globals : GlobalsType {
+sealed external interface Globals :
+    GlobalsType {
     companion object {
         @JsValue("inherit")
         val inherit: Globals

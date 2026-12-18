@@ -2,4 +2,5 @@
 
 package web.cssom
 
-sealed external interface Normal : NormalType
+sealed external interface Normal :
+    NormalType

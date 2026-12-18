@@ -2,4 +2,5 @@
 
 package web.cssom
 
-sealed external interface GridLine : GridLineProperty
+sealed external interface GridLine :
+    GridLineProperty

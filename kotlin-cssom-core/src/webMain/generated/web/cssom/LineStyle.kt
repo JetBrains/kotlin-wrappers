@@ -8,7 +8,8 @@ package web.cssom
 
 import seskar.js.JsValue
 
-sealed external interface LineStyle : LineStyleProperty {
+sealed external interface LineStyle :
+    LineStyleProperty {
     companion object {
         @JsValue("dashed")
         val dashed: LineStyle

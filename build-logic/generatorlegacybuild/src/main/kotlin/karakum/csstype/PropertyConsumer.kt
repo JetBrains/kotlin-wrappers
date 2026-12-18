@@ -29,7 +29,7 @@ internal class PropertyConsumer : ParentConsumer {
             val newBody = if ("constructor()" in source.body) {
                 source.body.replaceFirst("constructor()", "constructor(): $parentType")
             } else {
-                source.body.replaceFirst(" $type", " $type: $parentType")
+                source.body.replaceFirst(" $type", " $type:\n$parentType")
             }
             source.copy(body = newBody)
         }

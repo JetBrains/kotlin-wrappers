@@ -8,7 +8,8 @@ package web.cssom
 
 import seskar.js.JsValue
 
-sealed external interface BlendMode : BlendModeProperty {
+sealed external interface BlendMode :
+    BlendModeProperty {
     companion object {
         @JsValue("color")
         val color: BlendMode

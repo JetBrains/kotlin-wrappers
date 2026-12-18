@@ -8,7 +8,8 @@ package web.cssom
 
 import seskar.js.JsValue
 
-sealed external interface LineWidth : LineWidthProperty {
+sealed external interface LineWidth :
+    LineWidthProperty {
     companion object {
         @JsValue("medium")
         val medium: LineWidth
