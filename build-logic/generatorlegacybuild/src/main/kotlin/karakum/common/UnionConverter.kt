@@ -335,6 +335,8 @@ internal fun unionName(
         "as",
         "object",
         "super",
+
+        "/",
             -> "`${name}`"
 
         else -> name
