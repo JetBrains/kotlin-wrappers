@@ -1,8 +1,8 @@
 package karakum.csstype
 
+import karakum.common.CommonUnionConverter.sealedUnionBody
+import karakum.common.CommonUnionConverter.unionBody
 import karakum.common.ConversionResult
-import karakum.common.JsUnionConverter.sealedUnionBody
-import karakum.common.JsUnionConverter.unionBody
 import karakum.common.kebabToCamel
 
 private const val RESOLUTION = "Resolution"

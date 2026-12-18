@@ -1,28 +1,25 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom.atrule
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface DisplayMode {
-    companion object {
-        @JsValue("fullscreen")
-        val fullscreen: DisplayMode
+@JsUnion
+sealed /* union */
+external interface DisplayMode
 
-        @JsValue("standalone")
-        val standalone: DisplayMode
+inline val DisplayMode.Companion.fullscreen: DisplayMode
+    get() = unsafeCast("fullscreen")
 
-        @JsValue("minimal-ui")
-        val minimalUi: DisplayMode
+inline val DisplayMode.Companion.standalone: DisplayMode
+    get() = unsafeCast("standalone")
 
-        @JsValue("browser")
-        val browser: DisplayMode
+inline val DisplayMode.Companion.minimalUi: DisplayMode
+    get() = unsafeCast("minimal-ui")
 
-        @JsValue("window-controls-overlay")
-        val windowControlsOverlay: DisplayMode
-    }
-}
+inline val DisplayMode.Companion.browser: DisplayMode
+    get() = unsafeCast("browser")
+
+inline val DisplayMode.Companion.windowControlsOverlay: DisplayMode
+    get() = unsafeCast("window-controls-overlay")

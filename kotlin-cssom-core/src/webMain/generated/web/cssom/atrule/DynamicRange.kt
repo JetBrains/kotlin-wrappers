@@ -1,19 +1,16 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom.atrule
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface DynamicRange {
-    companion object {
-        @JsValue("standard")
-        val standard: DynamicRange
+@JsUnion
+sealed /* union */
+external interface DynamicRange
 
-        @JsValue("high")
-        val high: DynamicRange
-    }
-}
+inline val DynamicRange.Companion.standard: DynamicRange
+    get() = unsafeCast("standard")
+
+inline val DynamicRange.Companion.high: DynamicRange
+    get() = unsafeCast("high")

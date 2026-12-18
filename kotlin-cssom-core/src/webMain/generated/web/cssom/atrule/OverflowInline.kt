@@ -1,19 +1,16 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom.atrule
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface OverflowInline {
-    companion object {
-        @JsValue("none")
-        val none: OverflowInline
+@JsUnion
+sealed /* union */
+external interface OverflowInline
 
-        @JsValue("scroll")
-        val scroll: OverflowInline
-    }
-}
+inline val OverflowInline.Companion.none: OverflowInline
+    get() = unsafeCast("none")
+
+inline val OverflowInline.Companion.scroll: OverflowInline
+    get() = unsafeCast("scroll")

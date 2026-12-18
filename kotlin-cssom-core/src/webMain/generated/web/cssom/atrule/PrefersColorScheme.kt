@@ -1,19 +1,16 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom.atrule
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface PrefersColorScheme {
-    companion object {
-        @JsValue("light")
-        val light: PrefersColorScheme
+@JsUnion
+sealed /* union */
+external interface PrefersColorScheme
 
-        @JsValue("dark")
-        val dark: PrefersColorScheme
-    }
-}
+inline val PrefersColorScheme.Companion.light: PrefersColorScheme
+    get() = unsafeCast("light")
+
+inline val PrefersColorScheme.Companion.dark: PrefersColorScheme
+    get() = unsafeCast("dark")

@@ -1,19 +1,16 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom.atrule
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface PrefersReducedMotion {
-    companion object {
-        @JsValue("no-preference")
-        val noPreference: PrefersReducedMotion
+@JsUnion
+sealed /* union */
+external interface PrefersReducedMotion
 
-        @JsValue("reduce")
-        val reduce: PrefersReducedMotion
-    }
-}
+inline val PrefersReducedMotion.Companion.noPreference: PrefersReducedMotion
+    get() = unsafeCast("no-preference")
+
+inline val PrefersReducedMotion.Companion.reduce: PrefersReducedMotion
+    get() = unsafeCast("reduce")

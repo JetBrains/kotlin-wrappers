@@ -1,25 +1,22 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom.atrule
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface PrefersContrast {
-    companion object {
-        @JsValue("no-preference")
-        val noPreference: PrefersContrast
+@JsUnion
+sealed /* union */
+external interface PrefersContrast
 
-        @JsValue("more")
-        val more: PrefersContrast
+inline val PrefersContrast.Companion.noPreference: PrefersContrast
+    get() = unsafeCast("no-preference")
 
-        @JsValue("less")
-        val less: PrefersContrast
+inline val PrefersContrast.Companion.more: PrefersContrast
+    get() = unsafeCast("more")
 
-        @JsValue("custom")
-        val custom: PrefersContrast
-    }
-}
+inline val PrefersContrast.Companion.less: PrefersContrast
+    get() = unsafeCast("less")
+
+inline val PrefersContrast.Companion.custom: PrefersContrast
+    get() = unsafeCast("custom")

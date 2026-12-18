@@ -1,25 +1,22 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom.atrule
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface OverflowBlock {
-    companion object {
-        @JsValue("none")
-        val none: OverflowBlock
+@JsUnion
+sealed /* union */
+external interface OverflowBlock
 
-        @JsValue("scroll")
-        val scroll: OverflowBlock
+inline val OverflowBlock.Companion.none: OverflowBlock
+    get() = unsafeCast("none")
 
-        @JsValue("optional-paged")
-        val optionalPaged: OverflowBlock
+inline val OverflowBlock.Companion.scroll: OverflowBlock
+    get() = unsafeCast("scroll")
 
-        @JsValue("paged")
-        val paged: OverflowBlock
-    }
-}
+inline val OverflowBlock.Companion.optionalPaged: OverflowBlock
+    get() = unsafeCast("optional-paged")
+
+inline val OverflowBlock.Companion.paged: OverflowBlock
+    get() = unsafeCast("paged")

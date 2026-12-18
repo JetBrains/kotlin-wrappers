@@ -1,22 +1,19 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom.atrule
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface Pointer {
-    companion object {
-        @JsValue("none")
-        val none: Pointer
+@JsUnion
+sealed /* union */
+external interface Pointer
 
-        @JsValue("coarse")
-        val coarse: Pointer
+inline val Pointer.Companion.none: Pointer
+    get() = unsafeCast("none")
 
-        @JsValue("fine")
-        val fine: Pointer
-    }
-}
+inline val Pointer.Companion.coarse: Pointer
+    get() = unsafeCast("coarse")
+
+inline val Pointer.Companion.fine: Pointer
+    get() = unsafeCast("fine")

@@ -1,22 +1,19 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom.atrule
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface Scripting {
-    companion object {
-        @JsValue("none")
-        val none: Scripting
+@JsUnion
+sealed /* union */
+external interface Scripting
 
-        @JsValue("initial-only")
-        val initialOnly: Scripting
+inline val Scripting.Companion.none: Scripting
+    get() = unsafeCast("none")
 
-        @JsValue("enabled")
-        val enabled: Scripting
-    }
-}
+inline val Scripting.Companion.initialOnly: Scripting
+    get() = unsafeCast("initial-only")
+
+inline val Scripting.Companion.enabled: Scripting
+    get() = unsafeCast("enabled")

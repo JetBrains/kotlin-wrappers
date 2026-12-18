@@ -1,19 +1,16 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom.atrule
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface Hover {
-    companion object {
-        @JsValue("none")
-        val none: Hover
+@JsUnion
+sealed /* union */
+external interface Hover
 
-        @JsValue("hover")
-        val hover: Hover
-    }
-}
+inline val Hover.Companion.none: Hover
+    get() = unsafeCast("none")
+
+inline val Hover.Companion.hover: Hover
+    get() = unsafeCast("hover")

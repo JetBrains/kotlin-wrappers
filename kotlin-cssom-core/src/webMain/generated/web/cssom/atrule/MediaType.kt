@@ -1,23 +1,20 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom.atrule
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 import web.cssom.MediaQuery
 
-sealed external interface MediaType : MediaQuery {
-    companion object {
-        @JsValue("all")
-        val all: MediaType
+@JsUnion
+sealed /* union */
+external interface MediaType : MediaQuery
 
-        @JsValue("print")
-        val print: MediaType
+inline val MediaType.Companion.all: MediaType
+    get() = unsafeCast("all")
 
-        @JsValue("screen")
-        val screen: MediaType
-    }
-}
+inline val MediaType.Companion.print: MediaType
+    get() = unsafeCast("print")
+
+inline val MediaType.Companion.screen: MediaType
+    get() = unsafeCast("screen")

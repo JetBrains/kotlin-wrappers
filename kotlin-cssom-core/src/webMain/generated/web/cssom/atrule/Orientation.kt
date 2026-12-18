@@ -1,19 +1,16 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom.atrule
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface Orientation {
-    companion object {
-        @JsValue("portrait")
-        val portrait: Orientation
+@JsUnion
+sealed /* union */
+external interface Orientation
 
-        @JsValue("landscape")
-        val landscape: Orientation
-    }
-}
+inline val Orientation.Companion.portrait: Orientation
+    get() = unsafeCast("portrait")
+
+inline val Orientation.Companion.landscape: Orientation
+    get() = unsafeCast("landscape")

@@ -1,22 +1,19 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom.atrule
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface Update {
-    companion object {
-        @JsValue("none")
-        val none: Update
+@JsUnion
+sealed /* union */
+external interface Update
 
-        @JsValue("slow")
-        val slow: Update
+inline val Update.Companion.none: Update
+    get() = unsafeCast("none")
 
-        @JsValue("fast")
-        val fast: Update
-    }
-}
+inline val Update.Companion.slow: Update
+    get() = unsafeCast("slow")
+
+inline val Update.Companion.fast: Update
+    get() = unsafeCast("fast")

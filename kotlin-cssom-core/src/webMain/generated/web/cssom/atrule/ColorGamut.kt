@@ -1,22 +1,19 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom.atrule
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface ColorGamut {
-    companion object {
-        @JsValue("srgb")
-        val srgb: ColorGamut
+@JsUnion
+sealed /* union */
+external interface ColorGamut
 
-        @JsValue("p3")
-        val p3: ColorGamut
+inline val ColorGamut.Companion.srgb: ColorGamut
+    get() = unsafeCast("srgb")
 
-        @JsValue("rec2020")
-        val rec2020: ColorGamut
-    }
-}
+inline val ColorGamut.Companion.p3: ColorGamut
+    get() = unsafeCast("p3")
+
+inline val ColorGamut.Companion.rec2020: ColorGamut
+    get() = unsafeCast("rec2020")
