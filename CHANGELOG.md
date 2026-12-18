@@ -1,3 +1,13 @@
+## 2026.12.3
+
+**BREAKING CHANGE**
+
+1. CSSOM. Wasm-compatible unions
+  * via companion extensions
+  * additional import required
+2. CSSOM. Constants moved to separate package
+  * `web.cssom.constants`
+
 ## 2026.11.5
 
 **BREAKING CHANGE**
