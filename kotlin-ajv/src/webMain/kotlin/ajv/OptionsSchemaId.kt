@@ -1,19 +1,15 @@
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package ajv
 
+import js.reflect.unsafeCast
 import js.union.JsUnion
-import seskar.js.JsValue
 
 @JsUnion
-sealed external interface OptionsSchemaId {
-    companion object {
-        @JsValue("id")
-        val id: OptionsSchemaId
+sealed /* union */
+external interface OptionsSchemaId
 
-        @JsValue("\$id")
-        val `$id`: OptionsSchemaId
-    }
-}
+inline val OptionsSchemaId.Companion.id: OptionsSchemaId
+    get() = unsafeCast("id")
+
+
+inline val OptionsSchemaId.Companion.`$id`: OptionsSchemaId
+    get() = unsafeCast("\$id")

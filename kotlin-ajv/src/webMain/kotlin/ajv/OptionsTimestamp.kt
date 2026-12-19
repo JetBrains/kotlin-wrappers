@@ -1,19 +1,15 @@
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package ajv
 
+import js.reflect.unsafeCast
 import js.union.JsUnion
-import seskar.js.JsValue
 
 @JsUnion
-sealed external interface OptionsTimestamp {
-    companion object {
-        @JsValue("string")
-        val string: OptionsTimestamp
+sealed /* union */
+external interface OptionsTimestamp
 
-        @JsValue("date")
-        val date: OptionsTimestamp
-    }
-}
+inline val OptionsTimestamp.Companion.string: OptionsTimestamp
+    get() = unsafeCast("string")
+
+
+inline val OptionsTimestamp.Companion.date: OptionsTimestamp
+    get() = unsafeCast("date")
