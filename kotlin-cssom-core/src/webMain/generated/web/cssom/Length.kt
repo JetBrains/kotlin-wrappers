@@ -1,32 +1,11 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package web.cssom
 
 import js.reflect.unsafeCast
-import seskar.js.JsValue
 
-sealed external interface Length : LengthType {
-    companion object {
-        @JsValue("fit-content")
-        val fitContent: LengthType.FitContent
-
-        @JsValue("intrinsic")
-        val intrinsic: LengthType.Intrinsic
-
-        @JsValue("max-content")
-        val maxContent: LengthType.MaxContent
-
-        @JsValue("min-content")
-        val minContent: LengthType.MinContent
-
-        @JsValue("min-intrinsic")
-        val minIntrinsic: LengthType.MinIntrinsic
-    }
-}
+sealed external interface Length :
+    LengthType
 
 inline val Int.ch: Length
     get() = unsafeCast("${this}ch")

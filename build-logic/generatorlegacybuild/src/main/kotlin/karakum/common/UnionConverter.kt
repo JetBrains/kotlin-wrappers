@@ -17,8 +17,6 @@ internal interface UnionConverter {
 
     fun sealedUnionBody(name: String, values: List<String>, commentProvider: CommentProvider? = null): String
 
-    fun sealedUnionBody(name: String, parentType: String, values: List<String>): String
-
     fun objectUnionBody(name: String, constants: List<UnionConstant>): String
 
     interface CommentProvider {
@@ -68,29 +66,6 @@ internal object JsUnionConverter : UnionConverter {
 
         return """
         sealed external interface $name {
-            companion object {
-                $bodyMembers
-            }
-        }
-        """.trimIndent()
-    }
-
-    override fun sealedUnionBody(
-        name: String,
-        parentType: String,
-        values: List<String>,
-    ): String {
-        val constants = values.map(::unionConstant)
-
-        val bodyMembers = constants.joinToString("\n") {
-            """
-        ${it.jsValueAnnotation}
-        val ${it.name}: $parentType.${it.name.replaceFirstChar(Char::uppercase)}
-        """.trimIndent()
-        }
-
-        return """
-        sealed external interface $name: $parentType {
             companion object {
                 $bodyMembers
             }
@@ -192,30 +167,6 @@ internal object CommonUnionConverter : UnionConverter {
             """.trimIndent(),
         ).filterNotNull()
             .joinToString("\n")
-    }
-
-    override fun sealedUnionBody(
-        name: String,
-        parentType: String,
-        values: List<String>,
-    ): String {
-        val constants = values.map(::unionConstant)
-
-        val extensions = constants.joinToString("\n") {
-            """
-            inline val $name.Companion.${it.name}: $parentType.${it.name.replaceFirstChar(Char::uppercase)}
-                get() = unsafeCast(${it.jsValue})
-            """.trimIndent()
-        }
-
-        return """
-        $JS_UNION
-        sealed /* union */
-        external interface $name :
-            $parentType
-
-        $extensions
-        """.trimIndent()
     }
 
     override fun objectUnionBody(

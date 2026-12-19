@@ -100,6 +100,7 @@ internal fun convertDefinitions(
 
         Angle(),
         Length(),
+        LengthConstants(),
         LengthProperty(lengthContext),
         AutoLength(),
         AutoLengthProperty(),

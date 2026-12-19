@@ -17,10 +17,9 @@ import web.cssom.SizeQuery
 private val COMMON_IMPORTS = """
 import js.reflect.unsafeCast
 import js.union.JsUnion
-import seskar.js.JsRawValue
-import seskar.js.JsValue
-import web.cssom.Globals
 import web.cssom.Color
+import web.cssom.Globals
+import web.cssom.LengthType
 """.trimIndent()
 
 private val CONSTANTS_IMPORTS = """
@@ -68,19 +67,9 @@ private fun writeDeclarations(
     imports: String,
 ) {
     for ((name, body) in declarations) {
-        val suppresses = buildList {
-            if ("inline operator fun " in body)
-                if (name != "$LENGTH.operators") {
-                    add(DECLARATION_CANT_BE_INLINED)
-                }
-
-            if ("companion object" in body && "sealed external interface" in body)
-                add(NESTED_CLASS_IN_EXTERNAL_INTERFACE)
-        }
-
-        val annotations = fileSuppress(suppresses)
         val finalPackage = when {
             name == "globals" -> "$pkg.globals"
+            name == "lengths" -> "$pkg.lengths"
             name.endsWith(".colors") -> "$pkg.colors"
             else -> pkg
         }
@@ -92,7 +81,6 @@ private fun writeDeclarations(
             .also { check(!it.exists()) { "Duplicated file: ${it.name}" } }
             .writeCode(
                 fileContent(
-                    annotations = annotations,
                     imports = imports,
                     body = body,
                     pkg = finalPackage,
@@ -102,14 +90,12 @@ private fun writeDeclarations(
 }
 
 private fun fileContent(
-    annotations: String,
     imports: String,
     body: String,
     pkg: String,
 ): String {
     val result = sequenceOf(
         "// $GENERATOR_COMMENT",
-        annotations,
         "package $pkg",
         imports,
         body,
