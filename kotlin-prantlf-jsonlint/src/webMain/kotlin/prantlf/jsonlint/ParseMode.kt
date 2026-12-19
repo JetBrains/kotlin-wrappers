@@ -1,19 +1,20 @@
 package prantlf.jsonlint
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
 /**
  * JSON parsing modes, which are a shortcut for setting multiple parsing options.
  */
-sealed external interface ParseMode {
-    companion object {
-        @JsValue("json")
-        val json: ParseMode
+@JsUnion
+sealed /* union */
+external interface ParseMode
 
-        @JsValue("cjson")
-        val cjson: ParseMode
+inline val ParseMode.Companion.json: ParseMode
+    get() = unsafeCast("json")
 
-        @JsValue("json5")
-        val json5: ParseMode
-    }
-}
+inline val ParseMode.Companion.cjson: ParseMode
+    get() = unsafeCast("cjson")
+
+inline val ParseMode.Companion.json5: ParseMode
+    get() = unsafeCast("json5")
