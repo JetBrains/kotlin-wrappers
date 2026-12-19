@@ -5,6 +5,7 @@ package react.dom.svg
 import react.dom.DOMAttributes
 import react.dom.aria.AriaAttributes
 import web.aria.AriaRole
+import web.cssom.*
 import web.dom.DataTestId
 import web.dom.Element
 import web.dom.ElementId

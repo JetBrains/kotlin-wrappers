@@ -19,6 +19,13 @@ private val DOM_IMPORTS = """
 import react.ActionOrString
 import react.dom.DOMAttributes
 import react.dom.FormAction
+import web.cssom.AlignmentBaseline
+import web.cssom.ColorInterpolationFilters
+import web.cssom.DominantBaseline
+import web.cssom.FillRule
+import web.cssom.StrokeLinecap
+import web.cssom.StrokeLinejoin
+import web.cssom.TextAnchor
 import web.dom.DataTestId
 import web.dom.ElementId
 import web.form.FormData
@@ -64,6 +71,10 @@ private val EXCLUDED_TYPES = setOf(
     "NewState",
     "Popover",
     "PopoverTargetAction",
+).plus(
+    DOM_IMPORTS.splitToSequence("\n")
+        .map { it.substringAfter("import web.cssom.", "") }
+        .filter { it.isNotEmpty() },
 )
 
 fun generateKotlinDeclarations(
@@ -112,18 +123,16 @@ fun generateKotlinDeclarations(
             .also { it.mkdirs() }
 
         targetDir.resolve("${name}.kt")
-            .writeCode(fileContent(finalPkg, "", content))
+            .writeCode(fileContent(finalPkg, content))
     }
 }
 
 private fun fileContent(
     pkg: Package,
-    annotations: String,
     body: String,
 ): String {
     return sequenceOf(
         "// $GENERATOR_COMMENT",
-        annotations,
         pkg.pkg,
         body,
     ).filter { it.isNotEmpty() }
