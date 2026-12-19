@@ -2,23 +2,24 @@
 
 package react.dom.html
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface OlType {
-    companion object {
-        @JsValue("1")
-        val D: OlType
+@JsUnion
+sealed /* union */
+external interface OlType
 
-        @JsValue("a")
-        val a: OlType
+inline val OlType.Companion.D: OlType
+    get() = unsafeCast("1")
 
-        @JsValue("A")
-        val A: OlType
+inline val OlType.Companion.a: OlType
+    get() = unsafeCast("a")
 
-        @JsValue("i")
-        val i: OlType
+inline val OlType.Companion.A: OlType
+    get() = unsafeCast("A")
 
-        @JsValue("I")
-        val I: OlType
-    }
-}
+inline val OlType.Companion.i: OlType
+    get() = unsafeCast("i")
+
+inline val OlType.Companion.I: OlType
+    get() = unsafeCast("I")

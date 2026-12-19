@@ -2,14 +2,15 @@
 
 package react.dom.html
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface Translate {
-    companion object {
-        @JsValue("yes")
-        val yes: Translate
+@JsUnion
+sealed /* union */
+external interface Translate
 
-        @JsValue("no")
-        val no: Translate
-    }
-}
+inline val Translate.Companion.yes: Translate
+    get() = unsafeCast("yes")
+
+inline val Translate.Companion.no: Translate
+    get() = unsafeCast("no")

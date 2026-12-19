@@ -2,20 +2,21 @@
 
 package react.dom.html
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface TdVAlign {
-    companion object {
-        @JsValue("top")
-        val top: TdVAlign
+@JsUnion
+sealed /* union */
+external interface TdVAlign
 
-        @JsValue("middle")
-        val middle: TdVAlign
+inline val TdVAlign.Companion.top: TdVAlign
+    get() = unsafeCast("top")
 
-        @JsValue("bottom")
-        val bottom: TdVAlign
+inline val TdVAlign.Companion.middle: TdVAlign
+    get() = unsafeCast("middle")
 
-        @JsValue("baseline")
-        val baseline: TdVAlign
-    }
-}
+inline val TdVAlign.Companion.bottom: TdVAlign
+    get() = unsafeCast("bottom")
+
+inline val TdVAlign.Companion.baseline: TdVAlign
+    get() = unsafeCast("baseline")

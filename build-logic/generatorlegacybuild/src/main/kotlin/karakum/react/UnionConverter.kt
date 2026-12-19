@@ -1,6 +1,6 @@
 package karakum.react
 
-import karakum.common.JsUnionConverter.sealedUnionBody
+import karakum.common.CommonUnionConverter.sealedUnionBody
 import karakum.common.removeQuoteSurrounding
 import karakum.common.startsWithAnyQuote
 

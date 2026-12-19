@@ -2,14 +2,15 @@
 
 package react.dom.svg
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface AllowReorder {
-    companion object {
-        @JsValue("no")
-        val no: AllowReorder
+@JsUnion
+sealed /* union */
+external interface AllowReorder
 
-        @JsValue("yes")
-        val yes: AllowReorder
-    }
-}
+inline val AllowReorder.Companion.no: AllowReorder
+    get() = unsafeCast("no")
+
+inline val AllowReorder.Companion.yes: AllowReorder
+    get() = unsafeCast("yes")

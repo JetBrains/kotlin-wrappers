@@ -2,14 +2,15 @@
 
 package react.dom.svg
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface Accumulate {
-    companion object {
-        @JsValue("none")
-        val none: Accumulate
+@JsUnion
+sealed /* union */
+external interface Accumulate
 
-        @JsValue("sum")
-        val sum: Accumulate
-    }
-}
+inline val Accumulate.Companion.none: Accumulate
+    get() = unsafeCast("none")
+
+inline val Accumulate.Companion.sum: Accumulate
+    get() = unsafeCast("sum")

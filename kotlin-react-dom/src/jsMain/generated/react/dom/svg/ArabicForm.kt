@@ -2,20 +2,21 @@
 
 package react.dom.svg
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface ArabicForm {
-    companion object {
-        @JsValue("initial")
-        val initial: ArabicForm
+@JsUnion
+sealed /* union */
+external interface ArabicForm
 
-        @JsValue("medial")
-        val medial: ArabicForm
+inline val ArabicForm.Companion.initial: ArabicForm
+    get() = unsafeCast("initial")
 
-        @JsValue("terminal")
-        val terminal: ArabicForm
+inline val ArabicForm.Companion.medial: ArabicForm
+    get() = unsafeCast("medial")
 
-        @JsValue("isolated")
-        val isolated: ArabicForm
-    }
-}
+inline val ArabicForm.Companion.terminal: ArabicForm
+    get() = unsafeCast("terminal")
+
+inline val ArabicForm.Companion.isolated: ArabicForm
+    get() = unsafeCast("isolated")

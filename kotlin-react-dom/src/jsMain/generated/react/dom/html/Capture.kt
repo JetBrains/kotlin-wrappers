@@ -2,20 +2,21 @@
 
 package react.dom.html
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface Capture {
-    companion object {
-        @JsValue("false")
-        val `false`: Capture
+@JsUnion
+sealed /* union */
+external interface Capture
 
-        @JsValue("true")
-        val `true`: Capture
+inline val Capture.Companion.`false`: Capture
+    get() = unsafeCast("false")
 
-        @JsValue("user")
-        val user: Capture
+inline val Capture.Companion.`true`: Capture
+    get() = unsafeCast("true")
 
-        @JsValue("environment")
-        val environment: Capture
-    }
-}
+inline val Capture.Companion.user: Capture
+    get() = unsafeCast("user")
+
+inline val Capture.Companion.environment: Capture
+    get() = unsafeCast("environment")

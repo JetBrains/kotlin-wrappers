@@ -2,23 +2,24 @@
 
 package react.dom.html
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface ThAlign {
-    companion object {
-        @JsValue("left")
-        val left: ThAlign
+@JsUnion
+sealed /* union */
+external interface ThAlign
 
-        @JsValue("center")
-        val center: ThAlign
+inline val ThAlign.Companion.left: ThAlign
+    get() = unsafeCast("left")
 
-        @JsValue("right")
-        val right: ThAlign
+inline val ThAlign.Companion.center: ThAlign
+    get() = unsafeCast("center")
 
-        @JsValue("justify")
-        val justify: ThAlign
+inline val ThAlign.Companion.right: ThAlign
+    get() = unsafeCast("right")
 
-        @JsValue("char")
-        val char: ThAlign
-    }
-}
+inline val ThAlign.Companion.justify: ThAlign
+    get() = unsafeCast("justify")
+
+inline val ThAlign.Companion.char: ThAlign
+    get() = unsafeCast("char")

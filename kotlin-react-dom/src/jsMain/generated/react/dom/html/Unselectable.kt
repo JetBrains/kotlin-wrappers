@@ -2,14 +2,15 @@
 
 package react.dom.html
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface Unselectable {
-    companion object {
-        @JsValue("on")
-        val on: Unselectable
+@JsUnion
+sealed /* union */
+external interface Unselectable
 
-        @JsValue("off")
-        val off: Unselectable
-    }
-}
+inline val Unselectable.Companion.on: Unselectable
+    get() = unsafeCast("on")
+
+inline val Unselectable.Companion.off: Unselectable
+    get() = unsafeCast("off")

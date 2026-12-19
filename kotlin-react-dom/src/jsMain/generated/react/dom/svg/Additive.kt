@@ -2,14 +2,15 @@
 
 package react.dom.svg
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface Additive {
-    companion object {
-        @JsValue("replace")
-        val replace: Additive
+@JsUnion
+sealed /* union */
+external interface Additive
 
-        @JsValue("sum")
-        val sum: Additive
-    }
-}
+inline val Additive.Companion.replace: Additive
+    get() = unsafeCast("replace")
+
+inline val Additive.Companion.sum: Additive
+    get() = unsafeCast("sum")

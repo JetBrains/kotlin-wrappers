@@ -47,9 +47,9 @@ import web.popover.PopoverTargetAction
 import web.svg.RepeatCount
 """.trimIndent()
 
-private val SESKAR_IMPORTS = """
-import seskar.js.JsRawValue
-import seskar.js.JsValue
+private val UNION_IMPORTS = """
+import js.union.JsUnion
+import js.reflect.unsafeCast
 """.trimIndent()
 
 private val EXCLUDED_TYPES = setOf(
@@ -103,7 +103,7 @@ fun generateKotlinDeclarations(
                 -> sequenceOf(
                 ARIA_IMPORTS,
                 DOM_IMPORTS,
-                SESKAR_IMPORTS,
+                UNION_IMPORTS,
                 body,
             ).joinToString("\n")
 
@@ -116,7 +116,7 @@ fun generateKotlinDeclarations(
                 body,
             ).joinToString("\n\n")
 
-            else -> SESKAR_IMPORTS + "\n" + body
+            else -> UNION_IMPORTS + "\n" + body
         }
 
         val targetDir = sourceDir.resolve(finalPkg.path)

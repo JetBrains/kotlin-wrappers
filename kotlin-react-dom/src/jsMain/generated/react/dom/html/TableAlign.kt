@@ -2,17 +2,18 @@
 
 package react.dom.html
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface TableAlign {
-    companion object {
-        @JsValue("left")
-        val left: TableAlign
+@JsUnion
+sealed /* union */
+external interface TableAlign
 
-        @JsValue("center")
-        val center: TableAlign
+inline val TableAlign.Companion.left: TableAlign
+    get() = unsafeCast("left")
 
-        @JsValue("right")
-        val right: TableAlign
-    }
-}
+inline val TableAlign.Companion.center: TableAlign
+    get() = unsafeCast("center")
+
+inline val TableAlign.Companion.right: TableAlign
+    get() = unsafeCast("right")

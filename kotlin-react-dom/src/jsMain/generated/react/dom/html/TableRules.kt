@@ -2,23 +2,24 @@
 
 package react.dom.html
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface TableRules {
-    companion object {
-        @JsValue("none")
-        val none: TableRules
+@JsUnion
+sealed /* union */
+external interface TableRules
 
-        @JsValue("groups")
-        val groups: TableRules
+inline val TableRules.Companion.none: TableRules
+    get() = unsafeCast("none")
 
-        @JsValue("rows")
-        val rows: TableRules
+inline val TableRules.Companion.groups: TableRules
+    get() = unsafeCast("groups")
 
-        @JsValue("columns")
-        val columns: TableRules
+inline val TableRules.Companion.rows: TableRules
+    get() = unsafeCast("rows")
 
-        @JsValue("all")
-        val all: TableRules
-    }
-}
+inline val TableRules.Companion.columns: TableRules
+    get() = unsafeCast("columns")
+
+inline val TableRules.Companion.all: TableRules
+    get() = unsafeCast("all")
