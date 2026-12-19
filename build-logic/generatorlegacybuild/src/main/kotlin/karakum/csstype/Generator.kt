@@ -78,12 +78,11 @@ private fun writeDeclarations(
         }
 
         val annotations = fileSuppress(suppresses)
-
+        val finalPackage = if (name.endsWith(".colors")) "$pkg.colors" else pkg
         val targetDir = sourceDir
-            .resolve(pkg.replace(".", "/"))
+            .resolve(finalPackage.replace(".", "/"))
             .also { it.mkdirs() }
 
-        val finalPackage = if (name.endsWith(".colors")) "$pkg.colors" else pkg
         targetDir.resolve("$name.kt")
             .also { check(!it.exists()) { "Duplicated file: ${it.name}" } }
             .writeCode(
