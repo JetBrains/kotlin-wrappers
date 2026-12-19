@@ -2,8 +2,8 @@
 
 package popper.core.modifiers
 
+import js.reflect.unsafeCast
 import kotlinx.js.JsPlainObject
-import seskar.js.JsValue
 
 @JsPlainObject
 external interface ComputeStylesOptions {
@@ -12,5 +12,5 @@ external interface ComputeStylesOptions {
     val roundOffsets: Boolean /* boolean | RoundOffsets */?
 }
 
-@JsValue("computeStyles")
-external val ComputeStyles: popper.core.ModifierName<ComputeStylesOptions>
+inline val ComputeStyles: popper.core.ModifierName<ComputeStylesOptions>
+    get() = unsafeCast("computeStyles")

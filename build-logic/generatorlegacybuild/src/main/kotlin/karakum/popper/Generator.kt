@@ -16,9 +16,6 @@ private val DEFAULT_IMPORTS = listOf(
     "js.reflect.unsafeCast",
     "js.union.JsUnion",
     "js.void.Void",
-
-    "seskar.js.JsRawValue",
-    "seskar.js.JsValue",
 ).map { it.substringAfterLast(".") to it }
 
 fun generateKotlinDeclarations(

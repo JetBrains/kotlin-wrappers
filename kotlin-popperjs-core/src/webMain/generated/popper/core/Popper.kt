@@ -2,7 +2,7 @@
 
 package popper.core
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
 
-@JsValue("popper")
-external val Popper: Name
+inline val Popper: Name
+    get() = unsafeCast("popper")

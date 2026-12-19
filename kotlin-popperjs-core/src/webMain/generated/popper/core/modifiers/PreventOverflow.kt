@@ -2,8 +2,8 @@
 
 package popper.core.modifiers
 
+import js.reflect.unsafeCast
 import kotlinx.js.JsPlainObject
-import seskar.js.JsValue
 
 sealed external interface TetherOffsetType
 
@@ -24,5 +24,5 @@ external interface PreventOverflowOptions {
     val padding: popper.core.Padding
 }
 
-@JsValue("preventOverflow")
-external val PreventOverflow: popper.core.ModifierName<PreventOverflowOptions>
+inline val PreventOverflow: popper.core.ModifierName<PreventOverflowOptions>
+    get() = unsafeCast("preventOverflow")

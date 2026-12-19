@@ -2,8 +2,8 @@
 
 package popper.core.modifiers
 
+import js.reflect.unsafeCast
 import js.void.Void
-import seskar.js.JsValue
 
-@JsValue("popperOffsets")
-external val PopperOffsets: popper.core.ModifierName<Void>
+inline val PopperOffsets: popper.core.ModifierName<Void>
+    get() = unsafeCast("popperOffsets")

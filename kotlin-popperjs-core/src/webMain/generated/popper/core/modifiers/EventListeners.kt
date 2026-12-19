@@ -2,8 +2,8 @@
 
 package popper.core.modifiers
 
+import js.reflect.unsafeCast
 import kotlinx.js.JsPlainObject
-import seskar.js.JsValue
 
 @JsPlainObject
 external interface EventListenersOptions {
@@ -11,5 +11,5 @@ external interface EventListenersOptions {
     val resize: Boolean
 }
 
-@JsValue("eventListeners")
-external val EventListeners: popper.core.ModifierName<EventListenersOptions>
+inline val EventListeners: popper.core.ModifierName<EventListenersOptions>
+    get() = unsafeCast("eventListeners")

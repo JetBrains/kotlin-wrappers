@@ -2,8 +2,8 @@
 
 package popper.core.modifiers
 
+import js.reflect.unsafeCast
 import kotlinx.js.JsPlainObject
-import seskar.js.JsValue
 
 external interface PaddingType
 
@@ -13,5 +13,5 @@ external interface ArrowOptions {
     val padding: PaddingType
 }
 
-@JsValue("arrow")
-external val Arrow: popper.core.ModifierName<ArrowOptions>
+inline val Arrow: popper.core.ModifierName<ArrowOptions>
+    get() = unsafeCast("arrow")

@@ -2,8 +2,8 @@
 
 package popper.core.modifiers
 
+import js.reflect.unsafeCast
 import kotlinx.js.JsPlainObject
-import seskar.js.JsValue
 
 sealed external interface OffsetType
 
@@ -12,5 +12,5 @@ external interface OffsetOptions {
     val offset: OffsetType
 }
 
-@JsValue("offset")
-external val Offset: popper.core.ModifierName<OffsetOptions>
+inline val Offset: popper.core.ModifierName<OffsetOptions>
+    get() = unsafeCast("offset")

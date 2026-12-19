@@ -3,8 +3,8 @@
 package popper.core.modifiers
 
 import js.array.ReadonlyArray
+import js.reflect.unsafeCast
 import kotlinx.js.JsPlainObject
-import seskar.js.JsValue
 
 @JsPlainObject
 external interface FlipOptions {
@@ -19,5 +19,5 @@ external interface FlipOptions {
     val allowedAutoPlacements: ReadonlyArray<popper.core.Placement>
 }
 
-@JsValue("flip")
-external val Flip: popper.core.ModifierName<FlipOptions>
+inline val Flip: popper.core.ModifierName<FlipOptions>
+    get() = unsafeCast("flip")

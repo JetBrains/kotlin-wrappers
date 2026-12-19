@@ -22,8 +22,8 @@ internal fun nameTypes(): Sequence<ConversionResult> =
         ConversionResult(
             name = "Popper",
             body = """
-                @JsValue("popper")
-                external val Popper: Name
+            inline val Popper: Name
+                get() = unsafeCast("popper")
             """.trimIndent(),
         ),
     )

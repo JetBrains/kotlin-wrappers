@@ -32,8 +32,8 @@ internal fun convertModifier(
     }
 
     val modifierBody = """
-        @JsValue("$id")
-        external val $name: popper.core.ModifierName<$typeParameter>
+    inline val $name: popper.core.ModifierName<$typeParameter>
+        get() = unsafeCast("$id")
     """.trimIndent()
 
     if (typeParameter == "Void")
