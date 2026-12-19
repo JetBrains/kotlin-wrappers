@@ -1,7 +1,9 @@
 package ajv
 
 import js.objects.ReadonlyRecord
+import kotlinx.js.JsPlainObject
 
+@JsPlainObject
 external interface ErrorObject {
     val keyword: String
     val instancePath: String
