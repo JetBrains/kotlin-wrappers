@@ -69,8 +69,8 @@ private fun writeDeclarations(
     for ((name, body) in declarations) {
         val finalPackage = when {
             name == "globals" -> "$pkg.globals"
-            name == "lengths" -> "$pkg.lengths"
-            name.endsWith(".colors") -> "$pkg.colors"
+            name == "lengths" -> "$pkg.length"
+            name.endsWith(".colors") -> "$pkg.color"
             else -> pkg
         }
         val targetDir = sourceDir

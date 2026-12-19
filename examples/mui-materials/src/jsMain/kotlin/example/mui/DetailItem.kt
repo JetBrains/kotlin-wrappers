@@ -7,7 +7,7 @@ import mui.system.sx
 import react.FC
 import react.PropsWithValue
 import web.cssom.*
-import web.cssom.colors.white
+import web.cssom.color.white
 
 external interface DetailItemProps :
     PropsWithValue<String?> {

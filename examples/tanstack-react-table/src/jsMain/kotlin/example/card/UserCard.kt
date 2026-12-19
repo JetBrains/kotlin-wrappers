@@ -11,7 +11,7 @@ import react.dom.html.ReactHTML.button
 import react.dom.html.ReactHTML.div
 import react.dom.html.ReactHTML.span
 import web.cssom.*
-import web.cssom.lengths.maxContent
+import web.cssom.length.maxContent
 
 val UserCard = FC {
     val selectedUser = useSelectedUser()

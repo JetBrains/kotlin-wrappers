@@ -1,6 +1,6 @@
 // Automatically generated - do not modify!
 
-package web.cssom.lengths
+package web.cssom.length
 
 import js.reflect.unsafeCast
 import web.cssom.LengthType
