@@ -2,11 +2,12 @@
 
 package actions.http.client
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface MediaTypes {
-    companion object {
-        @JsValue("application/json")
-        val ApplicationJson: MediaTypes
-    }
-}
+@JsUnion
+sealed /* union */
+external interface MediaTypes
+
+inline val MediaTypes.Companion.ApplicationJson: MediaTypes
+    get() = unsafeCast("application/json")

@@ -2,14 +2,15 @@
 
 package actions.http.client
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface Headers {
-    companion object {
-        @JsValue("accept")
-        val Accept: Headers
+@JsUnion
+sealed /* union */
+external interface Headers
 
-        @JsValue("content-type")
-        val ContentType: Headers
-    }
-}
+inline val Headers.Companion.Accept: Headers
+    get() = unsafeCast("accept")
+
+inline val Headers.Companion.ContentType: Headers
+    get() = unsafeCast("content-type")

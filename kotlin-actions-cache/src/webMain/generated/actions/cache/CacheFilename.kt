@@ -2,14 +2,15 @@
 
 package actions.cache
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface CacheFilename {
-    companion object {
-        @JsValue("cache.tgz")
-        val Gzip: CacheFilename
+@JsUnion
+sealed /* union */
+external interface CacheFilename
 
-        @JsValue("cache.tzst")
-        val Zstd: CacheFilename
-    }
-}
+inline val CacheFilename.Companion.Gzip: CacheFilename
+    get() = unsafeCast("cache.tgz")
+
+inline val CacheFilename.Companion.Zstd: CacheFilename
+    get() = unsafeCast("cache.tzst")

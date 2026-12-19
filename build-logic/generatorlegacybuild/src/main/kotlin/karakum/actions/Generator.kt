@@ -9,19 +9,20 @@ import java.io.File
 private val DEFAULT_IMPORTS = """
 import kotlinx.js.JsPlainObject
 
-import js.promise.Promise
-import js.collections.ReadonlyMap
-import js.numbers.BigInt
-import js.numbers.UInt53
-import js.date.Date
-import js.objects.ReadonlyRecord
-import js.objects.Record
-import js.array.Tuple2
 import js.array.ReadonlyArray
+import js.array.Tuple2
+import js.collections.ReadonlyMap
+import js.date.Date
 import js.errors.JsError
 import js.generator.AsyncGenerator
-import js.void.Void
+import js.numbers.BigInt
+import js.numbers.UInt53
+import js.objects.ReadonlyRecord
+import js.objects.Record
+import js.promise.Promise
+import js.reflect.unsafeCast
 import js.union.JsUnion
+import js.void.Void
 import node.buffer.Buffer
 import node.http.IncomingHttpHeaders
 import node.http.OutgoingHttpHeaders
@@ -33,8 +34,6 @@ import actions.http.client.HttpClientResponse
 import actions.http.client.TypedResponse
 
 import seskar.js.JsAsync
-import seskar.js.JsRawValue
-import seskar.js.JsValue
 """.trimIndent()
 
 fun generateKotlinDeclarations(

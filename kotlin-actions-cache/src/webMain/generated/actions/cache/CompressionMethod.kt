@@ -2,17 +2,18 @@
 
 package actions.cache
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface CompressionMethod {
-    companion object {
-        @JsValue("gzip")
-        val Gzip: CompressionMethod
+@JsUnion
+sealed /* union */
+external interface CompressionMethod
 
-        @JsValue("zstd-without-long")
-        val ZstdWithoutLong: CompressionMethod
+inline val CompressionMethod.Companion.Gzip: CompressionMethod
+    get() = unsafeCast("gzip")
 
-        @JsValue("zstd")
-        val Zstd: CompressionMethod
-    }
-}
+inline val CompressionMethod.Companion.ZstdWithoutLong: CompressionMethod
+    get() = unsafeCast("zstd-without-long")
+
+inline val CompressionMethod.Companion.Zstd: CompressionMethod
+    get() = unsafeCast("zstd")

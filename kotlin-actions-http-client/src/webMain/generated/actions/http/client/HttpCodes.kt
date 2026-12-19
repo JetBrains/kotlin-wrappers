@@ -2,89 +2,90 @@
 
 package actions.http.client
 
-import seskar.js.JsRawValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface HttpCodes {
-    companion object {
-        @JsRawValue("200")
-        val OK: HttpCodes
+@JsUnion
+sealed /* union */
+external interface HttpCodes
 
-        @JsRawValue("300")
-        val MultipleChoices: HttpCodes
+inline val HttpCodes.Companion.OK: HttpCodes
+    get() = unsafeCast(200)
 
-        @JsRawValue("301")
-        val MovedPermanently: HttpCodes
+inline val HttpCodes.Companion.MultipleChoices: HttpCodes
+    get() = unsafeCast(300)
 
-        @JsRawValue("302")
-        val ResourceMoved: HttpCodes
+inline val HttpCodes.Companion.MovedPermanently: HttpCodes
+    get() = unsafeCast(301)
 
-        @JsRawValue("303")
-        val SeeOther: HttpCodes
+inline val HttpCodes.Companion.ResourceMoved: HttpCodes
+    get() = unsafeCast(302)
 
-        @JsRawValue("304")
-        val NotModified: HttpCodes
+inline val HttpCodes.Companion.SeeOther: HttpCodes
+    get() = unsafeCast(303)
 
-        @JsRawValue("305")
-        val UseProxy: HttpCodes
+inline val HttpCodes.Companion.NotModified: HttpCodes
+    get() = unsafeCast(304)
 
-        @JsRawValue("306")
-        val SwitchProxy: HttpCodes
+inline val HttpCodes.Companion.UseProxy: HttpCodes
+    get() = unsafeCast(305)
 
-        @JsRawValue("307")
-        val TemporaryRedirect: HttpCodes
+inline val HttpCodes.Companion.SwitchProxy: HttpCodes
+    get() = unsafeCast(306)
 
-        @JsRawValue("308")
-        val PermanentRedirect: HttpCodes
+inline val HttpCodes.Companion.TemporaryRedirect: HttpCodes
+    get() = unsafeCast(307)
 
-        @JsRawValue("400")
-        val BadRequest: HttpCodes
+inline val HttpCodes.Companion.PermanentRedirect: HttpCodes
+    get() = unsafeCast(308)
 
-        @JsRawValue("401")
-        val Unauthorized: HttpCodes
+inline val HttpCodes.Companion.BadRequest: HttpCodes
+    get() = unsafeCast(400)
 
-        @JsRawValue("402")
-        val PaymentRequired: HttpCodes
+inline val HttpCodes.Companion.Unauthorized: HttpCodes
+    get() = unsafeCast(401)
 
-        @JsRawValue("403")
-        val Forbidden: HttpCodes
+inline val HttpCodes.Companion.PaymentRequired: HttpCodes
+    get() = unsafeCast(402)
 
-        @JsRawValue("404")
-        val NotFound: HttpCodes
+inline val HttpCodes.Companion.Forbidden: HttpCodes
+    get() = unsafeCast(403)
 
-        @JsRawValue("405")
-        val MethodNotAllowed: HttpCodes
+inline val HttpCodes.Companion.NotFound: HttpCodes
+    get() = unsafeCast(404)
 
-        @JsRawValue("406")
-        val NotAcceptable: HttpCodes
+inline val HttpCodes.Companion.MethodNotAllowed: HttpCodes
+    get() = unsafeCast(405)
 
-        @JsRawValue("407")
-        val ProxyAuthenticationRequired: HttpCodes
+inline val HttpCodes.Companion.NotAcceptable: HttpCodes
+    get() = unsafeCast(406)
 
-        @JsRawValue("408")
-        val RequestTimeout: HttpCodes
+inline val HttpCodes.Companion.ProxyAuthenticationRequired: HttpCodes
+    get() = unsafeCast(407)
 
-        @JsRawValue("409")
-        val Conflict: HttpCodes
+inline val HttpCodes.Companion.RequestTimeout: HttpCodes
+    get() = unsafeCast(408)
 
-        @JsRawValue("410")
-        val Gone: HttpCodes
+inline val HttpCodes.Companion.Conflict: HttpCodes
+    get() = unsafeCast(409)
 
-        @JsRawValue("429")
-        val TooManyRequests: HttpCodes
+inline val HttpCodes.Companion.Gone: HttpCodes
+    get() = unsafeCast(410)
 
-        @JsRawValue("500")
-        val InternalServerError: HttpCodes
+inline val HttpCodes.Companion.TooManyRequests: HttpCodes
+    get() = unsafeCast(429)
 
-        @JsRawValue("501")
-        val NotImplemented: HttpCodes
+inline val HttpCodes.Companion.InternalServerError: HttpCodes
+    get() = unsafeCast(500)
 
-        @JsRawValue("502")
-        val BadGateway: HttpCodes
+inline val HttpCodes.Companion.NotImplemented: HttpCodes
+    get() = unsafeCast(501)
 
-        @JsRawValue("503")
-        val ServiceUnavailable: HttpCodes
+inline val HttpCodes.Companion.BadGateway: HttpCodes
+    get() = unsafeCast(502)
 
-        @JsRawValue("504")
-        val GatewayTimeout: HttpCodes
-    }
-}
+inline val HttpCodes.Companion.ServiceUnavailable: HttpCodes
+    get() = unsafeCast(503)
+
+inline val HttpCodes.Companion.GatewayTimeout: HttpCodes
+    get() = unsafeCast(504)

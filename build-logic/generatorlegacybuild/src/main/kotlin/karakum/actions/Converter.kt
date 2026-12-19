@@ -1,8 +1,8 @@
 package karakum.actions
 
+import karakum.common.CommonUnionConverter.unionBody
+import karakum.common.CommonUnionConverter.unionBodyByConstants
 import karakum.common.ConversionResult
-import karakum.common.JsUnionConverter.unionBody
-import karakum.common.JsUnionConverter.unionBodyByConstants
 import karakum.common.Parameter
 import karakum.common.UnionConstant
 import karakum.common.withSuspendAdapter
