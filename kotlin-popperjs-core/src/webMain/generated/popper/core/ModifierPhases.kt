@@ -1,40 +1,37 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package popper.core
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface ModifierPhases {
-    companion object {
-        @JsValue("beforeRead")
-        val beforeRead: ModifierPhases
+@JsUnion
+sealed /* union */
+external interface ModifierPhases
 
-        @JsValue("read")
-        val read: ModifierPhases
+inline val ModifierPhases.Companion.beforeRead: ModifierPhases
+    get() = unsafeCast("beforeRead")
 
-        @JsValue("afterRead")
-        val afterRead: ModifierPhases
+inline val ModifierPhases.Companion.read: ModifierPhases
+    get() = unsafeCast("read")
 
-        @JsValue("beforeMain")
-        val beforeMain: ModifierPhases
+inline val ModifierPhases.Companion.afterRead: ModifierPhases
+    get() = unsafeCast("afterRead")
 
-        @JsValue("main")
-        val main: ModifierPhases
+inline val ModifierPhases.Companion.beforeMain: ModifierPhases
+    get() = unsafeCast("beforeMain")
 
-        @JsValue("afterMain")
-        val afterMain: ModifierPhases
+inline val ModifierPhases.Companion.main: ModifierPhases
+    get() = unsafeCast("main")
 
-        @JsValue("beforeWrite")
-        val beforeWrite: ModifierPhases
+inline val ModifierPhases.Companion.afterMain: ModifierPhases
+    get() = unsafeCast("afterMain")
 
-        @JsValue("write")
-        val write: ModifierPhases
+inline val ModifierPhases.Companion.beforeWrite: ModifierPhases
+    get() = unsafeCast("beforeWrite")
 
-        @JsValue("afterWrite")
-        val afterWrite: ModifierPhases
-    }
-}
+inline val ModifierPhases.Companion.write: ModifierPhases
+    get() = unsafeCast("write")
+
+inline val ModifierPhases.Companion.afterWrite: ModifierPhases
+    get() = unsafeCast("afterWrite")

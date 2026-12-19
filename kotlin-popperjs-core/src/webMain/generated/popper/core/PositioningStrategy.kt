@@ -1,19 +1,16 @@
 // Automatically generated - do not modify!
 
-@file:Suppress(
-    "NESTED_CLASS_IN_EXTERNAL_INTERFACE",
-)
-
 package popper.core
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface PositioningStrategy {
-    companion object {
-        @JsValue("absolute")
-        val absolute: PositioningStrategy
+@JsUnion
+sealed /* union */
+external interface PositioningStrategy
 
-        @JsValue("fixed")
-        val fixed: PositioningStrategy
-    }
-}
+inline val PositioningStrategy.Companion.absolute: PositioningStrategy
+    get() = unsafeCast("absolute")
+
+inline val PositioningStrategy.Companion.fixed: PositioningStrategy
+    get() = unsafeCast("fixed")

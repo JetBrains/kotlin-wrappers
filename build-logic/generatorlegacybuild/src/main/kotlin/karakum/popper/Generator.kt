@@ -1,8 +1,6 @@
 package karakum.popper
 
 import karakum.common.GENERATOR_COMMENT
-import karakum.common.Suppress.NESTED_CLASS_IN_EXTERNAL_INTERFACE
-import karakum.common.fileSuppress
 import karakum.common.writeCode
 import java.io.File
 import java.io.FileFilter
@@ -15,6 +13,8 @@ private val DEFAULT_IMPORTS = listOf(
     "js.objects.Record",
     "js.objects.ReadonlyRecord",
     "js.reflect.JsExternalInheritorsOnly",
+    "js.reflect.unsafeCast",
+    "js.union.JsUnion",
     "js.void.Void",
 
     "seskar.js.JsRawValue",
@@ -49,15 +49,8 @@ private fun generateCoreDeclarations(
         .plus(enums())
 
     for ((name, body) in types) {
-        val suppresses = buildList {
-            if ("companion object" in body && "sealed external interface" in body)
-                add(NESTED_CLASS_IN_EXTERNAL_INTERFACE)
-        }
-
-        val annotations = fileSuppress(suppresses)
-
         targetDir.resolve("$name.kt")
-            .writeCode(fileContent(Package.CORE, annotations, body))
+            .writeCode(fileContent(Package.CORE, body))
     }
 }
 
@@ -79,13 +72,12 @@ private fun generateModifiersDeclarations(
 
     for ((name, body) in modifiers) {
         targetDir.resolve("$name.kt")
-            .writeCode(fileContent(Package.MODIFIERS, "", body))
+            .writeCode(fileContent(Package.MODIFIERS, body))
     }
 }
 
 private fun fileContent(
     pkg: Package,
-    annotations: String,
     body: String,
 ): String {
     val defaultImports = DEFAULT_IMPORTS
@@ -96,7 +88,6 @@ private fun fileContent(
 
     return sequenceOf(
         "// $GENERATOR_COMMENT",
-        annotations,
         pkg.pkg,
         defaultImports,
         body,
