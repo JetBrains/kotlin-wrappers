@@ -409,10 +409,22 @@ inline val AriaRole.Companion.section: AriaRole
     get() = unsafeCast("section")
 
 /**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/Accessibility/ARIA/Reference/Roles/sectionfooter_role)
+ */
+inline val AriaRole.Companion.sectionfooter: AriaRole
+    get() = unsafeCast("sectionfooter")
+
+/**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/Accessibility/ARIA/Reference/Roles/sectionhead_role)
  */
 inline val AriaRole.Companion.sectionhead: AriaRole
     get() = unsafeCast("sectionhead")
+
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/Accessibility/ARIA/Reference/Roles/sectionheader_role)
+ */
+inline val AriaRole.Companion.sectionheader: AriaRole
+    get() = unsafeCast("sectionheader")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/Accessibility/ARIA/Reference/Roles/select_role)
