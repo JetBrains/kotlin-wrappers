@@ -45,7 +45,7 @@ external interface PointerEventInit :
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/PointerEvent/PointerEvent#pointerType)
      */
-    var pointerType: String?
+    var pointerType: PointerType?
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/PointerEvent/PointerEvent#predictedEvents)

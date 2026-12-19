@@ -322,6 +322,10 @@ internal fun String.applyPatches(): String {
             "closedBy: string",
             "closedBy: ClosedBy",
         )
+        .patchInterfaces("PointerEvent", "PointerEventInit") {
+            it.replace("pointerType: string;", "pointerType: PointerType;")
+                .replace("pointerType?: string;", "pointerType?: PointerType;")
+        }
         .patchInterface("DOMTokenList") {
             it.replace(": string", ": T")
         }

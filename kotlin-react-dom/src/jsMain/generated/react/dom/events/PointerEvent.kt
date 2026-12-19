@@ -3,6 +3,7 @@
 package react.dom.events
 
 import web.dom.Element
+import web.pointer.PointerType
 
 external interface PointerEvent<out T : Element> : MouseEvent<T, NativePointerEvent> {
     val pointerId: Int

@@ -197,6 +197,14 @@ internal fun htmlUnions(): Sequence<ConversionResult> =
             ),
             pkg = "web.html",
         ),
+        ConversionResult(
+            name = "PointerType",
+            body = unionBody(
+                "PointerType",
+                "PointerEvent/pointerType",
+            ),
+            pkg = "web.pointer",
+        ),
     ).plus(UNION_DATA_LIST.map { it.toConversionResult() })
 
 private fun inputTypeBody(name: String): String {
@@ -275,6 +283,7 @@ private fun unionValues(
         .mapNotNull { line -> line.removePrefix("- ").takeIf { it != line } }
         .flatMap { it.splitToSequence(" or ") }
         .map { it.removeSurrounding("`") }
+        .map { it.removeSurrounding("\"") }
         .toList()
 
 private fun findUnionValues(

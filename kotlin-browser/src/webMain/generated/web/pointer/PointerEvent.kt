@@ -62,7 +62,7 @@ open external class PointerEvent(
      *
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/PointerEvent/pointerType)
      */
-    open val pointerType: String
+    open val pointerType: PointerType
 
     /**
      * The **`pressure`** read-only property of the PointerEvent interface indicates the normalized pressure of the pointer input.

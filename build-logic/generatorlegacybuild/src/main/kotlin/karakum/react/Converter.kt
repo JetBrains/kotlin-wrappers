@@ -39,6 +39,10 @@ internal fun convertDefinitions(
             """closedby?: "any" | "closerequest" | "none" | undefined;""",
             """closedby?: ClosedBy | undefined;""",
         )
+        .replace(
+            """pointerType: "mouse" | "pen" | "touch";""",
+            """pointerType: PointerType;""",
+        )
         .replace(" |  undefined", " | undefined")
         .replace(" | (string & {})", "")
         .replace("((formData: FormData) => void | Promise<void>) |", "")

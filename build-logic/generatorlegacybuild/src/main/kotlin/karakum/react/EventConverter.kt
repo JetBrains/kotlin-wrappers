@@ -61,6 +61,7 @@ import web.keyboard.KeyCode
 import web.data.DataTransfer
 import web.mouse.MouseButton
 import web.mouse.MouseButtons
+import web.pointer.PointerType
 import web.time.DOMHighResTimeStamp
 import web.popover.ToggleState
 """
