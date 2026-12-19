@@ -2,9 +2,6 @@ package karakum.csstype
 
 import karakum.common.ConversionResult
 import karakum.common.GENERATOR_COMMENT
-import karakum.common.Suppress.DECLARATION_CANT_BE_INLINED
-import karakum.common.Suppress.NESTED_CLASS_IN_EXTERNAL_INTERFACE
-import karakum.common.fileSuppress
 import karakum.common.writeCode
 import java.io.File
 
