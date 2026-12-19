@@ -185,12 +185,23 @@ internal fun tryToUnion(
             ),
         )
 
-    var content = sealedUnionBody(name, items.toUnionValues())
-    // TODO: extract constants
     if (name == COLOR) {
-        content = JsUnionConverter.sealedUnionBody(name, items.toUnionValues())
+        val systemColors = items.toUnionValues()
+            .joinToString("\n\n") { inlineConstant(it, it, COLOR) }
+
+        return listOf(
+            ConversionResult(
+                name = name,
+                body = comment + "sealed external interface $name",
+            ),
+            ConversionResult(
+                name = "system.colors",
+                body = systemColors,
+            ),
+        )
     }
 
+    val content = sealedUnionBody(name, items.toUnionValues())
     return listOf(
         ConversionResult(
             name = name,
