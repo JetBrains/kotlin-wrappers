@@ -2,7 +2,7 @@ package karakum.csstype
 
 import karakum.common.CommonUnionConverter.sealedUnionBody
 import karakum.common.ConversionResult
-import karakum.common.JsUnionConverter
+import karakum.common.unionName
 
 private const val AUTO_VALUE = "\"auto\""
 private const val NORMAL_VALUE = "\"normal\""
@@ -92,13 +92,23 @@ internal fun tryToUnion(
             return listOf(ConversionResult("named.colors", constants))
         }
 
-        // TODO: extract constants
-        val enumBody = if (name == "Globals") {
-            JsUnionConverter.sealedUnionBody(name, items.toUnionValues())
-        } else {
-            sealedUnionBody(name, items.toUnionValues())
+        if (name == "Globals") {
+            val constants = items.toUnionValues()
+                .joinToString("\n\n") { inlineConstant(unionName(it), it, name) }
+
+            return listOf(
+                ConversionResult(
+                    name = name,
+                    body = "sealed external interface $name",
+                ),
+                ConversionResult(
+                    name = "globals",
+                    body = constants,
+                ),
+            )
         }
 
+        val enumBody = sealedUnionBody(name, items.toUnionValues())
         return listOf(ConversionResult(name, enumBody))
     }
 
@@ -187,7 +197,7 @@ internal fun tryToUnion(
 
     if (name == COLOR) {
         val systemColors = items.toUnionValues()
-            .joinToString("\n\n") { inlineConstant(it, it, COLOR) }
+            .joinToString("\n\n") { inlineConstant(it, it, name) }
 
         return listOf(
             ConversionResult(

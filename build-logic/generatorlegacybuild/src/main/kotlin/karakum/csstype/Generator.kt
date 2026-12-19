@@ -19,6 +19,7 @@ import js.reflect.unsafeCast
 import js.union.JsUnion
 import seskar.js.JsRawValue
 import seskar.js.JsValue
+import web.cssom.Globals
 import web.cssom.Color
 """.trimIndent()
 
@@ -78,7 +79,11 @@ private fun writeDeclarations(
         }
 
         val annotations = fileSuppress(suppresses)
-        val finalPackage = if (name.endsWith(".colors")) "$pkg.colors" else pkg
+        val finalPackage = when {
+            name == "globals" -> "$pkg.globals"
+            name.endsWith(".colors") -> "$pkg.colors"
+            else -> pkg
+        }
         val targetDir = sourceDir
             .resolve(finalPackage.replace(".", "/"))
             .also { it.mkdirs() }
