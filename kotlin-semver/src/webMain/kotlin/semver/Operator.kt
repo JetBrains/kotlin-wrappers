@@ -1,37 +1,38 @@
 package semver
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface Operator {
-    companion object {
-        @JsValue("===")
-        val strictEqual: Operator
+@JsUnion
+sealed /* union */
+external interface Operator
 
-        @JsValue("!==")
-        val strictNotEqual: Operator
+val Operator.Companion.strictEqual: Operator
+    get() = unsafeCast("===")
 
-        @JsValue("")
-        val empty: Operator
+val Operator.Companion.strictNotEqual: Operator
+    get() = unsafeCast("!==")
 
-        @JsValue("=")
-        val assign: Operator
+val Operator.Companion.empty: Operator
+    get() = unsafeCast("")
 
-        @JsValue("==")
-        val equal: Operator
+val Operator.Companion.assign: Operator
+    get() = unsafeCast("=")
 
-        @JsValue("!=")
-        val notEqual: Operator
+val Operator.Companion.equal: Operator
+    get() = unsafeCast("==")
 
-        @JsValue(">")
-        val greater: Operator
+val Operator.Companion.notEqual: Operator
+    get() = unsafeCast("!=")
 
-        @JsValue(">=")
-        val greaterEqual: Operator
+val Operator.Companion.greater: Operator
+    get() = unsafeCast(">")
 
-        @JsValue("<")
-        val less: Operator
+val Operator.Companion.greaterEqual: Operator
+    get() = unsafeCast(">=")
 
-        @JsValue("<=")
-        val lessEqual: Operator
-    }
-}
+val Operator.Companion.less: Operator
+    get() = unsafeCast("<")
+
+val Operator.Companion.lessEqual: Operator
+    get() = unsafeCast("<=")

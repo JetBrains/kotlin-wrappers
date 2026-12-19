@@ -1,25 +1,26 @@
 package semver
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface ComparatorOperator {
-    companion object {
-        @JsValue("")
-        val empty: ComparatorOperator
+@JsUnion
+sealed /* union */
+external interface ComparatorOperator
 
-        @JsValue("=")
-        val equal: ComparatorOperator
+inline val ComparatorOperator.Companion.empty: ComparatorOperator
+    get() = unsafeCast("")
 
-        @JsValue("<")
-        val less: ComparatorOperator
+inline val ComparatorOperator.Companion.equal: ComparatorOperator
+    get() = unsafeCast("=")
 
-        @JsValue(">")
-        val greater: ComparatorOperator
+inline val ComparatorOperator.Companion.less: ComparatorOperator
+    get() = unsafeCast("<")
 
-        @JsValue("<=")
-        val lessEqual: ComparatorOperator
+inline val ComparatorOperator.Companion.greater: ComparatorOperator
+    get() = unsafeCast(">")
 
-        @JsValue(">=")
-        val greaterEqual: ComparatorOperator
-    }
-}
+inline val ComparatorOperator.Companion.lessEqual: ComparatorOperator
+    get() = unsafeCast("<=")
+
+inline val ComparatorOperator.Companion.greaterEqual: ComparatorOperator
+    get() = unsafeCast(">=")

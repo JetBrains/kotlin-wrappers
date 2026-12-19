@@ -1,13 +1,14 @@
 package semver
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface OutsideHilo {
-    companion object {
-        @JsValue(">")
-        val greater: OutsideHilo
+@JsUnion
+sealed /* union */
+external interface OutsideHilo
 
-        @JsValue("<")
-        val less: OutsideHilo
-    }
-}
+val OutsideHilo.Companion.greater: OutsideHilo
+    get() = unsafeCast(">")
+
+val OutsideHilo.Companion.less: OutsideHilo
+    get() = unsafeCast("<")
