@@ -2,29 +2,30 @@
 
 package tanstack.query.core
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface NotifyEventType {
-    companion object {
-        @JsValue("added")
-        val added: NotifyEventType
+@JsUnion
+sealed /* union */
+external interface NotifyEventType
 
-        @JsValue("removed")
-        val removed: NotifyEventType
+inline val NotifyEventType.Companion.added: NotifyEventType
+    get() = unsafeCast("added")
 
-        @JsValue("updated")
-        val updated: NotifyEventType
+inline val NotifyEventType.Companion.removed: NotifyEventType
+    get() = unsafeCast("removed")
 
-        @JsValue("observerAdded")
-        val observerAdded: NotifyEventType
+inline val NotifyEventType.Companion.updated: NotifyEventType
+    get() = unsafeCast("updated")
 
-        @JsValue("observerRemoved")
-        val observerRemoved: NotifyEventType
+inline val NotifyEventType.Companion.observerAdded: NotifyEventType
+    get() = unsafeCast("observerAdded")
 
-        @JsValue("observerResultsUpdated")
-        val observerResultsUpdated: NotifyEventType
+inline val NotifyEventType.Companion.observerRemoved: NotifyEventType
+    get() = unsafeCast("observerRemoved")
 
-        @JsValue("observerOptionsUpdated")
-        val observerOptionsUpdated: NotifyEventType
-    }
-}
+inline val NotifyEventType.Companion.observerResultsUpdated: NotifyEventType
+    get() = unsafeCast("observerResultsUpdated")
+
+inline val NotifyEventType.Companion.observerOptionsUpdated: NotifyEventType
+    get() = unsafeCast("observerOptionsUpdated")

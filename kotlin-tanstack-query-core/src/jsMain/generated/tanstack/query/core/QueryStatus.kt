@@ -2,17 +2,18 @@
 
 package tanstack.query.core
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface QueryStatus {
-    companion object {
-        @JsValue("pending")
-        val pending: QueryStatus
+@JsUnion
+sealed /* union */
+external interface QueryStatus
 
-        @JsValue("error")
-        val error: QueryStatus
+inline val QueryStatus.Companion.pending: QueryStatus
+    get() = unsafeCast("pending")
 
-        @JsValue("success")
-        val success: QueryStatus
-    }
-}
+inline val QueryStatus.Companion.error: QueryStatus
+    get() = unsafeCast("error")
+
+inline val QueryStatus.Companion.success: QueryStatus
+    get() = unsafeCast("success")

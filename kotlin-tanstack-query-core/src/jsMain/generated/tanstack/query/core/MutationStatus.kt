@@ -2,20 +2,21 @@
 
 package tanstack.query.core
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface MutationStatus {
-    companion object {
-        @JsValue("idle")
-        val idle: MutationStatus
+@JsUnion
+sealed /* union */
+external interface MutationStatus
 
-        @JsValue("pending")
-        val pending: MutationStatus
+inline val MutationStatus.Companion.idle: MutationStatus
+    get() = unsafeCast("idle")
 
-        @JsValue("success")
-        val success: MutationStatus
+inline val MutationStatus.Companion.pending: MutationStatus
+    get() = unsafeCast("pending")
 
-        @JsValue("error")
-        val error: MutationStatus
-    }
-}
+inline val MutationStatus.Companion.success: MutationStatus
+    get() = unsafeCast("success")
+
+inline val MutationStatus.Companion.error: MutationStatus
+    get() = unsafeCast("error")

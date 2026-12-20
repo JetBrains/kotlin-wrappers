@@ -3,14 +3,14 @@
 package tanstack.query.core
 
 import js.reflect.unsafeCast
-import seskar.js.JsValue
+import js.union.JsUnion
 
-sealed external interface StaleTime {
-    companion object {
-        @JsValue("static")
-        val static: StaleTime
-    }
-}
+@JsUnion
+sealed /* union */
+external interface StaleTime
+
+inline val StaleTime.Companion.static: StaleTime
+    get() = unsafeCast("static")
 
 inline fun StaleTime(
     value: JsDuration,

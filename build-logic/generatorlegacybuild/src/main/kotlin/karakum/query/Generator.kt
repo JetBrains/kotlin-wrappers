@@ -15,6 +15,7 @@ private val DEFAULT_IMPORTS = listOf(
     "js.objects.Record",
     "js.reflect.unsafeCast",
     "js.symbol.Symbol",
+    "js.union.JsUnion",
     "js.void.Void",
 
     "js.promise.Promise",
@@ -33,9 +34,6 @@ private val DEFAULT_IMPORTS = listOf(
     "web.timers.Interval",
     "web.timers.TimerHandler",
     "web.timers.Timeout",
-
-    "seskar.js.JsRawValue",
-    "seskar.js.JsValue",
 ).map { it.substringAfterLast(".") to it }
 
 fun generateKotlinDeclarations(

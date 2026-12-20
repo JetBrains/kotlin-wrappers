@@ -2,17 +2,18 @@
 
 package tanstack.query.core
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface RefetchMode {
-    companion object {
-        @JsValue("append")
-        val append: RefetchMode
+@JsUnion
+sealed /* union */
+external interface RefetchMode
 
-        @JsValue("reset")
-        val reset: RefetchMode
+inline val RefetchMode.Companion.append: RefetchMode
+    get() = unsafeCast("append")
 
-        @JsValue("replace")
-        val replace: RefetchMode
-    }
-}
+inline val RefetchMode.Companion.reset: RefetchMode
+    get() = unsafeCast("reset")
+
+inline val RefetchMode.Companion.replace: RefetchMode
+    get() = unsafeCast("replace")

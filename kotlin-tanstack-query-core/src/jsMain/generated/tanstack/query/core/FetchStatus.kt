@@ -2,17 +2,18 @@
 
 package tanstack.query.core
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface FetchStatus {
-    companion object {
-        @JsValue("fetching")
-        val fetching: FetchStatus
+@JsUnion
+sealed /* union */
+external interface FetchStatus
 
-        @JsValue("paused")
-        val paused: FetchStatus
+inline val FetchStatus.Companion.fetching: FetchStatus
+    get() = unsafeCast("fetching")
 
-        @JsValue("idle")
-        val idle: FetchStatus
-    }
-}
+inline val FetchStatus.Companion.paused: FetchStatus
+    get() = unsafeCast("paused")
+
+inline val FetchStatus.Companion.idle: FetchStatus
+    get() = unsafeCast("idle")

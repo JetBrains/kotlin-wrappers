@@ -2,17 +2,18 @@
 
 package tanstack.query.core
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface QueryTypeFilter {
-    companion object {
-        @JsValue("all")
-        val all: QueryTypeFilter
+@JsUnion
+sealed /* union */
+external interface QueryTypeFilter
 
-        @JsValue("active")
-        val active: QueryTypeFilter
+inline val QueryTypeFilter.Companion.all: QueryTypeFilter
+    get() = unsafeCast("all")
 
-        @JsValue("inactive")
-        val inactive: QueryTypeFilter
-    }
-}
+inline val QueryTypeFilter.Companion.active: QueryTypeFilter
+    get() = unsafeCast("active")
+
+inline val QueryTypeFilter.Companion.inactive: QueryTypeFilter
+    get() = unsafeCast("inactive")

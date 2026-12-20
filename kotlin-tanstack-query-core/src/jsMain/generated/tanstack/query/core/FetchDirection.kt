@@ -2,14 +2,15 @@
 
 package tanstack.query.core
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface FetchDirection {
-    companion object {
-        @JsValue("forward")
-        val forward: FetchDirection
+@JsUnion
+sealed /* union */
+external interface FetchDirection
 
-        @JsValue("backward")
-        val backward: FetchDirection
-    }
-}
+inline val FetchDirection.Companion.forward: FetchDirection
+    get() = unsafeCast("forward")
+
+inline val FetchDirection.Companion.backward: FetchDirection
+    get() = unsafeCast("backward")

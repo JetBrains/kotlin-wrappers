@@ -1,6 +1,6 @@
 package karakum.query
 
-import karakum.common.JsUnionConverter.sealedUnionBody
+import karakum.common.CommonUnionConverter.sealedUnionBody
 
 private val SPECIAL_TYPES = setOf(
     "boolean | number | ShouldRetryFunction<TError>",

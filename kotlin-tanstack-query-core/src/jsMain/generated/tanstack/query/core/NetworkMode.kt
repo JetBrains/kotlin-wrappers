@@ -2,17 +2,18 @@
 
 package tanstack.query.core
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface NetworkMode {
-    companion object {
-        @JsValue("online")
-        val online: NetworkMode
+@JsUnion
+sealed /* union */
+external interface NetworkMode
 
-        @JsValue("always")
-        val always: NetworkMode
+inline val NetworkMode.Companion.online: NetworkMode
+    get() = unsafeCast("online")
 
-        @JsValue("offlineFirst")
-        val offlineFirst: NetworkMode
-    }
-}
+inline val NetworkMode.Companion.always: NetworkMode
+    get() = unsafeCast("always")
+
+inline val NetworkMode.Companion.offlineFirst: NetworkMode
+    get() = unsafeCast("offlineFirst")
