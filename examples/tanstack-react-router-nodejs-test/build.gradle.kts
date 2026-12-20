@@ -32,10 +32,6 @@ kotlin {
         implementation(kotlinWrappers.reactUse)
         implementation(kotlinWrappers.reactDom)
         implementation(kotlinWrappers.tanstack.reactRouter)
-
-        // WA for https://github.com/TanStack/router/issues/7472
-        implementation(npm("@tanstack/router-core", "1.171.3"))
-        implementation(npm("@tanstack/react-router", "1.170.5"))
     }
 
     sourceSets.webTest.dependencies {
