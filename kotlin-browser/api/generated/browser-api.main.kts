@@ -5709,6 +5709,10 @@ val BROWSER_TYPES: List<BrowserType> = listOf(
         kotlinFqn = "web.dom.PointerLockOptions",
     ),
     BrowserType(
+        jsName = "PointerType",
+        kotlinFqn = "web.pointer.PointerType",
+    ),
+    BrowserType(
         jsName = "PopStateEvent",
         kotlinFqn = "web.history.PopStateEvent",
     ),
