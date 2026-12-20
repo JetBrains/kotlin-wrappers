@@ -7,10 +7,6 @@ import org.jetbrains.kotlin.gradle.targets.wasm.nodejs.WasmNodeJsRootExtension
 import org.jetbrains.kotlin.gradle.targets.wasm.nodejs.WasmNodeJsRootPlugin
 import org.jetbrains.kotlin.gradle.targets.wasm.npm.WasmNpmExtension
 
-plugins {
-    id("wrappersbuild.node-conventions")
-}
-
 plugins.withType<NodeJsRootPlugin> {
     the<NodeJsRootExtension>().versions.configureVersions()
 

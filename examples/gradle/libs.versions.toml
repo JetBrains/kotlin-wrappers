@@ -4,8 +4,6 @@ kotlin = "2.5.0"
 serialization = "1.13.0"
 seskar = "4.70.0"
 
-# https://nodejs.org
-node = "26.15.1"
 # https://npmx.dev/package/webpack
 webpack = "5.114.1"
 # https://npmx.dev/package/webpack-cli
