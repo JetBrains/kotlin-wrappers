@@ -50,9 +50,6 @@ fun generateKotlinDeclarations(
     coreTargetDir.resolve("aliases.kt")
         .writeText(ALIASES_BODY)
 
-    coreTargetDir.resolve("QueryType.kt")
-        .writeCode(QUERY_TYPE_BODY)
-
     generate(coreTypesDir, coreTargetDir, Package.CORE)
     generate(reactTypesDir, reactTargetDir, Package.REACT)
 }
