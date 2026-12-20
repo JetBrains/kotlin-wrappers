@@ -6,16 +6,7 @@ plugins {
 
 kotlin {
     jvm()
-    js {
-        browser {
-            testTask {
-                testLogging.showStandardStreams = true
-                useKarma {
-                    useChromeHeadlessNoSandbox()
-                }
-            }
-        }
-    }
+    js()
     wasmJs()
 
     iosArm64()
