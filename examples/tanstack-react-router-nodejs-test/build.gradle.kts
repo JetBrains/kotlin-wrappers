@@ -40,7 +40,7 @@ kotlin {
         implementation(kotlinWrappers.testingLibraryUserEvent)
         implementation(kotlinWrappers.testingLibraryReact)
         implementation(kotlinWrappers.testingLibraryDom)
-        implementation(npm("global-jsdom", "28.0.0"))
+        npm("global-jsdom", "28.0.0")
     }
 }
 
