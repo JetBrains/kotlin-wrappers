@@ -9,7 +9,7 @@ kotlin {
 
         implementation(libs.coroutines.core)
 
-        devNpm(jspkg.types.node)
+        npmDev(jspkg.types.node)
     }
 
     sourceSets.webTest.dependencies {

@@ -42,8 +42,8 @@ kotlin {
         sourceSets {
             jsMain {
                 dependencies {
-                    devNpm("css-loader", "7.1.2")
-                    devNpm("style-loader", "4.0.0")
+                    npmDev("css-loader", "7.1.2")
+                    npmDev("style-loader", "4.0.0")
                 }
             }
         }

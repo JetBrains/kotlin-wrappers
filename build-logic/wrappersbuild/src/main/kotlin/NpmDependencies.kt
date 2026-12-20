@@ -14,7 +14,7 @@ fun KotlinDependencyHandler.npm(
     )
 }
 
-fun KotlinDependencyHandler.devNpm(
+fun KotlinDependencyHandler.npmDev(
     dependencyNotation: Provider<MinimalExternalModuleDependency>,
 ) {
     val dependency = dependencyNotation.get()

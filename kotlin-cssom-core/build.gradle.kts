@@ -6,6 +6,6 @@ kotlin {
     sourceSets.webMain.dependencies {
         api(projects.kotlinJs)
 
-        devNpm(jspkg.csstype)
+        npmDev(jspkg.csstype)
     }
 }
