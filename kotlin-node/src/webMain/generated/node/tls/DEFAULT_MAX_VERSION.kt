@@ -13,4 +13,4 @@ package node.tls
  * are provided, the highest maximum is used.
  * @since v11.4.0
  */
-external val DEFAULT_MAX_VERSION: SecureVersion
+external val /* var */ DEFAULT_MAX_VERSION: SecureVersion

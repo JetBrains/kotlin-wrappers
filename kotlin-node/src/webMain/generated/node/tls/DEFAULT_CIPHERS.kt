@@ -11,4 +11,4 @@ package node.tls
  * changed using CLI options using `--tls-default-ciphers`.
  * @since v19.8.0
  */
-external val DEFAULT_CIPHERS: String
+external val /* var */ DEFAULT_CIPHERS: String

@@ -2,4 +2,4 @@
 
 package node
 
-external val gc: GCFunction?
+external val /* var */ gc: GCFunction?

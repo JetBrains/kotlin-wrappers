@@ -4,4 +4,4 @@
 
 package typescript
 
-external val sys: System
+external val /* var */ sys: System

@@ -5,4 +5,4 @@
 package node.process
 
 @JsName("default")
-external val process: Process
+external val /* var */ process: Process
