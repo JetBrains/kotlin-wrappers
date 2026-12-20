@@ -33,4 +33,5 @@ fun NpmVersions.configureVersions() {
     webpack.version = libVersion("webpack")
     webpackCli.version = libVersion("webpack-cli")
     webpackDevServer.version = libVersion("webpack-dev-server")
+    mocha.version = libVersion("mocha")
 }
