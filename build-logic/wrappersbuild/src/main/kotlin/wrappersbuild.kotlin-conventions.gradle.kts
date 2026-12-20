@@ -4,6 +4,7 @@ plugins {
     kotlin("multiplatform")
     kotlin("plugin.js-plain-objects")
     id("wrappersbuild.tools-conventions")
+    id("js-test-patch")
 
     // Webpack 105+ support
     id("wrappersbuild.latest-webpack-patch")

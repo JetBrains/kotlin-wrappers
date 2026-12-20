@@ -5,6 +5,7 @@ plugins {
     kotlin("plugin.js-plain-objects")
     id("examplesbuild.tools-conventions")
     id("io.github.turansky.seskar")
+    id("js-test-patch")
 }
 
 val COMMON_FREE_COMPILER_ARGS = listOf(

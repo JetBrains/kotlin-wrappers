@@ -8,11 +8,9 @@ fun KotlinDependencyHandler.npm(
     dependencyNotation: Provider<MinimalExternalModuleDependency>,
 ) {
     val dependency = dependencyNotation.get()
-    implementation(
-        npm(
-            name = dependency.name,
-            version = dependency.version!!,
-        ),
+    npm(
+        name = dependency.name,
+        version = dependency.version!!,
     )
 }
 
@@ -20,10 +18,8 @@ fun KotlinDependencyHandler.devNpm(
     dependencyNotation: Provider<MinimalExternalModuleDependency>,
 ) {
     val dependency = dependencyNotation.get()
-    implementation(
-        devNpm(
-            name = dependency.name,
-            version = dependency.version!!,
-        ),
+    npmDev(
+        name = dependency.name,
+        version = dependency.version!!,
     )
 }
