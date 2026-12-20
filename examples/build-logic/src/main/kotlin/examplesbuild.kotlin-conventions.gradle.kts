@@ -14,7 +14,6 @@ val COMMON_FREE_COMPILER_ARGS = listOf(
 )
 
 val JS_FREE_COMPILER_ARGS = listOf(
-    "-Xes-long-as-bigint",
     "-Xir-generate-inline-anonymous-functions",
 )
 
@@ -82,7 +81,7 @@ fun KotlinJsTargetDsl.configureJsTarget(
     }
 
     compilerOptions {
-        target = "es2015"
+        target = "es2020"
 
         freeCompilerArgs.addAll(compilerArgs)
     }
