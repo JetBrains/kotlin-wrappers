@@ -30,7 +30,7 @@ suspend fun main() {
 
     document.getElementById(ElementId("toggle"))
         .let { it as HTMLButtonElement }
-        .clickEvent.addHandler { toggleSound() }
+        .clickEvent.addHandler { val _ = toggleSound() }
 
     hissGainRange = document.getElementById(ElementId("hiss-gain")) as HTMLInputElement
     oscGainRange = document.getElementById(ElementId("osc-gain")) as HTMLInputElement

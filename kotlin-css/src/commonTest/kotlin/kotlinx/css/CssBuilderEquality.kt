@@ -30,7 +30,7 @@ class CssBuilderEquality {
             color = Color.blue
             specific { color = Color.red }
         }
-        first.toString()
+        val _ = first.toString()
         assertEquals(first, second)
     }
 
