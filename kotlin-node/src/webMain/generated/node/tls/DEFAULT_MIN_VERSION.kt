@@ -14,4 +14,4 @@ package node.tls
  * are provided, the lowest minimum is used.
  * @since v11.4.0
  */
-external var DEFAULT_MIN_VERSION: SecureVersion
+external val DEFAULT_MIN_VERSION: SecureVersion

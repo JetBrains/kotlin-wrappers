@@ -10,4 +10,4 @@ package node.http
  * enabled and a `timeout` of 5 seconds.
  * @since v0.5.9
  */
-external var globalAgent: Agent
+external val globalAgent: Agent

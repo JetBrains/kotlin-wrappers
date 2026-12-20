@@ -10,4 +10,4 @@ package node.tls
  * information.
  * @since v0.11.13
  */
-external var DEFAULT_ECDH_CURVE: String
+external val DEFAULT_ECDH_CURVE: String

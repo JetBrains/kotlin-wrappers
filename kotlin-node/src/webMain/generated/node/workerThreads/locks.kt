@@ -4,4 +4,4 @@
 
 package node.workerThreads
 
-external var locks: LockManager
+external val locks: LockManager

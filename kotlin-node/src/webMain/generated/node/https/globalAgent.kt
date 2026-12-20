@@ -4,4 +4,4 @@
 
 package node.https
 
-external var globalAgent: Agent
+external val globalAgent: Agent
