@@ -1,6 +1,8 @@
 package web.file
 
 import web.blob.Blob
+import web.cssom.Visibility
+import web.cssom.hidden
 import web.dom.document
 import web.html.HtmlTagName
 import web.url.URL.Companion.createObjectURL
@@ -21,7 +23,7 @@ object Files {
         val anchor = document.createElement(HtmlTagName.a)
         anchor.href = createObjectURL(content)
         anchor.download = fileName
-        anchor.style.visibility = "hidden"
+        anchor.style.visibility = Visibility.hidden
         document.body.appendChild(anchor)
 
         anchor.click()

@@ -82,6 +82,49 @@ internal class TypeProvider(
     private val arrayType: String? = null,
     private val hideForEach: Boolean = false,
 ) {
+    fun stringType(
+        propertyName: String,
+    ): String {
+        if (parentType != "CSSStyleProperties")
+            return "String"
+
+        val type = when (propertyName) {
+            "animationRangeEnd",
+            "animationRangeStart",
+                -> "AnimationRange"
+
+            "cssFloat",
+                -> "Float"
+
+            "overflowBlock",
+            "overflowInline",
+            "overflowX",
+            "overflowY",
+                -> "Overflow"
+
+            "overscrollBehaviorBlock",
+            "overscrollBehaviorInline",
+            "overscrollBehaviorX",
+            "overscrollBehaviorY",
+                -> "OverscrollBehavior"
+
+            "webkitLineClamp",
+                -> propertyName.removePrefix("webkit")
+
+            "webkitTextFillColor",
+                -> "Color"
+
+            "webkitTextStroke",
+            "webkitTextStrokeColor",
+            "webkitTextStrokeWidth",
+                -> propertyName.removePrefix("webkitText")
+
+            else -> propertyName.replaceFirstChar { it.uppercaseChar() }
+        }
+
+        return "web.cssom.$type"
+    }
+
     fun numberType(
         propertyName: String,
     ): String {

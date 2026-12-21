@@ -2239,7 +2239,7 @@ private fun convertProperty(
 
     type = when (type) {
         "any" -> "JsAny?"
-        "string" -> "String"
+        "string" -> typeProvider.stringType(safeName)
         "boolean" -> "Boolean"
 
         "false",
