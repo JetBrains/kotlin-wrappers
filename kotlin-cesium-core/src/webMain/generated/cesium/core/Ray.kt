@@ -19,8 +19,6 @@ open external class Ray(
     var origin: Cartesian3 = definedExternally,
     var direction: Cartesian3 = definedExternally,
 ) {
-
-
     companion object {
         /**
          * Duplicates a Ray instance.

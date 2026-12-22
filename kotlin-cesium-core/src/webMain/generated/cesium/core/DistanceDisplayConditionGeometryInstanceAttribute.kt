@@ -81,7 +81,9 @@ open external class DistanceDisplayConditionGeometryInstanceAttribute(
          * @return The new [DistanceDisplayConditionGeometryInstanceAttribute] instance.
          * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/DistanceDisplayConditionGeometryInstanceAttribute.html#.fromDistanceDisplayCondition">Online Documentation</a>
          */
-        fun fromDistanceDisplayCondition(distanceDisplayCondition: DistanceDisplayCondition): DistanceDisplayConditionGeometryInstanceAttribute
+        fun fromDistanceDisplayCondition(
+            distanceDisplayCondition: DistanceDisplayCondition,
+        ): DistanceDisplayConditionGeometryInstanceAttribute
 
         /**
          * Converts a distance display condition to a typed array that can be used to assign a distance display condition attribute.

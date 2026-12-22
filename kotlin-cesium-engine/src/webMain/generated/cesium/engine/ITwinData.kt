@@ -94,10 +94,14 @@ external object ITwinData {
      */
     @JsAsync
     @Suppress("WRONG_EXTERNAL_DECLARATION")
-    suspend fun createDataSourceForRealityDataId(options: CreateDataSourceForRealityDataIdOptions): JsAny /* GeoJsonDataSource | KmlDataSource */
+    suspend fun createDataSourceForRealityDataId(
+        options: CreateDataSourceForRealityDataIdOptions,
+    ): JsAny /* GeoJsonDataSource | KmlDataSource */
 
     @JsName("createDataSourceForRealityDataId")
-    fun createDataSourceForRealityDataIdAsync(options: CreateDataSourceForRealityDataIdOptions): Promise<JsAny /* GeoJsonDataSource | KmlDataSource */>
+    fun createDataSourceForRealityDataIdAsync(
+        options: CreateDataSourceForRealityDataIdOptions,
+    ): Promise<JsAny /* GeoJsonDataSource | KmlDataSource */>
 
     /**
      * @property [iTwinId] The id of the iTwin to load data from

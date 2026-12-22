@@ -12,7 +12,6 @@ package cesium.engine
 external class ClassificationType
 private constructor() {
     companion object {
-
         /**
          * Only terrain will be classified.
          *

@@ -12,7 +12,6 @@ package cesium.engine
 external class HeightmapEncoding
 private constructor() {
     companion object {
-
         /**
          * No encoding
          *

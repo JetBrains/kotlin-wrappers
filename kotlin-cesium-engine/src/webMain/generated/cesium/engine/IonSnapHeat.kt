@@ -14,7 +14,6 @@ package cesium.engine
 external class IonSnapHeat
 private constructor() {
     companion object {
-
         /**
          * The snap is not close to the cursor.
          *

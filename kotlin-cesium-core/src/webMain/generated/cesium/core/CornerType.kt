@@ -12,7 +12,6 @@ package cesium.core
 external class CornerType
 private constructor() {
     companion object {
-
         /**
          * Corner has a smooth edge.
          *

@@ -13,7 +13,6 @@ package cesium.core
 external class ClockStep
 private constructor() {
     companion object {
-
         /**
          * [Clock.tick] advances the current time by a fixed step,
          * which is the number of seconds specified by [Clock.multiplier].

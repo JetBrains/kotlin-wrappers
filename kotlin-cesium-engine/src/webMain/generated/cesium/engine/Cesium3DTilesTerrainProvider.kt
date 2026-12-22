@@ -24,8 +24,7 @@ import seskar.js.JsAsync
  * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/Cesium3DTilesTerrainProvider.html">Online Documentation</a>
  */
 open external class Cesium3DTilesTerrainProvider
-private constructor() :
-    TerrainProvider {
+private constructor() : TerrainProvider {
     /**
      * Requests the geometry for a given tile. This function should not be called before
      * [Cesium3DTilesTerrainProvider.ready] returns true. The result must include terrain data and

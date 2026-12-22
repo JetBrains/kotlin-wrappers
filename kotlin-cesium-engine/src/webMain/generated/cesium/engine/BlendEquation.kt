@@ -14,7 +14,6 @@ import web.gl.WebGL2RenderingContext
 external class BlendEquation
 private constructor() {
     companion object {
-
         /**
          * Pixel values are added componentwise.  This is used in additive blending for translucency.
          *

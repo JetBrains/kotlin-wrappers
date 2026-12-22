@@ -13,7 +13,6 @@ package cesium.core
 external class ExtrapolationType
 private constructor() {
     companion object {
-
         /**
          * No extrapolation occurs.
          *

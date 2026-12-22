@@ -37,9 +37,13 @@ import seskar.js.JsAsync
  */
 @JsAsync
 @Suppress("WRONG_EXTERNAL_DECLARATION")
-external suspend fun createWorldBathymetry(options: CreateWorldBathymetryAsyncOptions? = definedExternally): CesiumTerrainProvider
+external suspend fun createWorldBathymetry(
+    options: CreateWorldBathymetryAsyncOptions? = definedExternally,
+): CesiumTerrainProvider
 
-external fun createWorldBathymetryAsync(options: CreateWorldBathymetryAsyncOptions? = definedExternally): Promise<CesiumTerrainProvider>
+external fun createWorldBathymetryAsync(
+    options: CreateWorldBathymetryAsyncOptions? = definedExternally,
+): Promise<CesiumTerrainProvider>
 
 /**
  * @property [requestVertexNormals] Flag that indicates if the client should request additional lighting information from the server if available.

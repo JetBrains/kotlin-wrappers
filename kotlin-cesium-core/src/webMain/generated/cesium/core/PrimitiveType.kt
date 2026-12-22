@@ -14,7 +14,6 @@ import web.gl.WebGL2RenderingContext
 external class PrimitiveType
 private constructor() {
     companion object {
-
         /**
          * Points primitive where each vertex (or index) is a separate point.
          *

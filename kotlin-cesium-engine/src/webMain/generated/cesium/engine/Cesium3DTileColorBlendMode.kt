@@ -32,7 +32,6 @@ package cesium.engine
 external class Cesium3DTileColorBlendMode
 private constructor() {
     companion object {
-
         /**
          * Multiplies the source color by the feature color.
          *

@@ -27,8 +27,7 @@ import seskar.js.JsAsync
  * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/ArcGISTiledElevationTerrainProvider.html">Online Documentation</a>
  */
 open external class ArcGISTiledElevationTerrainProvider
-private constructor() :
-    TerrainProvider {
+private constructor() : TerrainProvider {
     /**
      * Gets an event that is raised when the terrain provider encounters an asynchronous error.  By subscribing
      * to the event, you will be notified of the error and can potentially recover from it.  Event listeners
@@ -125,7 +124,9 @@ private constructor() :
         x: Double,
         y: Double,
         level: Int,
-    ): @Suppress("WRONG_JS_INTEROP_TYPE" /* KT-90758 */) Void
+    ):
+            @Suppress("WRONG_JS_INTEROP_TYPE" /* KT-90758 */)
+            Void
 
     /**
      * Initialization options for the ArcGISTiledElevationTerrainProvider constructor

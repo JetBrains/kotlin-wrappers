@@ -12,7 +12,6 @@ package cesium.engine
 external class IonWorldImageryStyle
 private constructor() {
     companion object {
-
         /**
          * Aerial imagery.
          *

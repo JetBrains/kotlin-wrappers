@@ -46,7 +46,6 @@ open external class BufferPrimitiveMaterial(
     fun toJSON(): JsAny
 
     companion object {
-
         val packedLength: Int
 
         /**

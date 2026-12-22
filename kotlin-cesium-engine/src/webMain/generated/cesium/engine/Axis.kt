@@ -12,7 +12,6 @@ package cesium.engine
 external class Axis
 private constructor() {
     companion object {
-
         /**
          * Denotes the x-axis.
          *

@@ -12,7 +12,6 @@ package cesium.engine
 external class BingMapsStyle
 private constructor() {
     companion object {
-
         /**
          * Aerial imagery.
          *

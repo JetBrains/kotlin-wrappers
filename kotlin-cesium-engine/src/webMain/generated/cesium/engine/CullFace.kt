@@ -14,7 +14,6 @@ import web.gl.WebGL2RenderingContext
 external class CullFace
 private constructor() {
     companion object {
-
         /**
          * Front-facing triangles are culled.
          *

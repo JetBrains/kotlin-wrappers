@@ -14,10 +14,7 @@ import seskar.js.JsAsync
  * dynamically (at runtime) into 3D Tiles.
  * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/MVTDataProvider.html">Online Documentation</a>
  */
-open external class MVTDataProvider :
-    UrlTemplate3DTilesDataProvider {
-
-
+open external class MVTDataProvider : UrlTemplate3DTilesDataProvider {
     companion object {
         /**
          * Creates an MVTDataProvider from the specified URL template and options.

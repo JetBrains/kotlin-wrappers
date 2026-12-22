@@ -32,9 +32,13 @@ import seskar.js.JsAsync
  */
 @JsAsync
 @Suppress("WRONG_EXTERNAL_DECLARATION")
-external suspend fun createWorldImagery(options: CreateWorldImageryAsyncOptions? = definedExternally): IonImageryProvider
+external suspend fun createWorldImagery(
+    options: CreateWorldImageryAsyncOptions? = definedExternally,
+): IonImageryProvider
 
-external fun createWorldImageryAsync(options: CreateWorldImageryAsyncOptions? = definedExternally): Promise<IonImageryProvider>
+external fun createWorldImageryAsync(
+    options: CreateWorldImageryAsyncOptions? = definedExternally,
+): Promise<IonImageryProvider>
 
 /**
  * @property [style] The style of base imagery, only AERIAL, AERIAL_WITH_LABELS, and ROAD are currently supported.

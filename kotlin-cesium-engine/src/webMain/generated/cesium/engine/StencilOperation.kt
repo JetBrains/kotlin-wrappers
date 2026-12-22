@@ -14,7 +14,6 @@ import web.gl.WebGL2RenderingContext
 external class StencilOperation
 private constructor() {
     companion object {
-
         /**
          * Sets the stencil buffer value to zero.
          *

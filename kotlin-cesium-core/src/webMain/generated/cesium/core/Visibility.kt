@@ -15,7 +15,6 @@ package cesium.core
 external class Visibility
 private constructor() {
     companion object {
-
         /**
          * Represents that no part of an object is visible.
          *

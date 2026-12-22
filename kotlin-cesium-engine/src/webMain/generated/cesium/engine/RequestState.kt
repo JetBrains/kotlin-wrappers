@@ -12,7 +12,6 @@ package cesium.engine
 external class RequestState
 private constructor() {
     companion object {
-
         /**
          * Initial unissued state.
          *

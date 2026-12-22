@@ -31,8 +31,7 @@ import seskar.js.JsAsync
  * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/VRTheWorldTerrainProvider.html">Online Documentation</a>
  */
 open external class VRTheWorldTerrainProvider
-private constructor() :
-    TerrainProvider {
+private constructor() : TerrainProvider {
     /**
      * Gets an event that is raised when the terrain provider encounters an asynchronous error.  By subscribing
      * to the event, you will be notified of the error and can potentially recover from it.  Event listeners

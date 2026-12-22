@@ -15,7 +15,6 @@ import web.gl.WebGL2RenderingContext
 external class IndexDatatype
 private constructor() {
     companion object {
-
         /**
          * 8-bit unsigned byte corresponding to `UNSIGNED_BYTE` and the type
          * of an element in `Uint8Array`.

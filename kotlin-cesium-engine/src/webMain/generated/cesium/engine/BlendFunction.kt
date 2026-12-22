@@ -14,7 +14,6 @@ import web.gl.WebGL2RenderingContext
 external class BlendFunction
 private constructor() {
     companion object {
-
         /**
          * The blend factor is zero.
          *

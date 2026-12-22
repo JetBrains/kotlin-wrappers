@@ -15,7 +15,6 @@ import web.gl.WebGL2RenderingContext
 external class ComponentDatatype
 private constructor() {
     companion object {
-
         /**
          * 8-bit signed byte corresponding to `gl.BYTE` and the type
          * of an element in `Int8Array`.

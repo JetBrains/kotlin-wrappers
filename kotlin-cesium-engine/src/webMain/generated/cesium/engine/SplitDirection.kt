@@ -12,7 +12,6 @@ package cesium.engine
 external class SplitDirection
 private constructor() {
     companion object {
-
         /**
          * Display the primitive or ImageryLayer to the left of the [Scene.splitPosition].
          *

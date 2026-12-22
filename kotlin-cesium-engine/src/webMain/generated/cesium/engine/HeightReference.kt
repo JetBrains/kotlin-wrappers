@@ -12,7 +12,6 @@ package cesium.engine
 external class HeightReference
 private constructor() {
     companion object {
-
         /**
          * The position is absolute.
          *

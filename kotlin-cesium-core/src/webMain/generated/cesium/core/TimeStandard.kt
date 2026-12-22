@@ -12,7 +12,6 @@ package cesium.core
 external class TimeStandard
 private constructor() {
     companion object {
-
         /**
          * Represents the coordinated Universal Time (UTC) time standard.
          *

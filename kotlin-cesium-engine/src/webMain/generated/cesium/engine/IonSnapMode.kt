@@ -15,7 +15,6 @@ package cesium.engine
 external class IonSnapMode
 private constructor() {
     companion object {
-
         /**
          * Snaps to the point on the element nearest to the cursor. When the cursor
          * is farther than the snap aperture from an edge, tracks the surface under

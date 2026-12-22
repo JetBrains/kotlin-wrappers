@@ -10,8 +10,6 @@ package cesium.core
  * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/GeometryFactory.html">Online Documentation</a>
  */
 open external class GeometryFactory {
-
-
     companion object {
         /**
          * Returns a geometry.

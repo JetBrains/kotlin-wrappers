@@ -12,7 +12,6 @@ package cesium.core
 external class ReferenceFrame
 private constructor() {
     companion object {
-
         /**
          * The fixed frame.
          *

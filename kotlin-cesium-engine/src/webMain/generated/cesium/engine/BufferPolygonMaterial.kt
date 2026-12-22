@@ -16,7 +16,7 @@ import cesium.core.Color
  */
 open external class BufferPolygonMaterial(
     options: BufferPolygonMaterialOptions? = definedExternally,
-)  /* : BufferPrimitiveMaterial */ {
+) /* : BufferPrimitiveMaterial */ {
     /**
      * Color of fill.
      * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/BufferPolygonMaterial.html#color">Online Documentation</a>

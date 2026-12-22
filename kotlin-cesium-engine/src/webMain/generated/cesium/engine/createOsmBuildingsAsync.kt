@@ -52,7 +52,9 @@ import seskar.js.JsAsync
 @Suppress("WRONG_EXTERNAL_DECLARATION")
 external suspend fun createOsmBuildings(options: CreateOsmBuildingsAsyncOptions? = definedExternally): Cesium3DTileset
 
-external fun createOsmBuildingsAsync(options: CreateOsmBuildingsAsyncOptions? = definedExternally): Promise<Cesium3DTileset>
+external fun createOsmBuildingsAsync(
+    options: CreateOsmBuildingsAsyncOptions? = definedExternally,
+): Promise<Cesium3DTileset>
 
 /**
  * @property [defaultColor] The default color to use for buildings

@@ -14,7 +14,6 @@ import web.gl.WebGL2RenderingContext
 external class StencilFunction
 private constructor() {
     companion object {
-
         /**
          * The stencil test never passes.
          *

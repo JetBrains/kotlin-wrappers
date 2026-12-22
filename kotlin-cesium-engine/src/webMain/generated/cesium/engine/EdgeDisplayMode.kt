@@ -17,7 +17,6 @@ package cesium.engine
 external class EdgeDisplayMode
 private constructor() {
     companion object {
-
         /**
          * Render surfaces only. Edges from the
          * [EXT_mesh_primitive_edge_visibility](https://github.com/KhronosGroup/glTF/tree/main/extensions/2.0/Vendor/EXT_mesh_primitive_edge_visibility)

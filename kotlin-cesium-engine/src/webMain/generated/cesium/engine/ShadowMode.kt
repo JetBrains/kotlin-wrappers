@@ -13,7 +13,6 @@ package cesium.engine
 external class ShadowMode
 private constructor() {
     companion object {
-
         /**
          * The object does not cast or receive shadows.
          *

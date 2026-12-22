@@ -12,8 +12,7 @@ import cesium.core.JulianDate
  * A [MaterialProperty] that maps to PolylineArrow [Material] uniforms.
  * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/PolylineArrowMaterialProperty.html">Online Documentation</a>
  */
-open external class PolylineArrowMaterialProperty() :
-    MaterialProperty {
+open external class PolylineArrowMaterialProperty() : MaterialProperty {
     constructor(
         color: Property,
     )

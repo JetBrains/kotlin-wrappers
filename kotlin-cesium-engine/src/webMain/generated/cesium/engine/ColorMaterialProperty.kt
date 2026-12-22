@@ -12,8 +12,7 @@ import cesium.core.JulianDate
  * A [MaterialProperty] that maps to solid color [Material] uniforms.
  * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/ColorMaterialProperty.html">Online Documentation</a>
  */
-open external class ColorMaterialProperty() :
-    MaterialProperty {
+open external class ColorMaterialProperty() : MaterialProperty {
     constructor(
         color: Property,
     )

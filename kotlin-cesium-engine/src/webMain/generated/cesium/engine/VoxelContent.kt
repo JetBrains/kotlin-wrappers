@@ -31,6 +31,8 @@ private constructor() {
          * @return A VoxelContent containing the specified metadata.
          * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/VoxelContent.html#.fromMetadataArray">Online Documentation</a>
          */
-        fun fromMetadataArray(metadata: ReadonlyArray<TypedArray<*, *, *, *>> /* Int8Array[] | Uint8Array[] | Int16Array[] | Uint16Array[] | Int32Array[] | Uint32Array[] | Float32Array[] | Float64Array[] */): VoxelContent
+        fun fromMetadataArray(
+            metadata: ReadonlyArray<TypedArray<*, *, *, *>>, /* Int8Array[] | Uint8Array[] | Int16Array[] | Uint16Array[] | Int32Array[] | Uint32Array[] | Float32Array[] | Float64Array[] */
+        ): VoxelContent
     }
 }

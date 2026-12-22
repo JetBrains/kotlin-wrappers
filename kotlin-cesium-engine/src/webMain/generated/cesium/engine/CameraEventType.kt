@@ -12,7 +12,6 @@ package cesium.engine
 external class CameraEventType
 private constructor() {
     companion object {
-
         /**
          * A left mouse button press followed by moving the mouse and releasing the button.
          *

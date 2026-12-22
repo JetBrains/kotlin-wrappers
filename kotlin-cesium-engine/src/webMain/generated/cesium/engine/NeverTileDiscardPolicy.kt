@@ -10,8 +10,7 @@ import web.html.HTMLImageElement
  * A [TileDiscardPolicy] specifying that tile images should never be discard.
  * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/NeverTileDiscardPolicy.html">Online Documentation</a>
  */
-open external class NeverTileDiscardPolicy :
-    TileDiscardPolicy {
+open external class NeverTileDiscardPolicy : TileDiscardPolicy {
     /**
      * Determines if the discard policy is ready to process images.
      * @return True if the discard policy is ready to process images; otherwise, false.

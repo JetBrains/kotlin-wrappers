@@ -38,9 +38,13 @@ import seskar.js.JsAsync
  */
 @JsAsync
 @Suppress("WRONG_EXTERNAL_DECLARATION")
-external suspend fun createWorldTerrain(options: CreateWorldTerrainAsyncOptions? = definedExternally): CesiumTerrainProvider
+external suspend fun createWorldTerrain(
+    options: CreateWorldTerrainAsyncOptions? = definedExternally,
+): CesiumTerrainProvider
 
-external fun createWorldTerrainAsync(options: CreateWorldTerrainAsyncOptions? = definedExternally): Promise<CesiumTerrainProvider>
+external fun createWorldTerrainAsync(
+    options: CreateWorldTerrainAsyncOptions? = definedExternally,
+): Promise<CesiumTerrainProvider>
 
 /**
  * @property [requestVertexNormals] Flag that indicates if the client should request additional lighting information from the server if available.

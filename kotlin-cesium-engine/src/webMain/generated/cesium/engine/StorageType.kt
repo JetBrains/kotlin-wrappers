@@ -15,7 +15,6 @@ package cesium.engine
 external class StorageType
 private constructor() {
     companion object {
-
         /**
          * Store the full error covariance of the anchor points, to include the cross-covariance terms
          *

@@ -12,7 +12,6 @@ package cesium.engine
 external class GeocodeType
 private constructor() {
     companion object {
-
         /**
          * Perform a search where the input is considered complete.
          *

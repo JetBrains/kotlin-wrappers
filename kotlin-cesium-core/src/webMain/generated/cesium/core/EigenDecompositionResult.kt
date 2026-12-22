@@ -4,7 +4,6 @@ package cesium.core
 
 import kotlinx.js.JsPlainObject
 
-
 @JsPlainObject
 external interface EigenDecompositionResult {
     val unitary: Matrix3?

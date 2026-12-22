@@ -12,7 +12,6 @@ package cesium.engine
 external class CloudType
 private constructor() {
     companion object {
-
         /**
          * Cumulus cloud.
          *

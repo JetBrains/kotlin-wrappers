@@ -15,7 +15,6 @@ package cesium.engine
 external class VerticalOrigin
 private constructor() {
     companion object {
-
         /**
          * The origin is at the vertical center between `BASELINE` and `TOP`.
          *

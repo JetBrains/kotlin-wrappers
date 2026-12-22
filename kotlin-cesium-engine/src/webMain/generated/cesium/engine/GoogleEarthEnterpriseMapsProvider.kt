@@ -37,8 +37,7 @@ import seskar.js.JsAsync
  * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/GoogleEarthEnterpriseMapsProvider.html">Online Documentation</a>
  */
 open external class GoogleEarthEnterpriseMapsProvider
-private constructor() :
-    ImageryProvider {
+private constructor() : ImageryProvider {
     /**
      * Gets the URL of the Google Earth MapServer.
      * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/GoogleEarthEnterpriseMapsProvider.html#url">Online Documentation</a>
@@ -192,7 +191,9 @@ private constructor() :
         level: Int,
         longitude: Double,
         latitude: Double,
-    ): @Suppress("WRONG_JS_INTEROP_TYPE" /* KT-90758 */) Void
+    ):
+            @Suppress("WRONG_JS_INTEROP_TYPE" /* KT-90758 */)
+            Void
 
     /**
      * Initialization options for the GoogleEarthEnterpriseMapsProvider constructor

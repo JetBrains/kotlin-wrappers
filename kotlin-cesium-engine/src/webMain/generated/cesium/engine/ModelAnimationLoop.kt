@@ -12,7 +12,6 @@ package cesium.engine
 external class ModelAnimationLoop
 private constructor() {
     companion object {
-
         /**
          * Play the animation once; do not loop it.
          *

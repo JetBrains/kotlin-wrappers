@@ -198,5 +198,4 @@ open external class MaterialAppearance(
          */
         val ALL: MaterialSupportType
     }
-
 }

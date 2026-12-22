@@ -12,7 +12,6 @@ package cesium.engine
 external class RequestType
 private constructor() {
     companion object {
-
         /**
          * Terrain request.
          *

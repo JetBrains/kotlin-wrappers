@@ -12,7 +12,6 @@ package cesium.core
 external class TrackingReferenceFrame
 private constructor() {
     companion object {
-
         /**
          * Auto-detect algorithm. The reference frame used to track the Entity will
          * be automatically selected based on its trajectory: near-surface slow moving

@@ -12,7 +12,6 @@ package cesium.engine
 external class PostProcessStageSampleMode
 private constructor() {
     companion object {
-
         /**
          * Samples the texture by returning the closest texel.
          *

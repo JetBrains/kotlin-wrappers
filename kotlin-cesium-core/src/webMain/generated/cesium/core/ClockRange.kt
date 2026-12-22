@@ -13,7 +13,6 @@ package cesium.core
 external class ClockRange
 private constructor() {
     companion object {
-
         /**
          * [Clock.tick] will always advances the clock in its current direction.
          *

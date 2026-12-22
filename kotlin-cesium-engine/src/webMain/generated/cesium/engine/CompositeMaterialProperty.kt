@@ -12,8 +12,7 @@ import cesium.core.TimeIntervalCollection
  * A [CompositeProperty] which is also a [MaterialProperty].
  * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/CompositeMaterialProperty.html">Online Documentation</a>
  */
-open external class CompositeMaterialProperty :
-    MaterialProperty {
+open external class CompositeMaterialProperty : MaterialProperty {
     /**
      * Gets a value indicating if this property is constant.  A property is considered
      * constant if getValue always returns the same result for the current definition.

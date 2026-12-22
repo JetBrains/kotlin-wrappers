@@ -12,7 +12,6 @@ package cesium.engine
 external class SensorVolumePortionToDisplay
 private constructor() {
     companion object {
-
         /**
          * 0x0000.  Display the complete sensor volume.
          *

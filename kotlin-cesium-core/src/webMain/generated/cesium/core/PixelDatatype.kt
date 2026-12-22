@@ -14,7 +14,6 @@ import web.gl.WebGL2RenderingContext
 external class PixelDatatype
 private constructor() {
     companion object {
-
         /**
          * Value - [WebGL2RenderingContext.UNSIGNED_BYTE]
          */

@@ -12,7 +12,6 @@ package cesium.core
 external class InterpolationType
 private constructor() {
     companion object {
-
         /**
          * Value - `0`
          */

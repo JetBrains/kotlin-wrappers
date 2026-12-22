@@ -13,7 +13,6 @@ package cesium.engine
 external class MetadataType
 private constructor() {
     companion object {
-
         /**
          * A single component
          *

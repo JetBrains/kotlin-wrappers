@@ -448,5 +448,7 @@ private constructor() {
      * @param [id] The identifier of the image to load.
      * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/Billboard.html#.CreateImageCallback">Online Documentation</a>
      */
-    typealias CreateImageCallback = (id: String) -> PromiseResult<HTMLElement /* HTMLImageElement | HTMLCanvasElement */>
+    typealias CreateImageCallback = (
+        id: String,
+    ) -> PromiseResult<HTMLElement /* HTMLImageElement | HTMLCanvasElement */>
 }

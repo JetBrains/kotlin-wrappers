@@ -27,8 +27,7 @@ import kotlinx.js.JsPlainObject
  * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/GoogleEarthEnterpriseTerrainProvider.html">Online Documentation</a>
  */
 open external class GoogleEarthEnterpriseTerrainProvider
-private constructor() :
-    TerrainProvider {
+private constructor() : TerrainProvider {
     /**
      * Gets the name of the Google Earth Enterprise server url hosting the imagery.
      * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/GoogleEarthEnterpriseTerrainProvider.html#url">Online Documentation</a>
@@ -136,7 +135,9 @@ private constructor() :
         x: Double,
         y: Double,
         level: Int,
-    ): @Suppress("WRONG_JS_INTEROP_TYPE" /* KT-90758 */) Void
+    ):
+            @Suppress("WRONG_JS_INTEROP_TYPE" /* KT-90758 */)
+            Void
 
     /**
      * Initialization options for GoogleEarthEnterpriseTerrainProvider constructor

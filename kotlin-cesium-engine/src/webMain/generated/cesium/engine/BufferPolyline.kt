@@ -17,8 +17,7 @@ import js.typedarrays.TypedArray
  * Represented as two (2) or more positions.
  * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/BufferPolyline.html">Online Documentation</a>
  */
-open external class BufferPolyline :
-    BufferPrimitive {
+open external class BufferPolyline : BufferPrimitive {
     /**
      * Count of positions (vertices) in this polyline, number of VEC3 elements.
      * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/BufferPolyline.html#vertexCount">Online Documentation</a>

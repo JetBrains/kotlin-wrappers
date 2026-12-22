@@ -14,7 +14,6 @@ import web.gl.WebGL2RenderingContext
 external class WindingOrder
 private constructor() {
     companion object {
-
         /**
          * Vertices are in clockwise order.
          *

@@ -12,7 +12,6 @@ package cesium.engine
 external class StripeOrientation
 private constructor() {
     companion object {
-
         /**
          * Horizontal orientation.
          *

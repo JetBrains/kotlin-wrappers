@@ -12,7 +12,6 @@ package cesium.engine
 external class SceneMode
 private constructor() {
     companion object {
-
         /**
          * Morphing between mode, e.g., 3D to 2D.
          *

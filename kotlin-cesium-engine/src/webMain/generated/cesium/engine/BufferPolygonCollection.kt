@@ -47,7 +47,7 @@ import js.typedarrays.TypedArray
  */
 open external class BufferPolygonCollection(
     options: BufferPolygonCollectionOptions? = definedExternally,
-)  /* : BufferPrimitiveCollection<BufferPolygon> */ {
+) /* : BufferPrimitiveCollection<BufferPolygon> */ {
     /**
      * Adds a new polygon to the collection, with the specified options. A
      * [BufferPolygon] instance is linked to the new polygon, using

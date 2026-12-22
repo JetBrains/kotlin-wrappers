@@ -12,7 +12,6 @@ package cesium.engine
 external class LabelStyle
 private constructor() {
     companion object {
-
         /**
          * Fill the text of the label, but do not outline.
          *

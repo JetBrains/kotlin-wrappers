@@ -12,7 +12,6 @@ package cesium.engine
 external class LightingModel
 private constructor() {
     companion object {
-
         /**
          * Use unlit shading, i.e. skip lighting calculations. The model's
          * diffuse color (assumed to be linear RGB, not sRGB) is used directly

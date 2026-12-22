@@ -14,8 +14,6 @@ import js.numbers.JsDouble
  * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/Packable.html">Online Documentation</a>
  */
 external interface Packable<T : JsAny> {
-
-
     /**
      * The number of elements used to pack the object into an array.
      * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/Packable.html#.packedLength">Online Documentation</a>

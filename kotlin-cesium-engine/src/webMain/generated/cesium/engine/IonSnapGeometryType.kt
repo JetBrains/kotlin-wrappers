@@ -14,7 +14,6 @@ package cesium.engine
 external class IonSnapGeometryType
 private constructor() {
     companion object {
-
         /**
          * No geometry type.
          *

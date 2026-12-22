@@ -12,7 +12,6 @@ package cesium.engine
 external class PathMode
 private constructor() {
     companion object {
-
         /**
          * The material is applied to the entire path as a whole.
          *

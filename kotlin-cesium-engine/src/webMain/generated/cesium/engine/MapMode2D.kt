@@ -12,7 +12,6 @@ package cesium.engine
 external class MapMode2D
 private constructor() {
     companion object {
-
         /**
          * The 2D map can be rotated about the z axis.
          *

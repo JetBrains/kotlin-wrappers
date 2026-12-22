@@ -12,7 +12,6 @@ package cesium.engine
 external class VoxelShapeType
 private constructor() {
     companion object {
-
         /**
          * A box shape.
          *

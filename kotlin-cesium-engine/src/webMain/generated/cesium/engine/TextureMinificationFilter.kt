@@ -14,7 +14,6 @@ import web.gl.WebGL2RenderingContext
 external class TextureMinificationFilter
 private constructor() {
     companion object {
-
         /**
          * Samples the texture by returning the closest pixel.
          *

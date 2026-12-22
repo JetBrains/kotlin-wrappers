@@ -12,7 +12,6 @@ package cesium.engine
 external class Tonemapper
 private constructor() {
     companion object {
-
         /**
          * Use the Reinhard tonemapping.
          *

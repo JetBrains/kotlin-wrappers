@@ -12,7 +12,6 @@ package cesium.engine
 external class IonGeocodeProviderType
 private constructor() {
     companion object {
-
         /**
          * Google geocoder, for use with Google data.
          *

@@ -12,7 +12,6 @@ package cesium.engine
 external class MouseButton
 private constructor() {
     companion object {
-
         /**
          * Represents a mouse left button.
          *

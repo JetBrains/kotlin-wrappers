@@ -31,8 +31,6 @@ open external class Plane(
     var normal: Cartesian3,
     var distance: Double,
 ) {
-
-
     companion object {
         /**
          * Creates a plane from a normal and a point on the plane.

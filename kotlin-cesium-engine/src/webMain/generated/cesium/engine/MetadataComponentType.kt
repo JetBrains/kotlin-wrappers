@@ -12,7 +12,6 @@ package cesium.engine
 external class MetadataComponentType
 private constructor() {
     companion object {
-
         /**
          * An 8-bit signed integer
          *

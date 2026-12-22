@@ -17,8 +17,7 @@ import cesium.core.Cartesian3
  * Represented as one (1) position.
  * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/BufferPoint.html">Online Documentation</a>
  */
-open external class BufferPoint :
-    BufferPrimitive {
+open external class BufferPoint : BufferPrimitive {
     /**
      * Count of positions (vertices) in this primitive. Always 1.
      * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/BufferPoint.html#vertexCount">Online Documentation</a>

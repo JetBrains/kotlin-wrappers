@@ -13,7 +13,6 @@ package cesium.engine
 external class CustomShaderMode
 private constructor() {
     companion object {
-
         /**
          * The custom shader will be used to modify the results of the material stage
          * before lighting is applied.

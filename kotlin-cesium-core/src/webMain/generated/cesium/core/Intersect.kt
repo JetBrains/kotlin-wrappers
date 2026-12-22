@@ -15,7 +15,6 @@ package cesium.core
 external class Intersect
 private constructor() {
     companion object {
-
         /**
          * Represents that an object is not contained within the frustum.
          *

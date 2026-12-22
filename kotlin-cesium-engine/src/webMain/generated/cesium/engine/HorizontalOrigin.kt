@@ -15,7 +15,6 @@ package cesium.engine
 external class HorizontalOrigin
 private constructor() {
     companion object {
-
         /**
          * The origin is at the horizontal center of the object.
          *

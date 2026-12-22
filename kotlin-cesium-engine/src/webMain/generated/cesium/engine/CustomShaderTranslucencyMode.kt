@@ -13,7 +13,6 @@ package cesium.engine
 external class CustomShaderTranslucencyMode
 private constructor() {
     companion object {
-
         /**
          * Inherit translucency settings from the primitive's material. If the primitive used a
          * translucent material, the custom shader will also be considered translucent. If the primitive

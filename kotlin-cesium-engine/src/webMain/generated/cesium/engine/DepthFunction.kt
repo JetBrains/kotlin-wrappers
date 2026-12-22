@@ -14,7 +14,6 @@ import web.gl.WebGL2RenderingContext
 external class DepthFunction
 private constructor() {
     companion object {
-
         /**
          * The depth test never passes.
          *

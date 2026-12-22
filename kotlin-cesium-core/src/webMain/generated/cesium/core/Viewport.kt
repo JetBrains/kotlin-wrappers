@@ -4,7 +4,6 @@ package cesium.core
 
 import kotlinx.js.JsPlainObject
 
-
 @JsPlainObject
 external interface Viewport {
     val x: Double?

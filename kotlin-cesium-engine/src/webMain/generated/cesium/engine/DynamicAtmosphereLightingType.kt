@@ -14,7 +14,6 @@ package cesium.engine
 external class DynamicAtmosphereLightingType
 private constructor() {
     companion object {
-
         /**
          * Do not use dynamic atmosphere lighting. Atmosphere lighting effects will
          * be lit from directly above rather than using the scene's light source.

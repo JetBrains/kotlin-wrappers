@@ -25,8 +25,6 @@ open external class ClippingPlane(
     var normal: Cartesian3,
     var distance: Double,
 ) {
-
-
     companion object {
         /**
          * Create a ClippingPlane from a Plane object.

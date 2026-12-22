@@ -15,7 +15,6 @@ package cesium.engine
 external class BlendOption
 private constructor() {
     companion object {
-
         /**
          * The primitives in the collection are completely opaque.
          *

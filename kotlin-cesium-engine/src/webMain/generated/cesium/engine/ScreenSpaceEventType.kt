@@ -12,7 +12,6 @@ package cesium.engine
 external class ScreenSpaceEventType
 private constructor() {
     companion object {
-
         /**
          * Represents a mouse left button down event.
          *

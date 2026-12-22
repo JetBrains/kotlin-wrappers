@@ -25,8 +25,6 @@ open external class HeadingPitchRange(
     var pitch: Double = definedExternally,
     var range: Double = definedExternally,
 ) {
-
-
     companion object {
         /**
          * Duplicates a HeadingPitchRange instance.

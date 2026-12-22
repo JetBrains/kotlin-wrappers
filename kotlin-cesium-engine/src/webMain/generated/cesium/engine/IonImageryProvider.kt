@@ -24,8 +24,7 @@ import seskar.js.JsAsync
  * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/IonImageryProvider.html">Online Documentation</a>
  */
 open external class IonImageryProvider
-private constructor() :
-    ImageryProvider {
+private constructor() : ImageryProvider {
     /**
      * Gets the rectangle, in radians, of the imagery provided by the instance.
      * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/IonImageryProvider.html#rectangle">Online Documentation</a>

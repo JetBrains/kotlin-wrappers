@@ -12,8 +12,6 @@ import js.numbers.JsDouble
  * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/PlaneOutlineGeometry.html">Online Documentation</a>
  */
 open external class PlaneOutlineGeometry {
-
-
     companion object {
         /**
          * The number of elements used to pack the object into an array.

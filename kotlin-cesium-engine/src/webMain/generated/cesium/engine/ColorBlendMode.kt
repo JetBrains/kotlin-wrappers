@@ -16,7 +16,6 @@ package cesium.engine
 external class ColorBlendMode
 private constructor() {
     companion object {
-
         /**
          * Value - `0`
          */

@@ -12,7 +12,6 @@ package cesium.core
 external class ArcType
 private constructor() {
     companion object {
-
         /**
          * Straight line that does not conform to the surface of the ellipsoid.
          *

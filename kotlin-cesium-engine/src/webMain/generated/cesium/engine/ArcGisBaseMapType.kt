@@ -12,7 +12,6 @@ package cesium.engine
 external class ArcGisBaseMapType
 private constructor() {
     companion object {
-
         /**
          * Value - `1`
          */

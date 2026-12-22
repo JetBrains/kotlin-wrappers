@@ -13,7 +13,6 @@ package cesium.engine
 external class UniformType
 private constructor() {
     companion object {
-
         /**
          * A single floating point value.
          *

@@ -17,7 +17,7 @@ import js.buffer.DataView
  */
 open external class BufferPolylineMaterial(
     options: BufferPolylineMaterialOptions? = definedExternally,
-)  /* : BufferPrimitiveMaterial */ {
+) /* : BufferPrimitiveMaterial */ {
     /**
      * Width of polyline, in the unit selected by [BufferPolylineCollection.widthUnits].
      * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/BufferPolylineMaterial.html#width">Online Documentation</a>

@@ -19,8 +19,7 @@ import web.html.HTMLElement
  * ```
  * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/HybridScreenSpacePanCameraController.html">Online Documentation</a>
  */
-open external class HybridScreenSpacePanCameraController :
-    Controller {
+open external class HybridScreenSpacePanCameraController : Controller {
     /**
      * The angle threshold in radians that determines which controller is used. If the camera is looking within this angle of nadir, the map controller is used. Otherwise, the elevator controller is used.
      * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/HybridScreenSpacePanCameraController.html#angleThreshold">Online Documentation</a>

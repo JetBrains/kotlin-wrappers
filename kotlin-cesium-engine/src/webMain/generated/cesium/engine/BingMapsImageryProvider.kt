@@ -29,8 +29,7 @@ import seskar.js.JsAsync
  * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/BingMapsImageryProvider.html">Online Documentation</a>
  */
 open external class BingMapsImageryProvider
-private constructor() :
-    ImageryProvider {
+private constructor() : ImageryProvider {
     /**
      * Gets the name of the BingMaps server url hosting the imagery.
      * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/BingMapsImageryProvider.html#url">Online Documentation</a>
@@ -186,7 +185,9 @@ private constructor() :
         level: Int,
         longitude: Double,
         latitude: Double,
-    ): @Suppress("WRONG_JS_INTEROP_TYPE" /* KT-90758 */) Void
+    ):
+            @Suppress("WRONG_JS_INTEROP_TYPE" /* KT-90758 */)
+            Void
 
     /**
      * Initialization options for the BingMapsImageryProvider constructor

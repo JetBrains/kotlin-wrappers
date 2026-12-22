@@ -103,7 +103,9 @@ external object PostProcessStageLibrary {
      * @return A post-process stage that applies a silhouette effect.
      * @see <a href="https://cesium.com/docs/cesiumjs-ref-doc/PostProcessStageLibrary.html#.createSilhouetteStage">Online Documentation</a>
      */
-    fun createSilhouetteStage(edgeDetectionStages: ReadonlyArray<PostProcessStage>? = definedExternally): PostProcessStageComposite
+    fun createSilhouetteStage(
+        edgeDetectionStages: ReadonlyArray<PostProcessStage>? = definedExternally,
+    ): PostProcessStageComposite
 
     /**
      * Whether or not a silhouette stage is supported.

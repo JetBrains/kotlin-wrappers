@@ -13,7 +13,6 @@ package cesium.engine
 external class KeyboardEventModifier
 private constructor() {
     companion object {
-
         /**
          * Represents the shift key being held down.
          *

@@ -14,7 +14,6 @@ import web.gl.WebGL2RenderingContext
 external class PixelFormat
 private constructor() {
     companion object {
-
         /**
          * A pixel format containing a depth value.
          *

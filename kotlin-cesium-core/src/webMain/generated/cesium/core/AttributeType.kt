@@ -12,7 +12,6 @@ package cesium.core
 external class AttributeType
 private constructor() {
     companion object {
-
         /**
          * The attribute is a single component.
          *
