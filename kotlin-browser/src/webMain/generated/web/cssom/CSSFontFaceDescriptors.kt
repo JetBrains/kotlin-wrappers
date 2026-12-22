@@ -10,20 +10,20 @@ package web.cssom
 open external class CSSFontFaceDescriptors
 private constructor() :
     CSSStyleDeclarationBase {
-    open var `font-display`: String
-    open var `font-family`: String
-    open var `font-feature-settings`: String
-    open var `font-stretch`: String
-    open var `font-style`: String
-    open var `font-weight`: String
-    open var `font-width`: String
-    open var fontDisplay: String
-    open var fontFamily: String
-    open var fontFeatureSettings: String
-    open var fontStretch: String
-    open var fontStyle: String
-    open var fontWeight: String
-    open var fontWidth: String
+    open var `font-display`: FontDisplay
+    open var `font-family`: FontFamily
+    open var `font-feature-settings`: FontFeatureSettings
+    open var `font-stretch`: FontStretch
+    open var `font-style`: FontStyle
+    open var `font-weight`: FontWeight
+    open var `font-width`: FontWidth
+    open var fontDisplay: FontDisplay
+    open var fontFamily: FontFamily
+    open var fontFeatureSettings: FontFeatureSettings
+    open var fontStretch: FontStretch
+    open var fontStyle: FontStyle
+    open var fontWeight: FontWeight
+    open var fontWidth: FontWidth
     open var `size-adjust`: String
     open var sizeAdjust: String
     open var src: String

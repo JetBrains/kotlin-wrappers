@@ -1,5 +1,7 @@
 package karakum.browser
 
+import karakum.common.kebabToCamel
+
 private val WINDOW_EXCLUDED = setOf(
     // properties
     "customElements",
@@ -77,6 +79,13 @@ private val DOM_ERROR_TYPES = setOf(
 
 private val WEBGL_CONST_RE = Regex("""[\dA-Zx_]+""")
 
+private val CSS_DECLARATIONS = setOf(
+    "CSSFontFaceDescriptors",
+    "CSSPageDescriptors",
+    "CSSPositionTryDescriptors",
+    "CSSStyleProperties",
+)
+
 internal class TypeProvider(
     private val parentType: String,
     private val arrayType: String? = null,
@@ -85,41 +94,51 @@ internal class TypeProvider(
     fun stringType(
         propertyName: String,
     ): String {
-        if (parentType != "CSSStyleProperties")
+        if (parentType !in CSS_DECLARATIONS)
             return "String"
 
-        val type = when (propertyName) {
-            "animationRangeEnd",
-            "animationRangeStart",
+        val defaultType = propertyName
+            .removeSurrounding("\"")
+            .kebabToCamel()
+            .replaceFirstChar { it.uppercaseChar() }
+
+        val type = when (defaultType) {
+            "AnimationRangeEnd",
+            "AnimationRangeStart",
                 -> "AnimationRange"
 
-            "cssFloat",
+            "CssFloat",
                 -> "Float"
 
-            "overflowBlock",
-            "overflowInline",
-            "overflowX",
-            "overflowY",
+            "OverflowBlock",
+            "OverflowInline",
+            "OverflowX",
+            "OverflowY",
                 -> "Overflow"
 
-            "overscrollBehaviorBlock",
-            "overscrollBehaviorInline",
-            "overscrollBehaviorX",
-            "overscrollBehaviorY",
+            "OverscrollBehaviorBlock",
+            "OverscrollBehaviorInline",
+            "OverscrollBehaviorX",
+            "OverscrollBehaviorY",
                 -> "OverscrollBehavior"
 
-            "webkitLineClamp",
-                -> propertyName.removePrefix("webkit")
+            "WebkitLineClamp",
+                -> defaultType.removePrefix("Webkit")
 
-            "webkitTextFillColor",
+            "WebkitTextFillColor",
                 -> "Color"
 
-            "webkitTextStroke",
-            "webkitTextStrokeColor",
-            "webkitTextStrokeWidth",
-                -> propertyName.removePrefix("webkitText")
+            "WebkitTextStroke",
+            "WebkitTextStrokeColor",
+            "WebkitTextStrokeWidth",
+                -> defaultType.removePrefix("WebkitText")
 
-            else -> propertyName.replaceFirstChar { it.uppercaseChar() }
+            "SizeAdjust", // Length?
+            "Src",
+            "UnicodeRange",
+                -> return "String"
+
+            else -> defaultType
         }
 
         return "web.cssom.$type"

@@ -13,52 +13,52 @@ private constructor() :
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPageDescriptors#margin)
      */
-    open var margin: String
+    open var margin: Margin
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPageDescriptors#margin-bottom)
      */
-    open var `margin-bottom`: String
+    open var `margin-bottom`: MarginBottom
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPageDescriptors#margin-left)
      */
-    open var `margin-left`: String
+    open var `margin-left`: MarginLeft
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPageDescriptors#margin-right)
      */
-    open var `margin-right`: String
+    open var `margin-right`: MarginRight
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPageDescriptors#margin-top)
      */
-    open var `margin-top`: String
+    open var `margin-top`: MarginTop
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPageDescriptors#marginbottom)
      */
-    open var marginBottom: String
+    open var marginBottom: MarginBottom
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPageDescriptors#marginleft)
      */
-    open var marginLeft: String
+    open var marginLeft: MarginLeft
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPageDescriptors#marginright)
      */
-    open var marginRight: String
+    open var marginRight: MarginRight
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPageDescriptors#margintop)
      */
-    open var marginTop: String
+    open var marginTop: MarginTop
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPageDescriptors#size)
      */
-    open var size: String
+    open var size: Size
 
     /* `CSSStyleDeclarationBase` overrides */
 

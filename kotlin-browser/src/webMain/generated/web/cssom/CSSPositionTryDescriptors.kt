@@ -13,352 +13,352 @@ private constructor() :
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var `align-self`: String
+    open var `align-self`: AlignSelf
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var alignSelf: String
+    open var alignSelf: AlignSelf
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var `block-size`: String
+    open var `block-size`: BlockSize
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var blockSize: String
+    open var blockSize: BlockSize
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var bottom: String
+    open var bottom: Bottom
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var height: String
+    open var height: Height
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var `inline-size`: String
+    open var `inline-size`: InlineSize
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var inlineSize: String
+    open var inlineSize: InlineSize
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var inset: String
+    open var inset: Inset
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var `inset-block`: String
+    open var `inset-block`: InsetBlock
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var `inset-block-end`: String
+    open var `inset-block-end`: InsetBlockEnd
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var `inset-block-start`: String
+    open var `inset-block-start`: InsetBlockStart
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var `inset-inline`: String
+    open var `inset-inline`: InsetInline
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var `inset-inline-end`: String
+    open var `inset-inline-end`: InsetInlineEnd
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var `inset-inline-start`: String
+    open var `inset-inline-start`: InsetInlineStart
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var insetBlock: String
+    open var insetBlock: InsetBlock
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var insetBlockEnd: String
+    open var insetBlockEnd: InsetBlockEnd
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var insetBlockStart: String
+    open var insetBlockStart: InsetBlockStart
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var insetInline: String
+    open var insetInline: InsetInline
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var insetInlineEnd: String
+    open var insetInlineEnd: InsetInlineEnd
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var insetInlineStart: String
+    open var insetInlineStart: InsetInlineStart
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var `justify-self`: String
+    open var `justify-self`: JustifySelf
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var justifySelf: String
+    open var justifySelf: JustifySelf
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var left: String
+    open var left: Left
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var margin: String
+    open var margin: Margin
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var `margin-block`: String
+    open var `margin-block`: MarginBlock
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var `margin-block-end`: String
+    open var `margin-block-end`: MarginBlockEnd
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var `margin-block-start`: String
+    open var `margin-block-start`: MarginBlockStart
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var `margin-bottom`: String
+    open var `margin-bottom`: MarginBottom
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var `margin-inline`: String
+    open var `margin-inline`: MarginInline
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var `margin-inline-end`: String
+    open var `margin-inline-end`: MarginInlineEnd
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var `margin-inline-start`: String
+    open var `margin-inline-start`: MarginInlineStart
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var `margin-left`: String
+    open var `margin-left`: MarginLeft
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var `margin-right`: String
+    open var `margin-right`: MarginRight
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var `margin-top`: String
+    open var `margin-top`: MarginTop
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var marginBlock: String
+    open var marginBlock: MarginBlock
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var marginBlockEnd: String
+    open var marginBlockEnd: MarginBlockEnd
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var marginBlockStart: String
+    open var marginBlockStart: MarginBlockStart
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var marginBottom: String
+    open var marginBottom: MarginBottom
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var marginInline: String
+    open var marginInline: MarginInline
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var marginInlineEnd: String
+    open var marginInlineEnd: MarginInlineEnd
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var marginInlineStart: String
+    open var marginInlineStart: MarginInlineStart
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var marginLeft: String
+    open var marginLeft: MarginLeft
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var marginRight: String
+    open var marginRight: MarginRight
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var marginTop: String
+    open var marginTop: MarginTop
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var `max-block-size`: String
+    open var `max-block-size`: MaxBlockSize
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var `max-height`: String
+    open var `max-height`: MaxHeight
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var `max-inline-size`: String
+    open var `max-inline-size`: MaxInlineSize
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var `max-width`: String
+    open var `max-width`: MaxWidth
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var maxBlockSize: String
+    open var maxBlockSize: MaxBlockSize
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var maxHeight: String
+    open var maxHeight: MaxHeight
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var maxInlineSize: String
+    open var maxInlineSize: MaxInlineSize
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var maxWidth: String
+    open var maxWidth: MaxWidth
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var `min-block-size`: String
+    open var `min-block-size`: MinBlockSize
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var `min-height`: String
+    open var `min-height`: MinHeight
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var `min-inline-size`: String
+    open var `min-inline-size`: MinInlineSize
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var `min-width`: String
+    open var `min-width`: MinWidth
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var minBlockSize: String
+    open var minBlockSize: MinBlockSize
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var minHeight: String
+    open var minHeight: MinHeight
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var minInlineSize: String
+    open var minInlineSize: MinInlineSize
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var minWidth: String
+    open var minWidth: MinWidth
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var `place-self`: String
+    open var `place-self`: PlaceSelf
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var placeSelf: String
+    open var placeSelf: PlaceSelf
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var `position-anchor`: String
+    open var `position-anchor`: PositionAnchor
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var `position-area`: String
+    open var `position-area`: PositionArea
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var positionAnchor: String
+    open var positionAnchor: PositionAnchor
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var positionArea: String
+    open var positionArea: PositionArea
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var right: String
+    open var right: Right
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var top: String
+    open var top: Top
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CSSPositionTryDescriptors#instance_properties)
      */
-    open var width: String
+    open var width: Width
 
     /* `CSSStyleDeclarationBase` overrides */
 
