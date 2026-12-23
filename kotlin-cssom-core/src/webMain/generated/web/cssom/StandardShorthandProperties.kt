@@ -14,7 +14,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :-----: | :----: | :-: |
      *    |   37   |   27    |   9.1   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/all">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/all)
      */
     var all: All?
 
@@ -28,7 +28,7 @@ external interface StandardShorthandProperties {
      *    |   43    |   16    |    9    |   12   |   10   |
      *    |    3′   |    5′   |    4′   |        |        |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation)
      */
     var animation: Animation?
 
@@ -41,7 +41,7 @@ external interface StandardShorthandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   115   |   159   |   26   |   115   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-range">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-range)
      */
     var animationRange: AnimationRange?
 
@@ -54,7 +54,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   4   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background)
      */
     var background: Background?
 
@@ -69,7 +69,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   4   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background-position">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background-position)
      */
     var backgroundPosition: BackgroundPosition?
 
@@ -82,7 +82,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   4   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border)
      */
     var border: Border?
 
@@ -95,7 +95,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   87   |   66    |   14.1   |   87   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block)
      */
     var borderBlock: BorderBlock?
 
@@ -108,7 +108,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   87   |   66    |   14.1   |   87   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block-color">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block-color)
      */
     var borderBlockColor: BorderBlockColor?
 
@@ -121,7 +121,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   69   |   41    |   12.1   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block-end">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block-end)
      */
     var borderBlockEnd: BorderBlockEnd?
 
@@ -134,7 +134,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   69   |   41    |   12.1   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block-start">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block-start)
      */
     var borderBlockStart: BorderBlockStart?
 
@@ -147,7 +147,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   87   |   66    |   14.1   |   87   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block-style">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block-style)
      */
     var borderBlockStyle: BorderBlockStyle?
 
@@ -160,7 +160,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   87   |   66    |   14.1   |   87   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block-width">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block-width)
      */
     var borderBlockWidth: BorderBlockWidth?
 
@@ -173,7 +173,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   4   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-bottom">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-bottom)
      */
     var borderBottom: BorderBottom?
 
@@ -186,7 +186,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   4   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-color">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-color)
      */
     var borderColor: BorderColor?
 
@@ -200,7 +200,7 @@ external interface StandardShorthandProperties {
      *    |   16    |    15     |    6    |   12   |   11   |
      *    |    7′   |    3.5′   |    3′   |        |        |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-image">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-image)
      */
     var borderImage: BorderImage?
 
@@ -213,7 +213,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   87   |   66    |   14.1   |   87   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-inline">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-inline)
      */
     var borderInline: BorderInline?
 
@@ -226,7 +226,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   87   |   66    |   14.1   |   87   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-inline-color">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-inline-color)
      */
     var borderInlineColor: BorderInlineColor?
 
@@ -239,7 +239,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   69   |   41    |   12.1   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-inline-end">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-inline-end)
      */
     var borderInlineEnd: BorderInlineEnd?
 
@@ -252,7 +252,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   69   |   41    |   12.1   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-inline-start">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-inline-start)
      */
     var borderInlineStart: BorderInlineStart?
 
@@ -265,7 +265,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   87   |   66    |   14.1   |   87   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-inline-style">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-inline-style)
      */
     var borderInlineStyle: BorderInlineStyle?
 
@@ -278,7 +278,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   87   |   66    |   14.1   |   87   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-inline-width">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-inline-width)
      */
     var borderInlineWidth: BorderInlineWidth?
 
@@ -291,7 +291,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   4   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-left">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-left)
      */
     var borderLeft: BorderLeft?
 
@@ -305,7 +305,7 @@ external interface StandardShorthandProperties {
      *    |    4    |    4    |    5    |   12   |   9   |
      *    |    1′   |         |    3′   |        |       |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-radius">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-radius)
      */
     var borderRadius: BorderRadius?
 
@@ -318,7 +318,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :----: | :----: | :-----: |
      *    |   1    |    1    |   1    |   12   |   5.5   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-right">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-right)
      */
     var borderRight: BorderRight?
 
@@ -331,7 +331,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   4   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-style">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-style)
      */
     var borderStyle: BorderStyle?
 
@@ -344,7 +344,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   4   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-top">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-top)
      */
     var borderTop: BorderTop?
 
@@ -357,7 +357,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   4   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-width">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-width)
      */
     var borderWidth: BorderWidth?
 
@@ -374,7 +374,7 @@ external interface StandardShorthandProperties {
      *    |   50    |   52    |    9    |   12   |   10   |
      *    |    1′   |         |    3′   |        |        |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-rule">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-rule)
      */
     var columnRule: ColumnRule?
 
@@ -388,7 +388,7 @@ external interface StandardShorthandProperties {
      *    |   50   |   52    |    9    |   12   |   10   |
      *    |        |         |    3′   |        |        |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/columns">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/columns)
      */
     var columns: Columns?
 
@@ -401,7 +401,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   83   |   107   |   17   |   83   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/contain-intrinsic-size">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/contain-intrinsic-size)
      */
     var containIntrinsicSize: ContainIntrinsicSize?
 
@@ -414,7 +414,7 @@ external interface StandardShorthandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   105   |   110   |   16   |   105   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/container">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/container)
      */
     var container: Container?
 
@@ -427,7 +427,7 @@ external interface StandardShorthandProperties {
      *    | :-----: | :---------: | :------: | :-----: | :-: |
      *    |   139   |   preview   |   27.3   |   139   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/corner-block-end-shape">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/corner-block-end-shape)
      */
     var cornerBlockEndShape: CornerBlockEndShape?
 
@@ -440,7 +440,7 @@ external interface StandardShorthandProperties {
      *    | :-----: | :---------: | :------: | :-----: | :-: |
      *    |   139   |   preview   |   27.3   |   139   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/corner-block-start-shape">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/corner-block-start-shape)
      */
     var cornerBlockStartShape: CornerBlockStartShape?
 
@@ -453,7 +453,7 @@ external interface StandardShorthandProperties {
      *    | :-----: | :---------: | :------: | :-----: | :-: |
      *    |   139   |   preview   |   27.3   |   139   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/corner-bottom-shape">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/corner-bottom-shape)
      */
     var cornerBottomShape: CornerBottomShape?
 
@@ -466,7 +466,7 @@ external interface StandardShorthandProperties {
      *    | :-----: | :---------: | :------: | :-----: | :-: |
      *    |   139   |   preview   |   27.3   |   139   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/corner-inline-end-shape">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/corner-inline-end-shape)
      */
     var cornerInlineEndShape: CornerInlineEndShape?
 
@@ -479,7 +479,7 @@ external interface StandardShorthandProperties {
      *    | :-----: | :---------: | :------: | :-----: | :-: |
      *    |   139   |   preview   |   27.3   |   139   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/corner-inline-start-shape">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/corner-inline-start-shape)
      */
     var cornerInlineStartShape: CornerInlineStartShape?
 
@@ -492,7 +492,7 @@ external interface StandardShorthandProperties {
      *    | :-----: | :---------: | :------: | :-----: | :-: |
      *    |   139   |   preview   |   27.3   |   139   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/corner-left-shape">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/corner-left-shape)
      */
     var cornerLeftShape: CornerLeftShape?
 
@@ -505,7 +505,7 @@ external interface StandardShorthandProperties {
      *    | :-----: | :---------: | :------: | :-----: | :-: |
      *    |   139   |   preview   |   27.3   |   139   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/corner-right-shape">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/corner-right-shape)
      */
     var cornerRightShape: CornerRightShape?
 
@@ -518,7 +518,7 @@ external interface StandardShorthandProperties {
      *    | :-----: | :---------: | :------: | :-----: | :-: |
      *    |   139   |   preview   |   27.3   |   139   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/corner-shape">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/corner-shape)
      */
     var cornerShape: CornerShape?
 
@@ -531,7 +531,7 @@ external interface StandardShorthandProperties {
      *    | :-----: | :---------: | :------: | :-----: | :-: |
      *    |   139   |   preview   |   27.3   |   139   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/corner-top-shape">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/corner-top-shape)
      */
     var cornerTopShape: CornerTopShape?
 
@@ -545,7 +545,7 @@ external interface StandardShorthandProperties {
      *    |    29    |   22    |    9    |   12   |    11    |
      *    |    21′   |         |    7′   |        |    10′   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/flex">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/flex)
      */
     var flex: Flex?
 
@@ -559,7 +559,7 @@ external interface StandardShorthandProperties {
      *    |    29    |   28    |    9    |   12   |   11   |
      *    |    21′   |         |    7′   |        |        |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/flex-flow">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/flex-flow)
      */
     var flexFlow: FlexFlow?
 
@@ -572,7 +572,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   3   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font)
      */
     var font: Font?
 
@@ -585,7 +585,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   57   |   52    |   10.1   |   16   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/gap">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/gap)
      */
     var gap: Gap?
 
@@ -598,7 +598,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   57   |   52    |   10.1   |   16   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/grid">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/grid)
      */
     var grid: Grid?
 
@@ -611,7 +611,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   57   |   52    |   10.1   |   16   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/grid-area">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/grid-area)
      */
     var gridArea: GridArea?
 
@@ -624,7 +624,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   57   |   52    |   10.1   |   16   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/grid-column">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/grid-column)
      */
     var gridColumn: GridColumn?
 
@@ -637,7 +637,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   57   |   52    |   10.1   |   16   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/grid-row">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/grid-row)
      */
     var gridRow: GridRow?
 
@@ -650,7 +650,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   57   |   52    |   10.1   |   16   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/grid-template">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/grid-template)
      */
     var gridTemplate: GridTemplate?
 
@@ -663,7 +663,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   87   |   66    |   14.1   |   87   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/inset">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/inset)
      */
     var inset: Inset?
 
@@ -676,7 +676,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   87   |   63    |   14.1   |   87   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/inset-block">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/inset-block)
      */
     var insetBlock: InsetBlock?
 
@@ -689,7 +689,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   87   |   63    |   14.1   |   87   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/inset-inline">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/inset-inline)
      */
     var insetInline: InsetInline?
 
@@ -702,7 +702,7 @@ external interface StandardShorthandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   142   |   No    |   No   |   142   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/interest-delay">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/interest-delay)
      */
     var interestDelay: InterestDelay?
 
@@ -718,7 +718,7 @@ external interface StandardShorthandProperties {
      *    |       6′    |       68′    | 18.2-18.4 |       79′    | No  |
      *    |             |              |     5′    |              |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/line-clamp">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/line-clamp)
      */
     var lineClamp: LineClamp?
 
@@ -731,7 +731,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   4   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/list-style">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/list-style)
      */
     var listStyle: ListStyle?
 
@@ -744,7 +744,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   3   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/margin">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/margin)
      */
     var margin: Margin?
 
@@ -757,7 +757,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   87   |   66    |   14.1   |   87   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/margin-block">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/margin-block)
      */
     var marginBlock: MarginBlock?
 
@@ -770,7 +770,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   87   |   66    |   14.1   |   87   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/margin-inline">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/margin-inline)
      */
     var marginInline: MarginInline?
 
@@ -784,7 +784,7 @@ external interface StandardShorthandProperties {
      *    |   120   |   53    |   15.4    | 12-79 | No  |
      *    |    1′   |         |    3.1′   |       |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/mask">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/mask)
      */
     var mask: Mask?
 
@@ -798,7 +798,7 @@ external interface StandardShorthandProperties {
      *    |   1   _(-webkit-mask-box-image)_ |   No    |              17.2              |   79   _(-webkit-mask-box-image)_ | No  |
      *    |                                  |         | 3.1 _(-webkit-mask-box-image)_ |                                   |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/mask-border">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/mask-border)
      */
     var maskBorder: MaskBorder?
 
@@ -812,7 +812,7 @@ external interface StandardShorthandProperties {
      *    |      55       |   72    |   16   |   79   | No  |
      *    | 46 _(motion)_ |         |        |        |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/offset">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/offset)
      */
     var motion: Offset?
 
@@ -826,7 +826,7 @@ external interface StandardShorthandProperties {
      *    |      55       |   72    |   16   |   79   | No  |
      *    | 46 _(motion)_ |         |        |        |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/offset">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/offset)
      */
     var offset: Offset?
 
@@ -839,7 +839,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :------: | :----: | :---: |
      *    |   94   |   88    |   16.4   |   94   |   8   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/outline">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/outline)
      */
     var outline: Outline?
 
@@ -854,7 +854,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   4   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/overflow">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/overflow)
      */
     var overflow: Overflow?
 
@@ -869,7 +869,7 @@ external interface StandardShorthandProperties {
      *    | :-----: | :-----: | :----: | :----: | :-: |
      *    |   144   |   150   |   16   |   18   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/overscroll-behavior">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/overscroll-behavior)
      */
     var overscrollBehavior: OverscrollBehavior?
 
@@ -882,7 +882,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   4   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/padding">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/padding)
      */
     var padding: Padding?
 
@@ -895,7 +895,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   87   |   66    |   14.1   |   87   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/padding-block">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/padding-block)
      */
     var paddingBlock: PaddingBlock?
 
@@ -908,7 +908,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   87   |   66    |   14.1   |   87   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/padding-inline">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/padding-inline)
      */
     var paddingInline: PaddingInline?
 
@@ -921,7 +921,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   59   |   45    |   9    |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/place-content">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/place-content)
      */
     var placeContent: PlaceContent?
 
@@ -934,7 +934,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   59   |   45    |   11   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/place-items">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/place-items)
      */
     var placeItems: PlaceItems?
 
@@ -947,7 +947,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   59   |   45    |   11   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/place-self">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/place-self)
      */
     var placeSelf: PlaceSelf?
 
@@ -960,7 +960,7 @@ external interface StandardShorthandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   125   |   147   |   26   |   125   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/position-try">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/position-try)
      */
     var positionTry: PositionTry?
 
@@ -974,7 +974,7 @@ external interface StandardShorthandProperties {
      *    |   69   |   90    |           14.1            |   79   | No  |
      *    |        |         | 11 _(scroll-snap-margin)_ |        |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-margin">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-margin)
      */
     var scrollMargin: ScrollMargin?
 
@@ -987,7 +987,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   69   |   68    |   15   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-margin-block">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-margin-block)
      */
     var scrollMarginBlock: ScrollMarginBlock?
 
@@ -1000,7 +1000,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   69   |   68    |   15   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-margin-inline">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-margin-inline)
      */
     var scrollMarginInline: ScrollMarginInline?
 
@@ -1013,7 +1013,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   69   |   68    |   14.1   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-padding">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-padding)
      */
     var scrollPadding: ScrollPadding?
 
@@ -1026,7 +1026,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   69   |   68    |   15   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-padding-block">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-padding-block)
      */
     var scrollPaddingBlock: ScrollPaddingBlock?
 
@@ -1039,7 +1039,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   69   |   68    |   15   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-padding-inline">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-padding-inline)
      */
     var scrollPaddingInline: ScrollPaddingInline?
 
@@ -1053,7 +1053,7 @@ external interface StandardShorthandProperties {
      *    |   69   |  68-90  |           14.1            |   79   | No  |
      *    |        |         | 11 _(scroll-snap-margin)_ |        |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-margin">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-margin)
      */
     var scrollSnapMargin: ScrollMargin?
 
@@ -1066,7 +1066,7 @@ external interface StandardShorthandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   115   |   159   |   26   |   115   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-timeline">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-timeline)
      */
     var scrollTimeline: ScrollTimeline?
 
@@ -1079,7 +1079,7 @@ external interface StandardShorthandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   3   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-decoration">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-decoration)
      */
     var textDecoration: TextDecoration?
 
@@ -1093,7 +1093,7 @@ external interface StandardShorthandProperties {
      *    |    99    |   46    |   7    |    99    | No  |
      *    |    25′   |         |        |    79′   |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-emphasis">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-emphasis)
      */
     var textEmphasis: TextEmphasis?
 
@@ -1108,7 +1108,7 @@ external interface StandardShorthandProperties {
      *    | :-----: | :-----: | :------: | :-----: | :-: |
      *    |   114   |   121   |   17.4   |   114   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-wrap">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-wrap)
      */
     var textWrap: TextWrap?
 
@@ -1121,7 +1121,7 @@ external interface StandardShorthandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   146   |   No    |   No   |   146   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/timeline-trigger">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/timeline-trigger)
      */
     var timelineTrigger: TimelineTrigger?
 
@@ -1134,7 +1134,7 @@ external interface StandardShorthandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   146   |   No    |   No   |   146   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/timeline-trigger-activation-range">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/timeline-trigger-activation-range)
      */
     var timelineTriggerActivationRange: TimelineTriggerActivationRange?
 
@@ -1147,7 +1147,7 @@ external interface StandardShorthandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   146   |   No    |   No   |   146   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/timeline-trigger-active-range">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/timeline-trigger-active-range)
      */
     var timelineTriggerActiveRange: TimelineTriggerActiveRange?
 
@@ -1161,7 +1161,7 @@ external interface StandardShorthandProperties {
      *    |   26    |   16    |     9     |   12   |   10   |
      *    |    1′   |         |    3.1′   |        |        |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/transition">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/transition)
      */
     var transition: Transition?
 
@@ -1174,7 +1174,7 @@ external interface StandardShorthandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   115   |   159   |   26   |   115   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/view-timeline">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/view-timeline)
      */
     var viewTimeline: ViewTimeline?
 }

@@ -14,7 +14,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   93   |   92    |   26.2   |   93   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/accent-color">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/accent-color)
      */
     var accentColor: AccentColor?
 
@@ -30,7 +30,7 @@ external interface StandardLonghandProperties {
      *    |    29    |   28    |    9    |   12   |   11   |
      *    |    21′   |         |    7′   |        |        |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/align-content">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/align-content)
      */
     var alignContent: AlignContent?
 
@@ -46,7 +46,7 @@ external interface StandardLonghandProperties {
      *    |    29    |   20    |    9    |   12   |   11   |
      *    |    21′   |         |    7′   |        |        |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/align-items">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/align-items)
      */
     var alignItems: AlignItems?
 
@@ -62,7 +62,7 @@ external interface StandardLonghandProperties {
      *    |    29    |   20    |    9    |   12   |   10   |
      *    |    21′   |         |    7′   |        |        |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/align-self">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/align-self)
      */
     var alignSelf: AlignSelf?
 
@@ -84,7 +84,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :-----: | :----: | :-: |
      *    |   1    |   149   |   5.1   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/alignment-baseline">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/alignment-baseline)
      */
     var alignmentBaseline: AlignmentBaseline?
 
@@ -99,7 +99,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   125   |   147   |   26   |   125   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/anchor-name">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/anchor-name)
      */
     var anchorName: AnchorName?
 
@@ -112,7 +112,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   131   |   147   |   26   |   131   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/anchor-scope">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/anchor-scope)
      */
     var anchorScope: AnchorScope?
 
@@ -127,7 +127,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   112   |   115   |   16   |   112   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-composition">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-composition)
      */
     var animationComposition: AnimationComposition?
 
@@ -143,7 +143,7 @@ external interface StandardLonghandProperties {
      *    |   43    |   16    |    9    |   12   |   10   |
      *    |    3′   |    5′   |    4′   |        |        |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-delay">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-delay)
      */
     var animationDelay: AnimationDelay?
 
@@ -159,7 +159,7 @@ external interface StandardLonghandProperties {
      *    |   43    |   16    |    9    |   12   |   10   |
      *    |    3′   |    5′   |    4′   |        |        |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-direction">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-direction)
      */
     var animationDirection: AnimationDirection?
 
@@ -175,7 +175,7 @@ external interface StandardLonghandProperties {
      *    |   43    |   16    |    9    |   12   |   10   |
      *    |    3′   |    5′   |    4′   |        |        |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-duration">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-duration)
      */
     var animationDuration: AnimationDuration?
 
@@ -191,7 +191,7 @@ external interface StandardLonghandProperties {
      *    |   43    |   16    |    9    |   12   |   10   |
      *    |    3′   |    5′   |    5′   |        |        |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-fill-mode">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-fill-mode)
      */
     var animationFillMode: AnimationFillMode?
 
@@ -207,7 +207,7 @@ external interface StandardLonghandProperties {
      *    |   43    |   16    |    9    |   12   |   10   |
      *    |    3′   |    5′   |    4′   |        |        |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-iteration-count">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-iteration-count)
      */
     var animationIterationCount: AnimationIterationCount?
 
@@ -223,7 +223,7 @@ external interface StandardLonghandProperties {
      *    |   43    |   16    |    9    |   12   |   10   |
      *    |    3′   |    5′   |    4′   |        |        |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-name">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-name)
      */
     var animationName: AnimationName?
 
@@ -239,7 +239,7 @@ external interface StandardLonghandProperties {
      *    |   43    |   16    |    9    |   12   |   10   |
      *    |    3′   |    5′   |    4′   |        |        |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-play-state">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-play-state)
      */
     var animationPlayState: AnimationPlayState?
 
@@ -254,7 +254,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   115   |   159   |   26   |   115   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-range-end">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-range-end)
      */
     var animationRangeEnd: AnimationRange?
 
@@ -269,7 +269,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   115   |   159   |   26   |   115   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-range-start">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-range-start)
      */
     var animationRangeStart: AnimationRange?
 
@@ -284,7 +284,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   115   |   159   |   26   |   115   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-timeline">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-timeline)
      */
     var animationTimeline: AnimationTimeline?
 
@@ -300,7 +300,7 @@ external interface StandardLonghandProperties {
      *    |   43    |   16    |    9    |   12   |   10   |
      *    |    3′   |    5′   |    4′   |        |        |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-timing-function">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-timing-function)
      */
     var animationTimingFunction: AnimationTimingFunction?
 
@@ -315,7 +315,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   146   |   No    |   No   |   146   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-trigger">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/animation-trigger)
      */
     var animationTrigger: AnimationTrigger?
 
@@ -331,7 +331,7 @@ external interface StandardLonghandProperties {
      *    |   84    |   80    |   15.4   |    84    | No  |
      *    |    1′   |    1′   |    3′    |    12′   |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/appearance">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/appearance)
      */
     var appearance: Appearance?
     var WebkitAppearance: Appearance?
@@ -348,7 +348,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   88   |   89    |   15   |   88   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/aspect-ratio">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/aspect-ratio)
      */
     var aspectRatio: AspectRatio?
 
@@ -364,7 +364,7 @@ external interface StandardLonghandProperties {
      *    |   76   |   103   |   18    |   79   | No  |
      *    |        |         |    9′   |        |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/backdrop-filter">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/backdrop-filter)
      */
     var backdropFilter: BackdropFilter?
     var WebkitBackdropFilter: BackdropFilter?
@@ -381,7 +381,7 @@ external interface StandardLonghandProperties {
      *    |    36    |    16    |   15.4    |   12   |   10   |
      *    |    12′   |    10′   |    5.1′   |        |        |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/backface-visibility">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/backface-visibility)
      */
     var backfaceVisibility: BackfaceVisibility?
 
@@ -396,7 +396,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   4   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background-attachment">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background-attachment)
      */
     var backgroundAttachment: BackgroundAttachment?
 
@@ -411,7 +411,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   35   |   30    |   8    |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background-blend-mode">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background-blend-mode)
      */
     var backgroundBlendMode: BackgroundBlendMode?
 
@@ -427,7 +427,7 @@ external interface StandardLonghandProperties {
      *    |   1    |    4    |    5    |   12   |   9   |
      *    |        |         |    3′   |        |       |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background-clip">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background-clip)
      */
     var backgroundClip: BackgroundClip?
 
@@ -442,7 +442,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   4   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background-color">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background-color)
      */
     var backgroundColor: BackgroundColor?
 
@@ -457,7 +457,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   4   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background-image">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background-image)
      */
     var backgroundImage: BackgroundImage?
 
@@ -472,7 +472,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    4    |   3    |   12   |   9   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background-origin">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background-origin)
      */
     var backgroundOrigin: BackgroundOrigin?
 
@@ -487,7 +487,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |   49    |   1    |   12   |   6   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background-position-x">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background-position-x)
      */
     var backgroundPositionX: BackgroundPositionX?
 
@@ -502,7 +502,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |   49    |   1    |   12   |   6   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background-position-y">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background-position-y)
      */
     var backgroundPositionY: BackgroundPositionY?
 
@@ -517,7 +517,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   4   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background-repeat">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background-repeat)
      */
     var backgroundRepeat: BackgroundRepeat?
 
@@ -533,7 +533,7 @@ external interface StandardLonghandProperties {
      *    |    3    |    4    |    5    |   12   |   9   |
      *    |    1′   |         |    3′   |        |       |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background-size">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/background-size)
      */
     var backgroundSize: BackgroundSize?
 
@@ -546,7 +546,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   1    |   149   |   4    |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/baseline-shift">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/baseline-shift)
      */
     var baselineShift: BaselineShift?
 
@@ -561,7 +561,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   111   |   115   |   No   |   111   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/baseline-source">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/baseline-source)
      */
     var baselineSource: BaselineSource?
 
@@ -577,7 +577,7 @@ external interface StandardLonghandProperties {
      *    |              57              |   41    |              12.1              |   79   | No  |
      *    | 8 _(-webkit-logical-height)_ |         | 5.1 _(-webkit-logical-height)_ |        |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/block-size">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/block-size)
      */
     var blockSize: BlockSize?
 
@@ -592,7 +592,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   69   |   41    |   12.1   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block-end-color">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block-end-color)
      */
     var borderBlockEndColor: BorderBlockEndColor?
 
@@ -607,7 +607,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   69   |   41    |   12.1   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block-end-style">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block-end-style)
      */
     var borderBlockEndStyle: BorderBlockEndStyle?
 
@@ -622,7 +622,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   69   |   41    |   12.1   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block-end-width">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block-end-width)
      */
     var borderBlockEndWidth: BorderBlockEndWidth?
 
@@ -637,7 +637,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   69   |   41    |   12.1   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block-start-color">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block-start-color)
      */
     var borderBlockStartColor: BorderBlockStartColor?
 
@@ -652,7 +652,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   69   |   41    |   12.1   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block-start-style">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block-start-style)
      */
     var borderBlockStartStyle: BorderBlockStartStyle?
 
@@ -667,7 +667,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   69   |   41    |   12.1   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block-start-width">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-block-start-width)
      */
     var borderBlockStartWidth: BorderBlockStartWidth?
 
@@ -682,7 +682,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   4   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-bottom-color">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-bottom-color)
      */
     var borderBottomColor: BorderBottomColor?
 
@@ -698,7 +698,7 @@ external interface StandardLonghandProperties {
      *    |    4    |    4    |    5    |   12   |   9   |
      *    |    1′   |         |    3′   |        |       |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-bottom-left-radius">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-bottom-left-radius)
      */
     var borderBottomLeftRadius: BorderBottomLeftRadius?
 
@@ -714,7 +714,7 @@ external interface StandardLonghandProperties {
      *    |    4    |    4    |    5    |   12   |   9   |
      *    |    1′   |         |    3′   |        |       |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-bottom-right-radius">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-bottom-right-radius)
      */
     var borderBottomRightRadius: BorderBottomRightRadius?
 
@@ -729,7 +729,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-----: |
      *    |   1    |    1    |   1    |   12   |   5.5   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-bottom-style">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-bottom-style)
      */
     var borderBottomStyle: BorderBottomStyle?
 
@@ -744,7 +744,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   4   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-bottom-width">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-bottom-width)
      */
     var borderBottomWidth: BorderBottomWidth?
 
@@ -759,7 +759,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :-----: | :----: | :---: |
      *    |   1    |    1    |   1.1   |   12   |   5   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-collapse">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-collapse)
      */
     var borderCollapse: BorderCollapse?
 
@@ -774,7 +774,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   89   |   66    |   15   |   89   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-end-end-radius">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-end-end-radius)
      */
     var borderEndEndRadius: BorderEndEndRadius?
 
@@ -789,7 +789,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   89   |   66    |   15   |   89   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-end-start-radius">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-end-start-radius)
      */
     var borderEndStartRadius: BorderEndStartRadius?
 
@@ -804,7 +804,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :----: |
      *    |   15   |   15    |   6    |   12   |   11   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-image-outset">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-image-outset)
      */
     var borderImageOutset: BorderImageOutset?
 
@@ -819,7 +819,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :----: |
      *    |   15   |   15    |   6    |   12   |   11   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-image-repeat">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-image-repeat)
      */
     var borderImageRepeat: BorderImageRepeat?
 
@@ -834,7 +834,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :----: |
      *    |   15   |   15    |   6    |   12   |   11   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-image-slice">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-image-slice)
      */
     var borderImageSlice: BorderImageSlice?
 
@@ -849,7 +849,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :----: |
      *    |   15   |   15    |   6    |   12   |   11   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-image-source">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-image-source)
      */
     var borderImageSource: BorderImageSource?
 
@@ -864,7 +864,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :----: |
      *    |   16   |   13    |   6    |   12   |   11   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-image-width">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-image-width)
      */
     var borderImageWidth: BorderImageWidth?
 
@@ -880,7 +880,7 @@ external interface StandardLonghandProperties {
      *    |   69   |             41              |   12.1   |   79   | No  |
      *    |        | 3 _(-moz-border-end-color)_ |          |        |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-inline-end-color">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-inline-end-color)
      */
     var borderInlineEndColor: BorderInlineEndColor?
 
@@ -896,7 +896,7 @@ external interface StandardLonghandProperties {
      *    |   69   |             41              |   12.1   |   79   | No  |
      *    |        | 3 _(-moz-border-end-style)_ |          |        |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-inline-end-style">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-inline-end-style)
      */
     var borderInlineEndStyle: BorderInlineEndStyle?
 
@@ -912,7 +912,7 @@ external interface StandardLonghandProperties {
      *    |   69   |             41              |   12.1   |   79   | No  |
      *    |        | 3 _(-moz-border-end-width)_ |          |        |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-inline-end-width">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-inline-end-width)
      */
     var borderInlineEndWidth: BorderInlineEndWidth?
 
@@ -928,7 +928,7 @@ external interface StandardLonghandProperties {
      *    |   69   |              41               |   12.1   |   79   | No  |
      *    |        | 3 _(-moz-border-start-color)_ |          |        |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-inline-start-color">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-inline-start-color)
      */
     var borderInlineStartColor: BorderInlineStartColor?
 
@@ -944,7 +944,7 @@ external interface StandardLonghandProperties {
      *    |   69   |              41               |   12.1   |   79   | No  |
      *    |        | 3 _(-moz-border-start-style)_ |          |        |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-inline-start-style">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-inline-start-style)
      */
     var borderInlineStartStyle: BorderInlineStartStyle?
 
@@ -959,7 +959,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   69   |   41    |   12.1   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-inline-start-width">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-inline-start-width)
      */
     var borderInlineStartWidth: BorderInlineStartWidth?
 
@@ -974,7 +974,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   4   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-left-color">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-left-color)
      */
     var borderLeftColor: BorderLeftColor?
 
@@ -989,7 +989,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-----: |
      *    |   1    |    1    |   1    |   12   |   5.5   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-left-style">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-left-style)
      */
     var borderLeftStyle: BorderLeftStyle?
 
@@ -1004,7 +1004,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   4   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-left-width">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-left-width)
      */
     var borderLeftWidth: BorderLeftWidth?
 
@@ -1019,7 +1019,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   4   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-right-color">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-right-color)
      */
     var borderRightColor: BorderRightColor?
 
@@ -1034,7 +1034,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-----: |
      *    |   1    |    1    |   1    |   12   |   5.5   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-right-style">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-right-style)
      */
     var borderRightStyle: BorderRightStyle?
 
@@ -1049,7 +1049,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   4   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-right-width">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-right-width)
      */
     var borderRightWidth: BorderRightWidth?
 
@@ -1064,7 +1064,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   147   |   No    |   No   |   147   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-shape">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-shape)
      */
     var borderShape: BorderShape?
 
@@ -1079,7 +1079,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   8   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-spacing">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-spacing)
      */
     var borderSpacing: BorderSpacing?
 
@@ -1094,7 +1094,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   89   |   66    |   15   |   89   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-start-end-radius">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-start-end-radius)
      */
     var borderStartEndRadius: BorderStartEndRadius?
 
@@ -1109,7 +1109,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   89   |   66    |   15   |   89   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-start-start-radius">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-start-start-radius)
      */
     var borderStartStartRadius: BorderStartStartRadius?
 
@@ -1124,7 +1124,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   4   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-top-color">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-top-color)
      */
     var borderTopColor: BorderTopColor?
 
@@ -1140,7 +1140,7 @@ external interface StandardLonghandProperties {
      *    |    4    |    4    |    5    |   12   |   9   |
      *    |    1′   |         |    3′   |        |       |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-top-left-radius">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-top-left-radius)
      */
     var borderTopLeftRadius: BorderTopLeftRadius?
 
@@ -1156,7 +1156,7 @@ external interface StandardLonghandProperties {
      *    |    4    |    4    |    5    |   12   |   9   |
      *    |    1′   |         |    3′   |        |       |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-top-right-radius">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-top-right-radius)
      */
     var borderTopRightRadius: BorderTopRightRadius?
 
@@ -1171,7 +1171,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-----: |
      *    |   1    |    1    |   1    |   12   |   5.5   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-top-style">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-top-style)
      */
     var borderTopStyle: BorderTopStyle?
 
@@ -1186,7 +1186,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   4   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-top-width">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/border-top-width)
      */
     var borderTopWidth: BorderTopWidth?
 
@@ -1201,7 +1201,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   5   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/bottom">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/bottom)
      */
     var bottom: Bottom?
 
@@ -1217,7 +1217,7 @@ external interface StandardLonghandProperties {
      *    |   130    |   32    |       7′    |   130    | No  |
      *    |    22′   |         |             |    79′   |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/box-decoration-break">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/box-decoration-break)
      */
     var boxDecorationBreak: BoxDecorationBreak?
 
@@ -1233,7 +1233,7 @@ external interface StandardLonghandProperties {
      *    |   10    |    4    |   5.1   |   12   |   9   |
      *    |    1′   |         |    3′   |        |       |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/box-shadow">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/box-shadow)
      */
     var boxShadow: BoxShadow?
 
@@ -1249,7 +1249,7 @@ external interface StandardLonghandProperties {
      *    |   10    |   29    |   5.1   |   12   |   8   |
      *    |    1′   |    1′   |    3′   |        |       |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/box-sizing">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/box-sizing)
      */
     var boxSizing: BoxSizing?
 
@@ -1264,7 +1264,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :----: |
      *    |   50   |   65    |   10   |   12   |   10   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/break-after">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/break-after)
      */
     var breakAfter: BreakAfter?
 
@@ -1279,7 +1279,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :----: |
      *    |   50   |   65    |   10   |   12   |   10   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/break-before">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/break-before)
      */
     var breakBefore: BreakBefore?
 
@@ -1294,7 +1294,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :----: |
      *    |   50   |   65    |   10   |   12   |   10   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/break-inside">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/break-inside)
      */
     var breakInside: BreakInside?
 
@@ -1309,7 +1309,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   8   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/caption-side">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/caption-side)
      */
     var captionSide: CaptionSide?
 
@@ -1324,7 +1324,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   140   |   No    |   No   |   140   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/caret-animation">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/caret-animation)
      */
     var caretAnimation: CaretAnimation?
 
@@ -1339,7 +1339,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   57   |   53    |   11.1   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/caret-color">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/caret-color)
      */
     var caretColor: CaretColor?
 
@@ -1352,7 +1352,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   144   |   No    |   No   |   144   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/caret-shape">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/caret-shape)
      */
     var caretShape: CaretShape?
 
@@ -1367,7 +1367,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   4   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/clear">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/clear)
      */
     var clear: Clear?
 
@@ -1383,7 +1383,7 @@ external interface StandardLonghandProperties {
      *    |    55    |   3.5   |   9.1   |   79   |   10   |
      *    |    23′   |         |    7′   |        |        |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/clip-path">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/clip-path)
      */
     var clipPath: ClipPath?
 
@@ -1398,7 +1398,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :----: | :-: |
      *    |   ≤15   |   3.5   |   ≤5   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/clip-rule">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/clip-rule)
      */
     var clipRule: ClipRule?
 
@@ -1413,7 +1413,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   3   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/color">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/color)
      */
     var color: ColorProperty?
 
@@ -1429,7 +1429,7 @@ external interface StandardLonghandProperties {
      *    |   136    |         97          |   15.4   |   136    | No  |
      *    |    17′   | 48 _(color-adjust)_ |    6′    |    79′   |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/print-color-adjust">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/print-color-adjust)
      */
     var colorAdjust: PrintColorAdjust?
 
@@ -1444,7 +1444,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   1    |    3    |   3    |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/color-interpolation-filters">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/color-interpolation-filters)
      */
     var colorInterpolationFilters: ColorInterpolationFilters?
 
@@ -1459,7 +1459,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   81   |   96    |   13   |   81   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/color-scheme">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/color-scheme)
      */
     var colorScheme: ColorScheme?
 
@@ -1475,7 +1475,7 @@ external interface StandardLonghandProperties {
      *    |   50    |   52    |    9    |   12   |   10   |
      *    |    1′   |         |    3′   |        |        |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-count">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-count)
      */
     var columnCount: ColumnCount?
 
@@ -1491,7 +1491,7 @@ external interface StandardLonghandProperties {
      *    |   50   |   52    |    9    |   12   |   10   |
      *    |        |         |    8′   |        |        |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-fill">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-fill)
      */
     var columnFill: ColumnFill?
 
@@ -1506,7 +1506,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :----: |
      *    |   1    |   1.5   |   3    |   12   |   10   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-gap">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-gap)
      */
     var columnGap: ColumnGap?
 
@@ -1521,7 +1521,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   145   |   No    |   No   |   145   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-height">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-height)
      */
     var columnHeight: ColumnHeight?
 
@@ -1537,7 +1537,7 @@ external interface StandardLonghandProperties {
      *    |   50    |   52    |    9    |   12   |   10   |
      *    |    1′   |         |    3′   |        |        |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-rule-color">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-rule-color)
      */
     var columnRuleColor: ColumnRuleColor?
 
@@ -1553,7 +1553,7 @@ external interface StandardLonghandProperties {
      *    |   50    |   52    |    9    |   12   |   10   |
      *    |    1′   |         |    3′   |        |        |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-rule-style">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-rule-style)
      */
     var columnRuleStyle: ColumnRuleStyle?
 
@@ -1569,7 +1569,7 @@ external interface StandardLonghandProperties {
      *    |   50    |   52    |    9    |   12   |   10   |
      *    |    1′   |         |    3′   |        |        |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-rule-width">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-rule-width)
      */
     var columnRuleWidth: ColumnRuleWidth?
 
@@ -1585,7 +1585,7 @@ external interface StandardLonghandProperties {
      *    |   50    |   71    |     9     |   12   |   10   |
      *    |    6′   |         |    5.1′   |        |        |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-span">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-span)
      */
     var columnSpan: ColumnSpan?
 
@@ -1601,7 +1601,7 @@ external interface StandardLonghandProperties {
      *    |   50    |   50    |    9    |   12   |   10   |
      *    |    1′   |         |    3′   |        |        |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-width">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-width)
      */
     var columnWidth: ColumnWidth?
 
@@ -1616,7 +1616,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   145   |   No    |   No   |   145   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-wrap">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/column-wrap)
      */
     var columnWrap: ColumnWrap?
 
@@ -1631,7 +1631,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   52   |   69    |   15.4   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/contain">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/contain)
      */
     var contain: Contain?
 
@@ -1646,7 +1646,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   95   |   107   |   17   |   95   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/contain-intrinsic-block-size">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/contain-intrinsic-block-size)
      */
     var containIntrinsicBlockSize: ContainIntrinsicBlockSize?
 
@@ -1661,7 +1661,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   95   |   107   |   17   |   95   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/contain-intrinsic-height">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/contain-intrinsic-height)
      */
     var containIntrinsicHeight: ContainIntrinsicHeight?
 
@@ -1676,7 +1676,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   95   |   107   |   17   |   95   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/contain-intrinsic-inline-size">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/contain-intrinsic-inline-size)
      */
     var containIntrinsicInlineSize: ContainIntrinsicInlineSize?
 
@@ -1691,7 +1691,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   95   |   107   |   17   |   95   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/contain-intrinsic-width">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/contain-intrinsic-width)
      */
     var containIntrinsicWidth: ContainIntrinsicWidth?
 
@@ -1706,7 +1706,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   105   |   110   |   16   |   105   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/container-name">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/container-name)
      */
     var containerName: ContainerName?
 
@@ -1721,7 +1721,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   105   |   110   |   16   |   105   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/container-type">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/container-type)
      */
     var containerType: ContainerType?
 
@@ -1736,7 +1736,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   8   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/content">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/content)
      */
     var content: Content?
 
@@ -1751,7 +1751,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   85   |   125   |   18   |   85   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/content-visibility">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/content-visibility)
      */
     var contentVisibility: ContentVisibility?
 
@@ -1766,7 +1766,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :---------: | :------: | :-----: | :-: |
      *    |   139   |   preview   |   27.3   |   139   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/corner-bottom-left-shape">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/corner-bottom-left-shape)
      */
     var cornerBottomLeftShape: CornerBottomLeftShape?
 
@@ -1781,7 +1781,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :---------: | :------: | :-----: | :-: |
      *    |   139   |   preview   |   27.3   |   139   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/corner-bottom-right-shape">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/corner-bottom-right-shape)
      */
     var cornerBottomRightShape: CornerBottomRightShape?
 
@@ -1796,7 +1796,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :---------: | :------: | :-----: | :-: |
      *    |   139   |   preview   |   27.3   |   139   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/corner-end-end-shape">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/corner-end-end-shape)
      */
     var cornerEndEndShape: CornerEndEndShape?
 
@@ -1811,7 +1811,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :---------: | :------: | :-----: | :-: |
      *    |   139   |   preview   |   27.3   |   139   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/corner-end-start-shape">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/corner-end-start-shape)
      */
     var cornerEndStartShape: CornerEndStartShape?
 
@@ -1826,7 +1826,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :---------: | :------: | :-----: | :-: |
      *    |   139   |   preview   |   27.3   |   139   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/corner-start-end-shape">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/corner-start-end-shape)
      */
     var cornerStartEndShape: CornerStartEndShape?
 
@@ -1841,7 +1841,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :---------: | :------: | :-----: | :-: |
      *    |   139   |   preview   |   27.3   |   139   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/corner-start-start-shape">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/corner-start-start-shape)
      */
     var cornerStartStartShape: CornerStartStartShape?
 
@@ -1856,7 +1856,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :---------: | :------: | :-----: | :-: |
      *    |   139   |   preview   |   27.3   |   139   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/corner-top-left-shape">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/corner-top-left-shape)
      */
     var cornerTopLeftShape: CornerTopLeftShape?
 
@@ -1871,7 +1871,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :---------: | :------: | :-----: | :-: |
      *    |   139   |   preview   |   27.3   |   139   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/corner-top-right-shape">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/corner-top-right-shape)
      */
     var cornerTopRightShape: CornerTopRightShape?
 
@@ -1886,7 +1886,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   2    |    1    |   3    |   12   |   8   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/counter-increment">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/counter-increment)
      */
     var counterIncrement: CounterIncrement?
 
@@ -1901,7 +1901,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   2    |    1    |   3    |   12   |   8   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/counter-reset">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/counter-reset)
      */
     var counterReset: CounterReset?
 
@@ -1916,7 +1916,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   85   |   68    |   17.2   |   85   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/counter-set">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/counter-set)
      */
     var counterSet: CounterSet?
 
@@ -1931,7 +1931,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :-----: | :----: | :---: |
      *    |   1    |    1    |   1.2   |   12   |   4   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/cursor">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/cursor)
      */
     var cursor: Cursor?
 
@@ -1946,7 +1946,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   43   |   69    |   9    |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/cx">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/cx)
      */
     var cx: Cx?
 
@@ -1961,7 +1961,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   43   |   69    |   9    |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/cy">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/cy)
      */
     var cy: Cy?
 
@@ -1976,7 +1976,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   52   |   97    |   No   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/d">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/d)
      */
     var d: D?
 
@@ -1991,7 +1991,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-----: |
      *    |   2    |    1    |   1    |   12   |   5.5   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/direction">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/direction)
      */
     var direction: Direction?
 
@@ -2006,7 +2006,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   4   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/display">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/display)
      */
     var display: Display?
 
@@ -2021,7 +2021,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   1    |    1    |   4    |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/dominant-baseline">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/dominant-baseline)
      */
     var dominantBaseline: DominantBaseline?
 
@@ -2036,7 +2036,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   136   |   No    |   26   |   136   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/dynamic-range-limit">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/dynamic-range-limit)
      */
     var dynamicRangeLimit: DynamicRangeLimit?
 
@@ -2051,7 +2051,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :-----: | :----: | :---: |
      *    |   1    |    1    |   1.2   |   12   |   8   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/empty-cells">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/empty-cells)
      */
     var emptyCells: EmptyCells?
 
@@ -2066,7 +2066,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :------: | :-----: | :-: |
      *    |   123   |   152   |   26.2   |   123   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/field-sizing">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/field-sizing)
      */
     var fieldSizing: FieldSizing?
 
@@ -2081,7 +2081,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :-----: | :-: |
      *    |   1    |    3    |   4    |   ≤15   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/fill">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/fill)
      */
     var fill: Fill?
 
@@ -2096,7 +2096,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :-----: | :-: |
      *    |   1    |    1    |   4    |   ≤15   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/fill-opacity">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/fill-opacity)
      */
     var fillOpacity: FillOpacity?
 
@@ -2111,7 +2111,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :-----: | :-: |
      *    |   1    |    3    |   4    |   ≤15   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/fill-rule">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/fill-rule)
      */
     var fillRule: FillRule?
 
@@ -2127,7 +2127,7 @@ external interface StandardLonghandProperties {
      *    |    53    |   35    |   9.1   |   12   | No  |
      *    |    18′   |         |    6′   |        |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/filter">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/filter)
      */
     var filter: Filter?
 
@@ -2143,7 +2143,7 @@ external interface StandardLonghandProperties {
      *    |    29    |   22    |    9    |   12   |   11   |
      *    |    22′   |         |    7′   |        |        |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/flex-basis">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/flex-basis)
      */
     var flexBasis: FlexBasis?
 
@@ -2159,7 +2159,7 @@ external interface StandardLonghandProperties {
      *    |    29    |   22    |    9    |   12   |    11    |
      *    |    21′   |         |    7′   |        |    10′   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/flex-direction">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/flex-direction)
      */
     var flexDirection: FlexDirection?
 
@@ -2175,7 +2175,7 @@ external interface StandardLonghandProperties {
      *    |    29    |   20    |    9    |   12   |            11            |
      *    |    22′   |         |    7′   |        | 10 _(-ms-flex-positive)_ |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/flex-grow">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/flex-grow)
      */
     var flexGrow: FlexGrow?
 
@@ -2190,7 +2190,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   150   |   No    |   No   |   150   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/flex-line-count">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/flex-line-count)
      */
     var flexLineCount: FlexLineCount?
 
@@ -2206,7 +2206,7 @@ external interface StandardLonghandProperties {
      *    |    29    |   20    |    9    |   12   |   10   |
      *    |    22′   |         |    8′   |        |        |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/flex-shrink">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/flex-shrink)
      */
     var flexShrink: FlexShrink?
 
@@ -2222,7 +2222,7 @@ external interface StandardLonghandProperties {
      *    |    29    |   28    |    9    |   12   |   11   |
      *    |    21′   |         |    7′   |        |        |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/flex-wrap">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/flex-wrap)
      */
     var flexWrap: FlexWrap?
 
@@ -2237,7 +2237,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   4   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/float">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/float)
      */
     var float: Float?
 
@@ -2252,7 +2252,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-----: |
      *    |   5    |    3    |   6    |   12   |   ≤11   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/flood-color">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/flood-color)
      */
     var floodColor: FloodColor?
 
@@ -2267,7 +2267,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-----: |
      *    |   5    |    3    |   6    |   12   |   ≤11   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/flood-opacity">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/flood-opacity)
      */
     var floodOpacity: FloodOpacity?
 
@@ -2282,7 +2282,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   3   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-family">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-family)
      */
     var fontFamily: FontFamily?
 
@@ -2298,7 +2298,7 @@ external interface StandardLonghandProperties {
      *    |    48    |    34    |   9.1   |   12   |   10   |
      *    |    16′   |    15′   |         |        |        |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-feature-settings">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-feature-settings)
      */
     var fontFeatureSettings: FontFeatureSettings?
 
@@ -2314,7 +2314,7 @@ external interface StandardLonghandProperties {
      *    |   33   |   32    |    9    |   79   | No  |
      *    |        |         |    6′   |        |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-kerning">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-kerning)
      */
     var fontKerning: FontKerning?
 
@@ -2330,7 +2330,7 @@ external interface StandardLonghandProperties {
      *    |   143   |   34    |   No   |   143   | No  |
      *    |         |    4′   |        |         |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-language-override">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-language-override)
      */
     var fontLanguageOverride: FontLanguageOverride?
 
@@ -2345,7 +2345,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   79   |   62    |   13.1   |   17   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-optical-sizing">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-optical-sizing)
      */
     var fontOpticalSizing: FontOpticalSizing?
 
@@ -2360,7 +2360,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :------: | :-----: | :-: |
      *    |   101   |   107   |   15.4   |   101   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-palette">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-palette)
      */
     var fontPalette: FontPalette?
 
@@ -2375,7 +2375,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-----: |
      *    |   1    |    1    |   1    |   12   |   5.5   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-size">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-size)
      */
     var fontSize: FontSize?
 
@@ -2390,7 +2390,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :------: | :-----: | :-: |
      *    |   127   |    3    |   16.4   |   127   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-size-adjust">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-size-adjust)
      */
     var fontSizeAdjust: FontSizeAdjust?
 
@@ -2405,7 +2405,7 @@ external interface StandardLonghandProperties {
      *    | :------------------------------: | :--------------------------------: | :------------------------------: | :-------------------------------: | :-: |
      *    |   5   _(-webkit-font-smoothing)_ |   25   _(-moz-osx-font-smoothing)_ |   4   _(-webkit-font-smoothing)_ |   79   _(-webkit-font-smoothing)_ | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-smooth">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-smooth)
      */
     var fontSmooth: FontSmooth?
 
@@ -2420,7 +2420,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   4   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-style">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-style)
      */
     var fontStyle: FontStyle?
 
@@ -2435,7 +2435,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   97   |   34    |   9    |   97   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-synthesis">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-synthesis)
      */
     var fontSynthesis: FontSynthesis?
 
@@ -2450,7 +2450,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :--: | :-: |
      *    |   No   |   118   |   No   |  No  | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-synthesis-position">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-synthesis-position)
      */
     var fontSynthesisPosition: FontSynthesisPosition?
 
@@ -2465,7 +2465,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   97   |   111   |   16.4   |   97   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-synthesis-small-caps">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-synthesis-small-caps)
      */
     var fontSynthesisSmallCaps: FontSynthesisSmallCaps?
 
@@ -2480,7 +2480,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   97   |   111   |   16.4   |   97   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-synthesis-style">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-synthesis-style)
      */
     var fontSynthesisStyle: FontSynthesisStyle?
 
@@ -2495,7 +2495,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   97   |   111   |   16.4   |   97   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-synthesis-weight">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-synthesis-weight)
      */
     var fontSynthesisWeight: FontSynthesisWeight?
 
@@ -2510,7 +2510,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   4   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-variant">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-variant)
      */
     var fontVariant: FontVariant?
 
@@ -2525,7 +2525,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :-----: | :-----: | :-: |
      *    |   111   |   34    |   9.1   |   111   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-variant-alternates">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-variant-alternates)
      */
     var fontVariantAlternates: FontVariantAlternates?
 
@@ -2540,7 +2540,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :-----: | :----: | :-: |
      *    |   52   |   34    |   9.1   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-variant-caps">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-variant-caps)
      */
     var fontVariantCaps: FontVariantCaps?
 
@@ -2555,7 +2555,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :-----: | :----: | :-: |
      *    |   63   |   34    |   9.1   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-variant-east-asian">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-variant-east-asian)
      */
     var fontVariantEastAsian: FontVariantEastAsian?
 
@@ -2570,7 +2570,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :---------: | :-----: | :-: |
      *    |   131   |   141   |   preview   |   131   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-variant-emoji">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-variant-emoji)
      */
     var fontVariantEmoji: FontVariantEmoji?
 
@@ -2586,7 +2586,7 @@ external interface StandardLonghandProperties {
      *    |    34    |   34    |   9.1   |   79   | No  |
      *    |    31′   |         |    7′   |        |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-variant-ligatures">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-variant-ligatures)
      */
     var fontVariantLigatures: FontVariantLigatures?
 
@@ -2601,7 +2601,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :-----: | :----: | :-: |
      *    |   52   |   34    |   9.1   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-variant-numeric">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-variant-numeric)
      */
     var fontVariantNumeric: FontVariantNumeric?
 
@@ -2616,7 +2616,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :-----: | :-----: | :-: |
      *    |   117   |   34    |   9.1   |   117   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-variant-position">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-variant-position)
      */
     var fontVariantPosition: FontVariantPosition?
 
@@ -2631,7 +2631,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   62   |   62    |   11   |   17   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-variation-settings">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-variation-settings)
      */
     var fontVariationSettings: FontVariationSettings?
 
@@ -2646,7 +2646,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   2    |    1    |   1    |   12   |   3   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-weight">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-weight)
      */
     var fontWeight: FontWeight?
 
@@ -2659,7 +2659,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :--: | :-: |
      *    |   No   |   155   |   18.4   |  No  | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-width">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/font-width)
      */
     var fontWidth: FontWidth?
 
@@ -2675,7 +2675,7 @@ external interface StandardLonghandProperties {
      *    |   89   |   113   |   No   |               79                |   10   _(-ms-high-contrast-adjust)_ |
      *    |        |         |        | 12 _(-ms-high-contrast-adjust)_ |                                     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/forced-color-adjust">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/forced-color-adjust)
      */
     var forcedColorAdjust: ForcedColorAdjust?
 
@@ -2690,7 +2690,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   154   |   No    |   No   |   154   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/frame-sizing">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/frame-sizing)
      */
     var frameSizing: FrameSizing?
 
@@ -2705,7 +2705,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :----: | :-------------------------: |
      *    |   57   |   70    |   10.1   |   16   |   10   _(-ms-grid-columns)_ |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/grid-auto-columns">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/grid-auto-columns)
      */
     var gridAutoColumns: GridAutoColumns?
 
@@ -2720,7 +2720,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   57   |   52    |   10.1   |   16   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/grid-auto-flow">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/grid-auto-flow)
      */
     var gridAutoFlow: GridAutoFlow?
 
@@ -2735,7 +2735,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :----: | :----------------------: |
      *    |   57   |   70    |   10.1   |   16   |   10   _(-ms-grid-rows)_ |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/grid-auto-rows">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/grid-auto-rows)
      */
     var gridAutoRows: GridAutoRows?
 
@@ -2750,7 +2750,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   57   |   52    |   10.1   |   16   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/grid-column-end">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/grid-column-end)
      */
     var gridColumnEnd: GridColumnEnd?
 
@@ -2765,7 +2765,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   57   |   52    |   10.1   |   16   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/grid-column-start">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/grid-column-start)
      */
     var gridColumnStart: GridColumnStart?
 
@@ -2780,7 +2780,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   57   |   52    |   10.1   |   16   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/grid-row-end">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/grid-row-end)
      */
     var gridRowEnd: GridRowEnd?
 
@@ -2795,7 +2795,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   57   |   52    |   10.1   |   16   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/grid-row-start">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/grid-row-start)
      */
     var gridRowStart: GridRowStart?
 
@@ -2810,7 +2810,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   57   |   52    |   10.1   |   16   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/grid-template-areas">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/grid-template-areas)
      */
     var gridTemplateAreas: GridTemplateAreas?
 
@@ -2825,7 +2825,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :----: | :-------------------------: |
      *    |   57   |   52    |   10.1   |   16   |   10   _(-ms-grid-columns)_ |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/grid-template-columns">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/grid-template-columns)
      */
     var gridTemplateColumns: GridTemplateColumns?
 
@@ -2840,7 +2840,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :----: | :----------------------: |
      *    |   57   |   52    |   10.1   |   16   |   10   _(-ms-grid-rows)_ |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/grid-template-rows">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/grid-template-rows)
      */
     var gridTemplateRows: GridTemplateRows?
 
@@ -2855,7 +2855,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :--: | :-: |
      *    |   No   |   No    |   26.5   |  No  | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/hanging-punctuation">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/hanging-punctuation)
      */
     var hangingPunctuation: HangingPunctuation?
 
@@ -2870,7 +2870,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   4   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/height">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/height)
      */
     var height: Height?
 
@@ -2886,7 +2886,7 @@ external interface StandardLonghandProperties {
      *    |   106   |   98    |    17     |   106    | No  |
      *    |    6′   |         |    5.1′   |    79′   |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/hyphenate-character">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/hyphenate-character)
      */
     var hyphenateCharacter: HyphenateCharacter?
 
@@ -2901,7 +2901,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :------: | :-----: | :-: |
      *    |   109   |   137   |   27.3   |   109   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/hyphenate-limit-chars">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/hyphenate-limit-chars)
      */
     var hyphenateLimitChars: HyphenateLimitChars?
 
@@ -2917,7 +2917,7 @@ external interface StandardLonghandProperties {
      *    |    55    |   43    |    17     |   79   |       10′    |
      *    |    13′   |    6′   |    5.1′   |        |              |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/hyphens">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/hyphens)
      */
     var hyphens: Hyphens?
 
@@ -2932,7 +2932,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   81   |   26    |   13.1   |   81   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/image-orientation">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/image-orientation)
      */
     var imageOrientation: ImageOrientation?
 
@@ -2947,7 +2947,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   13   |   3.6   |   6    |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/image-rendering">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/image-rendering)
      */
     var imageRendering: ImageRendering?
 
@@ -2971,7 +2971,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :---------: | :-----: | :-: |
      *    |   110   |   No    |       9′    |   110   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/initial-letter">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/initial-letter)
      */
     var initialLetter: InitialLetter?
 
@@ -2994,7 +2994,7 @@ external interface StandardLonghandProperties {
      *    |             57              |   41    |             12.1              |   79   | No  |
      *    | 8 _(-webkit-logical-width)_ |         | 5.1 _(-webkit-logical-width)_ |        |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/inline-size">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/inline-size)
      */
     var inlineSize: InlineSize?
 
@@ -3009,7 +3009,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   87   |   63    |   14.1   |   87   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/inset-block-end">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/inset-block-end)
      */
     var insetBlockEnd: InsetBlockEnd?
 
@@ -3024,7 +3024,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   87   |   63    |   14.1   |   87   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/inset-block-start">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/inset-block-start)
      */
     var insetBlockStart: InsetBlockStart?
 
@@ -3039,7 +3039,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   87   |   63    |   14.1   |   87   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/inset-inline-end">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/inset-inline-end)
      */
     var insetInlineEnd: InsetInlineEnd?
 
@@ -3054,7 +3054,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   87   |   63    |   14.1   |   87   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/inset-inline-start">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/inset-inline-start)
      */
     var insetInlineStart: InsetInlineStart?
 
@@ -3069,7 +3069,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   135   |   No    |   No   |   135   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/interactivity">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/interactivity)
      */
     var interactivity: Interactivity?
 
@@ -3084,7 +3084,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   142   |   No    |   No   |   142   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/interest-delay-end">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/interest-delay-end)
      */
     var interestDelayEnd: InterestDelayEnd?
 
@@ -3099,7 +3099,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   142   |   No    |   No   |   142   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/interest-delay-start">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/interest-delay-start)
      */
     var interestDelayStart: InterestDelayStart?
 
@@ -3114,7 +3114,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :---------: | :-----: | :-: |
      *    |   129   |   No    |   preview   |   129   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/interpolate-size">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/interpolate-size)
      */
     var interpolateSize: InterpolateSize?
 
@@ -3129,7 +3129,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   41   |   36    |   8    |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/isolation">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/isolation)
      */
     var isolation: Isolation?
 
@@ -3145,7 +3145,7 @@ external interface StandardLonghandProperties {
      *    |    29    |   20    |    9    |   12   |   11   |
      *    |    21′   |         |    7′   |        |        |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/justify-content">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/justify-content)
      */
     var justifyContent: JustifyContent?
 
@@ -3160,7 +3160,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :----: |
      *    |   52   |   20    |   9    |   12   |   11   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/justify-items">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/justify-items)
      */
     var justifyItems: JustifyItems?
 
@@ -3175,7 +3175,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :----: | :----: |
      *    |   57   |   45    |   10.1   |   16   |   10   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/justify-self">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/justify-self)
      */
     var justifySelf: JustifySelf?
 
@@ -3197,7 +3197,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-----: |
      *    |   1    |    1    |   1    |   12   |   5.5   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/left">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/left)
      */
     var left: Left?
 
@@ -3212,7 +3212,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   4   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/letter-spacing">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/letter-spacing)
      */
     var letterSpacing: LetterSpacing?
 
@@ -3227,7 +3227,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-----: |
      *    |   5    |    3    |   6    |   12   |   ≤11   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/lighting-color">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/lighting-color)
      */
     var lightingColor: LightingColor?
 
@@ -3243,7 +3243,7 @@ external interface StandardLonghandProperties {
      *    |   58    |   69    |   11    |   14   |   5.5   |
      *    |    1′   |         |    3′   |        |         |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/line-break">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/line-break)
      */
     var lineBreak: LineBreak?
 
@@ -3258,7 +3258,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   4   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/line-height">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/line-height)
      */
     var lineHeight: LineHeight?
 
@@ -3282,7 +3282,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :---------: | :---------: | :--: | :-: |
      *    |   No   |   preview   |   preview   |  No  | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/link-parameters">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/link-parameters)
      */
     var linkParameters: LinkParameters?
 
@@ -3297,7 +3297,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   4   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/list-style-image">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/list-style-image)
      */
     var listStyleImage: ListStyleImage?
 
@@ -3312,7 +3312,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   4   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/list-style-position">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/list-style-position)
      */
     var listStylePosition: ListStylePosition?
 
@@ -3327,7 +3327,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   4   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/list-style-type">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/list-style-type)
      */
     var listStyleType: ListStyleType?
 
@@ -3343,7 +3343,7 @@ external interface StandardLonghandProperties {
      *    |             69             |   41    |             12.1             |   79   | No  |
      *    | 8 _(-webkit-margin-after)_ |         | 5.1 _(-webkit-margin-after)_ |        |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/margin-block-end">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/margin-block-end)
      */
     var marginBlockEnd: MarginBlockEnd?
 
@@ -3359,7 +3359,7 @@ external interface StandardLonghandProperties {
      *    |             69              |   41    |             12.1              |   79   | No  |
      *    | 8 _(-webkit-margin-before)_ |         | 5.1 _(-webkit-margin-before)_ |        |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/margin-block-start">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/margin-block-start)
      */
     var marginBlockStart: MarginBlockStart?
 
@@ -3374,7 +3374,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   3   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/margin-bottom">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/margin-bottom)
      */
     var marginBottom: MarginBottom?
 
@@ -3390,7 +3390,7 @@ external interface StandardLonghandProperties {
      *    |            69            |          41           |           12.1           |   79   | No  |
      *    | 2 _(-webkit-margin-end)_ | 3 _(-moz-margin-end)_ | 3 _(-webkit-margin-end)_ |        |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/margin-inline-end">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/margin-inline-end)
      */
     var marginInlineEnd: MarginInlineEnd?
 
@@ -3406,7 +3406,7 @@ external interface StandardLonghandProperties {
      *    |             69             |           41            |            12.1            |   79   | No  |
      *    | 2 _(-webkit-margin-start)_ | 3 _(-moz-margin-start)_ | 3 _(-webkit-margin-start)_ |        |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/margin-inline-start">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/margin-inline-start)
      */
     var marginInlineStart: MarginInlineStart?
 
@@ -3421,7 +3421,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   3   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/margin-left">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/margin-left)
      */
     var marginLeft: MarginLeft?
 
@@ -3436,7 +3436,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   3   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/margin-right">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/margin-right)
      */
     var marginRight: MarginRight?
 
@@ -3451,7 +3451,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   3   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/margin-top">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/margin-top)
      */
     var marginTop: MarginTop?
 
@@ -3466,7 +3466,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :------: | :-----: | :-: |
      *    |   155   |   No    |   16.4   |   155   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/margin-trim">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/margin-trim)
      */
     var marginTrim: MarginTrim?
 
@@ -3479,7 +3479,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :-----: | :-: |
      *    |   1    |    3    |   4    |   ≤15   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/marker">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/marker)
      */
     var marker: Marker?
 
@@ -3494,7 +3494,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :-----: | :-: |
      *    |   1    |    3    |   4    |   ≤15   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/marker-end">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/marker-end)
      */
     var markerEnd: MarkerEnd?
 
@@ -3509,7 +3509,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :-----: | :-: |
      *    |   1    |    3    |   4    |   ≤15   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/marker-mid">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/marker-mid)
      */
     var markerMid: MarkerMid?
 
@@ -3524,7 +3524,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :-----: | :-: |
      *    |   1    |    3    |   4    |   ≤15   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/marker-start">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/marker-start)
      */
     var markerStart: MarkerStart?
 
@@ -3549,7 +3549,7 @@ external interface StandardLonghandProperties {
      *    |   1   _(-webkit-mask-box-image-outset)_ |   No    |                 17.2                  |   79   _(-webkit-mask-box-image-outset)_ | No  |
      *    |                                         |         | 3.1 _(-webkit-mask-box-image-outset)_ |                                          |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/mask-border-outset">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/mask-border-outset)
      */
     var maskBorderOutset: MaskBorderOutset?
 
@@ -3565,7 +3565,7 @@ external interface StandardLonghandProperties {
      *    |   1   _(-webkit-mask-box-image-repeat)_ |   No    |                 17.2                  |   79   _(-webkit-mask-box-image-repeat)_ | No  |
      *    |                                         |         | 3.1 _(-webkit-mask-box-image-repeat)_ |                                          |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/mask-border-repeat">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/mask-border-repeat)
      */
     var maskBorderRepeat: MaskBorderRepeat?
 
@@ -3581,7 +3581,7 @@ external interface StandardLonghandProperties {
      *    |   1   _(-webkit-mask-box-image-slice)_ |   No    |                 17.2                 |   79   _(-webkit-mask-box-image-slice)_ | No  |
      *    |                                        |         | 3.1 _(-webkit-mask-box-image-slice)_ |                                         |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/mask-border-slice">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/mask-border-slice)
      */
     var maskBorderSlice: MaskBorderSlice?
 
@@ -3597,7 +3597,7 @@ external interface StandardLonghandProperties {
      *    |   1   _(-webkit-mask-box-image-source)_ |   No    |                 17.2                  |   79   _(-webkit-mask-box-image-source)_ | No  |
      *    |                                         |         | 3.1 _(-webkit-mask-box-image-source)_ |                                          |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/mask-border-source">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/mask-border-source)
      */
     var maskBorderSource: MaskBorderSource?
 
@@ -3613,7 +3613,7 @@ external interface StandardLonghandProperties {
      *    |   1   _(-webkit-mask-box-image-width)_ |   No    |                 17.2                 |   79   _(-webkit-mask-box-image-width)_ | No  |
      *    |                                        |         | 3.1 _(-webkit-mask-box-image-width)_ |                                         |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/mask-border-width">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/mask-border-width)
      */
     var maskBorderWidth: MaskBorderWidth?
 
@@ -3629,7 +3629,7 @@ external interface StandardLonghandProperties {
      *    |   120   |   53    |   15.4   |   120    | No  |
      *    |    1′   |         |    4′    |    79′   |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/mask-clip">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/mask-clip)
      */
     var maskClip: MaskClip?
 
@@ -3644,7 +3644,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :------: | :---: | :-: |
      *    |   120   |   53    |   15.4   | 18-79 | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/mask-composite">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/mask-composite)
      */
     var maskComposite: MaskComposite?
 
@@ -3660,7 +3660,7 @@ external interface StandardLonghandProperties {
      *    |   120   |   53    |   15.4   | 16-79 | No  |
      *    |    1′   |         |    4′    |       |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/mask-image">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/mask-image)
      */
     var maskImage: MaskImage?
 
@@ -3675,7 +3675,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :------: | :-----: | :-: |
      *    |   120   |   53    |   15.4   |   120   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/mask-mode">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/mask-mode)
      */
     var maskMode: MaskMode?
 
@@ -3691,7 +3691,7 @@ external interface StandardLonghandProperties {
      *    |   120   |   53    |   15.4   |   120    | No  |
      *    |    1′   |         |    4′    |    79′   |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/mask-origin">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/mask-origin)
      */
     var maskOrigin: MaskOrigin?
 
@@ -3707,7 +3707,7 @@ external interface StandardLonghandProperties {
      *    |   120   |   53    |   15.4    | 18-79 | No  |
      *    |    1′   |         |    3.1′   |       |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/mask-position">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/mask-position)
      */
     var maskPosition: MaskPosition?
 
@@ -3723,7 +3723,7 @@ external interface StandardLonghandProperties {
      *    |   120   |   53    |   15.4    | 18-79 | No  |
      *    |    1′   |         |    3.1′   |       |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/mask-repeat">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/mask-repeat)
      */
     var maskRepeat: MaskRepeat?
 
@@ -3739,7 +3739,7 @@ external interface StandardLonghandProperties {
      *    |   120   |   53    |   15.4   | 18-79 | No  |
      *    |    4′   |         |    4′    |       |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/mask-size">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/mask-size)
      */
     var maskSize: MaskSize?
 
@@ -3754,7 +3754,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   24   |   35    |   7    |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/mask-type">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/mask-type)
      */
     var maskType: MaskType?
 
@@ -3778,7 +3778,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :------: | :-----: | :-: |
      *    |   109   |   117   |   26.4   |   109   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/math-depth">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/math-depth)
      */
     var mathDepth: MathDepth?
 
@@ -3793,7 +3793,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :------: | :-----: | :-: |
      *    |   109   |   146   |   26.2   |   109   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/math-shift">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/math-shift)
      */
     var mathShift: MathShift?
 
@@ -3808,7 +3808,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :------: | :-----: | :-: |
      *    |   109   |   117   |   14.1   |   109   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/math-style">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/math-style)
      */
     var mathStyle: MathStyle?
 
@@ -3823,7 +3823,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   57   |   41    |   12.1   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/max-block-size">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/max-block-size)
      */
     var maxBlockSize: MaxBlockSize?
 
@@ -3838,7 +3838,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :-----: | :----: | :---: |
      *    |   1    |    1    |   1.3   |   12   |   7   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/max-height">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/max-height)
      */
     var maxHeight: MaxHeight?
 
@@ -3854,7 +3854,7 @@ external interface StandardLonghandProperties {
      *    |   57   |   41    |    12.1    |   79   | No  |
      *    |        |         |    10.1′   |        |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/max-inline-size">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/max-inline-size)
      */
     var maxInlineSize: MaxInlineSize?
 
@@ -3880,7 +3880,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   7   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/max-width">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/max-width)
      */
     var maxWidth: MaxWidth?
 
@@ -3895,7 +3895,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   57   |   41    |   12.1   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/min-block-size">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/min-block-size)
      */
     var minBlockSize: MinBlockSize?
 
@@ -3910,7 +3910,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :-----: | :----: | :---: |
      *    |   1    |    3    |   1.3   |   12   |   7   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/min-height">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/min-height)
      */
     var minHeight: MinHeight?
 
@@ -3925,7 +3925,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   57   |   41    |   12.1   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/min-inline-size">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/min-inline-size)
      */
     var minInlineSize: MinInlineSize?
 
@@ -3940,7 +3940,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   7   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/min-width">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/min-width)
      */
     var minWidth: MinWidth?
 
@@ -3955,7 +3955,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   41   |   32    |   8    |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/mix-blend-mode">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/mix-blend-mode)
      */
     var mixBlendMode: MixBlendMode?
 
@@ -3971,7 +3971,7 @@ external interface StandardLonghandProperties {
      *    |           55           |   72    |   16   |   79   | No  |
      *    | 46 _(motion-distance)_ |         |        |        |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/offset-distance">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/offset-distance)
      */
     var motionDistance: OffsetDistance?
 
@@ -3987,7 +3987,7 @@ external interface StandardLonghandProperties {
      *    |         55         |   72    |   15.4   |   79   | No  |
      *    | 46 _(motion-path)_ |         |          |        |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/offset-path">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/offset-path)
      */
     var motionPath: OffsetPath?
 
@@ -4003,7 +4003,7 @@ external interface StandardLonghandProperties {
      *    |           56           |   72    |   16   |   79   | No  |
      *    | 46 _(motion-rotation)_ |         |        |        |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/offset-rotate">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/offset-rotate)
      */
     var motionRotation: OffsetRotate?
 
@@ -4018,7 +4018,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   32   |   36    |   10   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/object-fit">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/object-fit)
      */
     var objectFit: ObjectFit?
 
@@ -4033,7 +4033,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   32   |   36    |   10   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/object-position">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/object-position)
      */
     var objectPosition: ObjectPosition?
 
@@ -4046,7 +4046,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :------: | :-----: | :-: |
      *    |   104   |   No    |   27.3   |   104   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/object-view-box">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/object-view-box)
      */
     var objectViewBox: ObjectViewBox?
 
@@ -4061,7 +4061,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   116   |   72    |   16   |   116   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/offset-anchor">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/offset-anchor)
      */
     var offsetAnchor: OffsetAnchor?
 
@@ -4077,7 +4077,7 @@ external interface StandardLonghandProperties {
      *    |           55           |   72    |   16   |   79   | No  |
      *    | 46 _(motion-distance)_ |         |        |        |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/offset-distance">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/offset-distance)
      */
     var offsetDistance: OffsetDistance?
 
@@ -4093,7 +4093,7 @@ external interface StandardLonghandProperties {
      *    |         55         |   72    |   15.4   |   79   | No  |
      *    | 46 _(motion-path)_ |         |          |        |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/offset-path">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/offset-path)
      */
     var offsetPath: OffsetPath?
 
@@ -4108,7 +4108,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   116   |   122   |   16   |   116   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/offset-position">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/offset-position)
      */
     var offsetPosition: OffsetPosition?
 
@@ -4124,7 +4124,7 @@ external interface StandardLonghandProperties {
      *    |           56           |   72    |   16   |   79   | No  |
      *    | 46 _(motion-rotation)_ |         |        |        |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/offset-rotate">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/offset-rotate)
      */
     var offsetRotate: OffsetRotate?
 
@@ -4140,7 +4140,7 @@ external interface StandardLonghandProperties {
      *    |           56           |   72    |   16   |   79   | No  |
      *    | 46 _(motion-rotation)_ |         |        |        |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/offset-rotate">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/offset-rotate)
      */
     var offsetRotation: OffsetRotate?
 
@@ -4155,7 +4155,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   2    |   12   |   9   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/opacity">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/opacity)
      */
     var opacity: Opacity?
 
@@ -4171,7 +4171,7 @@ external interface StandardLonghandProperties {
      *    |    29    |   20    |    9    |   12   |    11    |
      *    |    21′   |         |    7′   |        |    10′   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/order">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/order)
      */
     var order: Order?
 
@@ -4186,7 +4186,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :-----: | :----: | :---: |
      *    |   25   |   No    |   1.3   |   12   |   8   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/orphans">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/orphans)
      */
     var orphans: Orphans?
 
@@ -4201,7 +4201,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :-----: | :----: | :---: |
      *    |   1    |   1.5   |   1.2   |   12   |   8   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/outline-color">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/outline-color)
      */
     var outlineColor: OutlineColor?
 
@@ -4216,7 +4216,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :-----: | :----: | :-: |
      *    |   1    |   1.5   |   1.2   |   15   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/outline-offset">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/outline-offset)
      */
     var outlineOffset: OutlineOffset?
 
@@ -4231,7 +4231,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :-----: | :----: | :---: |
      *    |   1    |   1.5   |   1.2   |   12   |   8   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/outline-style">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/outline-style)
      */
     var outlineStyle: OutlineStyle?
 
@@ -4246,7 +4246,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :-----: | :----: | :---: |
      *    |   1    |   1.5   |   1.2   |   12   |   8   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/outline-width">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/outline-width)
      */
     var outlineWidth: OutlineWidth?
 
@@ -4261,7 +4261,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   56   |   66    |   27   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/overflow-anchor">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/overflow-anchor)
      */
     var overflowAnchor: OverflowAnchor?
 
@@ -4276,7 +4276,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   135   |   69    |   26   |   135   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/overflow-block">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/overflow-block)
      */
     var overflowBlock: Overflow?
 
@@ -4298,7 +4298,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   90   |   102   |   No   |   90   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/overflow-clip-margin">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/overflow-clip-margin)
      */
     var overflowClipMargin: OverflowClipMargin?
 
@@ -4313,7 +4313,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   135   |   69    |   26   |   135   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/overflow-inline">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/overflow-inline)
      */
     var overflowInline: Overflow?
 
@@ -4329,7 +4329,7 @@ external interface StandardLonghandProperties {
      *    |       23        |        49         |        7        |        18        |   5.5   _(word-wrap)_ |
      *    | 1 _(word-wrap)_ | 3.5 _(word-wrap)_ | 1 _(word-wrap)_ | 12 _(word-wrap)_ |                       |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/overflow-wrap">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/overflow-wrap)
      */
     var overflowWrap: OverflowWrap?
 
@@ -4344,7 +4344,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |   3.5   |   3    |   12   |   5   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/overflow-x">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/overflow-x)
      */
     var overflowX: Overflow?
 
@@ -4359,7 +4359,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |   3.5   |   3    |   12   |   5   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/overflow-y">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/overflow-y)
      */
     var overflowY: Overflow?
 
@@ -4374,7 +4374,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   117   |   No    |   No   |   117   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/overlay">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/overlay)
      */
     var overlay: Overlay?
 
@@ -4389,7 +4389,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   144   |   150   |   16   |   144   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/overscroll-behavior-block">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/overscroll-behavior-block)
      */
     var overscrollBehaviorBlock: OverscrollBehavior?
 
@@ -4404,7 +4404,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   144   |   150   |   16   |   144   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/overscroll-behavior-inline">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/overscroll-behavior-inline)
      */
     var overscrollBehaviorInline: OverscrollBehavior?
 
@@ -4419,7 +4419,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :----: | :-: |
      *    |   144   |   150   |   16   |   18   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/overscroll-behavior-x">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/overscroll-behavior-x)
      */
     var overscrollBehaviorX: OverscrollBehavior?
 
@@ -4434,7 +4434,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :----: | :-: |
      *    |   144   |   150   |   16   |   18   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/overscroll-behavior-y">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/overscroll-behavior-y)
      */
     var overscrollBehaviorY: OverscrollBehavior?
 
@@ -4449,7 +4449,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   69   |   41    |   12.1   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/padding-block-end">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/padding-block-end)
      */
     var paddingBlockEnd: PaddingBlockEnd?
 
@@ -4464,7 +4464,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   69   |   41    |   12.1   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/padding-block-start">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/padding-block-start)
      */
     var paddingBlockStart: PaddingBlockStart?
 
@@ -4479,7 +4479,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   4   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/padding-bottom">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/padding-bottom)
      */
     var paddingBottom: PaddingBottom?
 
@@ -4495,7 +4495,7 @@ external interface StandardLonghandProperties {
      *    |            69             |           41           |           12.1            |   79   | No  |
      *    | 2 _(-webkit-padding-end)_ | 3 _(-moz-padding-end)_ | 3 _(-webkit-padding-end)_ |        |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/padding-inline-end">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/padding-inline-end)
      */
     var paddingInlineEnd: PaddingInlineEnd?
 
@@ -4511,7 +4511,7 @@ external interface StandardLonghandProperties {
      *    |             69              |            41            |            12.1             |   79   | No  |
      *    | 2 _(-webkit-padding-start)_ | 3 _(-moz-padding-start)_ | 3 _(-webkit-padding-start)_ |        |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/padding-inline-start">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/padding-inline-start)
      */
     var paddingInlineStart: PaddingInlineStart?
 
@@ -4526,7 +4526,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   4   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/padding-left">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/padding-left)
      */
     var paddingLeft: PaddingLeft?
 
@@ -4541,7 +4541,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   4   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/padding-right">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/padding-right)
      */
     var paddingRight: PaddingRight?
 
@@ -4556,7 +4556,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   4   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/padding-top">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/padding-top)
      */
     var paddingTop: PaddingTop?
 
@@ -4571,7 +4571,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   85   |   110   |   1    |   85   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/page">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/page)
      */
     var page: Page?
 
@@ -4586,7 +4586,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   123   |   60    |   11   |   123   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/paint-order">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/paint-order)
      */
     var paintOrder: PaintOrder?
 
@@ -4601,7 +4601,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :--: | :-: |
      *    |   No   |   No    |   No   |  No  | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/path-length">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/path-length)
      */
     var pathLength: PathLength?
 
@@ -4617,7 +4617,7 @@ external interface StandardLonghandProperties {
      *    |    36    |    16    |    9    |   12   |   10   |
      *    |    12′   |    10′   |    4′   |        |        |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/perspective">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/perspective)
      */
     var perspective: Perspective?
 
@@ -4633,7 +4633,7 @@ external interface StandardLonghandProperties {
      *    |    36    |    16    |    9    |   12   |   10   |
      *    |    12′   |    10′   |    4′   |        |        |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/perspective-origin">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/perspective-origin)
      */
     var perspectiveOrigin: PerspectiveOrigin?
 
@@ -4648,7 +4648,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :----: |
      *    |   1    |   1.5   |   4    |   12   |   11   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/pointer-events">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/pointer-events)
      */
     var pointerEvents: PointerEvents?
 
@@ -4663,7 +4663,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   4   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/position">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/position)
      */
     var position: Position?
 
@@ -4678,7 +4678,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   151   |   151   |   27   |   151   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/position-anchor">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/position-anchor)
      */
     var positionAnchor: PositionAnchor?
 
@@ -4693,7 +4693,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   129   |   147   |   26   |   129   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/position-area">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/position-area)
      */
     var positionArea: PositionArea?
 
@@ -4708,7 +4708,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   128   |   147   |   26   |   128   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/position-try-fallbacks">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/position-try-fallbacks)
      */
     var positionTryFallbacks: PositionTryFallbacks?
 
@@ -4723,7 +4723,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   125   |   148   |   26   |   125   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/position-try-order">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/position-try-order)
      */
     var positionTryOrder: PositionTryOrder?
 
@@ -4738,7 +4738,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :------: | :-----: | :-: |
      *    |   125   |   147   |   26.2   |   125   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/position-visibility">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/position-visibility)
      */
     var positionVisibility: PositionVisibility?
 
@@ -4754,7 +4754,7 @@ external interface StandardLonghandProperties {
      *    |   136    |         97          |   15.4   |   136    | No  |
      *    |    17′   | 48 _(color-adjust)_ |    6′    |    79′   |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/print-color-adjust">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/print-color-adjust)
      */
     var printColorAdjust: PrintColorAdjust?
 
@@ -4769,7 +4769,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   11   |   1.5   |   9    |   12   |   8   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/quotes">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/quotes)
      */
     var quotes: Quotes?
 
@@ -4784,7 +4784,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   43   |   69    |   9    |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/r">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/r)
      */
     var r: R?
 
@@ -4799,7 +4799,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   137   |   No    |   No   |   137   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/reading-flow">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/reading-flow)
      */
     var readingFlow: ReadingFlow?
 
@@ -4814,7 +4814,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   137   |   No    |   No   |   137   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/reading-order">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/reading-order)
      */
     var readingOrder: ReadingOrder?
 
@@ -4829,7 +4829,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   1    |    4    |   3    |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/resize">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/resize)
      */
     var resize: Resize?
 
@@ -4844,7 +4844,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-----: |
      *    |   1    |    1    |   1    |   12   |   5.5   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/right">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/right)
      */
     var right: Right?
 
@@ -4859,7 +4859,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :------: | :-----: | :-: |
      *    |   104   |   72    |   14.1   |   104   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/rotate">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/rotate)
      */
     var rotate: Rotate?
 
@@ -4874,7 +4874,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   47   |   52    |   10.1   |   16   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/row-gap">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/row-gap)
      */
     var rowGap: RowGap?
 
@@ -4889,7 +4889,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :------: | :-----: | :-: |
      *    |   128   |   38    |   18.2   |   128   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/ruby-align">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/ruby-align)
      */
     var rubyAlign: RubyAlign?
 
@@ -4909,7 +4909,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :------: | :-----: | :-: |
      *    |   151   |   No    |   18.2   |   151   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/ruby-overhang">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/ruby-overhang)
      */
     var rubyOverhang: RubyOverhang?
 
@@ -4925,7 +4925,7 @@ external interface StandardLonghandProperties {
      *    |   84    |   38    |   18.2   | 12-79 | No  |
      *    |    1′   |         |    7′    |       |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/ruby-position">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/ruby-position)
      */
     var rubyPosition: RubyPosition?
 
@@ -4940,7 +4940,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   43   |   69    |   17.4   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/rx">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/rx)
      */
     var rx: Rx?
 
@@ -4955,7 +4955,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   43   |   69    |   17.4   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/ry">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/ry)
      */
     var ry: Ry?
 
@@ -4970,7 +4970,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :------: | :-----: | :-: |
      *    |   104   |   72    |   14.1   |   104   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scale">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scale)
      */
     var scale: Scale?
 
@@ -4996,7 +4996,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   61   |   36    |   15.4   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-behavior">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-behavior)
      */
     var scrollBehavior: ScrollBehavior?
 
@@ -5009,7 +5009,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   133   |   No    |   No   |   133   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-initial-target">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-initial-target)
      */
     var scrollInitialTarget: ScrollInitialTarget?
 
@@ -5024,7 +5024,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   69   |   68    |   15   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-margin-block-end">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-margin-block-end)
      */
     var scrollMarginBlockEnd: ScrollMarginBlockEnd?
 
@@ -5039,7 +5039,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   69   |   68    |   15   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-margin-block-start">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-margin-block-start)
      */
     var scrollMarginBlockStart: ScrollMarginBlockStart?
 
@@ -5055,7 +5055,7 @@ external interface StandardLonghandProperties {
      *    |   69   |   68    |               14.1               |   79   | No  |
      *    |        |         | 11 _(scroll-snap-margin-bottom)_ |        |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-margin-bottom">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-margin-bottom)
      */
     var scrollMarginBottom: ScrollMarginBottom?
 
@@ -5070,7 +5070,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   69   |   68    |   15   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-margin-inline-end">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-margin-inline-end)
      */
     var scrollMarginInlineEnd: ScrollMarginInlineEnd?
 
@@ -5085,7 +5085,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   69   |   68    |   15   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-margin-inline-start">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-margin-inline-start)
      */
     var scrollMarginInlineStart: ScrollMarginInlineStart?
 
@@ -5101,7 +5101,7 @@ external interface StandardLonghandProperties {
      *    |   69   |   68    |              14.1              |   79   | No  |
      *    |        |         | 11 _(scroll-snap-margin-left)_ |        |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-margin-left">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-margin-left)
      */
     var scrollMarginLeft: ScrollMarginLeft?
 
@@ -5117,7 +5117,7 @@ external interface StandardLonghandProperties {
      *    |   69   |   68    |              14.1               |   79   | No  |
      *    |        |         | 11 _(scroll-snap-margin-right)_ |        |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-margin-right">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-margin-right)
      */
     var scrollMarginRight: ScrollMarginRight?
 
@@ -5133,7 +5133,7 @@ external interface StandardLonghandProperties {
      *    |   69   |   68    |             14.1              |   79   | No  |
      *    |        |         | 11 _(scroll-snap-margin-top)_ |        |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-margin-top">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-margin-top)
      */
     var scrollMarginTop: ScrollMarginTop?
 
@@ -5148,7 +5148,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   135   |   No    |   No   |   135   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-marker-group">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-marker-group)
      */
     var scrollMarkerGroup: ScrollMarkerGroup?
 
@@ -5163,7 +5163,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   69   |   68    |   15   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-padding-block-end">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-padding-block-end)
      */
     var scrollPaddingBlockEnd: ScrollPaddingBlockEnd?
 
@@ -5178,7 +5178,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   69   |   68    |   15   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-padding-block-start">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-padding-block-start)
      */
     var scrollPaddingBlockStart: ScrollPaddingBlockStart?
 
@@ -5193,7 +5193,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   69   |   68    |   14.1   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-padding-bottom">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-padding-bottom)
      */
     var scrollPaddingBottom: ScrollPaddingBottom?
 
@@ -5208,7 +5208,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   69   |   68    |   15   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-padding-inline-end">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-padding-inline-end)
      */
     var scrollPaddingInlineEnd: ScrollPaddingInlineEnd?
 
@@ -5223,7 +5223,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   69   |   68    |   15   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-padding-inline-start">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-padding-inline-start)
      */
     var scrollPaddingInlineStart: ScrollPaddingInlineStart?
 
@@ -5238,7 +5238,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   69   |   68    |   14.1   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-padding-left">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-padding-left)
      */
     var scrollPaddingLeft: ScrollPaddingLeft?
 
@@ -5253,7 +5253,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   69   |   68    |   14.1   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-padding-right">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-padding-right)
      */
     var scrollPaddingRight: ScrollPaddingRight?
 
@@ -5268,7 +5268,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   69   |   68    |   14.1   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-padding-top">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-padding-top)
      */
     var scrollPaddingTop: ScrollPaddingTop?
 
@@ -5283,7 +5283,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   69   |   68    |   11   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-snap-align">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-snap-align)
      */
     var scrollSnapAlign: ScrollSnapAlign?
 
@@ -5299,7 +5299,7 @@ external interface StandardLonghandProperties {
      *    |   69   |   68    |               14.1               |   79   | No  |
      *    |        |         | 11 _(scroll-snap-margin-bottom)_ |        |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-margin-bottom">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-margin-bottom)
      */
     var scrollSnapMarginBottom: ScrollMarginBottom?
 
@@ -5315,7 +5315,7 @@ external interface StandardLonghandProperties {
      *    |   69   |   68    |              14.1              |   79   | No  |
      *    |        |         | 11 _(scroll-snap-margin-left)_ |        |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-margin-left">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-margin-left)
      */
     var scrollSnapMarginLeft: ScrollMarginLeft?
 
@@ -5331,7 +5331,7 @@ external interface StandardLonghandProperties {
      *    |   69   |   68    |              14.1               |   79   | No  |
      *    |        |         | 11 _(scroll-snap-margin-right)_ |        |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-margin-right">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-margin-right)
      */
     var scrollSnapMarginRight: ScrollMarginRight?
 
@@ -5347,7 +5347,7 @@ external interface StandardLonghandProperties {
      *    |   69   |   68    |             14.1              |   79   | No  |
      *    |        |         | 11 _(scroll-snap-margin-top)_ |        |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-margin-top">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-margin-top)
      */
     var scrollSnapMarginTop: ScrollMarginTop?
 
@@ -5362,7 +5362,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   75   |   103   |   15   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-snap-stop">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-snap-stop)
      */
     var scrollSnapStop: ScrollSnapStop?
 
@@ -5378,7 +5378,7 @@ external interface StandardLonghandProperties {
      *    |   69   |  39-68  |   11    |   79   |       10′    |
      *    |        |         |    9′   |        |              |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-snap-type">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-snap-type)
      */
     var scrollSnapType: ScrollSnapType?
 
@@ -5393,7 +5393,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   140   |   No    |   No   |   140   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-target-group">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-target-group)
      */
     var scrollTargetGroup: ScrollTargetGroup?
 
@@ -5408,7 +5408,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   115   |   159   |   26   |   115   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-timeline-axis">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-timeline-axis)
      */
     var scrollTimelineAxis: ScrollTimelineAxis?
 
@@ -5423,7 +5423,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   115   |   159   |   26   |   115   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-timeline-name">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scroll-timeline-name)
      */
     var scrollTimelineName: ScrollTimelineName?
 
@@ -5438,7 +5438,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :------: | :-----: | :-: |
      *    |   121   |   64    |   26.2   |   121   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scrollbar-color">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scrollbar-color)
      */
     var scrollbarColor: ScrollbarColor?
 
@@ -5453,7 +5453,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   94   |   97    |   18.2   |   94   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scrollbar-gutter">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scrollbar-gutter)
      */
     var scrollbarGutter: ScrollbarGutter?
 
@@ -5468,7 +5468,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :------: | :-----: | :-: |
      *    |   121   |   64    |   18.2   |   121   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scrollbar-width">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/scrollbar-width)
      */
     var scrollbarWidth: ScrollbarWidth?
 
@@ -5483,7 +5483,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   37   |   62    |   10.1   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/shape-image-threshold">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/shape-image-threshold)
      */
     var shapeImageThreshold: ShapeImageThreshold?
 
@@ -5498,7 +5498,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   37   |   62    |   10.1   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/shape-margin">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/shape-margin)
      */
     var shapeMargin: ShapeMargin?
 
@@ -5513,7 +5513,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   37   |   62    |   10.1   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/shape-outside">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/shape-outside)
      */
     var shapeOutside: ShapeOutside?
 
@@ -5528,7 +5528,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   1    |    3    |   4    |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/shape-rendering">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/shape-rendering)
      */
     var shapeRendering: ShapeRendering?
 
@@ -5541,7 +5541,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :--: | :-: |
      *    |   No   |   No    |   11.1   |  No  | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/speak-as">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/speak-as)
      */
     var speakAs: SpeakAs?
 
@@ -5556,7 +5556,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :-----: | :-: |
      *    |   1    |    3    |   4    |   ≤15   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/stop-color">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/stop-color)
      */
     var stopColor: StopColor?
 
@@ -5571,7 +5571,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :-----: | :-: |
      *    |   1    |    3    |   4    |   ≤15   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/stop-opacity">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/stop-opacity)
      */
     var stopOpacity: StopOpacity?
 
@@ -5584,7 +5584,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :-----: | :-: |
      *    |   1    |   1.5   |   4    |   ≤15   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/stroke">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/stroke)
      */
     var stroke: Stroke?
 
@@ -5610,7 +5610,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :-----: | :-: |
      *    |   1    |   1.5   |   4    |   ≤15   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/stroke-dasharray">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/stroke-dasharray)
      */
     var strokeDasharray: StrokeDasharray?
 
@@ -5625,7 +5625,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :-----: | :-: |
      *    |   1    |   1.5   |   4    |   ≤15   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/stroke-dashoffset">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/stroke-dashoffset)
      */
     var strokeDashoffset: StrokeDashoffset?
 
@@ -5640,7 +5640,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :-----: | :-: |
      *    |   1    |   1.5   |   4    |   ≤15   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/stroke-linecap">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/stroke-linecap)
      */
     var strokeLinecap: StrokeLinecap?
 
@@ -5655,7 +5655,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :-----: | :-: |
      *    |   1    |   1.5   |   4    |   ≤15   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/stroke-linejoin">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/stroke-linejoin)
      */
     var strokeLinejoin: StrokeLinejoin?
 
@@ -5670,7 +5670,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :-----: | :-: |
      *    |   1    |   1.5   |   4    |   ≤15   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/stroke-miterlimit">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/stroke-miterlimit)
      */
     var strokeMiterlimit: StrokeMiterlimit?
 
@@ -5685,7 +5685,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :-----: | :-: |
      *    |   1    |   1.5   |   4    |   ≤15   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/stroke-opacity">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/stroke-opacity)
      */
     var strokeOpacity: StrokeOpacity?
 
@@ -5700,7 +5700,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :-----: | :-: |
      *    |   1    |   1.5   |   4    |   ≤15   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/stroke-width">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/stroke-width)
      */
     var strokeWidth: StrokeWidth?
 
@@ -5716,7 +5716,7 @@ external interface StandardLonghandProperties {
      *    |   21   |   91    |   7    |   79   | No  |
      *    |        |    4′   |        |        |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/tab-size">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/tab-size)
      */
     var tabSize: TabSize?
 
@@ -5731,7 +5731,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   14   |    1    |   1    |   12   |   5   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/table-layout">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/table-layout)
      */
     var tableLayout: TableLayout?
 
@@ -5746,7 +5746,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   3   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-align">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-align)
      */
     var textAlign: TextAlign?
 
@@ -5761,7 +5761,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-----: |
      *    |   47   |   49    |   16   |   12   |   5.5   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-align-last">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-align-last)
      */
     var textAlignLast: TextAlignLast?
 
@@ -5776,7 +5776,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :-----: | :-: |
      *    |   1    |    3    |   4    |   ≤14   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-anchor">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-anchor)
      */
     var textAnchor: TextAnchor?
 
@@ -5791,7 +5791,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :------: | :-----: | :-: |
      *    |   140   |   145   |   18.4   |   140   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-autospace">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-autospace)
      */
     var textAutospace: TextAutospace?
 
@@ -5804,7 +5804,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :------: | :-----: | :-: |
      *    |   133   |   154   |   18.2   |   133   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-box">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-box)
      */
     var textBox: TextBox?
 
@@ -5817,7 +5817,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :------: | :-----: | :-: |
      *    |   133   |   154   |   18.2   |   133   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-box-edge">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-box-edge)
      */
     var textBoxEdge: TextBoxEdge?
 
@@ -5830,7 +5830,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :------: | :-----: | :-: |
      *    |   133   |   154   |   18.2   |   133   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-box-trim">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-box-trim)
      */
     var textBoxTrim: TextBoxTrim?
 
@@ -5846,7 +5846,7 @@ external interface StandardLonghandProperties {
      *    |             48             |   48    |             15.4             |   79   |   11   _(-ms-text-combine-horizontal)_ |
      *    | 9 _(-webkit-text-combine)_ |         | 5.1 _(-webkit-text-combine)_ |        |                                        |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-combine-upright">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-combine-upright)
      */
     var textCombineUpright: TextCombineUpright?
 
@@ -5862,7 +5862,7 @@ external interface StandardLonghandProperties {
      *    |   57   |   36    |   12.1   |   79   | No  |
      *    |        |         |    8′    |        |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-decoration-color">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-decoration-color)
      */
     var textDecorationColor: TextDecorationColor?
 
@@ -5877,7 +5877,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :------: | :-----: | :-: |
      *    |   157   |   146   |   27.3   |   157   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-decoration-inset">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-decoration-inset)
      */
     var textDecorationInset: TextDecorationInset?
 
@@ -5893,7 +5893,7 @@ external interface StandardLonghandProperties {
      *    |   57   |   36    |   12.1   |   79   | No  |
      *    |        |         |    8′    |        |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-decoration-line">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-decoration-line)
      */
     var textDecorationLine: TextDecorationLine?
 
@@ -5908,7 +5908,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   64   |   70    |   15.4   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-decoration-skip-ink">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-decoration-skip-ink)
      */
     var textDecorationSkipInk: TextDecorationSkipInk?
 
@@ -5924,7 +5924,7 @@ external interface StandardLonghandProperties {
      *    |   57   |   36    |   12.1   |   79   | No  |
      *    |        |         |    8′    |        |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-decoration-style">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-decoration-style)
      */
     var textDecorationStyle: TextDecorationStyle?
 
@@ -5939,7 +5939,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   89   |   70    |   12.1   |   89   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-decoration-thickness">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-decoration-thickness)
      */
     var textDecorationThickness: TextDecorationThickness?
 
@@ -5955,7 +5955,7 @@ external interface StandardLonghandProperties {
      *    |    99    |   46    |   7    |    99    | No  |
      *    |    25′   |         |        |    79′   |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-emphasis-color">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-emphasis-color)
      */
     var textEmphasisColor: TextEmphasisColor?
 
@@ -5971,7 +5971,7 @@ external interface StandardLonghandProperties {
      *    |    99    |   46    |   7    |    99    | No  |
      *    |    25′   |         |        |    79′   |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-emphasis-position">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-emphasis-position)
      */
     var textEmphasisPosition: TextEmphasisPosition?
 
@@ -5987,7 +5987,7 @@ external interface StandardLonghandProperties {
      *    |    99    |   46    |   7    |    99    | No  |
      *    |    25′   |         |        |    79′   |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-emphasis-style">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-emphasis-style)
      */
     var textEmphasisStyle: TextEmphasisStyle?
 
@@ -6002,7 +6002,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   150   |   No    |   No   |   150   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-fit">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-fit)
      */
     var textFit: TextFit?
 
@@ -6017,7 +6017,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   3   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-indent">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-indent)
      */
     var textIndent: TextIndent?
 
@@ -6032,7 +6032,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :---: | :----: |
      *    |   145   |   55    |   No   | 12-79 |   11   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-justify">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-justify)
      */
     var textJustify: TextJustify?
 
@@ -6048,7 +6048,7 @@ external interface StandardLonghandProperties {
      *    |    48    |   41    |    14     |   79   | No  |
      *    |    12′   |         |    5.1′   |        |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-orientation">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-orientation)
      */
     var textOrientation: TextOrientation?
 
@@ -6063,7 +6063,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :-----: | :----: | :---: |
      *    |   1    |    7    |   1.3   |   12   |   6   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-overflow">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-overflow)
      */
     var textOverflow: TextOverflow?
 
@@ -6078,7 +6078,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   4    |    1    |   5    |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-rendering">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-rendering)
      */
     var textRendering: TextRendering?
 
@@ -6093,7 +6093,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :-----: | :----: | :----: |
      *    |   2    |   3.5   |   1.1   |   12   |   10   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-shadow">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-shadow)
      */
     var textShadow: TextShadow?
 
@@ -6108,7 +6108,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   54   |   No    |   No   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-size-adjust">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-size-adjust)
      */
     var textSizeAdjust: TextSizeAdjust?
 
@@ -6123,7 +6123,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   123   |   No    |   No   |   123   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-spacing-trim">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-spacing-trim)
      */
     var textSpacingTrim: TextSpacingTrim?
 
@@ -6138,7 +6138,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   4   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-transform">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-transform)
      */
     var textTransform: TextTransform?
 
@@ -6153,7 +6153,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :------: | :----: | :-: |
      *    |   87   |   70    |   12.1   |   87   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-underline-offset">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-underline-offset)
      */
     var textUnderlineOffset: TextUnderlineOffset?
 
@@ -6169,7 +6169,7 @@ external interface StandardLonghandProperties {
      *    |   33   |   74    |   12.1   |   12   |   6   |
      *    |        |         |    9′    |        |       |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-underline-position">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-underline-position)
      */
     var textUnderlinePosition: TextUnderlinePosition?
 
@@ -6184,7 +6184,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :------: | :-----: | :-: |
      *    |   130   |   124   |   17.4   |   130   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-wrap-mode">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-wrap-mode)
      */
     var textWrapMode: TextWrapMode?
 
@@ -6199,7 +6199,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :------: | :-----: | :-: |
      *    |   130   |   124   |   17.5   |   130   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-wrap-style">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/text-wrap-style)
      */
     var textWrapStyle: TextWrapStyle?
 
@@ -6214,7 +6214,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   116   |   159   |   26   |   116   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/timeline-scope">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/timeline-scope)
      */
     var timelineScope: TimelineScope?
 
@@ -6229,7 +6229,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   146   |   No    |   No   |   146   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/timeline-trigger-activation-range-end">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/timeline-trigger-activation-range-end)
      */
     var timelineTriggerActivationRangeEnd: TimelineTriggerActivationRangeEnd?
 
@@ -6244,7 +6244,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   146   |   No    |   No   |   146   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/timeline-trigger-activation-range-start">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/timeline-trigger-activation-range-start)
      */
     var timelineTriggerActivationRangeStart: TimelineTriggerActivationRangeStart?
 
@@ -6259,7 +6259,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   146   |   No    |   No   |   146   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/timeline-trigger-active-range-end">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/timeline-trigger-active-range-end)
      */
     var timelineTriggerActiveRangeEnd: TimelineTriggerActiveRangeEnd?
 
@@ -6274,7 +6274,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   146   |   No    |   No   |   146   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/timeline-trigger-active-range-start">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/timeline-trigger-active-range-start)
      */
     var timelineTriggerActiveRangeStart: TimelineTriggerActiveRangeStart?
 
@@ -6289,7 +6289,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   146   |   No    |   No   |   146   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/timeline-trigger-name">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/timeline-trigger-name)
      */
     var timelineTriggerName: TimelineTriggerName?
 
@@ -6304,7 +6304,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   146   |   No    |   No   |   146   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/timeline-trigger-source">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/timeline-trigger-source)
      */
     var timelineTriggerSource: TimelineTriggerSource?
 
@@ -6319,7 +6319,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   5   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/top">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/top)
      */
     var top: Top?
 
@@ -6335,7 +6335,7 @@ external interface StandardLonghandProperties {
      *    |   36   |   52    |   13   |   12   |    11    |
      *    |        |         |        |        |    10′   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/touch-action">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/touch-action)
      */
     var touchAction: TouchAction?
 
@@ -6351,7 +6351,7 @@ external interface StandardLonghandProperties {
      *    |   36    |    16     |     9     |   12   |   10    |
      *    |    1′   |    3.5′   |    3.1′   |        |    9′   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/transform">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/transform)
      */
     var transform: Transform?
 
@@ -6366,7 +6366,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   64   |   55    |   11   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/transform-box">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/transform-box)
      */
     var transformBox: TransformBox?
 
@@ -6382,7 +6382,7 @@ external interface StandardLonghandProperties {
      *    |   36    |    16     |    9    |   12   |   10    |
      *    |    1′   |    3.5′   |    2′   |        |    9′   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/transform-origin">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/transform-origin)
      */
     var transformOrigin: TransformOrigin?
 
@@ -6398,7 +6398,7 @@ external interface StandardLonghandProperties {
      *    |    36    |    16    |    9    |   12   | No  |
      *    |    12′   |    10′   |    4′   |        |     |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/transform-style">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/transform-style)
      */
     var transformStyle: TransformStyle?
 
@@ -6413,7 +6413,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :------: | :-----: | :-: |
      *    |   117   |   129   |   17.4   |   117   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/transition-behavior">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/transition-behavior)
      */
     var transitionBehavior: TransitionBehavior?
 
@@ -6429,7 +6429,7 @@ external interface StandardLonghandProperties {
      *    |   26    |   16    |    9    |   12   |   10   |
      *    |    1′   |         |    4′   |        |        |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/transition-delay">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/transition-delay)
      */
     var transitionDelay: TransitionDelay?
 
@@ -6445,7 +6445,7 @@ external interface StandardLonghandProperties {
      *    |   26    |   16    |     9     |   12   |   10   |
      *    |    1′   |         |    3.1′   |        |        |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/transition-duration">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/transition-duration)
      */
     var transitionDuration: TransitionDuration?
 
@@ -6461,7 +6461,7 @@ external interface StandardLonghandProperties {
      *    |   26    |   16    |     9     |   12   |   10   |
      *    |    1′   |         |    3.1′   |        |        |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/transition-property">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/transition-property)
      */
     var transitionProperty: TransitionProperty?
 
@@ -6477,7 +6477,7 @@ external interface StandardLonghandProperties {
      *    |   26    |   16    |     9     |   12   |   10   |
      *    |    1′   |         |    3.1′   |        |        |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/transition-timing-function">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/transition-timing-function)
      */
     var transitionTimingFunction: TransitionTimingFunction?
 
@@ -6492,7 +6492,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :------: | :-----: | :-: |
      *    |   104   |   72    |   14.1   |   104   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/translate">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/translate)
      */
     var translate: Translate?
 
@@ -6507,7 +6507,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   146   |   No    |   No   |   146   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/trigger-scope">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/trigger-scope)
      */
     var triggerScope: TriggerScope?
 
@@ -6522,7 +6522,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :-----: | :----: | :-----: |
      *    |   2    |    1    |   1.3   |   12   |   5.5   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/unicode-bidi">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/unicode-bidi)
      */
     var unicodeBidi: UnicodeBidi?
 
@@ -6538,7 +6538,7 @@ external interface StandardLonghandProperties {
      *    |   54    |   69    |   27.3   |    79    |       10′    |
      *    |    1′   |    1′   |    3′    |    12′   |              |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/user-select">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/user-select)
      */
     var userSelect: UserSelect?
 
@@ -6553,7 +6553,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :-----: | :----: | :-: |
      *    |   6    |   15    |   5.1   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/vector-effect">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/vector-effect)
      */
     var vectorEffect: VectorEffect?
 
@@ -6568,7 +6568,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   4   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/vertical-align">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/vertical-align)
      */
     var verticalAlign: VerticalAlign?
 
@@ -6583,7 +6583,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   115   |   159   |   26   |   115   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/view-timeline-axis">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/view-timeline-axis)
      */
     var viewTimelineAxis: ViewTimelineAxis?
 
@@ -6598,7 +6598,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   115   |   159   |   26   |   115   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/view-timeline-inset">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/view-timeline-inset)
      */
     var viewTimelineInset: ViewTimelineInset?
 
@@ -6613,7 +6613,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   115   |   159   |   26   |   115   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/view-timeline-name">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/view-timeline-name)
      */
     var viewTimelineName: ViewTimelineName?
 
@@ -6626,7 +6626,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :------: | :-----: | :-: |
      *    |   125   |   144   |   18.2   |   125   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/view-transition-class">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/view-transition-class)
      */
     var viewTransitionClass: ViewTransitionClass?
 
@@ -6641,7 +6641,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   111   |   144   |   18   |   111   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/view-transition-name">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/view-transition-name)
      */
     var viewTransitionName: ViewTransitionName?
 
@@ -6656,7 +6656,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :----: | :-----: | :-: |
      *    |   147   |   No    |   No   |   147   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/view-transition-scope">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/view-transition-scope)
      */
     var viewTransitionScope: ViewTransitionScope?
 
@@ -6671,7 +6671,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   4   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/visibility">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/visibility)
      */
     var visibility: Visibility?
 
@@ -6686,7 +6686,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-----: |
      *    |   1    |    1    |   1    |   12   |   5.5   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/white-space">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/white-space)
      */
     var whiteSpace: WhiteSpace?
 
@@ -6701,7 +6701,7 @@ external interface StandardLonghandProperties {
      *    | :-----: | :-----: | :------: | :-----: | :-: |
      *    |   114   |   124   |   17.4   |   114   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/white-space-collapse">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/white-space-collapse)
      */
     var whiteSpaceCollapse: WhiteSpaceCollapse?
 
@@ -6716,7 +6716,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :-----: | :----: | :---: |
      *    |   25   |   No    |   1.3   |   12   |   8   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/widows">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/widows)
      */
     var widows: Widows?
 
@@ -6731,7 +6731,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   4   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/width">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/width)
      */
     var width: Width?
 
@@ -6746,7 +6746,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :-----: | :----: | :-: |
      *    |   36   |   36    |   9.1   |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/will-change">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/will-change)
      */
     var willChange: WillChange?
 
@@ -6772,7 +6772,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-----: |
      *    |   1    |   15    |   3    |   12   |   5.5   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/word-break">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/word-break)
      */
     var wordBreak: WordBreak?
 
@@ -6787,7 +6787,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   6   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/word-spacing">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/word-spacing)
      */
     var wordSpacing: WordSpacing?
 
@@ -6812,7 +6812,7 @@ external interface StandardLonghandProperties {
      *    |   48    |   41    |   10.1    |   12   |   9   |
      *    |    8′   |         |    5.1′   |        |       |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/writing-mode">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/writing-mode)
      */
     var writingMode: WritingMode?
 
@@ -6827,7 +6827,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   42   |   69    |   9    |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/x">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/x)
      */
     var x: X?
 
@@ -6842,7 +6842,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :-: |
      *    |   42   |   69    |   9    |   79   | No  |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/y">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/y)
      */
     var y: Y?
 
@@ -6857,7 +6857,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :----: | :----: | :---: |
      *    |   1    |    1    |   1    |   12   |   4   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/z-index">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/z-index)
      */
     var zIndex: ZIndex?
 
@@ -6872,7 +6872,7 @@ external interface StandardLonghandProperties {
      *    | :----: | :-----: | :-----: | :----: | :-----: |
      *    |   1    |   126   |   3.1   |   12   |   5.5   |
      *
-     * @see <a href="https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/zoom">MDN</a>
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/zoom)
      */
     var zoom: Zoom?
 }

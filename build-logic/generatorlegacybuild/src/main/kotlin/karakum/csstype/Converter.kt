@@ -501,7 +501,7 @@ private fun convertNumberType(
     )
 }
 
-private val LINK_REGEX = Regex("( * @see )(.+)")
+private val LINK_REGEX = Regex("( * )@see (.+)")
 
 private val BOLD_1_REGEX = Regex("""(\|\s+)\*\*""")
 private val BOLD_2_REGEX = Regex("""\*\*(\s+\|)""")
@@ -544,7 +544,7 @@ private fun convertInterface(
         .trimIndent()
         .replace("\n * | ", "\n *    | ")
         .replace(" ", " ")
-        .replace(LINK_REGEX, """$1<a href="$2">MDN</a>""")
+        .replace(LINK_REGEX, """$1[MDN Reference]($2)""")
         .replace(BOLD_1_REGEX, "$1  ")
         .replace(BOLD_2_REGEX, "  $1")
         .replace(BOLD_3_REGEX, "  $1")
