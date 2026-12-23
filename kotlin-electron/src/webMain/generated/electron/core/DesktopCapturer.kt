@@ -16,5 +16,7 @@ external interface DesktopCapturer {
      * * Capturing the screen contents requires user consent on macOS 10.15 Catalina or
      * higher, which can detected by `systemPreferences.getMediaAccessStatus`.
      */
-    fun getSources(options: SourcesOptions): js.promise.Promise<js.array.ReadonlyArray<DesktopCapturerSource>>
+    fun getSources(
+        options: SourcesOptions,
+    ): js.promise.Promise<js.array.ReadonlyArray<DesktopCapturerSource>>
 }

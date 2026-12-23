@@ -36,7 +36,7 @@ external interface MenuItemOptions {
      *
      * - Letters `A`-`Z` (also written `KeyA`-`KeyZ`) and digits `0`-`9` (also `Digit0`-`Digit9`).
      * - Punctuation, either as the character or by name: `` ` ``/`Backquote`, `\`/`Backslash`,
-     *   `[`/`BracketLeft`, `]`/`BracketRight`, `,`/`Comma`, `=`/`Equal`, `-`/`Minus`,
+     *   `[`/`BracketLeft`, `]`/`BracketRight`, `, `/`Comma`, `=`/`Equal`, `-`/`Minus`,
      *   `.`/`Period`, `'`/`Quote`, `;`/`Semicolon`, `/`/`Slash`.
      * - `Backspace`, `CapsLock`, `Enter`, `Space`, `Tab`, `Delete`, `End`, `Home`,
      *   `Insert`, `PageDown`, `PageUp`, `PrintScreen`, `ScrollLock`, `NumLock`,

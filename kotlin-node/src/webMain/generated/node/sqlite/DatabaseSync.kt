@@ -150,9 +150,7 @@ external class DatabaseSync : js.disposable.Disposable {
      * clear the current authorizer.
      */
     fun setAuthorizer(
-        callback: (
-            (actionCode: Number, arg1: String?, arg2: String?, dbName: String?, triggerOrView: String?) -> Double
-        )?,
+        callback: ((actionCode: Number, arg1: String?, arg2: String?, dbName: String?, triggerOrView: String?) -> Double)?,
     )
 
     /**

@@ -384,7 +384,9 @@ external class Session : NodeEventEmitter {
      *
      * > **NOTE:** The result of this procedure is cached by the network service.
      */
-    fun setCertificateVerifyProc(proc: ((request: Request, callback: (verificationResult: Double) -> Unit) -> Unit)?)
+    fun setCertificateVerifyProc(
+        proc: ((request: Request, callback: (verificationResult: Double) -> Unit) -> Unit)?,
+    )
 
     /**
      * Sets the directory to store the generated JS code cache for this session. The
@@ -687,15 +689,16 @@ external class Session : NodeEventEmitter {
     val preconnectEvent: node.events.EventInstance<js.array.Tuple4<Event<*>, String, Boolean, WebFrameMain?>>
 
     @web.events.JsEvent("select-hid-device")
-    val selectHidDeviceEvent: node.events.EventInstance<
-            js.array.Tuple3<
-                    Event<*>,
-                    SelectHidDeviceDetails,
-                        (
-                deviceId: String?, /* use undefined for default */
-            ) -> Unit,
-                    >,
-            >
+    val selectHidDeviceEvent:
+            node.events.EventInstance<
+                    js.array.Tuple3<
+                            Event<*>,
+                            SelectHidDeviceDetails,
+                                (
+                        deviceId: String?, /* use undefined for default */
+                    ) -> Unit,
+                            >,
+                    >
 
     @web.events.JsEvent("select-serial-port")
     val selectSerialPortEvent:
@@ -711,26 +714,28 @@ external class Session : NodeEventEmitter {
                     >
 
     @web.events.JsEvent("select-usb-device")
-    val selectUsbDeviceEvent: node.events.EventInstance<
-            js.array.Tuple3<
-                    Event<*>,
-                    SelectUsbDeviceDetails,
-                        (
-                deviceId: String?, /* use undefined for default */
-            ) -> Unit,
-                    >,
-            >
+    val selectUsbDeviceEvent:
+            node.events.EventInstance<
+                    js.array.Tuple3<
+                            Event<*>,
+                            SelectUsbDeviceDetails,
+                                (
+                        deviceId: String?, /* use undefined for default */
+                    ) -> Unit,
+                            >,
+                    >
 
     @web.events.JsEvent("select-webauthn-account")
-    val selectWebauthnAccountEvent: node.events.EventInstance<
-            js.array.Tuple3<
-                    Event<*>,
-                    SelectWebauthnAccountDetails,
-                        (
-                credentialId: String?, /* use undefined for default */
-            ) -> Unit,
-                    >,
-            >
+    val selectWebauthnAccountEvent:
+            node.events.EventInstance<
+                    js.array.Tuple3<
+                            Event<*>,
+                            SelectWebauthnAccountDetails,
+                                (
+                        credentialId: String?, /* use undefined for default */
+                    ) -> Unit,
+                            >,
+                    >
 
     @web.events.JsEvent("select-webauthn-authenticator")
     val selectWebauthnAuthenticatorEvent:

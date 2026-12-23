@@ -31,9 +31,8 @@ open external class Virtualizer<TScrollElement : web.events.EventTarget /* Eleme
      * `scrollOffset` alone.
      */
     val scrollAdjustments: Int
-    var shouldAdjustScrollPositionOnItemSizeChange: (
-        (item: VirtualItem, delta: Int, instance: Virtualizer<TScrollElement, TItemElement>) -> Boolean
-    )?
+    var shouldAdjustScrollPositionOnItemSizeChange:
+            ((item: VirtualItem, delta: Int, instance: Virtualizer<TScrollElement, TItemElement>) -> Boolean)?
     var elementsCache: js.collections.ReadonlyMap<Key, TItemElement>
     var range: (ItemRange)?
     var setOptions: (opts: VirtualizerOptions<TScrollElement, TItemElement>) -> Unit
@@ -47,12 +46,10 @@ open external class Virtualizer<TScrollElement : web.events.EventTarget /* Eleme
     var getVirtualItemForOffset: (offset: Int) -> VirtualItem?
     var getDistanceFromEnd: () -> Int
     var isAtEnd: (threshold: Int? /* use undefined for default */) -> Boolean
-    var getOffsetForAlignment: (
-        toOffset: Int,
-        align: ScrollAlignment,
-        itemSize: Int?, /* use undefined for default */
-    ) -> Int
-    var getOffsetForIndex: (
+    var getOffsetForAlignment:
+                (toOffset: Int, align: ScrollAlignment, itemSize: Int? /* use undefined for default */) -> Int
+    var getOffsetForIndex:
+                (
         index: Int,
         align: ScrollAlignment?, /* use undefined for default */
     ) -> js.array.Tuple2<Double, ScrollAlignment>?

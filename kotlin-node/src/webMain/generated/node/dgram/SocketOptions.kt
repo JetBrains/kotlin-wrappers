@@ -17,13 +17,14 @@ external interface SocketOptions : Abortable {
     var ipv6Only: Boolean?
     var recvBufferSize: Double?
     var sendBufferSize: Double?
-    var lookup: (
-        (
-        hostname: String,
-        options: node.dns.LookupOneOptions,
-        callback: (err: node.ErrnoException?, address: String, family: Double) -> Unit,
-    ) -> Unit
-    )?
+    var lookup:
+            (
+                (
+                hostname: String,
+                options: node.dns.LookupOneOptions,
+                callback: (err: node.ErrnoException?, address: String, family: Double) -> Unit,
+            ) -> Unit
+            )?
     var receiveBlockList: BlockList?
     var sendBlockList: BlockList?
 }

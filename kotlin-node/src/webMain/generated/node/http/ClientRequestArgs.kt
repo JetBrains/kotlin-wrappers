@@ -10,15 +10,15 @@ external interface ClientRequestArgs : LookupOptions {
     var _defaultAgent: Agent?
     var agent: Any? /* Agent | boolean | undefined */
     var auth: String?
-    var createConnection: (
-        (
-        options: ClientRequestArgs,
-        oncreate: (err: js.errors.JsError?, socket: node.stream.Duplex) -> Unit,
-    ) -> node.stream.Duplex?
-    )?
-    var defaultPort: Any?
+    var createConnection:
+            (
+                (
+                options: ClientRequestArgs,
+                oncreate: (err: js.errors.JsError?, socket: node.stream.Duplex) -> Unit,
+            ) -> node.stream.Duplex?
+            )?
+    var defaultPort: Any? /* number | string | undefined */
 
-    /* number | string | undefined */
     @Suppress("VAR_TYPE_MISMATCH_ON_OVERRIDE")
     override var family: Double?
     var headers: Any? /* OutgoingHttpHeaders | readonly string[] | undefined */

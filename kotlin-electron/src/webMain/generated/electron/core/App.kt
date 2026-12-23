@@ -205,7 +205,9 @@ external interface App : node.events.EventEmitter {
      * This method returns a promise that contains the application name, icon and path
      * of the default handler for the protocol (aka URI scheme) of a URL.
      */
-    fun getApplicationInfoForProtocol(url: String): js.promise.Promise<ApplicationInfoForProtocolReturnValue>
+    fun getApplicationInfoForProtocol(
+        url: String,
+    ): js.promise.Promise<ApplicationInfoForProtocolReturnValue>
 
     /**
      * Name of the application handling the protocol, or an empty string if there is no

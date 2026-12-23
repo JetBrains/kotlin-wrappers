@@ -117,27 +117,29 @@ open external class Server : node.net.Server {
     val newSessionEvent: node.events.EventInstance<js.array.Tuple3<NonSharedBuffer, NonSharedBuffer, () -> Unit>>
 
     @web.events.JsEvent("OCSPRequest")
-    open val OCSPRequestEvent: node.events.EventInstance<
-            js.array.Tuple3<
-                    NonSharedBuffer,
-                    NonSharedBuffer,
-                        (
-                err: js.errors.JsError?,
-                resp: node.buffer.Buffer<*>?,
-            ) -> Unit,
-                    >,
-            >
+    open val OCSPRequestEvent:
+            node.events.EventInstance<
+                    js.array.Tuple3<
+                            NonSharedBuffer,
+                            NonSharedBuffer,
+                                (
+                        err: js.errors.JsError?,
+                        resp: node.buffer.Buffer<*>?,
+                    ) -> Unit,
+                            >,
+                    >
 
     @web.events.JsEvent("resumeSession")
-    val resumeSessionEvent: node.events.EventInstance<
-            js.array.Tuple2<
-                    NonSharedBuffer,
-                        (
-                err: js.errors.JsError?,
-                sessionData: node.buffer.Buffer<*>?,
-            ) -> Unit,
-                    >,
-            >
+    val resumeSessionEvent:
+            node.events.EventInstance<
+                    js.array.Tuple2<
+                            NonSharedBuffer,
+                                (
+                        err: js.errors.JsError?,
+                        sessionData: node.buffer.Buffer<*>?,
+                    ) -> Unit,
+                            >,
+                    >
 
     @web.events.JsEvent("secureConnection")
     open val secureConnectionEvent: node.events.EventInstance<js.array.Tuple1<TLSSocket>>

@@ -13,7 +13,8 @@ import web.events.Event
 
 external interface Instance : UserEventApi {
     var config: Config
-    var dispatchEvent: (
+    var dispatchEvent:
+                (
         /* this: Instance, */
         target: Element,
         event: Event,

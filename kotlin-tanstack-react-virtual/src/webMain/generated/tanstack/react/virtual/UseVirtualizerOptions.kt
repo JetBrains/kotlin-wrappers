@@ -9,25 +9,23 @@ external interface UseVirtualizerOptions<TScrollElement : web.dom.Element, TItem
     val count: Int
     val getScrollElement: () -> TScrollElement?
     val estimateSize: (index: Int) -> Int
-    val scrollToFn: (
-        (offset: Int, options: ScrollOptions, instance: Virtualizer<TScrollElement, TItemElement>) -> Unit
-    )?
-    val observeElementRect: (
-        (instance: Virtualizer<TScrollElement, TItemElement>, cb: (rect: Rect) -> Unit) -> (() -> Unit)?
-    )?
-    val observeElementOffset: (
-        (instance: Virtualizer<TScrollElement, TItemElement>, cb: ObserveOffsetCallBack) -> (() -> Unit)?
-    )?
+    val scrollToFn:
+            ((offset: Int, options: ScrollOptions, instance: Virtualizer<TScrollElement, TItemElement>) -> Unit)?
+    val observeElementRect:
+            ((instance: Virtualizer<TScrollElement, TItemElement>, cb: (rect: Rect) -> Unit) -> (() -> Unit)?)?
+    val observeElementOffset:
+            ((instance: Virtualizer<TScrollElement, TItemElement>, cb: ObserveOffsetCallBack) -> (() -> Unit)?)?
     val debug: Boolean?
     val initialRect: Rect?
     val onChange: ((instance: Virtualizer<TScrollElement, TItemElement>, sync: Boolean) -> Unit)?
-    val measureElement: (
-        (
-        element: TItemElement,
-        entry: web.resize.ResizeObserverEntry?,
-        instance: Virtualizer<TScrollElement, TItemElement>,
-    ) -> Int
-    )?
+    val measureElement:
+            (
+                (
+                element: TItemElement,
+                entry: web.resize.ResizeObserverEntry?,
+                instance: Virtualizer<TScrollElement, TItemElement>,
+            ) -> Int
+            )?
     val overscan: Int?
     val horizontal: Boolean?
     val paddingStart: Int?

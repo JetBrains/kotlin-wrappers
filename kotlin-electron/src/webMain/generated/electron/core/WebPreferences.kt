@@ -83,7 +83,7 @@ external interface WebPreferences {
     var devTools: Boolean?
 
     /**
-     * A list of feature strings separated by `,`, like `CSSVariables,KeyboardEventKey`
+     * A list of feature strings separated by `, `, like `CSSVariables,KeyboardEventKey`
      * to disable. The full list of supported feature strings can be found in the
      * RuntimeEnabledFeatures.json5 file.
      */
@@ -107,7 +107,7 @@ external interface WebPreferences {
     var disableWakeLocks: Boolean?
 
     /**
-     * A list of feature strings separated by `,`, like `CSSVariables,KeyboardEventKey`
+     * A list of feature strings separated by `, `, like `CSSVariables,KeyboardEventKey`
      * to enable. The full list of supported feature strings can be found in the
      * RuntimeEnabledFeatures.json5 file.
      */

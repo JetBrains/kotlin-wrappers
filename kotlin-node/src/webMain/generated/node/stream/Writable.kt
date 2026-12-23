@@ -97,12 +97,13 @@ open external class Writable :
         callback: (error: js.errors.JsError? /* use undefined for default */) -> Unit,
     )
 
-    open val _writev: (
-        (
-        chunks: js.array.ReadonlyArray<WritableWritevChunksItem>,
-        callback: (error: js.errors.JsError? /* use undefined for default */) -> Unit,
-    ) -> Unit
-    )?
+    open val _writev:
+            (
+                (
+                chunks: js.array.ReadonlyArray<WritableWritevChunksItem>,
+                callback: (error: js.errors.JsError? /* use undefined for default */) -> Unit,
+            ) -> Unit
+            )?
     open val _construct: ((callback: (error: js.errors.JsError? /* use undefined for default */) -> Unit) -> Unit)?
 
     open fun _destroy(

@@ -1104,18 +1104,19 @@ external class WebContents : NodeEventEmitter {
     val blurEvent: node.events.EventInstance<js.array.Tuple>
 
     @web.events.JsEvent("certificate-error")
-    val certificateErrorEvent: node.events.EventInstance<
-            js.array.Tuple6<
-                    Event<*>,
-                    String,
-                    String,
-                    Certificate,
-                        (
-                isTrusted: Boolean,
-            ) -> Unit,
-                    Boolean,
-                    >,
-            >
+    val certificateErrorEvent:
+            node.events.EventInstance<
+                    js.array.Tuple6<
+                            Event<*>,
+                            String,
+                            String,
+                            Certificate,
+                                (
+                        isTrusted: Boolean,
+                    ) -> Unit,
+                            Boolean,
+                            >,
+                    >
 
     @web.events.JsEvent("console-message")
     val consoleMessageEvent:
@@ -1228,17 +1229,18 @@ external class WebContents : NodeEventEmitter {
     val leaveHtmlFullScreenEvent: node.events.EventInstance<js.array.Tuple>
 
     @web.events.JsEvent("login")
-    val loginEvent: node.events.EventInstance<
-            js.array.Tuple4<
-                    Event<*>,
-                    AuthenticationResponseDetails,
-                    AuthInfo,
-                        (
-                username: String?, /* use undefined for default */
-                password: String?, /* use undefined for default */
-            ) -> Unit,
-                    >,
-            >
+    val loginEvent:
+            node.events.EventInstance<
+                    js.array.Tuple4<
+                            Event<*>,
+                            AuthenticationResponseDetails,
+                            AuthInfo,
+                                (
+                        username: String?, /* use undefined for default */
+                        password: String?, /* use undefined for default */
+                    ) -> Unit,
+                            >,
+                    >
 
     @web.events.JsEvent("media-paused")
     val mediaPausedEvent: node.events.EventInstance<js.array.Tuple>

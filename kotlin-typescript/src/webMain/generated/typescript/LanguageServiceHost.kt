@@ -38,15 +38,16 @@ external interface LanguageServiceHost :
 
     @Suppress("PROPERTY_TYPE_MISMATCH_ON_OVERRIDE", "VAR_OVERRIDDEN_BY_VAL")
     override val useCaseSensitiveFileNames: (() -> Boolean)?
-    val readDirectory: (
-        (
-        path: String,
-        extensions: (js.array.ReadonlyArray<String>)?, /* use undefined for default */
-        exclude: (js.array.ReadonlyArray<String>)?, /* use undefined for default */
-        include: (js.array.ReadonlyArray<String>)?, /* use undefined for default */
-        depth: Int?, /* use undefined for default */
-    ) -> js.array.ReadonlyArray<String>
-    )?
+    val readDirectory:
+            (
+                (
+                path: String,
+                extensions: (js.array.ReadonlyArray<String>)?, /* use undefined for default */
+                exclude: (js.array.ReadonlyArray<String>)?, /* use undefined for default */
+                include: (js.array.ReadonlyArray<String>)?, /* use undefined for default */
+                depth: Int?, /* use undefined for default */
+            ) -> js.array.ReadonlyArray<String>
+            )?
     override val realpath: ((path: String) -> String)?
 
     fun readFile(
@@ -58,24 +59,26 @@ external interface LanguageServiceHost :
 
     val getTypeRootsVersion: (() -> Int)?
 
-    val getResolvedModuleWithFailedLookupLocationsFromCache: (
-        (
-        modulename: String,
-        containingFile: String,
-        resolutionMode: ResolutionMode, /* use undefined for default */
-    ) -> ResolvedModuleWithFailedLookupLocations?
-    )?
+    val getResolvedModuleWithFailedLookupLocationsFromCache:
+            (
+                (
+                modulename: String,
+                containingFile: String,
+                resolutionMode: ResolutionMode, /* use undefined for default */
+            ) -> ResolvedModuleWithFailedLookupLocations?
+            )?
 
-    val resolveModuleNameLiterals: (
-        (
-        moduleLiterals: js.array.ReadonlyArray<StringLiteralLike>,
-        containingFile: String,
-        redirectedReference: ResolvedProjectReference?,
-        options: CompilerOptions,
-        containingSourceFile: SourceFile,
-        reusedNames: (js.array.ReadonlyArray<StringLiteralLike>)?,
-    ) -> js.array.ReadonlyArray<ResolvedModuleWithFailedLookupLocations>
-    )?
+    val resolveModuleNameLiterals:
+            (
+                (
+                moduleLiterals: js.array.ReadonlyArray<StringLiteralLike>,
+                containingFile: String,
+                redirectedReference: ResolvedProjectReference?,
+                options: CompilerOptions,
+                containingSourceFile: SourceFile,
+                reusedNames: (js.array.ReadonlyArray<StringLiteralLike>)?,
+            ) -> js.array.ReadonlyArray<ResolvedModuleWithFailedLookupLocations>
+            )?
     val resolveTypeReferenceDirectiveReferences:
             (Function<Any?> /* resolveTypeReferenceDirectiveReferences?<T extends FileReference | string>(typeDirectiveReferences: readonly T[], containingFile: string, redirectedReference: ResolvedProjectReference | undefined, options: CompilerOptions, containingSourceFile: SourceFile | undefined, reusedNames: readonly T[] | undefined): readonly ResolvedTypeReferenceDirectiveWithFailedLookupLocations[]; */)?
     override val getDirectories: ((path: String) -> js.array.ReadonlyArray<String>)?

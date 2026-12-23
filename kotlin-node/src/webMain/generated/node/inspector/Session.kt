@@ -72,10 +72,7 @@ external class _Session : EventEmitter {
      */
     fun post(
         method: SessionMethod.SCHEMA_GETDOMAINS,
-        callback: (
-            err: js.errors.JsError?,
-            params: node.inspector.schema.GetDomainsReturnType,
-        ) -> Unit = definedExternally,
+        callback: (err: js.errors.JsError?, params: node.inspector.schema.GetDomainsReturnType) -> Unit = definedExternally,
     )
 
     /**
@@ -84,10 +81,7 @@ external class _Session : EventEmitter {
     fun post(
         method: SessionMethod.RUNTIME_EVALUATE,
         params: node.inspector.runtime.EvaluateParameterType = definedExternally,
-        callback: (
-            err: js.errors.JsError?,
-            params: node.inspector.runtime.EvaluateReturnType,
-        ) -> Unit = definedExternally,
+        callback: (err: js.errors.JsError?, params: node.inspector.runtime.EvaluateReturnType) -> Unit = definedExternally,
     )
 
     fun post(
@@ -258,10 +252,7 @@ external class _Session : EventEmitter {
     fun post(
         method: SessionMethod.RUNTIME_RUNSCRIPT,
         params: node.inspector.runtime.RunScriptParameterType = definedExternally,
-        callback: (
-            err: js.errors.JsError?,
-            params: node.inspector.runtime.RunScriptReturnType,
-        ) -> Unit = definedExternally,
+        callback: (err: js.errors.JsError?, params: node.inspector.runtime.RunScriptReturnType) -> Unit = definedExternally,
     )
 
     fun post(
@@ -314,10 +305,7 @@ external class _Session : EventEmitter {
      */
     fun post(
         method: SessionMethod.DEBUGGER_ENABLE,
-        callback: (
-            err: js.errors.JsError?,
-            params: node.inspector.debugger.EnableReturnType,
-        ) -> Unit = definedExternally,
+        callback: (err: js.errors.JsError?, params: node.inspector.debugger.EnableReturnType) -> Unit = definedExternally,
     )
 
     /**

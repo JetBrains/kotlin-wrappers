@@ -32,12 +32,16 @@ external interface BuilderProgram {
     /**
      * Get the diagnostics for compiler options
      */
-    fun getOptionsDiagnostics(cancellationToken: CancellationToken = definedExternally): js.array.ReadonlyArray<Diagnostic>
+    fun getOptionsDiagnostics(
+        cancellationToken: CancellationToken = definedExternally,
+    ): js.array.ReadonlyArray<Diagnostic>
 
     /**
      * Get the diagnostics that dont belong to any file
      */
-    fun getGlobalDiagnostics(cancellationToken: CancellationToken = definedExternally): js.array.ReadonlyArray<Diagnostic>
+    fun getGlobalDiagnostics(
+        cancellationToken: CancellationToken = definedExternally,
+    ): js.array.ReadonlyArray<Diagnostic>
 
     /**
      * Get the diagnostics from config file parsing

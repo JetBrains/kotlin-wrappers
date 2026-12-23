@@ -429,7 +429,7 @@ external interface WebviewTag : web.html.HTMLElement {
 
     /**
      * A `string` which is a list of strings which specifies the blink features to be
-     * disabled separated by `,`. The full list of supported feature strings can be
+     * disabled separated by `, `. The full list of supported feature strings can be
      * found in the RuntimeEnabledFeatures.json5 file.
      */
     var disableblinkfeatures: String
@@ -444,7 +444,7 @@ external interface WebviewTag : web.html.HTMLElement {
 
     /**
      * A `string` which is a list of strings which specifies the blink features to be
-     * enabled separated by `,`. The full list of supported feature strings can be
+     * enabled separated by `, `. The full list of supported feature strings can be
      * found in the RuntimeEnabledFeatures.json5 file.
      */
     var enableblinkfeatures: String

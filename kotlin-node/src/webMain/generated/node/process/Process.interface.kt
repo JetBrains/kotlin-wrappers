@@ -1569,14 +1569,15 @@ external interface Process : EventEmitter {
      * @since v0.5.9
      * @param options used to parameterize the sending of certain types of handles. `options` supports the following properties:
      */
-    val send: (
-        (
-        message: Any?,
-        sendHandle: SendHandle, /* use undefined for default */
-        options: MessageOptions?, /* use undefined for default */
-        callback: ((error: js.errors.JsError?) -> Unit)?, /* use undefined for default */
-    ) -> Boolean
-    )?
+    val send:
+            (
+                (
+                message: Any?,
+                sendHandle: SendHandle, /* use undefined for default */
+                options: MessageOptions?, /* use undefined for default */
+                callback: ((error: js.errors.JsError?) -> Unit)?, /* use undefined for default */
+            ) -> Boolean
+            )?
 
     /**
      * If the Node.js process is spawned with an IPC channel (see the `Child Process` and `Cluster` documentation), the `process.disconnect()` method will close the
@@ -1765,13 +1766,14 @@ external interface Process : EventEmitter {
      * No key or value can contain a null-byte (`\u0000`).
      * **Default:** `process.env`.
      */
-    val execve: (
-        (
-        file: String,
-        args: (js.array.ReadonlyArray<String>)?, /* use undefined for default */
-        env: ProcessEnv?, /* use undefined for default */
-    ) -> Nothing
-    )?
+    val execve:
+            (
+                (
+                file: String,
+                args: (js.array.ReadonlyArray<String>)?, /* use undefined for default */
+                env: ProcessEnv?, /* use undefined for default */
+            ) -> Nothing
+            )?
 
     fun addListener(event: Signals, listener: SignalsListener) /* this */
 

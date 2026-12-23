@@ -46,15 +46,16 @@ external interface ProgramHost<T : BuilderProgram> {
     val getDirectories: ((path: String) -> js.array.ReadonlyArray<String>)?
 
     /** If provided, used to cache and handle directory structure modifications */
-    val readDirectory: (
-        (
-        path: String,
-        extensions: (js.array.ReadonlyArray<String>)?, /* use undefined for default */
-        exclude: (js.array.ReadonlyArray<String>)?, /* use undefined for default */
-        include: (js.array.ReadonlyArray<String>)?, /* use undefined for default */
-        depth: Int?, /* use undefined for default */
-    ) -> js.array.ReadonlyArray<String>
-    )?
+    val readDirectory:
+            (
+                (
+                path: String,
+                extensions: (js.array.ReadonlyArray<String>)?, /* use undefined for default */
+                exclude: (js.array.ReadonlyArray<String>)?, /* use undefined for default */
+                include: (js.array.ReadonlyArray<String>)?, /* use undefined for default */
+                depth: Int?, /* use undefined for default */
+            ) -> js.array.ReadonlyArray<String>
+            )?
 
     /** Symbol links resolution */
     val realpath: ((path: String) -> String)?
@@ -65,16 +66,17 @@ external interface ProgramHost<T : BuilderProgram> {
     /** If provided is used to get the environment variable */
     val getEnvironmentVariable: ((name: String) -> String?)?
 
-    val resolveModuleNameLiterals: (
-        (
-        moduleLiterals: js.array.ReadonlyArray<StringLiteralLike>,
-        containingFile: String,
-        redirectedReference: ResolvedProjectReference?,
-        options: CompilerOptions,
-        containingSourceFile: SourceFile,
-        reusedNames: (js.array.ReadonlyArray<StringLiteralLike>)?,
-    ) -> js.array.ReadonlyArray<ResolvedModuleWithFailedLookupLocations>
-    )?
+    val resolveModuleNameLiterals:
+            (
+                (
+                moduleLiterals: js.array.ReadonlyArray<StringLiteralLike>,
+                containingFile: String,
+                redirectedReference: ResolvedProjectReference?,
+                options: CompilerOptions,
+                containingSourceFile: SourceFile,
+                reusedNames: (js.array.ReadonlyArray<StringLiteralLike>)?,
+            ) -> js.array.ReadonlyArray<ResolvedModuleWithFailedLookupLocations>
+            )?
     val resolveTypeReferenceDirectiveReferences:
             (Function<Any?> /* resolveTypeReferenceDirectiveReferences?<T extends FileReference | string>(typeDirectiveReferences: readonly T[], containingFile: string, redirectedReference: ResolvedProjectReference | undefined, options: CompilerOptions, containingSourceFile: SourceFile | undefined, reusedNames: readonly T[] | undefined): readonly ResolvedTypeReferenceDirectiveWithFailedLookupLocations[]; */)?
 

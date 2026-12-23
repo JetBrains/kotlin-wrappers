@@ -31,22 +31,24 @@ external interface System {
      * @pollingInterval - this parameter is used in polling-based watchers and ignored in watchers that
      * use native OS file watching
      */
-    val watchFile: (
-        (
-        path: String,
-        callback: FileWatcherCallback,
-        pollingInterval: Int?, /* use undefined for default */
-        options: WatchOptions?, /* use undefined for default */
-    ) -> FileWatcher
-    )?
-    val watchDirectory: (
-        (
-        path: String,
-        callback: DirectoryWatcherCallback,
-        recursive: Boolean?, /* use undefined for default */
-        options: WatchOptions?, /* use undefined for default */
-    ) -> FileWatcher
-    )?
+    val watchFile:
+            (
+                (
+                path: String,
+                callback: FileWatcherCallback,
+                pollingInterval: Int?, /* use undefined for default */
+                options: WatchOptions?, /* use undefined for default */
+            ) -> FileWatcher
+            )?
+    val watchDirectory:
+            (
+                (
+                path: String,
+                callback: DirectoryWatcherCallback,
+                recursive: Boolean?, /* use undefined for default */
+                options: WatchOptions?, /* use undefined for default */
+            ) -> FileWatcher
+            )?
 
     fun resolvePath(path: String): String
 

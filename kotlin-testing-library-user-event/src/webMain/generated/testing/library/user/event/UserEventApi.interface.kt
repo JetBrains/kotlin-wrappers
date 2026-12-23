@@ -33,31 +33,32 @@ external interface UserEventApi {
     var keyboard: (/* this: Instance, */ text: String) -> Promise<js.void.Void>
     var copy: (/* this: Instance, */) -> Promise<DataTransfer?>
     var cut: (/* this: Instance, */) -> Promise<DataTransfer?>
-    var paste: (
+    var paste:
+                (
         /* this: Instance, */
         clipboardData: Any?, /* string | DataTransfer | undefined */ /* use undefined for default */
     ) -> Promise<js.void.Void>
     var pointer: (/* this: Instance, */ input: PointerInput) -> Promise<js.void.Void>
     var clear: (/* this: Instance, */ element: Element) -> Promise<js.void.Void>
-    var deselectOptions: (
+    var deselectOptions:
+                (
         /* this: Instance, */
         select: Element,
         values: Any, /* string | HTMLElement | HTMLElement[] | string[] */
     ) -> Promise<js.void.Void>
-    var selectOptions: (
+    var selectOptions:
+                (
         /* this: Instance, */
         select: Element,
         values: Any, /* string | HTMLElement | HTMLElement[] | string[] */
     ) -> Promise<js.void.Void>
-    var type: (
+    var type:
+                (
         /* this: Instance, */
         element: Element,
         text: String,
         options: typeOptions?, /* use undefined for default */
     ) -> Promise<js.void.Void>
-    var upload: (
-        /* this: Instance, */
-        element: HTMLElement,
-        fileOrFiles: Any, /* File | File[] */
-    ) -> Promise<js.void.Void>
+    var upload:
+                (/* this: Instance, */ element: HTMLElement, fileOrFiles: Any /* File | File[] */) -> Promise<js.void.Void>
 }

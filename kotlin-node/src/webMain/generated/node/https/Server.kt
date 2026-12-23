@@ -61,16 +61,17 @@ external class Server<Request : IncomingMessage, Response : ServerResponse<*>> :
     override val keylogEvent: node.events.EventInstance<js.array.Tuple2<NonSharedBuffer, node.tls.TLSSocket>>
 
     @web.events.JsEvent("OCSPRequest")
-    override val OCSPRequestEvent: node.events.EventInstance<
-            js.array.Tuple3<
-                    NonSharedBuffer,
-                    NonSharedBuffer,
-                        (
-                err: js.errors.JsError?,
-                resp: node.buffer.Buffer<*>?,
-            ) -> Unit,
-                    >,
-            >
+    override val OCSPRequestEvent:
+            node.events.EventInstance<
+                    js.array.Tuple3<
+                            NonSharedBuffer,
+                            NonSharedBuffer,
+                                (
+                        err: js.errors.JsError?,
+                        resp: node.buffer.Buffer<*>?,
+                    ) -> Unit,
+                            >,
+                    >
 
     @web.events.JsEvent("secureConnection")
     override val secureConnectionEvent: node.events.EventInstance<js.array.Tuple1<node.tls.TLSSocket>>

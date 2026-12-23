@@ -16,7 +16,8 @@ external interface RenderResult<Container : Any? /* RendererableContainer | Hydr
 
     var container: Container
     var baseElement: BaseElement
-    var debug: (
+    var debug:
+                (
         baseElement:
         Any?,
         /* RendererableContainer | HydrateableContainer | Array<RendererableContainer | HydrateableContainer> | undefined */ /* use undefined for default */

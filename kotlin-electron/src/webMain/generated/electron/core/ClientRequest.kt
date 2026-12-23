@@ -168,15 +168,16 @@ external class ClientRequest : NodeEventEmitter {
     val finishEvent: node.events.EventInstance<js.array.Tuple>
 
     @web.events.JsEvent("login")
-    val loginEvent: node.events.EventInstance<
-            js.array.Tuple2<
-                    AuthInfo,
-                        (
-                username: String?, /* use undefined for default */
-                password: String?, /* use undefined for default */
-            ) -> Unit,
-                    >,
-            >
+    val loginEvent:
+            node.events.EventInstance<
+                    js.array.Tuple2<
+                            AuthInfo,
+                                (
+                        username: String?, /* use undefined for default */
+                        password: String?, /* use undefined for default */
+                    ) -> Unit,
+                            >,
+                    >
 
     @web.events.JsEvent("redirect")
     val redirectEvent:

@@ -26,7 +26,4 @@ external fun assert(value: Any?, message: String = definedExternally) /* asserts
  * @param value The input that is checked for being truthy.
  */
 @JsName("default")
-external fun assert(
-    value: Any?,
-    message: js.errors.JsError = definedExternally,
-) /* asserts value */
+external fun assert(value: Any?, message: js.errors.JsError = definedExternally) /* asserts value */

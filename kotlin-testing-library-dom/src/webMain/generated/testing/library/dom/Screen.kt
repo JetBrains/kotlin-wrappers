@@ -12,8 +12,11 @@ external interface Screen : BoundFunctions {
      * Convenience function for `pretty-dom` which also allows an array
      * of elements
      */
-    var debug: (
-        element: (Any /* Array<Element | HTMLDocument> | Element | HTMLDocument */)?, /* use undefined for default */
+    var debug:
+                (
+        element:
+        (Any /* Array<Element | HTMLDocument> | Element | HTMLDocument */)?,
+        /* use undefined for default */
         maxLength: Double?, /* use undefined for default */
         options: Any /* TODO: OptionsReceived */?, /* use undefined for default */
     ) -> Unit

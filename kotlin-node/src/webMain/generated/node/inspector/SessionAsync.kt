@@ -77,7 +77,9 @@ external class Session : EventEmitter {
      * Returns supported domains.
      */
     @JsName("post")
-    fun postAsync(method: SessionMethod.SCHEMA_GETDOMAINS): js.promise.Promise<node.inspector.schema.GetDomainsReturnType>
+    fun postAsync(
+        method: SessionMethod.SCHEMA_GETDOMAINS,
+    ): js.promise.Promise<node.inspector.schema.GetDomainsReturnType>
 
     @seskar.js.JsAsync
     suspend fun post(method: SessionMethod.SCHEMA_GETDOMAINS): node.inspector.schema.GetDomainsReturnType

@@ -3,21 +3,17 @@
 package node.http
 
 external interface OutgoingHttpHeaders : node.Dict<OutgoingHttpHeader> {
-    var accept: Any?
+    var accept: Any? /* string | string[] | undefined */
 
-    /* string | string[] | undefined */
     @JsName("accept-charset")
-    var acceptCharset: Any?
+    var acceptCharset: Any? /* string | string[] | undefined */
 
-    /* string | string[] | undefined */
     @JsName("accept-encoding")
-    var acceptEncoding: Any?
+    var acceptEncoding: Any? /* string | string[] | undefined */
 
-    /* string | string[] | undefined */
     @JsName("accept-language")
-    var acceptLanguage: Any?
+    var acceptLanguage: Any? /* string | string[] | undefined */
 
-    /* string | string[] | undefined */
     @JsName("accept-ranges")
     var acceptRanges: String?
 
@@ -53,9 +49,8 @@ external interface OutgoingHttpHeaders : node.Dict<OutgoingHttpHeader> {
 
     @JsName("cdn-cache-control")
     var cdnCacheControl: String?
-    var connection: Any?
+    var connection: Any? /* string | string[] | undefined */
 
-    /* string | string[] | undefined */
     @JsName("content-disposition")
     var contentDisposition: String?
 
@@ -66,9 +61,8 @@ external interface OutgoingHttpHeaders : node.Dict<OutgoingHttpHeader> {
     var contentLanguage: String?
 
     @JsName("content-length")
-    var contentLength: Any?
+    var contentLength: Any? /* string | number | undefined */
 
-    /* string | number | undefined */
     @JsName("content-location")
     var contentLocation: String?
 
@@ -117,13 +111,11 @@ external interface OutgoingHttpHeaders : node.Dict<OutgoingHttpHeader> {
     @JsName("max-forwards")
     var maxForwards: String?
     var origin: String?
-    var pragma: Any?
+    var pragma: Any? /* string | string[] | undefined */
 
-    /* string | string[] | undefined */
     @JsName("proxy-authenticate")
-    var proxyAuthenticate: Any?
+    var proxyAuthenticate: Any? /* string | string[] | undefined */
 
-    /* string | string[] | undefined */
     @JsName("proxy-authorization")
     var proxyAuthorization: String?
 
@@ -146,24 +138,21 @@ external interface OutgoingHttpHeaders : node.Dict<OutgoingHttpHeader> {
     var secWebsocketAccept: String?
 
     @JsName("sec-websocket-extensions")
-    var secWebsocketExtensions: Any?
+    var secWebsocketExtensions: Any? /* string | string[] | undefined */
 
-    /* string | string[] | undefined */
     @JsName("sec-websocket-key")
     var secWebsocketKey: String?
 
     @JsName("sec-websocket-protocol")
-    var secWebsocketProtocol: Any?
+    var secWebsocketProtocol: Any? /* string | string[] | undefined */
 
-    /* string | string[] | undefined */
     @JsName("sec-websocket-version")
     var secWebsocketVersion: String?
     var server: String?
 
     @JsName("set-cookie")
-    var setCookie: Any?
+    var setCookie: Any? /* string | string[] | undefined */
 
-    /* string | string[] | undefined */
     @JsName("strict-transport-security")
     var strictTransportSecurity: String?
     var te: String?
@@ -183,9 +172,8 @@ external interface OutgoingHttpHeaders : node.Dict<OutgoingHttpHeader> {
     var warning: String?
 
     @JsName("www-authenticate")
-    var wwwAuthenticate: Any?
+    var wwwAuthenticate: Any? /* string | string[] | undefined */
 
-    /* string | string[] | undefined */
     @JsName("x-content-type-options")
     var xContentTypeOptions: String?
 

@@ -59,17 +59,18 @@ external class UtilityProcess : NodeEventEmitter {
     val exitEvent: node.events.EventInstance<js.array.Tuple1<Double>>
 
     @web.events.JsEvent("login")
-    val loginEvent: node.events.EventInstance<
-            js.array.Tuple4<
-                    Event<*>,
-                    AuthenticationResponseDetails,
-                    AuthInfo,
-                        (
-                username: String?, /* use undefined for default */
-                password: String?, /* use undefined for default */
-            ) -> Unit,
-                    >,
-            >
+    val loginEvent:
+            node.events.EventInstance<
+                    js.array.Tuple4<
+                            Event<*>,
+                            AuthenticationResponseDetails,
+                            AuthInfo,
+                                (
+                        username: String?, /* use undefined for default */
+                        password: String?, /* use undefined for default */
+                    ) -> Unit,
+                            >,
+                    >
 
     @web.events.JsEvent("message")
     val messageEvent: node.events.EventInstance<js.array.Tuple1<Any?>>

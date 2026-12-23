@@ -445,7 +445,8 @@ open external class Readable :
      */
     @JsName("forEach")
     fun forEachAsync(
-        fn: (
+        fn:
+            (
             data: Any?,
             options: ArrayOptions?, /* use undefined for default */
         ) -> js.promise.PromiseResult<js.void.Void>,
@@ -454,7 +455,8 @@ open external class Readable :
 
     @seskar.js.JsAsync
     suspend fun forEach(
-        fn: (
+        fn:
+            (
             data: Any?,
             options: ArrayOptions?, /* use undefined for default */
         ) -> js.promise.PromiseResult<js.void.Void>,
