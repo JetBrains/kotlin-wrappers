@@ -9,7 +9,7 @@ actions-http-client = "^4.0.1"
 actions-io = "^3.0.2"
 actions-tool-cache = "^4.0.0"
 ajv = "^8.20.0"
-babylon-lite = "^1.48.0"
+babylonjs-lite = "^1.48.0"
 cesium-core = "^0.1.0"
 cesium-engine = "^26.4.0"
 cesium-widgets = "^16.3.0"
@@ -97,7 +97,7 @@ actions-toolCache = { group = "npm", name = "@actions/tool-cache", version.ref =
 # https://npmx.dev/package/ajv
 ajv = { group = "npm", name = "ajv", version.ref = "ajv" }
 # https://npmx.dev/package/@babylonjs/lite
-babylon-lite = { group = "npm", name = "@babylonjs/lite", version.ref = "babylon-lite" }
+babylonjs-lite = { group = "npm", name = "@babylonjs/lite", version.ref = "babylonjs-lite" }
 # https://npmx.dev/package/@cesium/core
 cesium-core = { group = "npm", name = "@cesium/core", version.ref = "cesium-core" }
 # https://npmx.dev/package/@cesium/engine

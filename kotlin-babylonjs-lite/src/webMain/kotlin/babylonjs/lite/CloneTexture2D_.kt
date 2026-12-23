@@ -1,0 +1,8 @@
+// Automatically generated - do not modify!
+
+package babylonjs.lite
+
+external interface CloneTexture2D {
+    val _texCoord: (Double /* 0 | 1 */)?
+    val _hasTx: (Double /* true */)?
+}

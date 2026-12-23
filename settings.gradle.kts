@@ -77,7 +77,7 @@ include("kotlin-actions-tool-cache")
 include("kotlin-ajv")
 
 // Kotlin/JS: Babylon Lite wrappers
-include("kotlin-babylon-lite")
+include("kotlin-babylonjs-lite")
 
 // Kotlin/JS: Browser APIs missing from the standard library
 include("kotlin-browser")

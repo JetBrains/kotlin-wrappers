@@ -1,8 +1,0 @@
-// Automatically generated - do not modify!
-
-package babylon.lite
-
-external interface BuildFgGraph {
-    val variables: (js.objects.Record<JsString, FgVariableSpec>)?
-    val defs: (js.objects.Record<JsString, FgBlockDef>)?
-}
