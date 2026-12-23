@@ -1,6 +1,8 @@
-package web.cssom
+package web.cssom.functions
 
 import js.reflect.unsafeCast
+import web.cssom.BasicShape
+import web.cssom.FillRule
 
 inline fun path(
     d: String,

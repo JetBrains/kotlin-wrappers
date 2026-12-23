@@ -1,6 +1,10 @@
-package web.cssom
+package web.cssom.functions
 
 import js.reflect.unsafeCast
+import web.cssom.BasicShape
+import web.cssom.FillRule
+import web.cssom.Length
+import web.cssom.Round
 
 inline fun polygon(
     vararg points: Pair<Length, Length>,
