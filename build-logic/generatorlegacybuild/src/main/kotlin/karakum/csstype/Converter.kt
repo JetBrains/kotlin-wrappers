@@ -117,15 +117,6 @@ internal fun convertDefinitions(
         LineWidthProperty(),
         BlendModeProperty(),
 
-        TransformFunction(),
-        mathFunctions(),
-        lengthOperators(),
-        FilterFunction(),
-        colorFunctions(),
-        referenceFunctions(),
-        AutoRepeat(),
-        gridFunctions(),
-
         ColorType(),
         AngularColorStop(),
         LinearColorStop(),
@@ -135,10 +126,17 @@ internal fun convertDefinitions(
         GeometryBox(),
         Round(),
         Slash(),
-        shapeFunctions(),
 
         PropertyName(contentMap),
-    )
+    ).plus(TransformFunction())
+        .plus(mathFunctions())
+        .plus(lengthOperators())
+        .plus(FilterFunction())
+        .plus(colorFunctions())
+        .plus(referenceFunctions())
+        .plus(AutoRepeat())
+        .plus(gridFunctions())
+        .plus(shapeFunctions())
 
     return types.asSequence()
         .plus(propertyTypes)
