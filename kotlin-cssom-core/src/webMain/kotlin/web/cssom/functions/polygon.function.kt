@@ -9,20 +9,20 @@ import web.cssom.Round
 inline fun polygon(
     vararg points: Pair<Length, Length>,
 ): BasicShape =
-    unsafeCast("polygon(${points.joinToString(",") { "${it.first} ${it.second}" }})")
+    unsafeCast("polygon(${points.toParameter()})")
 
 inline fun polygon(
     fillRule: FillRule,
     vararg points: Pair<Length, Length>,
 ): BasicShape =
-    unsafeCast("polygon($fillRule,${points.joinToString(",") { "${it.first} ${it.second}" }})")
+    unsafeCast("polygon($fillRule,${points.toParameter()})")
 
 inline fun polygon(
     round: Round,
     radius: Length,
     vararg points: Pair<Length, Length>,
 ): BasicShape =
-    unsafeCast("polygon($round $radius,${points.joinToString(",") { "${it.first} ${it.second}" }})")
+    unsafeCast("polygon($round $radius,${points.toParameter()})")
 
 inline fun polygon(
     fillRule: FillRule,
@@ -30,4 +30,8 @@ inline fun polygon(
     radius: Length,
     vararg points: Pair<Length, Length>,
 ): BasicShape =
-    unsafeCast("polygon($fillRule $round $radius,${points.joinToString(",") { "${it.first} ${it.second}" }})")
+    unsafeCast("polygon($fillRule $round $radius,${points.toParameter()})")
+
+@PublishedApi
+internal inline fun Array<out Pair<Length, Length>>.toParameter(): String =
+    joinToString(",") { [x, y] -> "$x $y" }
