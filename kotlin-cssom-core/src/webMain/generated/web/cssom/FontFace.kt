@@ -14,7 +14,7 @@ external interface FontFace {
     var fontVariationSettings: FontVariationSettings?
     var fontWeight: FontWeight?
     var lineGapOverride: LineGapOverride?
-    var sizeAdjust: String?
+    var sizeAdjust: SizeAdjust?
     var src: String?
     var unicodeRange: String?
 }

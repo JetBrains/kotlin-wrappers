@@ -133,7 +133,6 @@ internal class TypeProvider(
             "WebkitTextStrokeWidth",
                 -> defaultType.removePrefix("WebkitText")
 
-            "SizeAdjust", // Length?
             "Src",
             "UnicodeRange",
                 -> return "String"

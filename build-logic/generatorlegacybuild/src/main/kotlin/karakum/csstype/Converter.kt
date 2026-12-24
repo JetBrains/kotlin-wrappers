@@ -132,6 +132,8 @@ internal fun convertDefinitions(
         Round(),
         Slash(),
 
+        SizeAdjust(),
+
         PropertyName(contentMap),
     )
 
@@ -145,6 +147,7 @@ private fun contentMap(
 ): Map<String, String> =
     definitionsFile.readText()
         .removePrefix("export {};\n")
+        .replace("sizeAdjust?: string | undefined;", "sizeAdjust?: SizeAdjust | undefined;")
         .inlineTypes()
         .replace("SystemColor | DeprecatedSystemColor | ", "")
         // for `PointerEvents`

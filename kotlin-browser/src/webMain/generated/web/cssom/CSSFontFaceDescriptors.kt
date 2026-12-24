@@ -24,8 +24,8 @@ private constructor() :
     open var fontStyle: FontStyle
     open var fontWeight: FontWeight
     open var fontWidth: FontWidth
-    open var `size-adjust`: String
-    open var sizeAdjust: String
+    open var `size-adjust`: SizeAdjust
+    open var sizeAdjust: SizeAdjust
     open var src: String
     open var `unicode-range`: String
     open var unicodeRange: String
