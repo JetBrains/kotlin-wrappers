@@ -9,9 +9,9 @@
 
 package react
 
-import js.objects.unsafeJso
 import js.reflect.Reflect.deleteProperty
 import js.symbol.Symbol
+import react.jsx.runtime.ElementData
 import react.jsx.runtime.jsx
 
 // builder children
@@ -112,16 +112,9 @@ internal fun ChildrenBuilder.addChildNode(
 
 private fun <P : Props> ChildrenBuilder.addChildElement(
     type: ElementType<P>,
-    props: P?,
-    defaultKey: Key?,
+    data: ElementData<P>,
 ) {
-    val element = jsx(
-        type = type,
-        props = props,
-        defaultKey = defaultKey,
-    )
-
-    addChildNode(element)
+    addChildNode(jsx(type, data))
 }
 
 @PublishedApi
@@ -130,8 +123,7 @@ internal fun <P : Props> ChildrenBuilder.addChild(
 ) {
     addChildElement(
         type = type,
-        props = null,
-        defaultKey = getDefaultKey(),
+        data = ElementData(key = getDefaultKey(), jsxMode = true),
     )
 }
 
@@ -142,8 +134,8 @@ internal fun <P : Props> ChildrenBuilder.addChild(
 ) {
     addChildElement(
         type = type,
-        props = props,
-        defaultKey = getDefaultKey(),
+        // naive data
+        data = ElementData(props, getDefaultKey(), true),
     )
 }
 
@@ -152,12 +144,9 @@ internal fun <P : Props> ChildrenBuilder.addChild(
     type: ElementType<P>,
     block: P.() -> Unit,
 ) {
-    val defaultKey = getDefaultKey()
-
     addChildElement(
         type = type,
-        props = unsafeJso(block),
-        defaultKey = defaultKey,
+        data = ElementData(getDefaultKey(), block),
     )
 }
 
