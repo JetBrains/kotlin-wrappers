@@ -43,6 +43,13 @@ fun generateKotlinDeclarations(
     )
 
     writeDeclarations(
+        declarations = getFunctions(),
+        sourceDir = sourceDir,
+        pkg = "web.cssom.functions",
+        imports = CONSTANTS_IMPORTS,
+    )
+
+    writeDeclarations(
         declarations = mediaTypes(),
         sourceDir = sourceDir,
         pkg = "web.cssom.atrule",

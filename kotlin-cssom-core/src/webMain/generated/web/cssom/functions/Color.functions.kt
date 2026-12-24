@@ -1,13 +1,10 @@
 // Automatically generated - do not modify!
 
-package web.cssom
+package web.cssom.functions
 
 import js.reflect.unsafeCast
-
-inline fun Color(
-    value: String,
-): Color =
-    unsafeCast(value)
+import web.cssom.Color
+import web.cssom.Percentage
 
 inline fun rgb(
     red: Int,

@@ -43,12 +43,20 @@ private fun FilterFactory(
     FilterFactory(name, types)
 
 internal fun FilterFunction(): ConversionResult {
-    val declarations = sequenceOf(
-        """
-        sealed external interface $FILTER_FUNCTION:
-                ${PARENT_TYPES.joinToString(",\n")}
-        """.trimIndent(),
-    ) + FilterFactory.FACTORIES
+    val body = """
+    sealed external interface $FILTER_FUNCTION:
+            ${PARENT_TYPES.joinToString(",\n")}
+    """.trimIndent()
+
+    return ConversionResult(
+        name = FILTER_FUNCTION,
+        body = body,
+    )
+}
+
+
+internal fun filterFunctions(): ConversionResult {
+    val declarations = FilterFactory.FACTORIES
         .flatMap { f ->
             when (f.name) {
                 "drop-shadow" -> (2..4)
@@ -58,9 +66,10 @@ internal fun FilterFunction(): ConversionResult {
             }
         }
         .map { (name, parameters) -> function(name, FILTER_FUNCTION, parameters, " ") }
+        .joinToString("\n\n")
 
     return ConversionResult(
-        name = FILTER_FUNCTION,
-        body = declarations.joinToString("\n\n"),
+        name = "filter.functions",
+        body = declarations,
     )
 }

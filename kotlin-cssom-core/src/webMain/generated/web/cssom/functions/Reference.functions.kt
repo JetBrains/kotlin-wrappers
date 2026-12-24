@@ -1,8 +1,12 @@
 // Automatically generated - do not modify!
 
-package web.cssom
+package web.cssom.functions
 
 import js.reflect.unsafeCast
+import web.cssom.Content
+import web.cssom.Ident
+import web.cssom.PropertyName
+import web.cssom.Url
 
 inline fun attr(
     name: String,

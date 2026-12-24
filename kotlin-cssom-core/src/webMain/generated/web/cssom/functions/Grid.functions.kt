@@ -1,8 +1,12 @@
 // Automatically generated - do not modify!
 
-package web.cssom
+package web.cssom.functions
 
 import js.reflect.unsafeCast
+import web.cssom.AutoRepeat
+import web.cssom.GridAutoTracks
+import web.cssom.GridTemplateTracks
+import web.cssom.Length
 
 inline fun fitContent(
     value: Length,

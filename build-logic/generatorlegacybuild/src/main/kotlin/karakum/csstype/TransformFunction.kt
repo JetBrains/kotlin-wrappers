@@ -53,12 +53,19 @@ private class TransformFactory(
 }
 
 internal fun TransformFunction(): ConversionResult {
-    val declarations = sequenceOf(
-        """
-        sealed external interface $TRANSFORM_FUNCTION:
-                $TRANSFORM
-        """.trimIndent(),
-    ) + TransformFactory.FACTORIES
+    val body = """
+    sealed external interface $TRANSFORM_FUNCTION:
+            $TRANSFORM
+    """.trimIndent()
+
+    return ConversionResult(
+        name = TRANSFORM_FUNCTION,
+        body = body,
+    )
+}
+
+internal fun transformFunctions(): ConversionResult {
+    val declarations = TransformFactory.FACTORIES
         .map { factory ->
             function(
                 name = factory.name,
@@ -68,9 +75,10 @@ internal fun TransformFunction(): ConversionResult {
                     .toTypedArray(),
             )
         }
+        .joinToString("\n\n")
 
     return ConversionResult(
-        name = TRANSFORM_FUNCTION,
-        body = declarations.joinToString("\n\n"),
+        name = "transform.functions",
+        body = declarations,
     )
 }

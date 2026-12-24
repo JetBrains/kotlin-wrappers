@@ -17,37 +17,28 @@ private val OKLCH_PARAMETERS = arrayOf(
 )
 
 internal fun colorFunctions(): ConversionResult {
-    val declarations = sequenceOf(
-        factory(
-            COLOR,
-            COLOR, // TODO: remove
-            parameters = arrayOf(
-                "value" to STRING,
-            ),
-        ),
-    ).plus(
-        sequenceOf(3, 4)
-            .map { RGB_PARAMETERS.take(it).toTypedArray() }
-            .map { parameters ->
-                function(
-                    name = "rgb",
-                    returnType = COLOR,
-                    parameters = parameters,
-                    delimiter = " ",
-                )
-            },
-    ).plus(
-        sequenceOf(3, 4)
-            .map { OKLCH_PARAMETERS.take(it).toTypedArray() }
-            .map { parameters ->
-                function(
-                    name = "oklch",
-                    returnType = COLOR,
-                    parameters = parameters,
-                    delimiter = " ",
-                )
-            },
-    )
+    val declarations = sequenceOf(3, 4)
+        .map { RGB_PARAMETERS.take(it).toTypedArray() }
+        .map { parameters ->
+            function(
+                name = "rgb",
+                returnType = COLOR,
+                parameters = parameters,
+                delimiter = " ",
+            )
+        }
+        .plus(
+            sequenceOf(3, 4)
+                .map { OKLCH_PARAMETERS.take(it).toTypedArray() }
+                .map { parameters ->
+                    function(
+                        name = "oklch",
+                        returnType = COLOR,
+                        parameters = parameters,
+                        delimiter = " ",
+                    )
+                },
+        )
 
     return ConversionResult(
         name = "Color.functions",

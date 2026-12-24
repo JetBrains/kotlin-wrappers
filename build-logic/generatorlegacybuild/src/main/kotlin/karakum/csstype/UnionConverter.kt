@@ -196,13 +196,24 @@ internal fun tryToUnion(
         )
 
     if (name == COLOR) {
+        val typeBody = sequenceOf(
+            comment + "sealed external interface $name",
+            factory(
+                name,
+                name, // TODO: remove
+                parameters = arrayOf(
+                    "value" to STRING,
+                ),
+            ),
+        ).joinToString("\n\n")
+
         val systemColors = items.toUnionValues()
             .joinToString("\n\n") { inlineConstant(it, it, name) }
 
         return listOf(
             ConversionResult(
                 name = name,
-                body = comment + "sealed external interface $name",
+                body = typeBody,
             ),
             ConversionResult(
                 name = "system.colors",
