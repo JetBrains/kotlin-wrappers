@@ -17,12 +17,11 @@ private val OKLCH_PARAMETERS = arrayOf(
 )
 
 internal fun colorFunctions(): Sequence<ConversionResult> =
-    sequenceOf(
-        ConversionResult(
-            name = "rgb.fun",
-            body = sequenceOf(3, 4)
+    sequenceOf<ConversionResult>()
+        .plus(
+            sequenceOf(3, 4)
                 .map { RGB_PARAMETERS.take(it).toTypedArray() }
-                .joinToString("\n\n") { parameters ->
+                .map { parameters ->
                     function(
                         name = "rgb",
                         returnType = COLOR,
@@ -30,12 +29,11 @@ internal fun colorFunctions(): Sequence<ConversionResult> =
                         delimiter = " ",
                     )
                 },
-        ),
-        ConversionResult(
-            name = "oklch.fun",
-            body = sequenceOf(3, 4)
+        )
+        .plus(
+            sequenceOf(3, 4)
                 .map { OKLCH_PARAMETERS.take(it).toTypedArray() }
-                .joinToString("\n\n") { parameters ->
+                .map { parameters ->
                     function(
                         name = "oklch",
                         returnType = COLOR,
@@ -43,5 +41,5 @@ internal fun colorFunctions(): Sequence<ConversionResult> =
                         delimiter = " ",
                     )
                 },
-        ),
-    )
+        )
+        .mergeFunctions()

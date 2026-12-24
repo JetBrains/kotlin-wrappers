@@ -2,18 +2,12 @@ package karakum.csstype
 
 import karakum.common.ConversionResult
 
-internal fun shapeFunctions(): ConversionResult {
-    val declarations = circleFunctions()
+internal fun shapeFunctions(): Sequence<ConversionResult> =
+    circleFunctions()
         .plus(ellipseFunctions())
         .plus(insetFunctions())
         .plus(rectFunctions())
         .plus(xywhFunctions())
-
-    return ConversionResult(
-        name = "Shape.functions",
-        body = declarations.joinToString("\n\n"),
-    )
-}
 
 private val R = "r" to SHAPE_RADIUS
 private val RX = "rx" to SHAPE_RADIUS
@@ -23,7 +17,7 @@ private val C = "c" to GEOMETRY_POSITION
 private val CX = "cx" to GEOMETRY_POSITION
 private val CY = "cy" to GEOMETRY_POSITION
 
-private fun circleFunctions(): Sequence<String> =
+private fun circleFunctions(): Sequence<ConversionResult> =
     sequenceOf(
         emptyList(),
         listOf(R),
@@ -38,8 +32,9 @@ private fun circleFunctions(): Sequence<String> =
                 delimiter = " ",
             )
         }
+        .mergeFunctions()
 
-private fun ellipseFunctions(): Sequence<String> =
+private fun ellipseFunctions(): Sequence<ConversionResult> =
     sequenceOf(
         emptyList(),
         listOf(RX, RY),
@@ -54,13 +49,14 @@ private fun ellipseFunctions(): Sequence<String> =
                 delimiter = " ",
             )
         }
+        .mergeFunctions()
 
 private val ROUND_PARAMETERS = listOf(
     "round" to ROUND,
     "borderRadius" to BORDER_RADIUS,
 )
 
-private fun insetFunctions(): Sequence<String> {
+private fun insetFunctions(): Sequence<ConversionResult> {
     val basicParameters = LAYOUT_PARAMETERS.drop(1)
         .map { it.map { it to LENGTH } }
 
@@ -79,6 +75,7 @@ private fun insetFunctions(): Sequence<String> {
                 delimiter = " ",
             )
         }
+        .mergeFunctions()
 }
 
 private val RECT_PARAMETERS = listOf(
@@ -95,16 +92,16 @@ private val XYWH_PARAMETERS = listOf(
     "height" to LENGTH,
 )
 
-private fun rectFunctions(): Sequence<String> =
+private fun rectFunctions(): Sequence<ConversionResult> =
     roundedRectFunctions("rect", RECT_PARAMETERS)
 
-private fun xywhFunctions(): Sequence<String> =
+private fun xywhFunctions(): Sequence<ConversionResult> =
     roundedRectFunctions("xywh", XYWH_PARAMETERS)
 
 private fun roundedRectFunctions(
     name: String,
     parameters: List<Pair<String, String>>,
-): Sequence<String> =
+): Sequence<ConversionResult> =
     sequenceOf(
         parameters,
         parameters + ROUND_PARAMETERS,
@@ -117,3 +114,4 @@ private fun roundedRectFunctions(
                 delimiter = " ",
             )
         }
+        .mergeFunctions()

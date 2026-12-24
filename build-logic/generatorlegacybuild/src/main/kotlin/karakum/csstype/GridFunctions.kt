@@ -13,8 +13,8 @@ internal fun AutoRepeat(): ConversionResult =
         sealedUnionBody(AUTO_REPEAT, listOf("auto-fill", "auto-fit")),
     )
 
-internal fun gridFunctions(): ConversionResult {
-    val declarations = sequenceOf(
+internal fun gridFunctions(): Sequence<ConversionResult> =
+    sequenceOf(
         function(
             name = "fit-content",
             returnType = GRID_TEMPLATE_TRACKS,
@@ -42,10 +42,4 @@ internal fun gridFunctions(): ConversionResult {
                 "value" to GRID_TEMPLATE_TRACKS,
             ),
         )
-    }
-
-    return ConversionResult(
-        name = "Grid.functions",
-        body = declarations.joinToString("\n\n"),
-    )
-}
+    }.mergeFunctions()

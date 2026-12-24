@@ -12,44 +12,43 @@ private val PARENT_TYPES = setOf(
     IMAGE,
 )
 
-internal fun Gradient(): ConversionResult {
-    val declarations = listOf(
-        "sealed external interface $GRADIENT:\n" +
+internal fun Gradient(): ConversionResult =
+    ConversionResult(
+        name = GRADIENT,
+        body = "sealed external interface $GRADIENT:\n" +
                 PARENT_TYPES.joinToString(",\n"),
-        function(
-            name = LINEAR_GRADIENT,
-            returnType = GRADIENT,
-            parameters = arrayOf(
-                "stops" to LINEAR_COLOR_STOP,
-            ),
-        ),
-        function(
-            name = LINEAR_GRADIENT,
-            returnType = GRADIENT,
-            parameters = arrayOf(
-                "angle" to ANGLE,
-                "stops" to LINEAR_COLOR_STOP,
-            ),
-        ),
-        function(
-            name = REPEATING_LINEAR_GRADIENT,
-            returnType = GRADIENT,
-            parameters = arrayOf(
-                "stops" to LINEAR_COLOR_STOP,
-            ),
-        ),
-        function(
-            name = REPEATING_LINEAR_GRADIENT,
-            returnType = GRADIENT,
-            parameters = arrayOf(
-                "angle" to ANGLE,
-                "stops" to LINEAR_COLOR_STOP,
-            ),
-        ),
     )
 
-    return ConversionResult(
-        name = GRADIENT,
-        body = declarations.joinToString("\n\n"),
-    )
-}
+internal fun gradientFunctions(): Sequence<ConversionResult> =
+    sequenceOf(
+        function(
+            name = LINEAR_GRADIENT,
+            returnType = GRADIENT,
+            parameters = arrayOf(
+                "stops" to LINEAR_COLOR_STOP,
+            ),
+        ),
+        function(
+            name = LINEAR_GRADIENT,
+            returnType = GRADIENT,
+            parameters = arrayOf(
+                "angle" to ANGLE,
+                "stops" to LINEAR_COLOR_STOP,
+            ),
+        ),
+        function(
+            name = REPEATING_LINEAR_GRADIENT,
+            returnType = GRADIENT,
+            parameters = arrayOf(
+                "stops" to LINEAR_COLOR_STOP,
+            ),
+        ),
+        function(
+            name = REPEATING_LINEAR_GRADIENT,
+            returnType = GRADIENT,
+            parameters = arrayOf(
+                "angle" to ANGLE,
+                "stops" to LINEAR_COLOR_STOP,
+            ),
+        ),
+    ).mergeFunctions()

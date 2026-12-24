@@ -2,8 +2,8 @@ package karakum.csstype
 
 import karakum.common.ConversionResult
 
-internal fun referenceFunctions(): ConversionResult {
-    val declarations = sequenceOf(
+internal fun referenceFunctions(): Sequence<ConversionResult> =
+    sequenceOf(
         function(
             name = "attr",
             returnType = "Content",
@@ -48,10 +48,4 @@ internal fun referenceFunctions(): ConversionResult {
                 "fallback" to "T",
             ),
         ),
-    )
-
-    return ConversionResult(
-        name = "Reference.functions",
-        body = declarations.joinToString("\n\n"),
-    )
-}
+    ).mergeFunctions()

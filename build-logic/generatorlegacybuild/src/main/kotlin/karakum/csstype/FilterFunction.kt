@@ -55,8 +55,9 @@ internal fun FilterFunction(): ConversionResult {
 }
 
 
-internal fun filterFunctions(): ConversionResult {
-    val declarations = FilterFactory.FACTORIES
+internal fun filterFunctions(): Sequence<ConversionResult> =
+    FilterFactory.FACTORIES
+        .asSequence()
         .flatMap { f ->
             when (f.name) {
                 "drop-shadow" -> (2..4)
@@ -66,10 +67,4 @@ internal fun filterFunctions(): ConversionResult {
             }
         }
         .map { (name, parameters) -> function(name, FILTER_FUNCTION, parameters, " ") }
-        .joinToString("\n\n")
-
-    return ConversionResult(
-        name = "filter.functions",
-        body = declarations,
-    )
-}
+        .mergeFunctions()

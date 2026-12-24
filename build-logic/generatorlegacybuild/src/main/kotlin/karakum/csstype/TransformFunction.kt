@@ -64,20 +64,16 @@ internal fun TransformFunction(): ConversionResult {
     )
 }
 
-internal fun transformFunctions(): List<ConversionResult> =
+internal fun transformFunctions(): Sequence<ConversionResult> =
     TransformFactory.FACTORIES
-        .groupBy { it.name }
-        .map { (name, factories) ->
-            ConversionResult(
-                name = "$name.fun",
-                body = factories.joinToString("\n\n") { factory ->
-                    function(
-                        name = factory.name,
-                        returnType = TRANSFORM_FUNCTION,
-                        parameters = factory.parameters
-                            .map { it.name to it.type }
-                            .toTypedArray(),
-                    )
-                },
+        .asSequence()
+        .map { factory ->
+            function(
+                name = factory.name,
+                returnType = TRANSFORM_FUNCTION,
+                parameters = factory.parameters
+                    .map { it.name to it.type }
+                    .toTypedArray(),
             )
         }
+        .mergeFunctions()

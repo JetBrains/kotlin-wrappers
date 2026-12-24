@@ -1,5 +1,6 @@
 package karakum.csstype
 
+import karakum.common.ConversionResult
 import karakum.common.kebabToCamel
 
 typealias Parameters = Array<out Pair<String, String>>
@@ -45,7 +46,7 @@ internal fun function(
     returnType: String,
     parameters: Parameters,
     delimiter: String = ",",
-): String {
+): ConversionResult {
     val typeParameters = when (returnType) {
         "T", "T?" -> "<T: JsAny>"
         else -> ""
@@ -64,10 +65,12 @@ internal fun function(
         .filterNotNull()
         .joinToString(delimiter)
 
-    return """
+    val body = """
     inline fun $typeParameters $functionName($params): $returnType =
         unsafeCast("$name($cssParams)")
     """.trimIndent()
+
+    return ConversionResult("$name.fun", body)
 }
 
 private fun parameterString(n: String): String =

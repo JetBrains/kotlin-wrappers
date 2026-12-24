@@ -2,8 +2,8 @@ package karakum.csstype
 
 import karakum.common.ConversionResult
 
-internal fun mathFunctions(): ConversionResult {
-    val declarations = sequenceOf(
+internal fun mathFunctions(): Sequence<ConversionResult> =
+    sequenceOf(
         function(
             name = "clamp",
             returnType = LENGTH,
@@ -28,9 +28,3 @@ internal fun mathFunctions(): ConversionResult {
             ),
         ),
     )
-
-    return ConversionResult(
-        name = "Math.functions",
-        body = declarations.joinToString("\n\n"),
-    )
-}
