@@ -3,7 +3,9 @@ package web.cssom
 import js.objects.Record
 import js.objects.unsafeJso
 import js.reflect.unsafeCast
+import kotlinx.js.JsPlainObject
 
+@JsPlainObject
 external interface Rules<T : JsAny>
 
 inline operator fun <T : JsAny> Rules<T>.set(

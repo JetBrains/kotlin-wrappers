@@ -2,6 +2,9 @@
 
 package web.cssom
 
+import kotlinx.js.JsPlainObject
+
+@JsPlainObject
 external interface StandardShorthandProperties {
     /**
      * This feature is well established and works across many devices and browser versions. It’s been available across browsers since January 2020.

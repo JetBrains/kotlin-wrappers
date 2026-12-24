@@ -2,6 +2,9 @@
 
 package web.cssom
 
+import kotlinx.js.JsPlainObject
+
+@JsPlainObject
 external interface Property {
     var inherits: Inherits?
     var initialValue: String?

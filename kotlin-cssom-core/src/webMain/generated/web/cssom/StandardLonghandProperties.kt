@@ -2,6 +2,9 @@
 
 package web.cssom
 
+import kotlinx.js.JsPlainObject
+
+@JsPlainObject
 external interface StandardLonghandProperties {
     /**
      * This feature is not Baseline because it does not work in some of the most widely-used browsers.

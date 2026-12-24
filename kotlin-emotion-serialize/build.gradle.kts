@@ -6,6 +6,8 @@ kotlin {
     sourceSets.webMain.dependencies {
         api(projects.kotlinCssomCore)
 
+        implementation(projects.kotlinJsPlainObject)
+
         npm(jspkg.emotion.serialize)
     }
 }

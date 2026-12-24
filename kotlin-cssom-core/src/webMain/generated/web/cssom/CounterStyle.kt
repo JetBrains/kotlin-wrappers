@@ -2,6 +2,9 @@
 
 package web.cssom
 
+import kotlinx.js.JsPlainObject
+
+@JsPlainObject
 external interface CounterStyle {
     var additiveSymbols: String?
     var fallback: String?

@@ -14,6 +14,7 @@ import web.cssom.SizeQuery
 private val COMMON_IMPORTS = """
 import js.reflect.unsafeCast
 import js.union.JsUnion
+import kotlinx.js.JsPlainObject
 import web.cssom.Color
 import web.cssom.Globals
 import web.cssom.LengthType

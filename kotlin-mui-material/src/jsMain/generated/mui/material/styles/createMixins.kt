@@ -7,11 +7,13 @@ package mui.material.styles
 import kotlinx.js.JsPlainObject
 import mui.system.Breakpoints
 
+@JsPlainObject
 external interface BaseCSSProperties : react.CSSProperties {
     @JsName("@font-face")
     var fontFace: Any? /* Fontface | Fontface[] */
 }
 
+@JsPlainObject
 external interface CSSProperties : BaseCSSProperties {
 // Allow pseudo selectors and media queries
 // `unknown` is used since TS does not allow assigning an interface without

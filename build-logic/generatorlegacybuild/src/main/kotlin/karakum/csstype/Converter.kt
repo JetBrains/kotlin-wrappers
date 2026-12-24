@@ -523,7 +523,7 @@ private fun convertInterface(
 
     if (extends.isNotEmpty()) {
         val annotations = when (name) {
-            "StandardProperties" -> "@CssDsl\n"
+            "StandardProperties" -> "@CssDsl\n@JsPlainObject\n"
             else -> ""
         }
 
@@ -574,7 +574,7 @@ private fun convertInterface(
         .joinToString("\n")
         .replaceIndent("    ")
 
-    return ConversionResult(name, "external interface $declaration{\n$body\n}")
+    return ConversionResult(name, "@JsPlainObject\nexternal interface $declaration{\n$body\n}")
 }
 
 private fun getAdditionalPropertyNames(

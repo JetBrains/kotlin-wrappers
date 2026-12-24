@@ -2,6 +2,9 @@
 
 package web.cssom
 
+import kotlinx.js.JsPlainObject
+
+@JsPlainObject
 external interface FontFace {
     var MozFontFeatureSettings: FontFeatureSettings?
     var ascentOverride: AscentOverride?
