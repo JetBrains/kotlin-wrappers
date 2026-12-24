@@ -7,7 +7,5 @@ kotlin {
         api(projects.kotlinJs)
 
         implementation(projects.kotlinJsPlainObject)
-
-        npmDev(jspkg.csstype)
     }
 }

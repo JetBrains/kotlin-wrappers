@@ -8,8 +8,6 @@ kotlin {
         api(projects.kotlinWeb)
 
         implementation(libs.coroutines.core)
-
-        npmDev(jspkg.types.node)
     }
 
     sourceSets.webTest.dependencies {

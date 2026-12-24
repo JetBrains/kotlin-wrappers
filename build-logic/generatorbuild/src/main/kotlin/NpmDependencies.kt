@@ -13,13 +13,3 @@ fun KotlinDependencyHandler.npm(
         version = dependency.version!!,
     )
 }
-
-fun KotlinDependencyHandler.npmDev(
-    dependencyNotation: Provider<MinimalExternalModuleDependency>,
-) {
-    val dependency = dependencyNotation.get()
-    npmDev(
-        name = dependency.name,
-        version = dependency.version!!,
-    )
-}
