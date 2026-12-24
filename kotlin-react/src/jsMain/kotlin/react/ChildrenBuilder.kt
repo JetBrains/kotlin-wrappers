@@ -63,13 +63,6 @@ sealed external interface ChildrenBuilder {
         addChildNode(ReactNode(this))
     }
 
-    inline fun <P : Props> child(
-        type: ElementType<P>,
-        props: P,
-    ) {
-        addChild(type, props)
-    }
-
     @ElementBuilder
     inline operator fun <P : Props> ElementType<P>.invoke() {
         addChild(this)
@@ -124,18 +117,6 @@ internal fun <P : Props> ChildrenBuilder.addChild(
     addChildElement(
         type = type,
         data = ElementData(key = getDefaultKey(), jsxMode = true),
-    )
-}
-
-@PublishedApi
-internal fun <P : Props> ChildrenBuilder.addChild(
-    type: ElementType<P>,
-    props: P,
-) {
-    addChildElement(
-        type = type,
-        // naive data
-        data = ElementData(props, getDefaultKey(), true),
     )
 }
 
