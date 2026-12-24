@@ -7,20 +7,32 @@ import web.cssom.BasicShape
 import web.cssom.GeometryPosition
 import web.cssom.ShapeRadius
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/basic-shape/circle)
+ */
 inline fun circle(): BasicShape =
     unsafeCast("circle()")
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/basic-shape/circle)
+ */
 inline fun circle(
     r: ShapeRadius,
 ): BasicShape =
     unsafeCast("circle($r)")
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/basic-shape/circle)
+ */
 inline fun circle(
     r: ShapeRadius,
     c: GeometryPosition,
 ): BasicShape =
     unsafeCast("circle($r at $c)")
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/basic-shape/circle)
+ */
 inline fun circle(
     r: ShapeRadius,
     cx: GeometryPosition,

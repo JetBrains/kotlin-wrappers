@@ -8,12 +8,18 @@ import web.cssom.BorderRadius
 import web.cssom.Length
 import web.cssom.Round
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/basic-shape/inset)
+ */
 inline fun inset(
     vertical: Length,
     horizontal: Length,
 ): BasicShape =
     unsafeCast("inset($vertical $horizontal)")
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/basic-shape/inset)
+ */
 inline fun inset(
     top: Length,
     horizontal: Length,
@@ -21,6 +27,9 @@ inline fun inset(
 ): BasicShape =
     unsafeCast("inset($top $horizontal $bottom)")
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/basic-shape/inset)
+ */
 inline fun inset(
     top: Length,
     right: Length,
@@ -29,6 +38,9 @@ inline fun inset(
 ): BasicShape =
     unsafeCast("inset($top $right $bottom $left)")
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/basic-shape/inset)
+ */
 inline fun inset(
     value: Length,
     round: Round,
@@ -36,6 +48,9 @@ inline fun inset(
 ): BasicShape =
     unsafeCast("inset($value $round $borderRadius)")
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/basic-shape/inset)
+ */
 inline fun inset(
     vertical: Length,
     horizontal: Length,
@@ -44,6 +59,9 @@ inline fun inset(
 ): BasicShape =
     unsafeCast("inset($vertical $horizontal $round $borderRadius)")
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/basic-shape/inset)
+ */
 inline fun inset(
     top: Length,
     horizontal: Length,
@@ -53,6 +71,9 @@ inline fun inset(
 ): BasicShape =
     unsafeCast("inset($top $horizontal $bottom $round $borderRadius)")
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/basic-shape/inset)
+ */
 inline fun inset(
     top: Length,
     right: Length,

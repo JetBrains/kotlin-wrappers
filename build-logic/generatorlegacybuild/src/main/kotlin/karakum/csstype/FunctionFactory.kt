@@ -43,6 +43,7 @@ internal fun factory(
 
 internal fun function(
     name: String,
+    kdocGroup: String,
     returnType: String,
     parameters: Parameters,
     delimiter: String = ",",
@@ -65,7 +66,15 @@ internal fun function(
         .filterNotNull()
         .joinToString(delimiter)
 
+    val docId = when (kdocGroup) {
+        "" -> name
+        "<suffix>" -> "${name}_function"
+        else -> "$kdocGroup/$name"
+    }
     val body = """
+    /**
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/$docId)
+     */
     inline fun $typeParameters $functionName($params): $returnType =
         unsafeCast("$name($cssParams)")
     """.trimIndent()

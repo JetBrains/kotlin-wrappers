@@ -8,6 +8,9 @@ import web.cssom.BorderRadius
 import web.cssom.Length
 import web.cssom.Round
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/basic-shape/xywh)
+ */
 inline fun xywh(
     x: Length,
     y: Length,
@@ -16,6 +19,9 @@ inline fun xywh(
 ): BasicShape =
     unsafeCast("xywh($x $y $width $height)")
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/basic-shape/xywh)
+ */
 inline fun xywh(
     x: Length,
     y: Length,

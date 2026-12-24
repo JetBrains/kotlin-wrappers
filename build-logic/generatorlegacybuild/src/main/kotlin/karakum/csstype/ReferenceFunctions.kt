@@ -6,6 +6,7 @@ internal fun referenceFunctions(): Sequence<ConversionResult> =
     sequenceOf(
         function(
             name = "attr",
+            kdocGroup = "",
             returnType = "Content",
             parameters = arrayOf(
                 "name" to "String",
@@ -13,6 +14,7 @@ internal fun referenceFunctions(): Sequence<ConversionResult> =
         ),
         function(
             name = "env",
+            kdocGroup = "",
             returnType = "T",
             parameters = arrayOf(
                 "id" to IDENT,
@@ -20,6 +22,7 @@ internal fun referenceFunctions(): Sequence<ConversionResult> =
         ),
         function(
             name = "env",
+            kdocGroup = "",
             returnType = "T",
             parameters = arrayOf(
                 "id" to IDENT,
@@ -28,6 +31,7 @@ internal fun referenceFunctions(): Sequence<ConversionResult> =
         ),
         function(
             name = "url",
+            kdocGroup = "",
             returnType = URL,
             parameters = arrayOf(
                 "value" to "String",
@@ -35,6 +39,7 @@ internal fun referenceFunctions(): Sequence<ConversionResult> =
         ),
         function(
             name = "var",
+            kdocGroup = "",
             returnType = "T",
             parameters = arrayOf(
                 "name" to "$PROPERTY_NAME<T>",
@@ -42,6 +47,7 @@ internal fun referenceFunctions(): Sequence<ConversionResult> =
         ),
         function(
             name = "var",
+            kdocGroup = "",
             returnType = "T",
             parameters = arrayOf(
                 "name" to "$PROPERTY_NAME<T>",

@@ -7,15 +7,24 @@ import web.cssom.BasicShape
 import web.cssom.GeometryPosition
 import web.cssom.ShapeRadius
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/basic-shape/ellipse)
+ */
 inline fun ellipse(): BasicShape =
     unsafeCast("ellipse()")
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/basic-shape/ellipse)
+ */
 inline fun ellipse(
     rx: ShapeRadius,
     ry: ShapeRadius,
 ): BasicShape =
     unsafeCast("ellipse($rx $ry)")
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/basic-shape/ellipse)
+ */
 inline fun ellipse(
     rx: ShapeRadius,
     ry: ShapeRadius,
@@ -23,6 +32,9 @@ inline fun ellipse(
 ): BasicShape =
     unsafeCast("ellipse($rx $ry at $c)")
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/basic-shape/ellipse)
+ */
 inline fun ellipse(
     rx: ShapeRadius,
     ry: ShapeRadius,

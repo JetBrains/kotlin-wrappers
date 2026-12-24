@@ -6,6 +6,7 @@ internal fun mathFunctions(): Sequence<ConversionResult> =
     sequenceOf(
         function(
             name = "clamp",
+            kdocGroup = "",
             returnType = LENGTH,
             parameters = arrayOf(
                 "min" to LENGTH,
@@ -15,6 +16,7 @@ internal fun mathFunctions(): Sequence<ConversionResult> =
         ),
         function(
             name = "max",
+            kdocGroup = "",
             returnType = LENGTH,
             parameters = arrayOf(
                 "values" to LENGTH,
@@ -22,6 +24,7 @@ internal fun mathFunctions(): Sequence<ConversionResult> =
         ),
         function(
             name = "min",
+            kdocGroup = "",
             returnType = LENGTH,
             parameters = arrayOf(
                 "values" to LENGTH,

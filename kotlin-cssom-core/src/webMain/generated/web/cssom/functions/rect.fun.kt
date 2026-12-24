@@ -8,6 +8,9 @@ import web.cssom.BasicShape
 import web.cssom.BorderRadius
 import web.cssom.Round
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/basic-shape/rect)
+ */
 inline fun rect(
     top: AutoLength,
     right: AutoLength,
@@ -16,6 +19,9 @@ inline fun rect(
 ): BasicShape =
     unsafeCast("rect($top $right $bottom $left)")
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/basic-shape/rect)
+ */
 inline fun rect(
     top: AutoLength,
     right: AutoLength,

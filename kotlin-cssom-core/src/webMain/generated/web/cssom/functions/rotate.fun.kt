@@ -6,6 +6,9 @@ import js.reflect.unsafeCast
 import web.cssom.Angle
 import web.cssom.TransformFunction
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/transform-function/rotate)
+ */
 inline fun rotate(
     a: Angle,
 ): TransformFunction =

@@ -17,6 +17,7 @@ internal fun gridFunctions(): Sequence<ConversionResult> =
     sequenceOf(
         function(
             name = "fit-content",
+            kdocGroup = "<suffix>",
             returnType = GRID_TEMPLATE_TRACKS,
             parameters = arrayOf(
                 "value" to LENGTH,
@@ -24,6 +25,7 @@ internal fun gridFunctions(): Sequence<ConversionResult> =
         ),
         function(
             name = "minmax",
+            kdocGroup = "",
             returnType = GRID_AUTO_TRACKS,
             parameters = arrayOf(
                 "min" to GRID_AUTO_TRACKS,
@@ -36,6 +38,7 @@ internal fun gridFunctions(): Sequence<ConversionResult> =
     ).map { firstParameter ->
         function(
             name = "repeat",
+            kdocGroup = "",
             returnType = GRID_TEMPLATE_TRACKS,
             parameters = arrayOf(
                 firstParameter,

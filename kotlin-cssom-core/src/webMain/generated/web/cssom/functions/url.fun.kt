@@ -5,6 +5,9 @@ package web.cssom.functions
 import js.reflect.unsafeCast
 import web.cssom.Url
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/url)
+ */
 inline fun url(
     value: String,
 ): Url =

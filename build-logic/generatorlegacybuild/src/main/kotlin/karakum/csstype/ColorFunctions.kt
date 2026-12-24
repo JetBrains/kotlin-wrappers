@@ -24,6 +24,7 @@ internal fun colorFunctions(): Sequence<ConversionResult> =
                 .map { parameters ->
                     function(
                         name = "rgb",
+                        kdocGroup = "color_value",
                         returnType = COLOR,
                         parameters = parameters,
                         delimiter = " ",
@@ -36,6 +37,7 @@ internal fun colorFunctions(): Sequence<ConversionResult> =
                 .map { parameters ->
                     function(
                         name = "oklch",
+                        kdocGroup = "color_value",
                         returnType = COLOR,
                         parameters = parameters,
                         delimiter = " ",

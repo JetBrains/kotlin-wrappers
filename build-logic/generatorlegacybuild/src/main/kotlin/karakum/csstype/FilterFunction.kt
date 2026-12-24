@@ -66,5 +66,13 @@ internal fun filterFunctions(): Sequence<ConversionResult> =
                 else -> f.types.map { f.name to arrayOf("value" to it) }
             }
         }
-        .map { (name, parameters) -> function(name, FILTER_FUNCTION, parameters, " ") }
+        .map { (name, parameters) ->
+            function(
+                name = name,
+                kdocGroup = "filter-function",
+                returnType = FILTER_FUNCTION,
+                parameters = parameters,
+                delimiter = " ",
+            )
+        }
         .mergeFunctions()

@@ -23,6 +23,7 @@ internal fun gradientFunctions(): Sequence<ConversionResult> =
     sequenceOf(
         function(
             name = LINEAR_GRADIENT,
+            kdocGroup = "gradient",
             returnType = GRADIENT,
             parameters = arrayOf(
                 "stops" to LINEAR_COLOR_STOP,
@@ -30,6 +31,7 @@ internal fun gradientFunctions(): Sequence<ConversionResult> =
         ),
         function(
             name = LINEAR_GRADIENT,
+            kdocGroup = "gradient",
             returnType = GRADIENT,
             parameters = arrayOf(
                 "angle" to ANGLE,
@@ -38,6 +40,7 @@ internal fun gradientFunctions(): Sequence<ConversionResult> =
         ),
         function(
             name = REPEATING_LINEAR_GRADIENT,
+            kdocGroup = "gradient",
             returnType = GRADIENT,
             parameters = arrayOf(
                 "stops" to LINEAR_COLOR_STOP,
@@ -45,6 +48,7 @@ internal fun gradientFunctions(): Sequence<ConversionResult> =
         ),
         function(
             name = REPEATING_LINEAR_GRADIENT,
+            kdocGroup = "gradient",
             returnType = GRADIENT,
             parameters = arrayOf(
                 "angle" to ANGLE,

@@ -6,6 +6,9 @@ import js.reflect.unsafeCast
 import web.cssom.Length
 import web.cssom.TransformFunction
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/transform-function/translate3d)
+ */
 inline fun translate3d(
     tx: Length,
     ty: Length,

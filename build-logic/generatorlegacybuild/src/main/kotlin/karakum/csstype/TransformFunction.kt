@@ -70,6 +70,7 @@ internal fun transformFunctions(): Sequence<ConversionResult> =
         .map { factory ->
             function(
                 name = factory.name,
+                kdocGroup = "transform-function",
                 returnType = TRANSFORM_FUNCTION,
                 parameters = factory.parameters
                     .map { it.name to it.type }

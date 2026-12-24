@@ -6,6 +6,9 @@ import js.reflect.unsafeCast
 import web.cssom.Color
 import web.cssom.Percentage
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/color_value/oklch)
+ */
 inline fun oklch(
     l: Percentage,
     c: Double,
@@ -13,6 +16,9 @@ inline fun oklch(
 ): Color =
     unsafeCast("oklch($l $c $h)")
 
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/color_value/oklch)
+ */
 inline fun oklch(
     l: Percentage,
     c: Double,

@@ -27,6 +27,7 @@ private fun circleFunctions(): Sequence<ConversionResult> =
         .map { parameters ->
             function(
                 name = "circle",
+                kdocGroup = "basic-shape",
                 returnType = BASIC_SHAPE,
                 parameters = parameters,
                 delimiter = " ",
@@ -44,6 +45,7 @@ private fun ellipseFunctions(): Sequence<ConversionResult> =
         .map { parameters ->
             function(
                 name = "ellipse",
+                kdocGroup = "basic-shape",
                 returnType = BASIC_SHAPE,
                 parameters = parameters,
                 delimiter = " ",
@@ -70,6 +72,7 @@ private fun insetFunctions(): Sequence<ConversionResult> {
         .map { parameters ->
             function(
                 name = "inset",
+                kdocGroup = "basic-shape",
                 returnType = BASIC_SHAPE,
                 parameters = parameters,
                 delimiter = " ",
@@ -109,6 +112,7 @@ private fun roundedRectFunctions(
         .map { parameters ->
             function(
                 name = name,
+                kdocGroup = "basic-shape",
                 returnType = BASIC_SHAPE,
                 parameters = parameters,
                 delimiter = " ",
