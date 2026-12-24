@@ -1,6 +1,5 @@
 package react.jsx.runtime
 
-import js.internal.InternalApi
 import js.objects.Object
 import js.objects.unsafeJso
 import js.reflect.Reflect.deleteProperty
@@ -10,8 +9,8 @@ import react.jsx.runtime.raw.jsxRaw
 import react.jsx.runtime.raw.jsxsRaw
 import web.errors.reportError
 
-@InternalApi
-fun <P : Props> jsx(
+@PublishedApi
+internal fun <P : Props> jsx(
     type: ElementType<P>,
 ): ReactElement<P> =
     jsxRaw(
@@ -19,8 +18,7 @@ fun <P : Props> jsx(
         props = unsafeJso(),
     )
 
-@InternalApi
-fun <P : Props> jsx(
+internal fun <P : Props> jsx(
     type: ElementType<P>,
     props: P,
 ): ReactElement<P> =
@@ -30,8 +28,7 @@ fun <P : Props> jsx(
         defaultKey = null,
     )
 
-@InternalApi
-fun <P : Props> jsx(
+internal fun <P : Props> jsx(
     type: ElementType<P>,
     props: P?,
     defaultKey: Key?,
