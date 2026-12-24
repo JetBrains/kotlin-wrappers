@@ -2,9 +2,24 @@ package web.cssom
 
 import js.objects.Record
 import js.objects.unsafeJso
+import js.reflect.unsafeCast
 
-external interface Rules<T : JsAny> :
-    Record<Selector, JsAny>
+external interface Rules<T : JsAny>
+
+inline operator fun <T : JsAny> Rules<T>.set(
+    key: Selector,
+    value: T,
+) {
+    unsafeSet(key, value)
+}
+
+@PublishedApi
+internal inline fun <T : JsAny> Rules<T>.unsafeSet(
+    key: Selector,
+    value: JsAny,
+) {
+    unsafeCast<Record<Selector, JsAny>>(this)[key] = value
+}
 
 inline fun <T : JsAny> Rules(
     block: Rules<T>.() -> Unit,
@@ -32,7 +47,7 @@ context(rules: Rules<*>)
 inline fun `@font-face`(
     block: FontFace.() -> Unit,
 ) {
-    rules[Selector("@font-face")] = unsafeJso(block)
+    rules.unsafeSet(Selector("@font-face"), unsafeJso(block))
 }
 
 context(rules: Rules<T>)
@@ -47,7 +62,7 @@ context(rules: Rules<T>)
 inline fun <T : JsAny> `@view-transition`(
     block: ViewTransition.() -> Unit,
 ) {
-    rules[Selector("@view-transition")] = unsafeJso(block)
+    rules.unsafeSet(Selector("@view-transition"), unsafeJso(block))
 }
 
 context(rules: Rules<T>)
