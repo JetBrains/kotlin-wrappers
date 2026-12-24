@@ -18,10 +18,8 @@ private val DEFAULT_IMPORTS = listOf(
     "js.reflect.unsafeCast",
     "js.reflect.unsafeSpecialCast",
     "js.symbol.Symbol",
+    "js.union.JsUnion",
     "js.void.Void",
-
-    "seskar.js.JsRawValue",
-    "seskar.js.JsValue",
 
     "tanstack.table.core.VisibilityColumn as ColumnVisibilityColumn",
 

@@ -2,14 +2,15 @@
 
 package tanstack.table.core
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface ColumnResizeDirection {
-    companion object {
-        @JsValue("ltr")
-        val ltr: ColumnResizeDirection
+@JsUnion
+sealed /* union */
+external interface ColumnResizeDirection
 
-        @JsValue("rtl")
-        val rtl: ColumnResizeDirection
-    }
-}
+inline val ColumnResizeDirection.Companion.ltr: ColumnResizeDirection
+    get() = unsafeCast("ltr")
+
+inline val ColumnResizeDirection.Companion.rtl: ColumnResizeDirection
+    get() = unsafeCast("rtl")

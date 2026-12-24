@@ -2,17 +2,18 @@
 
 package tanstack.table.core
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface GroupingColumnMode {
-    companion object {
-        @JsValue("false")
-        val `false`: GroupingColumnMode
+@JsUnion
+sealed /* union */
+external interface GroupingColumnMode
 
-        @JsValue("reorder")
-        val reorder: GroupingColumnMode
+inline val GroupingColumnMode.Companion.`false`: GroupingColumnMode
+    get() = unsafeCast("false")
 
-        @JsValue("remove")
-        val remove: GroupingColumnMode
-    }
-}
+inline val GroupingColumnMode.Companion.reorder: GroupingColumnMode
+    get() = unsafeCast("reorder")
+
+inline val GroupingColumnMode.Companion.remove: GroupingColumnMode
+    get() = unsafeCast("remove")

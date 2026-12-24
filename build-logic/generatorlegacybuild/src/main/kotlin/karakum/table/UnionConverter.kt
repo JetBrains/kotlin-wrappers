@@ -1,7 +1,7 @@
 package karakum.table
 
+import karakum.common.CommonUnionConverter.sealedUnionBody
 import karakum.common.ConversionResult
-import karakum.common.JsUnionConverter.sealedUnionBody
 
 internal fun convertUnion(
     name: String,

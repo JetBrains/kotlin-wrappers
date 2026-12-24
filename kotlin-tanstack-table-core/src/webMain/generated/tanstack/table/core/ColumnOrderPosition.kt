@@ -2,20 +2,21 @@
 
 package tanstack.table.core
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface ColumnOrderPosition {
-    companion object {
-        @JsValue("false")
-        val `false`: ColumnOrderPosition
+@JsUnion
+sealed /* union */
+external interface ColumnOrderPosition
 
-        @JsValue("left")
-        val left: ColumnOrderPosition
+inline val ColumnOrderPosition.Companion.`false`: ColumnOrderPosition
+    get() = unsafeCast("false")
 
-        @JsValue("right")
-        val right: ColumnOrderPosition
+inline val ColumnOrderPosition.Companion.left: ColumnOrderPosition
+    get() = unsafeCast("left")
 
-        @JsValue("center")
-        val center: ColumnOrderPosition
-    }
-}
+inline val ColumnOrderPosition.Companion.right: ColumnOrderPosition
+    get() = unsafeCast("right")
+
+inline val ColumnOrderPosition.Companion.center: ColumnOrderPosition
+    get() = unsafeCast("center")

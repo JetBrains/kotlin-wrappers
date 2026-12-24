@@ -2,14 +2,15 @@
 
 package tanstack.table.core
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface ColumnResizeMode {
-    companion object {
-        @JsValue("onChange")
-        val onChange: ColumnResizeMode
+@JsUnion
+sealed /* union */
+external interface ColumnResizeMode
 
-        @JsValue("onEnd")
-        val onEnd: ColumnResizeMode
-    }
-}
+inline val ColumnResizeMode.Companion.onChange: ColumnResizeMode
+    get() = unsafeCast("onChange")
+
+inline val ColumnResizeMode.Companion.onEnd: ColumnResizeMode
+    get() = unsafeCast("onEnd")

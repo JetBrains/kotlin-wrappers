@@ -2,17 +2,18 @@
 
 package tanstack.table.core
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface RowPinningPosition {
-    companion object {
-        @JsValue("false")
-        val `false`: RowPinningPosition
+@JsUnion
+sealed /* union */
+external interface RowPinningPosition
 
-        @JsValue("top")
-        val top: RowPinningPosition
+inline val RowPinningPosition.Companion.`false`: RowPinningPosition
+    get() = unsafeCast("false")
 
-        @JsValue("bottom")
-        val bottom: RowPinningPosition
-    }
-}
+inline val RowPinningPosition.Companion.top: RowPinningPosition
+    get() = unsafeCast("top")
+
+inline val RowPinningPosition.Companion.bottom: RowPinningPosition
+    get() = unsafeCast("bottom")

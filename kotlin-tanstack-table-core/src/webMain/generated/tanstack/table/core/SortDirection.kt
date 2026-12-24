@@ -2,14 +2,15 @@
 
 package tanstack.table.core
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface SortDirection {
-    companion object {
-        @JsValue("asc")
-        val asc: SortDirection
+@JsUnion
+sealed /* union */
+external interface SortDirection
 
-        @JsValue("desc")
-        val desc: SortDirection
-    }
-}
+inline val SortDirection.Companion.asc: SortDirection
+    get() = unsafeCast("asc")
+
+inline val SortDirection.Companion.desc: SortDirection
+    get() = unsafeCast("desc")
