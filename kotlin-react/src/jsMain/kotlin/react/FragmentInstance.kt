@@ -1,7 +1,6 @@
 package react
 
 import js.array.ReadonlyArray
-import js.objects.unsafeJso
 import kotlinx.coroutines.flow.Flow
 import web.coroutines.internal.observerFlow
 import web.dom.FocusOptions
@@ -48,7 +47,7 @@ external interface FragmentInstance :
 }
 
 fun FragmentInstance.intersectionFlow(
-    options: IntersectionObserverInit = unsafeJso(),
+    options: IntersectionObserverInit = IntersectionObserverInit(),
 ): Flow<IntersectionObserverEntry> =
     observerFlow { callback ->
         val observer = IntersectionObserver(callback, options)
