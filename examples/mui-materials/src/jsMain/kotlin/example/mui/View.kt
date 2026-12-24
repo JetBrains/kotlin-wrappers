@@ -7,6 +7,7 @@ import mui.system.sx
 import react.FC
 import web.cssom.*
 import web.cssom.constants.auto
+import web.cssom.functions.rgb
 
 internal val View = FC {
     Box {
