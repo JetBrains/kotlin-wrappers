@@ -12,6 +12,14 @@ import web.cssom.Round
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/basic-shape/inset)
  */
 inline fun inset(
+    value: Length,
+): BasicShape =
+    unsafeCast("inset($value)")
+
+/**
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/basic-shape/inset)
+ */
+inline fun inset(
     vertical: Length,
     horizontal: Length,
 ): BasicShape =
