@@ -9,4 +9,5 @@ internal fun getConstants(): Sequence<ConversionResult> =
         Normal,
         Round,
         Slash,
+        At,
     ).map { it.constant() }

@@ -62,7 +62,7 @@ internal fun function(
         params = "\n$params\n"
 
     val cssParams = parameters
-        .flatMap { (n) -> sequenceOf(prefix(name, n), parameterString(n)) }
+        .flatMap { (n) -> sequenceOf(prefix(name, parameters, n), parameterString(n)) }
         .filterNotNull()
         .joinToString(delimiter)
 
@@ -87,10 +87,14 @@ private fun parameterString(n: String): String =
 
 private fun prefix(
     name: String,
+    parameters: Parameters,
     parameterName: String,
 ): String? {
     if (name == "circle" || name == "ellipse") {
         if (parameterName == "c" || parameterName == "cx") {
+            if (parameters.any { it.first == "at" }) {
+                return null
+            }
             return "at"
         }
     }
