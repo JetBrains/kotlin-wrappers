@@ -95,12 +95,6 @@ private fun prefix(
         }
     }
 
-    if (name == "rgb" || name == "oklch") {
-        when (parameterName) {
-            "alpha", "a" -> return "/"
-        }
-    }
-
     return null
 }
 
