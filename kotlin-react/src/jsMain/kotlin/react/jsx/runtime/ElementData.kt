@@ -1,6 +1,5 @@
 package react.jsx.runtime
 
-import js.objects.Object
 import js.objects.unsafeJso
 import js.reflect.Reflect.deleteProperty
 import js.reflect.unsafeCast
@@ -21,35 +20,32 @@ internal fun <P : Props> ElementData(
 ): ElementData<P> {
     val props = unsafeJso(block)
 
-    var finalProps = props
-    val finalKey = props.key ?: defaultKey
+    val key = props.key ?: defaultKey
+    if (props.key !== undefined) {
+        deleteProperty(props, Props::key.name)
+    }
 
     val builderChildren = props.buildChildren()
     var jsxMode = true
 
-    if (props.key !== undefined || builderChildren != null) {
-        finalProps = Object.assign(unsafeJso(), props)
-        deleteProperty(finalProps, Props::key.name)
-
-        if (builderChildren != null) {
-            val container = unsafeCast<PropsWithChildren>(finalProps)
-            if (container.children != null) {
-                reportError(IllegalStateException("Both `children` source options used. Prop `children` will be ignored."))
-            }
-
-            val singleBuilderChild = builderChildren
-                .asNodeArrayOrNull()
-                ?.singleOrNull()
-
-            jsxMode = singleBuilderChild != null
-
-            container.children = singleBuilderChild ?: builderChildren
+    if (builderChildren != null) {
+        val container = unsafeCast<PropsWithChildren>(props)
+        if (container.children != null) {
+            reportError(IllegalStateException("Both `children` source options used. Prop `children` will be ignored."))
         }
+
+        val singleBuilderChild = builderChildren
+            .asNodeArrayOrNull()
+            ?.singleOrNull()
+
+        jsxMode = singleBuilderChild != null
+
+        container.children = singleBuilderChild ?: builderChildren
     }
 
     return ElementData(
-        props = finalProps,
-        key = finalKey,
+        props = props,
+        key = key,
         jsxMode = jsxMode,
     )
 }
