@@ -6,6 +6,7 @@ import mui.material.DividerVariant
 import mui.system.sx
 import react.FC
 import web.cssom.*
+import web.cssom.constants.`/`
 import web.cssom.constants.auto
 import web.cssom.functions.rgb
 
@@ -22,7 +23,7 @@ internal val View = FC {
             padding = 20.px
             backgroundColor = Color("#073763")
             borderRadius = 12.px
-            boxShadow = BoxShadow(0.px, 2.px, 6.px, rgb(0, 0, 0, 0.05))
+            boxShadow = BoxShadow(0.px, 2.px, 6.px, rgb(0, 0, 0, `/`, 0.05))
             margin = auto
         }
 
