@@ -84,6 +84,10 @@ open external class View : NodeEventEmitter {
         options: BoundsOptions = definedExternally,
     )
 
+    fun setLayout(layoutConfig: CalculatedLayoutConfig)
+
+    fun setLayout(layoutConfig: FlexLayoutConfig)
+
     fun setVisible(visible: Boolean)
 
     /**

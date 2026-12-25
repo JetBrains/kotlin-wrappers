@@ -30,7 +30,10 @@ external interface Privileges {
     var supportFetchAPI: Boolean?
 
     /**
-     * Default false.
+     * Whether the scheme can be loaded across origins. When true, contents served over
+     * the scheme are readable from any origin, so only enable it for schemes whose
+     * contents are safe to expose. When false, the scheme can not be loaded across
+     * origins. Default false.
      */
     var corsEnabled: Boolean?
 
