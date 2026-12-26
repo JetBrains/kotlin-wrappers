@@ -17,12 +17,16 @@ private val C = "c" to GEOMETRY_POSITION
 private val CX = "cx" to GEOMETRY_POSITION
 private val CY = "cy" to GEOMETRY_POSITION
 
+private val AT_PARAMETER = "at" to AT
+
 private fun circleFunctions(): Sequence<ConversionResult> =
     sequenceOf(
         emptyList(),
         listOf(R),
-        listOf(R, C),
-        listOf(R, CX, CY),
+        listOf(R, AT_PARAMETER, C),
+        listOf(R, AT_PARAMETER, CX, CY),
+        listOf(AT_PARAMETER, C),
+        listOf(AT_PARAMETER, CX, CY),
     ).map { it.toTypedArray() }
         .map { parameters ->
             function(
@@ -39,8 +43,10 @@ private fun ellipseFunctions(): Sequence<ConversionResult> =
     sequenceOf(
         emptyList(),
         listOf(RX, RY),
-        listOf(RX, RY, C),
-        listOf(RX, RY, CX, CY),
+        listOf(RX, RY, AT_PARAMETER, C),
+        listOf(RX, RY, AT_PARAMETER, CX, CY),
+        listOf(AT_PARAMETER, C),
+        listOf(AT_PARAMETER, CX, CY),
     ).map { it.toTypedArray() }
         .map { parameters ->
             function(

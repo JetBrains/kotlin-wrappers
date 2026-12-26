@@ -4,6 +4,7 @@ import karakum.common.ConversionResult
 
 internal fun getConstants(): Sequence<ConversionResult> =
     sequenceOf(
+        At,
         Auto,
         None,
         Normal,
