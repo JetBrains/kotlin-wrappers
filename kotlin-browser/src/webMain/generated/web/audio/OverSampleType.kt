@@ -15,13 +15,13 @@ external interface OverSampleType
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/API/WaveShaperNode/oversample#2x)
  */
-inline val OverSampleType.Companion.x2: OverSampleType
+inline val OverSampleType.Companion.`2x`: OverSampleType
     get() = unsafeCast("2x")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/API/WaveShaperNode/oversample#4x)
  */
-inline val OverSampleType.Companion.x4: OverSampleType
+inline val OverSampleType.Companion.`4x`: OverSampleType
     get() = unsafeCast("4x")
 
 /**

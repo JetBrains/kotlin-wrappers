@@ -21,5 +21,5 @@ inline val SecondsFormat.Companion.narrow: SecondsFormat
 inline val SecondsFormat.Companion.numeric: SecondsFormat
     get() = unsafeCast("numeric")
 
-inline val SecondsFormat.Companion.twoDigit: SecondsFormat
+inline val SecondsFormat.Companion.`2-digit`: SecondsFormat
     get() = unsafeCast("2-digit")

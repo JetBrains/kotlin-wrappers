@@ -15,17 +15,17 @@ external interface GPUTextureDimension
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/API/GPUTexture/dimension#1d)
  */
-inline val GPUTextureDimension.Companion._1d: GPUTextureDimension
+inline val GPUTextureDimension.Companion.`1d`: GPUTextureDimension
     get() = unsafeCast("1d")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/API/GPUTexture/dimension#2d)
  */
-inline val GPUTextureDimension.Companion._2d: GPUTextureDimension
+inline val GPUTextureDimension.Companion.`2d`: GPUTextureDimension
     get() = unsafeCast("2d")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/API/GPUTexture/dimension#3d)
  */
-inline val GPUTextureDimension.Companion._3d: GPUTextureDimension
+inline val GPUTextureDimension.Companion.`3d`: GPUTextureDimension
     get() = unsafeCast("3d")

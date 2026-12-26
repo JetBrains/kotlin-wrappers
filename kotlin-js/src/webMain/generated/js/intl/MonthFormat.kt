@@ -12,7 +12,7 @@ external interface MonthFormat
 inline val MonthFormat.Companion.numeric: MonthFormat
     get() = unsafeCast("numeric")
 
-inline val MonthFormat.Companion.twoDigit: MonthFormat
+inline val MonthFormat.Companion.`2-digit`: MonthFormat
     get() = unsafeCast("2-digit")
 
 inline val MonthFormat.Companion.long: MonthFormat

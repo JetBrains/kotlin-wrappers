@@ -12,5 +12,5 @@ external interface HourFormat
 inline val HourFormat.Companion.numeric: HourFormat
     get() = unsafeCast("numeric")
 
-inline val HourFormat.Companion.twoDigit: HourFormat
+inline val HourFormat.Companion.`2-digit`: HourFormat
     get() = unsafeCast("2-digit")

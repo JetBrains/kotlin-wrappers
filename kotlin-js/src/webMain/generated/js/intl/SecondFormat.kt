@@ -12,5 +12,5 @@ external interface SecondFormat
 inline val SecondFormat.Companion.numeric: SecondFormat
     get() = unsafeCast("numeric")
 
-inline val SecondFormat.Companion.twoDigit: SecondFormat
+inline val SecondFormat.Companion.`2-digit`: SecondFormat
     get() = unsafeCast("2-digit")

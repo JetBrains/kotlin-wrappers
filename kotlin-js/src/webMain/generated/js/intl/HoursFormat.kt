@@ -21,5 +21,5 @@ inline val HoursFormat.Companion.narrow: HoursFormat
 inline val HoursFormat.Companion.numeric: HoursFormat
     get() = unsafeCast("numeric")
 
-inline val HoursFormat.Companion.twoDigit: HoursFormat
+inline val HoursFormat.Companion.`2-digit`: HoursFormat
     get() = unsafeCast("2-digit")

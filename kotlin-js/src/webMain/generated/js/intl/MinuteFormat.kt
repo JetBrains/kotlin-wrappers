@@ -12,5 +12,5 @@ external interface MinuteFormat
 inline val MinuteFormat.Companion.numeric: MinuteFormat
     get() = unsafeCast("numeric")
 
-inline val MinuteFormat.Companion.twoDigit: MinuteFormat
+inline val MinuteFormat.Companion.`2-digit`: MinuteFormat
     get() = unsafeCast("2-digit")

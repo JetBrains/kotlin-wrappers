@@ -170,22 +170,10 @@ internal fun unionName(
         name = name.removePrefix("-")
     }
 
-    name = when (name) {
-        "" -> "none"
-        "1" -> "D"
+    if (name == "")
+        return "none"
 
-        "2x" -> "x2"
-        "4x" -> "x4"
-
-        "2-digit" -> "twoDigit"
-
-        else -> {
-            (if (name.substring(0, 1) in "0123456789") "_" else "") +
-                    name.kebabToCamel()
-        }
-    }
-
-    return when (name) {
+    val escape = when (name) {
         "false",
         "true",
 
@@ -197,8 +185,10 @@ internal fun unionName(
         "super",
 
         "/",
-            -> "`${name}`"
+            -> true
 
-        else -> name
+        else -> name.substring(0, 1) in "0123456789"
     }
+
+    return if (escape) "`$name`" else name.kebabToCamel()
 }

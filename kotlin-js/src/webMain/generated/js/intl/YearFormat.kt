@@ -12,5 +12,5 @@ external interface YearFormat
 inline val YearFormat.Companion.numeric: YearFormat
     get() = unsafeCast("numeric")
 
-inline val YearFormat.Companion.twoDigit: YearFormat
+inline val YearFormat.Companion.`2-digit`: YearFormat
     get() = unsafeCast("2-digit")

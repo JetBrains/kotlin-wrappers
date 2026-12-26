@@ -9,7 +9,7 @@ import js.union.JsUnion
 sealed /* union */
 external interface OlType
 
-inline val OlType.Companion.D: OlType
+inline val OlType.Companion.`1`: OlType
     get() = unsafeCast("1")
 
 inline val OlType.Companion.a: OlType

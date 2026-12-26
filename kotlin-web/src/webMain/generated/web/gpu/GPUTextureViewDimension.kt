@@ -9,16 +9,16 @@ import js.union.JsUnion
 sealed /* union */
 external interface GPUTextureViewDimension
 
-inline val GPUTextureViewDimension.Companion._1d: GPUTextureViewDimension
+inline val GPUTextureViewDimension.Companion.`1d`: GPUTextureViewDimension
     get() = unsafeCast("1d")
 
-inline val GPUTextureViewDimension.Companion._2d: GPUTextureViewDimension
+inline val GPUTextureViewDimension.Companion.`2d`: GPUTextureViewDimension
     get() = unsafeCast("2d")
 
-inline val GPUTextureViewDimension.Companion._2dArray: GPUTextureViewDimension
+inline val GPUTextureViewDimension.Companion.`2d-array`: GPUTextureViewDimension
     get() = unsafeCast("2d-array")
 
-inline val GPUTextureViewDimension.Companion._3d: GPUTextureViewDimension
+inline val GPUTextureViewDimension.Companion.`3d`: GPUTextureViewDimension
     get() = unsafeCast("3d")
 
 inline val GPUTextureViewDimension.Companion.cube: GPUTextureViewDimension
