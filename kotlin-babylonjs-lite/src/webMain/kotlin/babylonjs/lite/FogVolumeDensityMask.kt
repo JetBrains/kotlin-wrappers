@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** A Lite 3D texture whose red channel multiplies the volume's density (HDRP's density mask). */
 
+@JsPlainObject
 external interface FogVolumeDensityMask {
     /** From `createFogVolumeDensityTexture` or `createTexture3DFromPixels`; sampled trilinearly with repeat addressing
      *  (its own sampler is ignored). Fixed at selection. */

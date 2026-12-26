@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Display-only gizmo that visualizes an attached camera body and optional frustum. */
 
+@JsPlainObject
 external interface CameraGizmo {
     /** Root node — the gizmo follows the attached camera's world translation
      *  and orientation each frame. */

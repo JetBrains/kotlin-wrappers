@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Pure result of {@link computePointerVisual}: where the beam and cursor go. */
 
+@JsPlainObject
 external interface PointerVisual {
     /** True when the ray hit a mesh (cursor is shown). */
 

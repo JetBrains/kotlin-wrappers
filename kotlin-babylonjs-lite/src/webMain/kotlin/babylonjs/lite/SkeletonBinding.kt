@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Connects a skeleton to its GPU bone texture for per-frame updates. */
 
+@JsPlainObject
 external interface SkeletonBinding {
     val jointNodes: js.array.ReadonlyArray<JsNumber>
     val inverseBindMatrices: js.typedarrays.Float32Array<js.buffer.ArrayBuffer>

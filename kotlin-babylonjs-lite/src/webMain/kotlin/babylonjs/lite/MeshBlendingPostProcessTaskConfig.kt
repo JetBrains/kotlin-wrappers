@@ -4,6 +4,9 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
+@JsPlainObject
 external interface MeshBlendingPostProcessTaskConfig {
     var name: String?
     var sourceTexture: RenderTarget

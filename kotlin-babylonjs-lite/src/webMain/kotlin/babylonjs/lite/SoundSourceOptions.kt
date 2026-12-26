@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for {@link createSoundSourceAsync} and {@link createMicrophoneSoundSourceAsync}. */
 
+@JsPlainObject
 external interface SoundSourceOptions {
     /** Optional name. */
 

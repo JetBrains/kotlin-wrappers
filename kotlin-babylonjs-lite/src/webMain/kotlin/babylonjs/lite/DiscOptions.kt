@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for `createDiscData`. Subset of Babylon's CreateDisc. */
 
+@JsPlainObject
 external interface DiscOptions {
     var radius: Double?
     var tessellation: Double?

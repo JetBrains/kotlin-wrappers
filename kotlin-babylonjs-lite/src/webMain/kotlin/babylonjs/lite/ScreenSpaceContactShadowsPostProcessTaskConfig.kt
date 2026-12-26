@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Configuration for `createScreenSpaceContactShadowsPostProcessTask`. */
 
+@JsPlainObject
 external interface ScreenSpaceContactShadowsPostProcessTaskConfig {
     var name: String?
 

@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for {@link pickWithRay}. */
 
+@JsPlainObject
 external interface RayPickOptions {
     /** Return `true` for a mesh that may be picked. By default, `pickable === false`
      *  meshes are skipped before this runs; visibility does not affect native Lite picking. */

@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Thickness sub-feature. Controls how thick the material is at each point. */
 
+@JsPlainObject
 external interface ThicknessProps {
     /** Thickness map texture. R channel is sampled by default (matches
      *  existing BJS non-glTF path). Set `useGlTFChannel=true` for G-channel

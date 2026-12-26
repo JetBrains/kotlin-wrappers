@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** One MRT color attachment requested by the user. */
 
+@JsPlainObject
 external interface GeometryRendererTextureDescription {
     /** Which geometry value to write. */
 

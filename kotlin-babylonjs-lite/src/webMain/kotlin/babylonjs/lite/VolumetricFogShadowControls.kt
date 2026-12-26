@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Mutable, nonphysical controls affecting only the fog's directional shadows. */
 
+@JsPlainObject
 external interface VolumetricFogShadowControls {
     /** Ambient shadowing strength in [0, 1]. Default 0 leaves ambient unshadowed. */
 

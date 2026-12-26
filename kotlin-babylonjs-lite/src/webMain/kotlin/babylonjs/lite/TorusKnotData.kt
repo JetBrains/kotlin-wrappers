@@ -4,6 +4,8 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /**
  * Torus-knot mesh generator — matches Babylon.js `CreateTorusKnotVertexData` exactly.
  *
@@ -27,6 +29,7 @@ package babylonjs.lite
  * /
 / ** CPU geometry for a torus knot: tightly-packed typed arrays ready for GPU upload. */
 
+@JsPlainObject
 external interface TorusKnotData {
     var positions: js.typedarrays.Float32Array<js.buffer.ArrayBuffer>
     var normals: js.typedarrays.Float32Array<js.buffer.ArrayBuffer>

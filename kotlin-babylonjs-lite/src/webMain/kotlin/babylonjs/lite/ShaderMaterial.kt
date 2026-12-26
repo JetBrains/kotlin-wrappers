@@ -4,10 +4,13 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** A custom WGSL material: compiled from user-supplied vertex/fragment sources
  *  with declared attributes, uniforms, samplers, external textures, and defines. Update its values
  *  via `setShaderUniform()` / `setShaderTexture()` and friends. */
 
+@JsPlainObject
 external interface ShaderMaterial : Material {
     val vertexSource: String
     val fragmentSource: String

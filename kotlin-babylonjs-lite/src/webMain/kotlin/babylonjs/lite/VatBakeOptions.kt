@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Optional extras to capture while baking (nothing is captured unless requested). */
 
+@JsPlainObject
 external interface VatBakeOptions {
     /** Bone indices whose posed ORIGIN should be sampled per baked frame (e.g. a hand joint for a held
      *  item, a muzzle, an FX socket). Bone index = position in the skeleton's joint list = the bone's row

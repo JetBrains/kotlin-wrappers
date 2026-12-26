@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for {@link parseNodeParticleSetFromSnippet}. */
 
+@JsPlainObject
 external interface ParseNodeParticleOptions : BuildNodeParticleOptions {
     /** Inline graph JSON (string or parsed object); bypasses the network. */
 

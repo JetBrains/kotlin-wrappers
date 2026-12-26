@@ -4,10 +4,13 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Scene-owned capabilities a block may invoke WITHOUT a scene reference.
  *  Provided by the loader/animation subsystem. All optional — Phase 1 ships
  *  none; animation/interpolation blocks (Phase 3) consume these. */
 
+@JsPlainObject
 external interface FgCapabilities {
     /** Play an animation group (resolved from a glTF animation index). */
 

@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for {@link handTracking} / {@link createXrHandTracking}. */
 
+@JsPlainObject
 external interface XrHandTrackingOptions {
     /** Load Babylon.js's rigged hand mesh (skinned to the joints) instead of only the
      *  joint spheres. Default `true`. The spheres still show while the mesh loads and if

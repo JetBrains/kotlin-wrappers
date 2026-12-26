@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Initial properties for a single billboard sprite. */
 
+@JsPlainObject
 external interface BillboardSpriteInit {
     var position: js.array.Tuple3<JsNumber, JsNumber, JsNumber>
     var sizeWorld: js.array.Tuple2<JsNumber, JsNumber>

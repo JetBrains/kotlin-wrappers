@@ -4,6 +4,8 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /**
  * Configuration for `createCircleOfConfusionPostProcessTask`.
  *
@@ -11,6 +13,7 @@ package babylonjs.lite
  * `ThinCircleOfConfusionPostProcess`.
  */
 
+@JsPlainObject
 external interface CircleOfConfusionPostProcessTaskConfig : PostProcessTaskConfigOmit_8 {
     /** Depth texture supplying per-pixel scene depth. With `depthNotNormalized`
      *  it must store **camera-space (view) depth** (the geometry renderer's

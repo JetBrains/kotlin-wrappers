@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for {@link createComputeStorageTexture2D}. */
 
+@JsPlainObject
 external interface ComputeStorageTexture2DOptions {
     val width: Double
     val height: Double

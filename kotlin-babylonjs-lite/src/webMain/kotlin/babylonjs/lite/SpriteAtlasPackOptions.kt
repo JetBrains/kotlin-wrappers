@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for `createSpriteAtlasFromFrames`. */
 
+@JsPlainObject
 external interface SpriteAtlasPackOptions {
     /** Transparent gap (px) between packed frames; guards against bilinear bleed. Default `1`. */
 

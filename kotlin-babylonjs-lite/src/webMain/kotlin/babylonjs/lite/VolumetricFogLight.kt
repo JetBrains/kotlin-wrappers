@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** One explicitly selected source; light/flags are fixed before registration. */
 
+@JsPlainObject
 external interface VolumetricFogLight {
     val light: VolumetricFogLightSource
 

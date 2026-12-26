@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for {@link enableLightCookie}. */
 
+@JsPlainObject
 external interface LightCookieOptions {
     /** Colour transmittance image. It must stay alive while the cookie exists. Same-backing pixel edits are not tracked. */
 

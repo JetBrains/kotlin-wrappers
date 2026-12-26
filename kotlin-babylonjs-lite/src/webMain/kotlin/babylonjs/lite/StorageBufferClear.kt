@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** A writable storage-buffer range zeroed by a storage-buffer clear task. */
 
+@JsPlainObject
 external interface StorageBufferClear {
     val buffer: StorageBuffer
 

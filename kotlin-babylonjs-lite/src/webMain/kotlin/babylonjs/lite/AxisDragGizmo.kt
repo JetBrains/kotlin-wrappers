@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** A single arrow-shaped gizmo that translates its attached node along one axis. */
 
+@JsPlainObject
 external interface AxisDragGizmo {
     /** The root node — gizmo follows its `attachedNode` by copying world translation. */
 

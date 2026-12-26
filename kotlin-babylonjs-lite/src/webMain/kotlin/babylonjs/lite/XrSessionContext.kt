@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Handle to an active WebGPU XR session. Pure state; drive lifecycle with {@link exitXr}. */
 
+@JsPlainObject
 external interface XrSessionContext {
     val mode: XrSessionMode
     val session: web.xr.XRSession

@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for `parseNodeMaterialFromSnippet()`. */
 
+@JsPlainObject
 external interface ParseNodeMaterialOptions {
     val snippetServer: String?
 

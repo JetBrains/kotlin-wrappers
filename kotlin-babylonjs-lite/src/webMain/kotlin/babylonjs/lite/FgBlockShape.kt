@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** The shape a def declares when a block is instantiated. */
 
+@JsPlainObject
 external interface FgBlockShape {
     var dataIn: (js.array.ReadonlyArray<FgDataSocket>)?
     var dataOut: (js.array.ReadonlyArray<FgDataSocket>)?

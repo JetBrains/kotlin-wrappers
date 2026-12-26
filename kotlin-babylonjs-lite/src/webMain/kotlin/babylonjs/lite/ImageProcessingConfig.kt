@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Image processing configuration. */
 
+@JsPlainObject
 external interface ImageProcessingConfig {
     var exposure: Double
     var contrast: Double

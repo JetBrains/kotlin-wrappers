@@ -4,6 +4,8 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /**
  * Destination pose for {@link interpolateArcRotateCamera}. Every field is
  * optional; an omitted (or `NaN`) field keeps the camera's current value for that
@@ -11,6 +13,7 @@ package babylonjs.lite
  * `target` is copied, not retained, so the caller may reuse the vector afterwards.
  */
 
+@JsPlainObject
 external interface ArcRotateInterpolationGoal {
     /** Goal orbit angle (radians). Interpolated along the shortest arc. */
 

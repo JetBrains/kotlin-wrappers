@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Subresource selected by {@link createTextureRenderTarget}. */
 
+@JsPlainObject
 external interface TextureRenderTargetOptions {
     /** Array layer to render into. Default 0. */
 

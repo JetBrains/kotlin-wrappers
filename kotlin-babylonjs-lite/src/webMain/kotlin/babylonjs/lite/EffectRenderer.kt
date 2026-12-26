@@ -4,6 +4,8 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /**
  * `EffectRenderer` — a fullscreen-effect `RenderingContext` that draws
  * directly to the swapchain without a `SceneContext` or frame-graph task.
@@ -15,6 +17,7 @@ package babylonjs.lite
  * frame graph.
  */
 
+@JsPlainObject
 external interface EffectRenderer : RenderingContext_2 {
     val name: String
 }

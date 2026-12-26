@@ -4,9 +4,12 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for {@link createStorageBuffer}.
  *  Writable/vertex/index/indirect allocations keep no CPU mirror and require recreation after device loss. */
 
+@JsPlainObject
 external interface StorageBufferOptions {
     val label: String?
 

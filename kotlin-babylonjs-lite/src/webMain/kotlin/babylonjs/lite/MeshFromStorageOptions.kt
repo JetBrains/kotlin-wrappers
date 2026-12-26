@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Describes a mesh whose vertices are produced on the GPU. */
 
+@JsPlainObject
 external interface MeshFromStorageOptions {
     /** Vertex source. Must be `vertex: true`; GPU-written sources also require `writable: true`. */
 

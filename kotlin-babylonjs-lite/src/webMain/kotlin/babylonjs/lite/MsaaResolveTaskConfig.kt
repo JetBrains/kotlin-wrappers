@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Configuration for `createMsaaResolveTask`. */
 
+@JsPlainObject
 external interface MsaaResolveTaskConfig {
     var name: String?
 

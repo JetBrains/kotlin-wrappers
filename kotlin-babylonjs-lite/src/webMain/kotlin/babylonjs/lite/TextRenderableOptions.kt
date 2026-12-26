@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Initial transform and draw options for a scene-attached text renderable. */
 
+@JsPlainObject
 external interface TextRenderableOptions {
     val position: Vec3?
     val rotationQuaternion: TextRenderableOptions_62?

@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for a standalone frame-graph rendering context. */
 
+@JsPlainObject
 external interface FrameGraphContextOptions {
     /** Label used for diagnostics and GPU resource naming. */
 

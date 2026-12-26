@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Configuration for `createScreenSpaceGlobalIlluminationPostProcessTask`. */
 
+@JsPlainObject
 external interface ScreenSpaceGlobalIlluminationPostProcessTaskConfig {
     var name: String?
 

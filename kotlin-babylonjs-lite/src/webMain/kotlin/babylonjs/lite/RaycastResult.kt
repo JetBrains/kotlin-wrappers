@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Result of a {@link physicsRaycast} query. */
 
+@JsPlainObject
 external interface RaycastResult {
     /** Whether the ray hit a body. */
 

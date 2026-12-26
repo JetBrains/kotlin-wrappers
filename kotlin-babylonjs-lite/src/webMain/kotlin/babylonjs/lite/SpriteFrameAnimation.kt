@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** A single frame-range animation playing on a {@link SpriteAnimationTarget}. */
 
+@JsPlainObject
 external interface SpriteFrameAnimation {
     val target: SpriteAnimationTarget
     var from: Double

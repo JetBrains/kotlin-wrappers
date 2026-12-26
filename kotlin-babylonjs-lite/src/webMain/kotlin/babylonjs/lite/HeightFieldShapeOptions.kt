@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for {@link createHeightFieldShape}. */
 
+@JsPlainObject
 external interface HeightFieldShapeOptions {
     /**
      * Ground mesh whose world-space vertex grid defines the heightfield. When set, the

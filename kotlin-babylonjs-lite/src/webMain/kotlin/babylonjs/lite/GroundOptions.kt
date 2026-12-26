@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for `createFlatGroundData` and {@link createGroundFromHeightMap}. */
 
+@JsPlainObject
 external interface GroundOptions {
     var width: Double?
     var height: Double?

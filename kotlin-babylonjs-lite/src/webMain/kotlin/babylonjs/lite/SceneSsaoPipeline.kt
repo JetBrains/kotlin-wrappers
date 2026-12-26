@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Native scene-output ambient-occlusion controller used by API adapters. */
 
+@JsPlainObject
 external interface SceneSsaoPipeline {
     val name: String
     var camera: Camera

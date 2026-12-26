@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Selective emissive rendering and Gaussian glow over a borrowed color destination. */
 
+@JsPlainObject
 external interface GlowPostProcessTaskConfig {
     var name: String?
     var targetTexture: RenderTarget

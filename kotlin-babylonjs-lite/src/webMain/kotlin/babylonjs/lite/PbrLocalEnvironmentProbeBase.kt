@@ -4,6 +4,9 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
+@JsPlainObject
 external interface PbrLocalEnvironmentProbeBase {
     /** Prefiltered cubemap copied into the shared cube texture array. */
 

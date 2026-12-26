@@ -4,6 +4,8 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /**
  * Decoded `xr-standard` controller state for one input source. Every field is
  * nullable because a given device may not expose that button/axis pair; callers
@@ -11,6 +13,7 @@ package babylonjs.lite
  * `xr-standard` gamepad mapping.
  */
 
+@JsPlainObject
 external interface XrControllerComponents {
     /** `"left"`, `"right"`, or `"none"`. */
 

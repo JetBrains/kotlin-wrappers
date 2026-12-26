@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** One node in a graph spec. `id` must be unique within the graph. */
 
+@JsPlainObject
 external interface FgNodeSpec {
     val id: String
 

@@ -4,9 +4,12 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Any object that provides a world-space transformation matrix.
  *  Implementations compute lazily on property access (getter). */
 
+@JsPlainObject
 external interface IWorldMatrixProvider {
     /** World-space 4×4 column-major matrix. May trigger lazy recomputation. */
 

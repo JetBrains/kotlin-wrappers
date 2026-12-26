@@ -4,12 +4,15 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /**
  * Collision event fired by {@link PhysicsCharacterController.onTriggerCollisionObservable}
  * for every dynamic body the character pushes during a step. Mirrors Babylon.js'
  * `onTriggerCollisionObservable` payload, including the thin-instance collider index.
  */
 
+@JsPlainObject
 external interface CharacterCollisionEvent {
     /** The dynamic physics body the character contacted. Its `.node.name` identifies the collider. */
 

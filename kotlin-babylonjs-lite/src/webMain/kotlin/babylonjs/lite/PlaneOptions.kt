@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for `createPlaneData`. Subset of Babylon's CreatePlane. */
 
+@JsPlainObject
 external interface PlaneOptions {
     var size: Double?
     var width: Double?

@@ -2,6 +2,9 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
+@JsPlainObject
 external interface GaussianPointSplattingPickPartial {
     val colorRenderMode: Boolean?
     val depthRenderMode: Boolean?

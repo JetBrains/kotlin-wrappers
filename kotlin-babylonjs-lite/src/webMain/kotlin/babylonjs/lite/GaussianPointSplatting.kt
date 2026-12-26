@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Mutable options for the opt-in WebGPU stochastic Gaussian renderer. */
 
+@JsPlainObject
 external interface GaussianPointSplatting {
     var colorRenderMode: Boolean
     var depthRenderMode: Boolean

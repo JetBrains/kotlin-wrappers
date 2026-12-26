@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Configuration for opt-in arc-rotate keyboard controls. */
 
+@JsPlainObject
 external interface ArcRotateKeyboardOptions {
     /** Direction mappings. Omitted fields retain their Arrow-key defaults. */
 

@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for {@link createRenderDraw}. */
 
+@JsPlainObject
 external interface RenderDrawOptions {
     /** Vertices per instance, or indices per instance when `indexBuffer` is set. */
 

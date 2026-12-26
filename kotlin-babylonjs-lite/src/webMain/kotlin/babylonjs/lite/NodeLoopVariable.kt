@@ -4,6 +4,9 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
+@JsPlainObject
 external interface NodeLoopVariable {
     val valueVar: String
     val valueType: NodeValueType

@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** One GPU timestamp written by a timestamp task. */
 
+@JsPlainObject
 external interface ComputeTimestamp {
     /** Name of the timestamp task that wrote it. */
 

@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options used to register or update one logical object. */
 
+@JsPlainObject
 external interface AccessibilityNodeOptions {
     var tag: AccessibilityTag?
     var parent: AccessibilityNode?

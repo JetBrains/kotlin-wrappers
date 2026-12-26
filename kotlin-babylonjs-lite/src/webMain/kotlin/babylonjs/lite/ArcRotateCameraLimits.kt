@@ -4,9 +4,12 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Orbit limits for an {@link ArcRotateCamera}. Omit a field to leave that bound
  *  unbounded; pass an explicit `undefined` to clear a previously-set bound. */
 
+@JsPlainObject
 external interface ArcRotateCameraLimits {
     /** Minimum alpha (orbit) angle, radians. */
 

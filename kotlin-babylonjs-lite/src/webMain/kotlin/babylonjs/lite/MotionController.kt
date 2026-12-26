@@ -4,10 +4,13 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** A loaded, node-bound motion controller. Create with {@link loadMotionController},
  *  drive each frame with {@link updateMotionController}. Plain data — the owner
  *  positions {@link root} at the grip pose and disposes {@link container}. */
 
+@JsPlainObject
 external interface MotionController {
     /** The loaded asset container (owner adds it to the scene + disposes it). */
 

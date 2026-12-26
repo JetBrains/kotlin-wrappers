@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** CPU-side data backing a thin-instanced mesh: world matrices, optional colors, and GPU sync state. */
 
+@JsPlainObject
 external interface ThinInstanceData {
     /** CPU-side instance world matrices (16 floats per instance). Storage may
      *  be Float32Array (default) or Float64Array (after an HPM engine is

@@ -4,9 +4,12 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for {@link loadMeshLoD}. All numeric limits are validated before any
  *  network work begins; invalid values throw `MLOD_INVALID_OPTION`. */
 
+@JsPlainObject
 external interface MeshLoDLoadOptions {
     val screenSpaceError: Double?
     val lodHysteresis: Double?

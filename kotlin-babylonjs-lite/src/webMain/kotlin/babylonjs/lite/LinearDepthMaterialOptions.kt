@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for `createLinearDepthMaterial()`. */
 
+@JsPlainObject
 external interface LinearDepthMaterialOptions {
     /** Camera near plane (defaults to 0.03 to match the source playground). */
 

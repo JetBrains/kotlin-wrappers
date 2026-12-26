@@ -4,11 +4,14 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /**
  * A single point light stored inside a {@link ClusteredLightContainer}. Plain
  * data — created via {@link createClusteredPointLight} and mutated in place.
  */
 
+@JsPlainObject
 external interface ClusteredPointLight {
     /** World-space position `[x, y, z]`. */
 

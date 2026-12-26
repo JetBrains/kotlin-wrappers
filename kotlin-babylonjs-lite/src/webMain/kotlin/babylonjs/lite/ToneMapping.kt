@@ -4,6 +4,8 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /**
  * Pluggable tone mapping for PBR materials.
  *
@@ -20,6 +22,7 @@ package babylonjs.lite
  * same `id` are treated as equivalent.
  */
 
+@JsPlainObject
 external interface ToneMapping {
     /** Stable identifier for this algorithm (e.g. "standard", "aces"). Used for change detection. */
 

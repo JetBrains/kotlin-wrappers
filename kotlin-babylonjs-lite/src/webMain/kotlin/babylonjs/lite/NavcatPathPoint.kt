@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Caller-owned left-handed straight-path point. */
 
+@JsPlainObject
 external interface NavcatPathPoint {
     var position: Vec3
     var nodeRef: Double?

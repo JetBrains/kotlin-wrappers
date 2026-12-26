@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Optional configuration for a sprite animation manager. */
 
+@JsPlainObject
 external interface SpriteAnimationManagerOptions {
     val fixedDeltaMs: Double?
 

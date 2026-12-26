@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Half-resolution geometry inputs, estimation and temporal reconstruction, with full-size output. */
 
+@JsPlainObject
 external interface SsaoHalfResolutionSettings {
     var enabled: Boolean
 

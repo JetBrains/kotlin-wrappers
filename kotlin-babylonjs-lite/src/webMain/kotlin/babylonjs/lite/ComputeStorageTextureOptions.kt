@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Advanced storage texture dimensions, format, access, and sampling options. */
 
+@JsPlainObject
 external interface ComputeStorageTextureOptions {
     val width: Double
     val height: Double?

@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Pivot/axis options used to create a physics constraint. */
 
+@JsPlainObject
 external interface PhysicsConstraintOptions {
     var pivotA: Vec3?
     var pivotB: Vec3?

@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** One animation clip (may animate many nodes). */
 
+@JsPlainObject
 external interface AnimationClip {
     val name: String
     val channels: js.array.ReadonlyArray<AnimationChannel>

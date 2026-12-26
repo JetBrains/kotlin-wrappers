@@ -4,6 +4,9 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
+@JsPlainObject
 external interface GaussianSplatStreamStats {
     val phase: GaussianSplatStreamPhase
     val visibleLeaves: Double

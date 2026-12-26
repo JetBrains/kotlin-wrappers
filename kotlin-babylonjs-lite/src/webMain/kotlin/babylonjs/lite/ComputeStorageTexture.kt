@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Storage texture with stable identity until explicit or engine disposal. */
 
+@JsPlainObject
 external interface ComputeStorageTexture {
     val width: Double
     val height: Double

@@ -7,6 +7,8 @@ kotlin {
         api(projects.kotlinJs)
         api(projects.kotlinBrowser)
 
+        implementation(projects.kotlinJsPlainObject)
+
         npm(jspkg.babylonjs.lite)
     }
 }

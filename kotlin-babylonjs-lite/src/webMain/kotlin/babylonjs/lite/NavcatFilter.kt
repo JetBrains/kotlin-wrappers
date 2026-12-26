@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Synchronous query callbacks receive borrowed views; copy retained values and do not reenter navigation. */
 
+@JsPlainObject
 external interface NavcatFilter {
     var includeFlags: Double?
     var excludeFlags: Double?

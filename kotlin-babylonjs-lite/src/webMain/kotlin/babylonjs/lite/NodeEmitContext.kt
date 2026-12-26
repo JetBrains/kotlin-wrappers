@@ -4,6 +4,9 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
+@JsPlainObject
 external interface NodeEmitContext {
     /** Resolve an input → WGSL expression (handles memoization + recursive walk). */
 

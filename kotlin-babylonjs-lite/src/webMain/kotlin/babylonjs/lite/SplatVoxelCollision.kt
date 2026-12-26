@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Validated voxel octree in the dataset's coordinate frame. Treat its arrays as read-only. */
 
+@JsPlainObject
 external interface SplatVoxelCollision {
     val min: Point
     val max: Point

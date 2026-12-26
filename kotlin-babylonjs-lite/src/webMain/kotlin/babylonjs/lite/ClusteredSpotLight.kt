@@ -4,6 +4,8 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /**
  * A single spot light stored inside a {@link ClusteredLightContainer}. Plain
  * data — created via {@link createClusteredSpotLight} and mutated in place.
@@ -12,6 +14,7 @@ package babylonjs.lite
  * smooth ramp and there is no separate inner angle or exponent.
  */
 
+@JsPlainObject
 external interface ClusteredSpotLight : ClusteredPointLight {
     /** World-space direction the cone points along; normalised on upload. */
 

@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Decision for one frame. `refit` implies `renderDynamic`. */
 
+@JsPlainObject
 external interface CsmRefitDecision {
     /** Recompute cascades, re-render the static cache, then copy + overlay. */
 

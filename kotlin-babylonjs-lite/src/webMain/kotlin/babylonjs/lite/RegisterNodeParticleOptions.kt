@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for {@link registerNodeParticleSet}. */
 
+@JsPlainObject
 external interface RegisterNodeParticleOptions {
     /** Start emission immediately (default `true`). */
 

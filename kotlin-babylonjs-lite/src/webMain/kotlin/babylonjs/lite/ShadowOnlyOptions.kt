@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for {@link setShadowOnly}. */
 
+@JsPlainObject
 external interface ShadowOnlyOptions {
     /** Linear-RGB color shown where the shadow falls. Default black (`[0, 0, 0]`). */
 

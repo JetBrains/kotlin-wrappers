@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Babylon-compatible normalized camera viewport. x/y/width/height are fractions of the render target. */
 
+@JsPlainObject
 external interface NormalizedViewport {
     var x: Double
     var y: Double

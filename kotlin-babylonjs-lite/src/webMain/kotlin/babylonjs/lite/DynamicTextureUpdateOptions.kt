@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Flip-Y / premultiply overrides for {@link updateDynamicTexture}. */
 
+@JsPlainObject
 external interface DynamicTextureUpdateOptions {
     /** Flip Y during upload. Default true (matches the Babylon.js Y-up convention,
      *  so a canvas drawn top-down samples upright with no per-material flag). */

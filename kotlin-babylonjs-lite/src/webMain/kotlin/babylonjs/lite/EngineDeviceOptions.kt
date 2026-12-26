@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Engine/surface settings for a device from createDevice; acquisition settings belong to createDevice. */
 
+@JsPlainObject
 external interface EngineDeviceOptions {
     var device: DeviceContext
     var requiredLimits: JsAny?

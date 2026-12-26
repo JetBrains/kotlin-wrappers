@@ -2,6 +2,9 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
+@JsPlainObject
 external interface PbrLocalEnvironmentProbe_33 {
     /** Box projection and influence are the backward-compatible default. */
 

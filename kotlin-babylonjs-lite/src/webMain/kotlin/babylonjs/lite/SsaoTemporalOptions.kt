@@ -4,6 +4,9 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
+@JsPlainObject
 external interface SsaoTemporalOptions {
     /** Initial reconstruction state. Default true; change task.temporal.enabled for live toggles. */
 

@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Parsed graph. Roots are FragmentOutputBlock + VertexOutputBlock (located by className). */
 
+@JsPlainObject
 external interface NodeGraph {
     val blocks: js.collections.ReadonlyMap<JsNumber, NodeBlock>
 

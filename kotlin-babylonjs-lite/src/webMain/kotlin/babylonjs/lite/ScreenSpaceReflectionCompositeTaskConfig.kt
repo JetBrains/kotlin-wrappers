@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Configuration of {@link createScreenSpaceReflectionCompositeTask}. */
 
+@JsPlainObject
 external interface ScreenSpaceReflectionCompositeTaskConfig {
     var name: String?
 

@@ -4,9 +4,12 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for `createDepthPyramidTask` reading a render target's depth attachment (e.g. a geometry renderer's
  *  `geometryDepthTexture`); the pyramid follows the target's size. */
 
+@JsPlainObject
 external interface DepthPyramidRenderTargetTaskOptions {
     /** Frame-graph task name (shown in GPU timings). Default `"depth-pyramid"`. */
 

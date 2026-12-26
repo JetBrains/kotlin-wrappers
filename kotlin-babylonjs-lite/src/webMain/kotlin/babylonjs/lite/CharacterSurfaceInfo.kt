@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Surface information returned by {@link PhysicsCharacterController.checkSupport}. */
 
+@JsPlainObject
 external interface CharacterSurfaceInfo {
     /** Whether the supporting surface belongs to a dynamic (simulated) body. */
 

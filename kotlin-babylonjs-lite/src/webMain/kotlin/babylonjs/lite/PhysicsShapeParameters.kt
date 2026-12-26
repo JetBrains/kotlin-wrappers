@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Geometry parameters describing a collision shape; which fields apply depends on the shape type. */
 
+@JsPlainObject
 external interface PhysicsShapeParameters {
     var center: Vec3?
     var radius: Double?

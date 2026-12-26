@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for building a single-axis position drag gizmo. */
 
+@JsPlainObject
 external interface AxisDragGizmoOptions {
     /** World-space drag axis (unit vector). */
 

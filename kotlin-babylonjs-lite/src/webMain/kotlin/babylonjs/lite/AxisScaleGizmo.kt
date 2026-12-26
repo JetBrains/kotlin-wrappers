@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** A cube or octahedron handle that scales its attached node from pointer drag distance. */
 
+@JsPlainObject
 external interface AxisScaleGizmo {
     val root: SceneNode
     val drag: PointerDrag

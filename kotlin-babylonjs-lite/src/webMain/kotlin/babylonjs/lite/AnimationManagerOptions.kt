@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for {@link createAnimationManager}. */
 
+@JsPlainObject
 external interface AnimationManagerOptions {
     val engine: EngineContext?
     val fixedDeltaMs: Double?

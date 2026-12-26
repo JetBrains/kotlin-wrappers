@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Atmospheric parameters used to generate and update a procedural sky environment. */
 
+@JsPlainObject
 external interface ProceduralSkyEnvironmentOptions {
     /** Normalized world-space direction from the scene toward the sun. */
 

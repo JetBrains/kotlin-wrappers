@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Configuration for `createUniformEffectRenderTask`: the uniform effect to draw, its render target, and optional clear state. */
 
+@JsPlainObject
 external interface UniformEffectRenderTaskConfig {
     var name: String
     var effect: UniformEffectWrapper

@@ -4,10 +4,13 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** A light cookie: a textured rectangle that filters the light crossing it.
  *  Plain mutable data — changes are picked up on the next frame. Seen with `right` towards the viewer's right and `up`
  *  upwards, the rectangle shows the texture region described by `uvRect`. */
 
+@JsPlainObject
 external interface LightCookie {
     val light: LightCookieLight
     var texture: Texture2D

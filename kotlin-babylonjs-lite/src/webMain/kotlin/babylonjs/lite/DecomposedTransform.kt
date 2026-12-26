@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Result of {@link decomposeMat4}: a TRS triple. */
 
+@JsPlainObject
 external interface DecomposedTransform {
     /** Translation (matrix columns 12/13/14). */
 

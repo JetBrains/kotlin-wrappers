@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** One object in an accessibility tree. Change it through {@link updateAccessibilityNode}. */
 
+@JsPlainObject
 external interface AccessibilityNode {
     var tag: AccessibilityTag?
     var parent: AccessibilityNode?

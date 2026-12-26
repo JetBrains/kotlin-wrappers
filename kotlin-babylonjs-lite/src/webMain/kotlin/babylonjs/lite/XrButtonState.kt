@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** State of a single controller button/trigger for the current frame. */
 
+@JsPlainObject
 external interface XrButtonState {
     /** True while the button is fully pressed. */
 

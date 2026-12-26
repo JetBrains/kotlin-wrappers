@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** StandardMaterial properties — plain data. */
 
+@JsPlainObject
 external interface StandardMaterialProps : Material {
     /** Optional opt-in material plugins (custom WGSL + uniforms + samplers layered
      *  on top of the built-in Standard pipeline). Attach via `material.plugins = [plugin]`,

@@ -4,6 +4,8 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /**
  * A `SpriteRenderer` — pure data, plugs into `engine._renderingContexts`.
  * Inherits `clearColor`, `_drawCallsPre`, `_update`, `_record` from `RenderingContext`;
@@ -27,6 +29,7 @@ package babylonjs.lite
  * a depth-enabled `Sprite2DLayer` instead — that route is fully owned by the scene.
  */
 
+@JsPlainObject
 external interface SpriteRenderer : RenderingContext_2 {
     /** Renderer-owned layer membership. Use `addSpriteRendererLayer` / `removeSpriteRendererLayer` to mutate. */
 

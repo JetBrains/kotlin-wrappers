@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for `createPhysicsAggregate`: mass, material (friction/restitution), and optional shape geometry overrides. */
 
+@JsPlainObject
 external interface PhysicsAggregateOptions {
     var mass: Double
     var friction: Double?

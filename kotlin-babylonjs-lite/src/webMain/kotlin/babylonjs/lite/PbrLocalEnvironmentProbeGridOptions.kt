@@ -4,6 +4,9 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
+@JsPlainObject
 external interface PbrLocalEnvironmentProbeGridOptions {
     /** Inclusive world-space minimum corner. */
 

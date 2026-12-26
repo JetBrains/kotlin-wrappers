@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Configuration for a directional-light cascaded shadow generator. */
 
+@JsPlainObject
 external interface CsmDirectionalShadowGeneratorConfig {
     /** Shadow map resolution per cascade (square). Default 1024. */
 

@@ -4,6 +4,8 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Minimal camera contract — any camera that can provide view/projection matrices.
  *  Both ArcRotateCamera and FreeCamera implement this interface.
  *  Pure state, no scene knowledge (pillar 4b).
@@ -14,6 +16,7 @@ package babylonjs.lite
  *  `docs/lite/architecture/36-high-precision-matrix.md`). The storage
  *  type is fixed at construction and never changes. */
 
+@JsPlainObject
 external interface Camera {
     /** Optional source/debug name. Imported glTF cameras use the glTF camera name,
      *  or `camera{index}` when the source definition is unnamed. */

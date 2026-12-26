@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for building a rotation ring constrained to a single plane. */
 
+@JsPlainObject
 external interface PlaneRotationGizmoOptions {
     /** World-space rotation plane normal (unit vector). */
 

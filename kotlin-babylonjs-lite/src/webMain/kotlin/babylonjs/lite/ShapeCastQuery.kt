@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Query parameters for {@link shapeCast}. */
 
+@JsPlainObject
 external interface ShapeCastQuery {
     /** Shape to sweep through the world. */
 

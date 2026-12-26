@@ -4,6 +4,8 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /**
  * XrCamera — a {@link Camera} whose view and projection matrices come from an
  * {@link XRView} (one camera per eye) rather than from `fov`/position. Pure data,
@@ -38,6 +40,7 @@ package babylonjs.lite
  *    remap `row2 ← row3 − row2`. This is handedness-independent and specific to this engine.
  */
 
+@JsPlainObject
 external interface XrCamera : Camera {
     /** Which eye this camera renders (`"left"`, `"right"`, or `"none"` for mono). */
 

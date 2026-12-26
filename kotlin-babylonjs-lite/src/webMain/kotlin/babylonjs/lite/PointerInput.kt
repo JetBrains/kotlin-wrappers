@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Primary pointer state; read it in your frame callback, then reset its deltas. */
 
+@JsPlainObject
 external interface PointerInput {
     /** Element-local CSS pixel coordinates, not drawing-buffer coordinates. */
 

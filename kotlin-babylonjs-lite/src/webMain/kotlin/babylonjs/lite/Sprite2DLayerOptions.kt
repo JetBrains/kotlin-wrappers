@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options accepted by `createSprite2DLayer`. */
 
+@JsPlainObject
 external interface Sprite2DLayerOptions {
     var capacity: Double?
     var blendMode: SpriteBlendMode?

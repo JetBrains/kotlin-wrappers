@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Optional callbacks fired by the input manager during a session. */
 
+@JsPlainObject
 external interface XrInputCallbacks {
     /** Fired when the session's input-source list changes (connect/disconnect). */
 

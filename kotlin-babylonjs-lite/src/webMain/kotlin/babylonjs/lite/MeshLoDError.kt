@@ -4,9 +4,12 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** A MeshLoD error. It is always an `Error` instance, so ordinary `try/catch`
  *  and `instanceof Error` work; {@link isMeshLoDError} narrows to this shape. */
 
+@JsPlainObject
 external interface MeshLoDError {
     val code: MeshLoDErrorCode
 

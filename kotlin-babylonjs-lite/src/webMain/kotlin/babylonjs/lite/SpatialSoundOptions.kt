@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Spatial (3D) options for a sound or bus. All fields optional; defaults match Babylon.js. */
 
+@JsPlainObject
 external interface SpatialSoundOptions {
     /** World position of the source. Defaults to `(0, 0, 0)`. */
 

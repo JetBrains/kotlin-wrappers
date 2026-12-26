@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** A node instance — PURE DATA describing topology + config only. */
 
+@JsPlainObject
 external interface FgBlock {
     val id: String
 

@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Interactive bounding-box gizmo that can translate, rotate, and scale an attached node. */
 
+@JsPlainObject
 external interface BoundingBoxGizmo {
     val root: SceneNode
 

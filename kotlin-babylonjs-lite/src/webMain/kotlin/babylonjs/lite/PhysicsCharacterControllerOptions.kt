@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options describing the character's collision capsule. */
 
+@JsPlainObject
 external interface PhysicsCharacterControllerOptions {
     /** Total capsule height (tip to tip), in metres. Default `1.8`. */
 

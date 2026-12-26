@@ -4,6 +4,9 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
+@JsPlainObject
 external interface RebuildMaterialOptions {
     /** Rebuild views created from the same source material. Defaults to true. */
 

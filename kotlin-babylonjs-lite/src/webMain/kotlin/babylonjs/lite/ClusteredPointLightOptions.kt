@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for {@link createClusteredPointLight}. */
 
+@JsPlainObject
 external interface ClusteredPointLightOptions {
     /** World-space position `[x, y, z]`. */
 

@@ -4,6 +4,9 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
+@JsPlainObject
 external interface GizmoMaterialSet {
     var colored: StandardMaterialProps
     var hover: StandardMaterialProps

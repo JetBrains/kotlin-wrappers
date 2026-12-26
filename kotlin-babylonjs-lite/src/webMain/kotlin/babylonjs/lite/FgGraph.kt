@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** A parsed graph — pure data. */
 
+@JsPlainObject
 external interface FgGraph {
     val blocks: js.array.ReadonlyArray<FgBlock>
 

@@ -4,9 +4,12 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options describing a ShaderMaterial: WGSL sources, attributes, uniforms,
  *  samplers, external textures, defines, and blend/depth state. Passed to `createShaderMaterial()`. */
 
+@JsPlainObject
 external interface ShaderMaterialOptions {
     val name: String?
     val vertexSource: String

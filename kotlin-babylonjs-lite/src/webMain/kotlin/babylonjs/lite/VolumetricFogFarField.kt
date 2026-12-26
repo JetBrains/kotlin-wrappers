@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Editable analytic fog beyond the froxel volume. */
 
+@JsPlainObject
 external interface VolumetricFogFarField {
     /** Largest opacity the far fog may add, in [0, 1]. Default 1. */
 

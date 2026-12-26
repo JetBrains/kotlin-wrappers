@@ -4,9 +4,12 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Independently implemented contact-refinement parallax occlusion mapping.
  * Displaces surface texture coordinates, not mesh geometry or fragment depth. */
 
+@JsPlainObject
 external interface ParallaxOcclusionProps {
     /** Filterable height texture. Use a linear format for RGB height channels. */
 

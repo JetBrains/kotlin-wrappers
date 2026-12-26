@@ -4,10 +4,13 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Skeleton GPU data — bone texture + vertex buffers for skinning.
  *  Created by createSkeleton() in skeleton/create-skeleton.ts.
  *  Attached to mesh.skeleton. */
 
+@JsPlainObject
 external interface SkeletonData {
     val boneTexture: web.gpu.GPUTexture
     val boneCount: Double

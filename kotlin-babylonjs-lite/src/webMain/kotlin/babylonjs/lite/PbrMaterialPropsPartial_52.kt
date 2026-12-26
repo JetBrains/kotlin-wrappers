@@ -2,6 +2,9 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
+@JsPlainObject
 external interface PbrMaterialPropsPartial_52 {
     /** Optional opt-in material plugins (custom WGSL + uniforms + samplers layered
      *  on top of the built-in PBR pipeline). Attach via `material.plugins = [plugin]`,

@@ -4,6 +4,8 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /**
  * Full variant data for a loaded glTF asset.
  * Populated by loadGltf() when KHR_materials_variants is present.
@@ -12,6 +14,7 @@ package babylonjs.lite
  * Cloned hierarchies (via cloneTransformNode) are NOT variant-aware.
  */
 
+@JsPlainObject
 external interface MaterialVariantData {
     /** Ordered list of available variant names. */
 

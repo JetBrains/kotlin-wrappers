@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Lightweight public description of one target affected by an animation group. */
 
+@JsPlainObject
 external interface TargetedAnimation {
     /** Runtime target object when one is directly addressable. */
 

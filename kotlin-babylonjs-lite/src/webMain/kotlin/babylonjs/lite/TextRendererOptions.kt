@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for creating a standalone text renderer that draws directly to a surface. */
 
+@JsPlainObject
 external interface TextRendererOptions {
     var layers: js.array.ReadonlyArray<TextLayer>
 

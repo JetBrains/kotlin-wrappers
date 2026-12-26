@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** A parsed node-particle graph. */
 
+@JsPlainObject
 external interface ParticleGraph {
     val blocks: js.collections.ReadonlyMap<JsNumber, ParsedParticleBlock>
 

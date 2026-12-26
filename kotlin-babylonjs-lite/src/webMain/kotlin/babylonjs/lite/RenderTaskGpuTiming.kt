@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** GPU time measured for one frame-graph task in one rendered frame. */
 
+@JsPlainObject
 external interface RenderTaskGpuTiming {
     /** Execution-order index within `tasks` or `scopes`, counted separately. Useful when names repeat. */
 

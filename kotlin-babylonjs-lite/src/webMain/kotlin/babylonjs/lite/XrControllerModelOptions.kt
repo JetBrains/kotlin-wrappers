@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for {@link controllerModels} / {@link createXrControllerModels}. */
 
+@JsPlainObject
 external interface XrControllerModelOptions {
     /** Custom per-controller mesh builder. Defaults to a generic handle box tinted by
      *  handedness. Also used as the placeholder while a {@link profiles} model loads. */

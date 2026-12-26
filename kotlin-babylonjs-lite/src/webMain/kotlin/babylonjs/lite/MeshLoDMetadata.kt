@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Immutable provenance and hierarchy summary parsed from the `.mlod` header. */
 
+@JsPlainObject
 external interface MeshLoDMetadata {
     val formatMajor: Double
     val formatMinor: Double

@@ -4,10 +4,13 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Morph target GPU data — delta storage buffer + weights storage buffer.
  *  Created by createMorphTargets() in morph/create-morph-targets.ts.
  *  Attached to mesh.morphTargets. */
 
+@JsPlainObject
 external interface MorphTargetData {
     /** Per-target names, index-aligned with targets and weights, when supplied by the source. */
 

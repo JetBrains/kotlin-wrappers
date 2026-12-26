@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for {@link createAudioBusAsync}. */
 
+@JsPlainObject
 external interface AudioBusOptions {
     /** Initial volume. Defaults to `1`. */
 

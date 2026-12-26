@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for {@link enterXr}. All fields optional; sensible immersive-VR defaults. */
 
+@JsPlainObject
 external interface XrSessionOptions {
     /** `"immersive-vr"` (default) or `"immersive-ar"`. */
 

@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for `createPhysicsShape`: the shape type plus its geometry parameters. */
 
+@JsPlainObject
 external interface PhysicsShapeOptions {
     var type: PhysicsShapeType
     var parameters: PhysicsShapeParameters?

@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** One copied gamepad button; independent of the browser's live object. */
 
+@JsPlainObject
 external interface GamepadButtonState {
     /** Analog value in the browser's zero-to-one range. */
 

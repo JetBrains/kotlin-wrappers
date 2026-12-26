@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for {@link createClusteredLightContainer}. */
 
+@JsPlainObject
 external interface ClusteredLightContainerOptions {
     /** Number of cluster tiles across the screen horizontally. Default `64`. */
 

@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Pointer-drag behavior shared by gizmos and driven by the per-canvas dispatcher. */
 
+@JsPlainObject
 external interface PointerDrag {
     val options: PointerDragOptions
     var enabled: Boolean

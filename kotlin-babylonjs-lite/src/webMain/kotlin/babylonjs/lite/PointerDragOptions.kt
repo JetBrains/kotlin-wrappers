@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Configuration for converting pointer movement into world-space drag deltas. */
 
+@JsPlainObject
 external interface PointerDragOptions {
     /** Drag along a single world-space axis (unit vector). Mutually exclusive
      *  with `dragPlaneNormal`. */

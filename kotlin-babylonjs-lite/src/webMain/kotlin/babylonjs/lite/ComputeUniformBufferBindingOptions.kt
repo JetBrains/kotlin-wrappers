@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for a compute uniform-buffer declaration. */
 
+@JsPlainObject
 external interface ComputeUniformBufferBindingOptions {
     val group: Double
     val binding: Double

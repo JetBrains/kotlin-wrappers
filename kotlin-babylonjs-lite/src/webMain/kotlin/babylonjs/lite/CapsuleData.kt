@@ -4,6 +4,8 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /**
  * CreateCapsule — matches Babylon.js MeshBuilder.CreateCapsule default options.
  *
@@ -15,6 +17,7 @@ package babylonjs.lite
  * /
 / ** Geometry buffers produced by {@link createCapsuleData}. */
 
+@JsPlainObject
 external interface CapsuleData {
     var positions: js.typedarrays.Float32Array<js.buffer.ArrayBuffer>
     var normals: js.typedarrays.Float32Array<js.buffer.ArrayBuffer>

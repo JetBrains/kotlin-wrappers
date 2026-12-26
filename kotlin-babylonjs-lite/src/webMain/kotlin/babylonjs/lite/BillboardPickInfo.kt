@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Result of a successful {@link pickBillboardSprite} hit (re-exported from the public picker). */
 
+@JsPlainObject
 external interface BillboardPickInfo {
     /** The billboard system that owns the hit sprite. */
 

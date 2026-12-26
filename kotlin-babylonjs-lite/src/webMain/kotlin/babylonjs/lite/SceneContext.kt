@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Top-level scene context — pure state, no attached methods. */
 
+@JsPlainObject
 external interface SceneContext : RenderingContext_2 {
     /** Factory-created default producer, absent when defaultRenderTask is false. */
 

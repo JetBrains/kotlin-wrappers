@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Latest per-task GPU timing snapshot for an engine. */
 
+@JsPlainObject
 external interface RenderTaskGpuTimings {
     /** `unsupported` when the WebGPU device lacks `timestamp-query`; `pending` until the first readback lands. */
 

@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Limit options used by 6DoF constraints. */
 
+@JsPlainObject
 external interface PhysicsConstraintLimit {
     var axis: PhysicsConstraintAxis
     var minLimit: Double?

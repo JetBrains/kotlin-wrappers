@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Tint sub-feature. Controls absorption tint color for transmittance. */
 
+@JsPlainObject
 external interface TintProps {
     /** Tint color (linear RGB). Default [1,1,1]. */
 

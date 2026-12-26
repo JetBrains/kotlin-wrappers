@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Inputs matching Babylon.js FrameGraphClearTextureTask, using concrete render targets. */
 
+@JsPlainObject
 external interface ClearTextureTaskConfig {
     var name: String?
     var targetTexture: (JsAny /* RenderTarget | RenderTarget[] */)?

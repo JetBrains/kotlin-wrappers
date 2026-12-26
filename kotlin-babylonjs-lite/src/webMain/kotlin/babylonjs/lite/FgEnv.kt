@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Per-graph RESOLVED capabilities, wired by the loader. Read-mostly. */
 
+@JsPlainObject
 external interface FgEnv {
     val graph: FgGraph
 

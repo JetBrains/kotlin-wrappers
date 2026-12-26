@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for the default text layout helper, expressed in output pixels with simple LTR word wrapping. */
 
+@JsPlainObject
 external interface TextLayoutOptions {
     /** Max line width in pixels before word-wrap. Default: Infinity. */
 

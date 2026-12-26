@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** A delta to apply via {@link setGeospatialOrientation}; omitted fields keep their current value. */
 
+@JsPlainObject
 external interface GeospatialOrientation {
     /** Yaw in radians (0 = north, π/2 = east). */
 

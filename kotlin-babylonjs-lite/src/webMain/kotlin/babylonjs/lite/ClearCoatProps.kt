@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Clearcoat layer properties. Maps to BJS PBRMaterial.clearCoat sub-object. */
 
+@JsPlainObject
 external interface ClearCoatProps {
     /** Whether clearcoat is active. Default false. */
 

@@ -2,6 +2,9 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
+@JsPlainObject
 external interface BillboardSpriteInitPartial_64 {
     val position: (js.array.Tuple3<JsNumber, JsNumber, JsNumber>)?
     val sizeWorld: (js.array.Tuple2<JsNumber, JsNumber>)?

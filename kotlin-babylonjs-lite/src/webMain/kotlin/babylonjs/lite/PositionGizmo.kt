@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Composite translation gizmo made from X/Y/Z axis arrows and optional planar handles. */
 
+@JsPlainObject
 external interface PositionGizmo {
     val xGizmo: AxisDragGizmo
     val yGizmo: AxisDragGizmo

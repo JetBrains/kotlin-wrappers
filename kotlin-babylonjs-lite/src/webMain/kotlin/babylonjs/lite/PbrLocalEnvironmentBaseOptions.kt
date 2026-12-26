@@ -4,6 +4,9 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
+@JsPlainObject
 external interface PbrLocalEnvironmentBaseOptions {
     /** Cubemap capture position in world space. Defaults to projectionPosition. */
 

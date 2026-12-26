@@ -4,9 +4,12 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Single animation channel — targets one node property, or an arbitrary
  *  KHR_animation_pointer target resolved at load time to a writer function. */
 
+@JsPlainObject
 external interface AnimationChannel {
     val samplerIdx: Double
 

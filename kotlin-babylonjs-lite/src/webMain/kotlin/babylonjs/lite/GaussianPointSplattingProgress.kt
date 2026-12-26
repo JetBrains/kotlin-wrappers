@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Accumulation progress for the most recently rendered view. */
 
+@JsPlainObject
 external interface GaussianPointSplattingProgress {
     /** Frames dispatched since accumulation was last invalidated; stops growing once converged. */
 

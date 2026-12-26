@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for building a planar position drag gizmo. */
 
+@JsPlainObject
 external interface PlaneDragGizmoOptions {
     /** World-space drag plane normal (unit vector). */
 

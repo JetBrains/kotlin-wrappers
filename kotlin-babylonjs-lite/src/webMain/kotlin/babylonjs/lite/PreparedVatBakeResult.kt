@@ -4,9 +4,12 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** CPU data for a VAT baked outside the current runtime. The matrix payload uses the same layout as
  *  {@link VatBakeResult.texture}: `frameCount` rows of `boneCount * 4` RGBA32F texels. */
 
+@JsPlainObject
 external interface PreparedVatBakeResult {
     val boneCount: Double
     val frameCount: Double

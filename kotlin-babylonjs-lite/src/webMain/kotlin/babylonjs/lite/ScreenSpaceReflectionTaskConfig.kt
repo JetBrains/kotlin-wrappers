@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Current-frame material inputs for the opt-in Hi-Z reflection tracer. */
 
+@JsPlainObject
 external interface ScreenSpaceReflectionTaskConfig {
     var name: String?
 

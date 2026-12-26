@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Native extraction durations, in milliseconds. */
 
+@JsPlainObject
 external interface UsdTimings {
     var totalMs: Double
     var stageOpenMs: Double

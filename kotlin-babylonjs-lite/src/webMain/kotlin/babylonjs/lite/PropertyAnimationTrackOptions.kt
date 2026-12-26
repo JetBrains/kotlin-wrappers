@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options describing one animated property track passed to {@link createPropertyAnimationClip}. */
 
+@JsPlainObject
 external interface PropertyAnimationTrackOptions {
     val path: String
     val keys: js.array.ReadonlyArray<AnimationKeyframe>

@@ -4,6 +4,9 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
+@JsPlainObject
 external interface PickIgnore {
     val mesh: Mesh
     val thinInstanceIndex: Double?

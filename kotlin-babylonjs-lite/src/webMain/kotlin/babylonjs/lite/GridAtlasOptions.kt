@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for `createGridSpriteAtlas`. */
 
+@JsPlainObject
 external interface GridAtlasOptions {
     var cellWidthPx: Double
     var cellHeightPx: Double

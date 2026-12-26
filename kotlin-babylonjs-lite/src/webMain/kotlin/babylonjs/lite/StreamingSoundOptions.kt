@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for {@link createStreamingSoundAsync}. */
 
+@JsPlainObject
 external interface StreamingSoundOptions {
     /** Play immediately once ready. Defaults to `false`. */
 

@@ -2,6 +2,9 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
+@JsPlainObject
 external interface LoadDdsEnvironment {
     /** Override the bundled pre-baked BRDF lookup PNG. */
 

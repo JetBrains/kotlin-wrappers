@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Parsed block in the graph. */
 
+@JsPlainObject
 external interface NodeBlock {
     val id: Double
 

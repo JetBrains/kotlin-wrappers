@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Application-defined fullscreen color pass, using the built-in post-process binding convention. */
 
+@JsPlainObject
 external interface CustomPostProcessTaskConfig : PostProcessTaskSettings {
     /** WGSL defining `fn applyPostProcess(color: vec4f, uv: vec2f) -> vec4f`. */
 

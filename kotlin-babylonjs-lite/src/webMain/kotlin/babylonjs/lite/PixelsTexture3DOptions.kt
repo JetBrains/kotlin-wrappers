@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Sampler / format overrides for `createTexture3DFromPixels()`. */
 
+@JsPlainObject
 external interface PixelsTexture3DOptions {
     /** Address mode U/V/W. Default 'clamp-to-edge' (the right choice for a colour LUT — the cube edges
      *  must not wrap). */

@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Live, read-only diagnostics snapshot for one asset (updated each frame). */
 
+@JsPlainObject
 external interface MeshLoDDiagnostics {
     val frameIndex: Double
     val sourceTriangleCount: Double

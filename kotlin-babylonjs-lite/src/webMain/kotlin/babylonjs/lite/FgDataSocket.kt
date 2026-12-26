@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** A data input/output port — plain data. */
 
+@JsPlainObject
 external interface FgDataSocket {
     val name: String
     val type: FgType

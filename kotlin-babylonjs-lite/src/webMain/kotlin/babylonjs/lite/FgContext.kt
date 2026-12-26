@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Per-execution-instance MUTABLE state — plain data. */
 
+@JsPlainObject
 external interface FgContext {
     /** Data transport slots: `${blockId}:${socket}` → last value the producer
      *  wrote. NOT a validity cache — producers recompute on every pull. */

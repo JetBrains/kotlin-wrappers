@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Result of a GPU pick operation. */
 
+@JsPlainObject
 external interface PickingInfo {
     var hit: Boolean
     var distance: Double

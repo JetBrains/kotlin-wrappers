@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for {@link createHtmlTexture}. */
 
+@JsPlainObject
 external interface HtmlTexture2DOptions : DynamicTexture2DOptions {
     /** Texture width in texels. Default `element.offsetWidth || 256`. */
 

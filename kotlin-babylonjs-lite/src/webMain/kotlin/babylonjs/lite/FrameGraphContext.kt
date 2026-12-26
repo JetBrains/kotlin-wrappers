@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** A scene-less rendering context driven directly by a FrameGraph. */
 
+@JsPlainObject
 external interface FrameGraphContext : RenderingContext_2 {
     val name: String
 

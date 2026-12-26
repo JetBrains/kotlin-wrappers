@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for {@link createAudioEngineAsync}. */
 
+@JsPlainObject
 external interface AudioEngineOptions {
     /**
      * The audio context to use. Pass an `OfflineAudioContext` for deterministic,

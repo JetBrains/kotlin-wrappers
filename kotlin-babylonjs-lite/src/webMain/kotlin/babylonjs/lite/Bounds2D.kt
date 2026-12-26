@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Mutable axis-aligned bounds in an arbitrary 2D coordinate space. */
 
+@JsPlainObject
 external interface Bounds2D {
     /** Minimum X coordinate. */
 

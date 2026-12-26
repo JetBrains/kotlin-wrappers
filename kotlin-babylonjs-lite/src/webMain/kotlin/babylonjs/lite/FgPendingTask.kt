@@ -4,9 +4,12 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** One outstanding async task (a delay, an animation). The unique `token`
  *  enables precise cancellation and lets a block own several tasks at once. */
 
+@JsPlainObject
 external interface FgPendingTask {
     val blockId: String
 

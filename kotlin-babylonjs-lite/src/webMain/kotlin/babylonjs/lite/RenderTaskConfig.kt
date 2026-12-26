@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Configuration for `createRenderTask`: render target, clear state, optional camera override, and transmission settings. */
 
+@JsPlainObject
 external interface RenderTaskConfig {
     var name: String
 

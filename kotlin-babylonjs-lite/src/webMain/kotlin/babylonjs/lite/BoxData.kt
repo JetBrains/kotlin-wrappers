@@ -4,6 +4,8 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /**
  * CreateBox — procedural box mesh matching Babylon.js MeshBuilder.CreateBox()
  *
@@ -15,6 +17,7 @@ package babylonjs.lite
  * Face order matches Babylon exactly: +Z, -Z, +X, -X, +Y, -Y
  */
 
+@JsPlainObject
 external interface BoxData {
     var positions: js.typedarrays.Float32Array<js.buffer.ArrayBuffer>
     var normals: js.typedarrays.Float32Array<js.buffer.ArrayBuffer>

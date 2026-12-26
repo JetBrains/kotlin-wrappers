@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Configuration for `createSmaaPostProcessTask`. */
 
+@JsPlainObject
 external interface SmaaPostProcessTaskConfig : PostProcessTaskSettings {
     /** Luma difference that counts as an edge (default `0.05`). Lower catches more edges and more
      *  noise; measured on hard-surface content, gains are flat from 0.03–0.08 and fall away by 0.15. */

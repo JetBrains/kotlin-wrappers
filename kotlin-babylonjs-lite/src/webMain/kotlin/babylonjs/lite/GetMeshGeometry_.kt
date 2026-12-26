@@ -2,6 +2,9 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
+@JsPlainObject
 external interface GetMeshGeometry {
     val positions: js.typedarrays.Float32Array<js.buffer.ArrayBuffer>
     val normals: js.typedarrays.Float32Array<js.buffer.ArrayBuffer>

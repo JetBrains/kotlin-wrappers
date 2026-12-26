@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Translucency sub-feature. Presence enables translucency (no isEnabled boolean). */
 
+@JsPlainObject
 external interface TranslucencyProps {
     /** Translucency intensity (0=off, 1=full). Default 1.0. */
 

@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Handle to a render task's scene-color grab, returned by `enableRenderTaskTransmission`. */
 
+@JsPlainObject
 external interface SceneColorGrab {
     /** The live opaque-scene-color texture sampled by transmissive surfaces, or null before the
      *  frame graph has built the task at least once. Its identity changes when the task rebuilds

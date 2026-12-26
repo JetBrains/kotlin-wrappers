@@ -2,6 +2,9 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
+@JsPlainObject
 external interface Sprite2DPropsPartial_65 {
     val positionPx: (js.array.Tuple2<JsNumber, JsNumber>)?
     val sizePx: (js.array.Tuple2<JsNumber, JsNumber>)?

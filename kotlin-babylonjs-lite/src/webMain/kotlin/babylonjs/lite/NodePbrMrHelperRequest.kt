@@ -4,6 +4,9 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
+@JsPlainObject
 external interface NodePbrMrHelperRequest {
     val key: String
     val useEnv: Boolean

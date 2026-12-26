@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Shared user-facing settings for a post-process pass: source/target textures, sampling, alpha mode, viewport, and clear. */
 
+@JsPlainObject
 external interface PostProcessTaskSettings {
     var name: String?
     var sourceTexture: RenderTarget

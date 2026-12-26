@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Configuration for `createTaaPostProcessTask`. */
 
+@JsPlainObject
 external interface TaaPostProcessTaskConfig : PostProcessTaskSettings {
     /** The render task that draws the scene into `sourceTexture`. TAA jitters this
      *  task's camera projection each frame (mirrors BJS `FrameGraphTAATask.objectRendererTask`). */

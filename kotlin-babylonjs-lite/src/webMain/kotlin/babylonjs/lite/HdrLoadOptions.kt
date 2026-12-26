@@ -4,6 +4,9 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
+@JsPlainObject
 external interface HdrLoadOptions {
     /** Cubemap face size in pixels. Default 256. */
 

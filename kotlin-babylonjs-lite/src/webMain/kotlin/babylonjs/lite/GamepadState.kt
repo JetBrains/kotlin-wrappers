@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Application-owned gamepad snapshot. Unknown mappings remain explicit. */
 
+@JsPlainObject
 external interface GamepadState {
     /** Browser-provided device identifier. */
 
