@@ -18,6 +18,11 @@ inline fun Key(
     unsafeCast(value)
 
 inline fun Key(
+    value: Long,
+): Key =
+    unsafeCast(value)
+
+inline fun Key(
     value: BigInt,
 ): Key =
     unsafeCast(value)
