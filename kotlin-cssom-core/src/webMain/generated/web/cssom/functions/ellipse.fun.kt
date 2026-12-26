@@ -29,9 +29,10 @@ inline fun ellipse(
 inline fun ellipse(
     rx: ShapeRadius,
     ry: ShapeRadius,
+    at: At,
     c: GeometryPosition,
 ): BasicShape =
-    unsafeCast("ellipse($rx $ry at $c)")
+    unsafeCast("ellipse($rx $ry $at $c)")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/basic-shape/ellipse)
@@ -39,10 +40,11 @@ inline fun ellipse(
 inline fun ellipse(
     rx: ShapeRadius,
     ry: ShapeRadius,
+    at: At,
     cx: GeometryPosition,
     cy: GeometryPosition,
 ): BasicShape =
-    unsafeCast("ellipse($rx $ry at $cx $cy)")
+    unsafeCast("ellipse($rx $ry $at $cx $cy)")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/basic-shape/ellipse)

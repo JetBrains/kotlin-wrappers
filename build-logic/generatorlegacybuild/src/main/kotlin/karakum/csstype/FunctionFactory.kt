@@ -62,9 +62,7 @@ internal fun function(
         params = "\n$params\n"
 
     val cssParams = parameters
-        .flatMap { (n) -> sequenceOf(prefix(name, parameters, n), parameterString(n)) }
-        .filterNotNull()
-        .joinToString(delimiter)
+        .joinToString(delimiter) { (n) -> parameterString(n) }
 
     val docId = when (kdocGroup) {
         "" -> name
@@ -84,23 +82,6 @@ internal fun function(
 
 private fun parameterString(n: String): String =
     "$${if (n in VARARG_PARAMETERS) "{$n.joinToString(\",\")}" else n}"
-
-private fun prefix(
-    name: String,
-    parameters: Parameters,
-    parameterName: String,
-): String? {
-    if (name == "circle" || name == "ellipse") {
-        if (parameterName == "c" || parameterName == "cx") {
-            if (parameters.any { it.first == "at" }) {
-                return null
-            }
-            return "at"
-        }
-    }
-
-    return null
-}
 
 private fun Parameters.stringify(): String =
     joinToString("\n") { (n, v) ->

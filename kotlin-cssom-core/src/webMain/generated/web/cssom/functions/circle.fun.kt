@@ -27,19 +27,21 @@ inline fun circle(
  */
 inline fun circle(
     r: ShapeRadius,
+    at: At,
     c: GeometryPosition,
 ): BasicShape =
-    unsafeCast("circle($r at $c)")
+    unsafeCast("circle($r $at $c)")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/basic-shape/circle)
  */
 inline fun circle(
     r: ShapeRadius,
+    at: At,
     cx: GeometryPosition,
     cy: GeometryPosition,
 ): BasicShape =
-    unsafeCast("circle($r at $cx $cy)")
+    unsafeCast("circle($r $at $cx $cy)")
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/basic-shape/circle)
