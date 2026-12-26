@@ -1,7 +1,7 @@
 package karakum.actions
 
-import karakum.common.CommonUnionConverter.unionBody
-import karakum.common.CommonUnionConverter.unionBodyByConstants
+import karakum.common.unionBody
+import karakum.common.unionBodyByConstants
 import karakum.common.ConversionResult
 import karakum.common.Parameter
 import karakum.common.UnionConstant

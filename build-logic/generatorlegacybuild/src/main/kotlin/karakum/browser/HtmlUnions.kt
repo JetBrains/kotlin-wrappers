@@ -1,8 +1,8 @@
 package karakum.browser
 
-import karakum.common.CommonUnionConverter.sealedUnionBody
-import karakum.common.CommonUnionConverter.unionBodyByConstants
-import karakum.common.UnionConverter
+import karakum.common.CommentProvider
+import karakum.common.sealedUnionBody
+import karakum.common.unionBodyByConstants
 import karakum.common.unionConstant
 
 internal const val AUTO_CAPITALIZE = "AutoCapitalize"
@@ -208,7 +208,7 @@ internal fun htmlUnions(): Sequence<ConversionResult> =
     ).plus(UNION_DATA_LIST.map { it.toConversionResult() })
 
 private fun inputTypeBody(name: String): String {
-    val commentProvider = object : UnionConverter.CommentProvider {
+    val commentProvider = object : CommentProvider {
         override fun getComment(name: String): String =
             """
             /**
@@ -237,7 +237,7 @@ private fun inputTypeBody(name: String): String {
 }
 
 private fun requestMethodBody(name: String): String {
-    val commentProvider = object : UnionConverter.CommentProvider {
+    val commentProvider = object : CommentProvider {
         override fun getComment(name: String): String =
             """
             /**
@@ -324,7 +324,7 @@ private fun unionBody(
         values = findUnionValues(contentPath)
     }
 
-    val commentProvider = object : UnionConverter.CommentProvider {
+    val commentProvider = object : CommentProvider {
         override fun getComment(name: String): String =
             """
             /**

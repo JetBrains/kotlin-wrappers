@@ -1,6 +1,6 @@
 package karakum.browser
 
-import karakum.common.CommonUnionConverter.sealedUnionBody
+import karakum.common.sealedUnionBody
 
 private val WINDOW_TARGET_VALUES = listOf(
     "_self",

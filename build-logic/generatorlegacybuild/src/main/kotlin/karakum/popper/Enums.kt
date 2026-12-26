@@ -1,7 +1,7 @@
 package karakum.popper
 
 import karakum.common.ConversionResult
-import karakum.common.CommonUnionConverter.sealedUnionBody
+import karakum.common.sealedUnionBody
 
 internal fun enums(): Sequence<ConversionResult> =
     sequenceOf(

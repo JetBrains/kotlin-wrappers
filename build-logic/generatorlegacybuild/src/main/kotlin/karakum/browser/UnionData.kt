@@ -1,7 +1,7 @@
 package karakum.browser
 
-import karakum.common.CommonUnionConverter.sealedUnionBody
-import karakum.common.UnionConverter
+import karakum.common.CommentProvider
+import karakum.common.sealedUnionBody
 
 private const val API: String = "api"
 private const val GLOBAL_OBJECTS: String = "javascript/reference/global_objects"
@@ -34,7 +34,7 @@ internal data class UnionData(
         val content = file.readText()
         val textFragment = !hasValueHashes(content)
 
-        val commentProvider = object : UnionConverter.CommentProvider {
+        val commentProvider = object : CommentProvider {
             override fun getComment(name: String): String =
                 """
                 /**

@@ -1,124 +1,108 @@
 package karakum.common
 
-import karakum.common.UnionConverter.CommentProvider
-
-// Interface for TS unions conversion helpers
-internal interface UnionConverter {
-    fun unionBody(
-        name: String,
-        values: List<String>,
-    ): String {
-        val constants = values.map(::unionConstant)
-
-        return unionBodyByConstants(name, constants)
-    }
-
-    fun unionBodyByConstants(name: String, constants: List<UnionConstant>): String
-
-    fun sealedUnionBody(name: String, values: List<String>, commentProvider: CommentProvider? = null): String
-
-    fun objectUnionBody(name: String, constants: List<UnionConstant>): String
-
-    interface CommentProvider {
-        fun getComment(name: String): String?
-        fun getComment(name: String, unionValue: String): String?
-    }
+interface CommentProvider {
+    fun getComment(name: String): String?
+    fun getComment(name: String, unionValue: String): String?
 }
 
-// Helpers converting TS unions to sealed external interfaces with companion extensions
-// Generated interfaces support in the WASM target.
-internal object CommonUnionConverter : UnionConverter {
+// K/Wasm requires `@JsName("Object")` on an external interface to access its companion object.
+// Accessing the companion (which happens via any of its extension properties/methods, including inline)
+// will fail at runtime in the future if the JS declaration doesn't exist.
+private const val JS_UNION = """@JsUnion"""
 
-    // K/Wasm requires `@JsName("Object")` on an external interface to access its companion object.
-    // Accessing the companion (which happens via any of its extension properties/methods, including inline)
-    // will fail at runtime in the future if the JS declaration doesn't exist.
-    private const val JS_UNION = """@JsUnion"""
+internal fun unionBody(
+    name: String,
+    values: List<String>,
+): String {
+    val constants = values.map(::unionConstant)
 
-    override fun unionBodyByConstants(
-        name: String,
-        constants: List<UnionConstant>,
-    ): String {
-        val interfaceName = name.substringBefore('<')
-        val hasGenerics = interfaceName != name
+    return unionBodyByConstants(name, constants)
+}
 
-        val extensions = constants.joinToString("\n\n") {
-            require(!hasGenerics || it.type != null) {
-                "You should specify types for all generic unions. Wrong constant: $it."
-            }
+internal fun unionBodyByConstants(
+    name: String,
+    constants: List<UnionConstant>,
+): String {
+    val interfaceName = name.substringBefore('<')
+    val hasGenerics = interfaceName != name
 
-            it.withComment(
-                """
+    val extensions = constants.joinToString("\n\n") {
+        require(!hasGenerics || it.type != null) {
+            "You should specify types for all generic unions. Wrong constant: $it."
+        }
+
+        it.withComment(
+            """
             inline val $interfaceName.Companion.${it.name}: ${it.type ?: name}
                 get() = unsafeCast(${it.jsValue})
             """,
-            )
-        }
-
-        return """
-        $JS_UNION
-        sealed /* union */
-        external interface $name
-
-        $extensions
-        """.trimIndent()
+        )
     }
 
-    override fun sealedUnionBody(
-        name: String,
-        values: List<String>,
-        commentProvider: CommentProvider?,
-    ): String {
-        val constants = values.map(::unionConstant)
+    return """
+    $JS_UNION
+    sealed /* union */
+    external interface $name
 
-        val extensions = constants.joinToString("\n\n") {
-            sequenceOf(
-                commentProvider?.getComment(name, it.value),
-                """
-                inline val $name.Companion.${it.name}: $name
-                    get() = unsafeCast(${it.jsValue})
-                """.trimIndent(),
-            ).filterNotNull()
-                .joinToString("\n")
-        }
+    $extensions
+    """.trimIndent()
+}
 
-        return sequenceOf(
-            commentProvider?.getComment(name),
+internal fun sealedUnionBody(
+    name: String,
+    values: List<String>,
+    commentProvider: CommentProvider? = null,
+): String {
+    val constants = values.map(::unionConstant)
+
+    val extensions = constants.joinToString("\n\n") {
+        sequenceOf(
+            commentProvider?.getComment(name, it.value),
             """
-            $JS_UNION
-            sealed /* union */
-            external interface $name
-
-            $extensions
+            inline val $name.Companion.${it.name}: $name
+                get() = unsafeCast(${it.jsValue})
             """.trimIndent(),
         ).filterNotNull()
             .joinToString("\n")
     }
 
-    override fun objectUnionBody(
-        name: String,
-        constants: List<UnionConstant>,
-    ): String {
-        val extensions = constants.joinToString("\n\n") {
-            """
-            inline val $name.Companion.${it.name}: $name.${it.name}
-                get() = unsafeCast(${it.jsValue})
-            """.trimIndent()
-        }
-
-        val constantTypes = constants.joinToString("\n") {
-            "sealed interface ${it.name} : $name"
-        }
-
-        return """
+    return sequenceOf(
+        commentProvider?.getComment(name),
+        """
         $JS_UNION
         sealed /* union */
-        external interface $name {
-            $constantTypes
-        }
+        external interface $name
 
         $extensions
+        """.trimIndent(),
+    ).filterNotNull()
+        .joinToString("\n")
+}
+
+internal fun objectUnionBody(
+    name: String,
+    constants: List<UnionConstant>,
+): String {
+    val extensions = constants.joinToString("\n\n") {
+        """
+        inline val $name.Companion.${it.name}: $name.${it.name}
+            get() = unsafeCast(${it.jsValue})
         """.trimIndent()
     }
+
+    val constantTypes = constants.joinToString("\n") {
+        "sealed interface ${it.name} : $name"
+    }
+
+    return """
+    $JS_UNION
+    sealed /* union */
+    external interface $name {
+        $constantTypes
+    }
+
+    $extensions
+    """.trimIndent()
 }
 
 internal data class UnionConstant(

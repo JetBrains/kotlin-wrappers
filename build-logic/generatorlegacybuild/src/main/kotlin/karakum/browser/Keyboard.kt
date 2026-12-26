@@ -1,6 +1,6 @@
 package karakum.browser
 
-import karakum.common.CommonUnionConverter.unionBodyByConstants
+import karakum.common.unionBodyByConstants
 import karakum.common.UnionConstant
 
 internal const val KEY_CODE = "KeyCode"

@@ -1,7 +1,7 @@
 package karakum.browser
 
-import karakum.common.CommonUnionConverter.sealedUnionBody
-import karakum.common.UnionConverter.CommentProvider
+import karakum.common.sealedUnionBody
+import karakum.common.CommentProvider
 
 internal fun Sequence<ConversionResult>.withAriaUnions(): Sequence<ConversionResult> {
     val unions = MDN.root

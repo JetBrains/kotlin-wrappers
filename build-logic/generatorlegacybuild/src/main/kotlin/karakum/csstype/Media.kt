@@ -1,7 +1,7 @@
 package karakum.csstype
 
-import karakum.common.CommonUnionConverter.sealedUnionBody
-import karakum.common.CommonUnionConverter.unionBody
+import karakum.common.sealedUnionBody
+import karakum.common.unionBody
 import karakum.common.ConversionResult
 import karakum.common.kebabToCamel
 

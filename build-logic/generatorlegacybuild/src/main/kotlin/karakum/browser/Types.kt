@@ -1,8 +1,8 @@
 package karakum.browser
 
-import karakum.common.CommonUnionConverter.objectUnionBody
-import karakum.common.CommonUnionConverter.sealedUnionBody
-import karakum.common.UnionConverter.CommentProvider
+import karakum.common.objectUnionBody
+import karakum.common.sealedUnionBody
+import karakum.common.CommentProvider
 import karakum.common.unionConstant
 
 private val PKG_MAP = mapOf(

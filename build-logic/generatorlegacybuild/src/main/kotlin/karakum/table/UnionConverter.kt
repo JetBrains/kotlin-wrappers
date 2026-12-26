@@ -1,6 +1,6 @@
 package karakum.table
 
-import karakum.common.CommonUnionConverter.sealedUnionBody
+import karakum.common.sealedUnionBody
 import karakum.common.ConversionResult
 
 internal fun convertUnion(

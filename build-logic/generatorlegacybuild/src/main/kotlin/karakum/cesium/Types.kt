@@ -1,6 +1,6 @@
 package karakum.cesium
 
-import karakum.common.CommonUnionConverter.sealedUnionBody
+import karakum.common.sealedUnionBody
 import karakum.common.removeQuoteSurrounding
 
 private const val IMAGERY_LAYER_CONSTRUCTOR_OPTIONS = "ImageryLayer.ConstructorOptions"

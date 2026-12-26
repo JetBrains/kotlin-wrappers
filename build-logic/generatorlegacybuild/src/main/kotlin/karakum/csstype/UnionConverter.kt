@@ -1,6 +1,6 @@
 package karakum.csstype
 
-import karakum.common.CommonUnionConverter.sealedUnionBody
+import karakum.common.sealedUnionBody
 import karakum.common.ConversionResult
 import karakum.common.unionName
 

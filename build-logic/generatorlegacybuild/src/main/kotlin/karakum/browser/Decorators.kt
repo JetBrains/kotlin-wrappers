@@ -1,6 +1,6 @@
 package karakum.browser
 
-import karakum.common.CommonUnionConverter.objectUnionBody
+import karakum.common.objectUnionBody
 import karakum.common.unionConstant
 import karakum.common.unionName
 import karakum.common.withDefaultLineBreaks

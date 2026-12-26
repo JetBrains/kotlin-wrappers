@@ -1,6 +1,6 @@
 package karakum.csstype
 
-import karakum.common.CommonUnionConverter.sealedUnionBody
+import karakum.common.sealedUnionBody
 
 internal const val BOX_SHADOW = "BoxShadow"
 internal const val BOX_SHADOW_INSET = "BoxShadowInset"
