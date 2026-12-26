@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for `loadSpriteAtlas`. PR 1 supports the `gridSize` path only. */
 
+@JsPlainObject
 external interface LoadAtlasOptions {
     /** Grid cell size `[w, h]` in pixels. Required in PR 1. */
 

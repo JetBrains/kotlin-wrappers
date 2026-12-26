@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Dimensions and active backing-pixel viewport used by world-to-screen projection. */
 
+@JsPlainObject
 external interface ScreenProjectionOptions {
     /** Active viewport in canvas backing pixels, with its origin at the top left. */
 

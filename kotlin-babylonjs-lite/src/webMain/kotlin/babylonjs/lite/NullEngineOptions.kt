@@ -4,10 +4,13 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /**
  * Options for {@link createNullEngine}.
  */
 
+@JsPlainObject
 external interface NullEngineOptions {
     /**
      * Reserved for future headless-driver options (e.g. variable-timestep control). No options are

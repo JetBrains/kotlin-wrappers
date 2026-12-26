@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Query parameters for {@link shapeProximity}. */
 
+@JsPlainObject
 external interface ShapeProximityQuery {
     /** Shape to test for proximity. */
 

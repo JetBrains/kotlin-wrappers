@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for {@link createPropertyAnimationGroup}, controlling looping, speed, and play range. */
 
+@JsPlainObject
 external interface CreatePropertyAnimationGroupOptions {
     val loop: Boolean?
     val speedRatio: Double?

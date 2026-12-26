@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Sampler and format overrides for `createTexture2DFromPixels()`. */
 
+@JsPlainObject
 external interface PixelsTexture2DOptions {
     /** Address mode U. Default 'clamp-to-edge'. */
 

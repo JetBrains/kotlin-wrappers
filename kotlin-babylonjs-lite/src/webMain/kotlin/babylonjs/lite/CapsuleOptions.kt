@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for `createCapsuleData`. Subset of Babylon's CreateCapsule. */
 
+@JsPlainObject
 external interface CapsuleOptions {
     /** Total height of the capsule including both caps. Default 1. */
 

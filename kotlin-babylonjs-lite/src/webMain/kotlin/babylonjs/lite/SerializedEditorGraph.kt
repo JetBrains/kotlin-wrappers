@@ -4,6 +4,9 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
+@JsPlainObject
 external interface SerializedEditorGraph {
     var allBlocks: js.array.ReadonlyArray<SerializedEditorBlock>
     var executionContexts: (js.array.ReadonlyArray<SerializedEditorContext>)?

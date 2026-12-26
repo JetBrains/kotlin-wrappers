@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for a scene-output ambient-occlusion pipeline. */
 
+@JsPlainObject
 external interface SceneSsaoPipelineOptions {
     var name: String?
     var resolutionScale: Double?

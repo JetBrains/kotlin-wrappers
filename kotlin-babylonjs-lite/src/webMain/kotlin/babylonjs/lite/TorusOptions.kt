@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for `createTorusData`. Subset of Babylon's CreateTorus. */
 
+@JsPlainObject
 external interface TorusOptions {
     var diameter: Double?
     var thickness: Double?

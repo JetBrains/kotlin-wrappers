@@ -4,12 +4,15 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /**
  * Holds a large set of point and spot lights that are binned into screen-space
  * clusters on the GPU, so PBR materials can shade hundreds of lights efficiently.
  * Add it to a scene with {@link addClusteredLightContainer}.
  */
 
+@JsPlainObject
 external interface ClusteredLightContainer {
     /** Discriminant tag identifying this object as a clustered light container. */
 

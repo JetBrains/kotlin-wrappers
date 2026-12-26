@@ -4,12 +4,15 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /**
  * Options for `createEngine`. Per-surface options for the primary surface (the canvas
  * passed to `createEngine`) come from {@link SurfaceOptions} and are passed alongside
  * the engine options as a single union: `createEngine(canvas, opts: EngineOptions & SurfaceOptions)`.
  */
 
+@JsPlainObject
 external interface EngineOptions : SurfaceOptions {
     /** Use {@link EngineDeviceOptions} when supplying a previously created device. */
 

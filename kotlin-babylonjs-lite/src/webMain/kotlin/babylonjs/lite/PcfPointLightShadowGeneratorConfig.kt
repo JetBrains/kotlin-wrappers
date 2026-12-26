@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Configuration for a point-light PCF shadow generator: per-face map size, depth bias, darkness, and projection near/far planes. */
 
+@JsPlainObject
 external interface PcfPointLightShadowGeneratorConfig {
     /** Size in texels of each of the six cube-face shadow maps. Default 512. */
 

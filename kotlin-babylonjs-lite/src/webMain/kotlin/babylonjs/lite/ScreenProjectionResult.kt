@@ -4,11 +4,14 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /**
  * Projected world point. `x`/`y` are canvas backing pixels; `cssX`/`cssY` are
  * canvas-relative CSS pixels; `z` is WebGPU NDC depth.
  */
 
+@JsPlainObject
 external interface ScreenProjectionResult : Vec3 {
     var cssX: Double
     var cssY: Double

@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Configuration for Wronski-style frustum-aligned participating-media fog. */
 
+@JsPlainObject
 external interface VolumetricFogOptions {
     var density: Double
     var height: Double?

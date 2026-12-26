@@ -4,10 +4,13 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /**
  * Tuning for {@link interpolateArcRotateCamera}.
  */
 
+@JsPlainObject
 external interface ArcRotateInterpolationOptions {
     /**
      * Exponential smoothing time constant passed to {@link expDampFactor}. Smaller

@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for the display-only camera gizmo. */
 
+@JsPlainObject
 external interface CameraGizmoOptions {
     /** RGB color for the camera body + frustum material.  Defaults to grey. */
 

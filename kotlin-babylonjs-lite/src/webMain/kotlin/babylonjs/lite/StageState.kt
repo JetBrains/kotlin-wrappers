@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Accumulators for a single shader stage. */
 
+@JsPlainObject
 external interface StageState {
     /** Top-level helper declarations (functions, constants) keyed by canonical id. */
 

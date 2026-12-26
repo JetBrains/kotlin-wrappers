@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Event raised when the active pointer drag is released or cancelled. */
 
+@JsPlainObject
 external interface PointerDragEndEvent {
     /** Last world-space point reported for the drag. */
 

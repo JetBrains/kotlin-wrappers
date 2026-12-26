@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Spatial listener options. The listener orientation is derived from its rotation quaternion. */
 
+@JsPlainObject
 external interface SpatialListenerOptions {
     /** Listener world position. Defaults to `(0, 0, 0)`. */
 

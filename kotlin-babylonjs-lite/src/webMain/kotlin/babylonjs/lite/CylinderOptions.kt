@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for `createCylinderData`. Subset of Babylon's CreateCylinder. */
 
+@JsPlainObject
 external interface CylinderOptions {
     var height: Double?
     var diameter: Double?

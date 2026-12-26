@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Optional configuration for a billboard sprite system. */
 
+@JsPlainObject
 external interface BillboardSpriteSystemOptions {
     var capacity: Double?
     var blendMode: BillboardBlendMode?

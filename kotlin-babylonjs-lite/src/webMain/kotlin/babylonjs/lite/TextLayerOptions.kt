@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Initial placement and compositing options for a 2D text layer in a standalone text renderer. */
 
+@JsPlainObject
 external interface TextLayerOptions {
     /** Top-left origin (in canvas pixels) for the layer's local coordinate frame. Default (0, 0). */
 

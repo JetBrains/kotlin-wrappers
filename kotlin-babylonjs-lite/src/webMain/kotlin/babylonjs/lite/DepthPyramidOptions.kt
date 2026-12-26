@@ -4,6 +4,9 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
+@JsPlainObject
 external interface DepthPyramidOptions {
     /** Mip-0 width — match the source depth texture. */
 

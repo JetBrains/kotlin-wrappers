@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Configuration for `createScreenSpaceAmbientOcclusionPostProcessTask`. */
 
+@JsPlainObject
 external interface ScreenSpaceAmbientOcclusionPostProcessTaskConfig {
     var name: String?
 

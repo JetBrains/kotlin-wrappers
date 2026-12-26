@@ -2,6 +2,9 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
+@JsPlainObject
 external interface NavcatMoveResult_27 {
     val success: Double /* true */
     val location: NavcatLocation

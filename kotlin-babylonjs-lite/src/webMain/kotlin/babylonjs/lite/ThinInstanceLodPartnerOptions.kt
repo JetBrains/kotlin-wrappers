@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for `setThinInstanceLodPartner`. */
 
+@JsPlainObject
 external interface ThinInstanceLodPartnerOptions {
     /** Camera distance (world units) at which an in-frustum instance switches from `fullMesh` to the LOD partner. */
 

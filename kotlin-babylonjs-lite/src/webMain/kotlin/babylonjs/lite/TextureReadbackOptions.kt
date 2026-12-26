@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Select exactly one subresource. All indices default to zero. */
 
+@JsPlainObject
 external interface TextureReadbackOptions {
     var mipLevel: Double?
 

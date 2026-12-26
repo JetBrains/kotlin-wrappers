@@ -4,9 +4,12 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Refraction sub-feature (KHR_materials_transmission + _volume + _ior).
  *  Presence enables frame-graph scene-texture transmission. */
 
+@JsPlainObject
 external interface RefractionProps {
     /** Transmission factor (0=off, 1=fully transmissive). Default 0.
      *  Maps to KHR_materials_transmission.transmissionFactor. */

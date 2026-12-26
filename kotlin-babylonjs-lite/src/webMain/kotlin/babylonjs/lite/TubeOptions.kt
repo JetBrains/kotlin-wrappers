@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for `createTubeData`: a circular cross-section swept along a path. */
 
+@JsPlainObject
 external interface TubeOptions {
     var path: js.array.ReadonlyArray<Vec3>
     var radius: Double?

@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** A torus-shaped gizmo that rotates its attached node around a plane normal. */
 
+@JsPlainObject
 external interface PlaneRotationGizmo {
     val root: SceneNode
     val drag: PointerDrag

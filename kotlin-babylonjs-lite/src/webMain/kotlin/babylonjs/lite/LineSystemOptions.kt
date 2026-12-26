@@ -4,6 +4,9 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
+@JsPlainObject
 external interface LineSystemOptions : LineSystemDataOptions {
     val name: String?
     val color: Color4?

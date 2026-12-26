@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for {@link createRenderShader}. The source contains complete WGSL declarations and both entry points. */
 
+@JsPlainObject
 external interface RenderShaderOptions {
     val name: String?
     val renderSource: String

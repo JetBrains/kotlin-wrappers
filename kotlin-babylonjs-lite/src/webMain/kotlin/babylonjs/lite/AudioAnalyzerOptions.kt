@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for {@link enableAnalyzer}. */
 
+@JsPlainObject
 external interface AudioAnalyzerOptions {
     /** FFT window size (a power of two, `32`–`32768`). Defaults to `2048`. */
 

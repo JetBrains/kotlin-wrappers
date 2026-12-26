@@ -4,6 +4,8 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /**
  * Configuration for `createDepthOfFieldPostProcessTask`.
  *
@@ -13,6 +15,7 @@ package babylonjs.lite
  * depth-of-field effect.
  */
 
+@JsPlainObject
 external interface DepthOfFieldPostProcessTaskConfig : PostProcessTaskSettings {
     /** Depth texture. With `depthNotNormalized` it stores camera-space (view)
      *  depth; otherwise normalized [0,1] view depth. */

@@ -4,9 +4,12 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Anisotropy layer properties. Maps to BJS PBRMaterial.anisotropy sub-object.
  *  Stretches specular reflections along the tangent direction. */
 
+@JsPlainObject
 external interface AnisotropyProps {
     /** Whether anisotropy is active. Default false. */
 

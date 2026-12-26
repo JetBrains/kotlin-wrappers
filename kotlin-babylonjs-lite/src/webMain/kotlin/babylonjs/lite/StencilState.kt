@@ -4,6 +4,8 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Optional stencil-test state baked into a material's main-pass pipeline. Shared by every concrete material kind
  *  (Standard, PBR, Shader) so none has to depend on another. Lets one material WRITE the stencil buffer where it
  *  draws (a mask) and another DISCARD fragments where the stencil was written — with NO dynamic stencil reference:
@@ -13,6 +15,7 @@ package babylonjs.lite
  *  depth-only/shadow targets. Assigning `material.stencil` is inert until {@link enableMaterialStencil} is called
  *  (the opt-in that keeps stencil-free scenes byte-identical) — call it once before `registerScene`. */
 
+@JsPlainObject
 external interface StencilState {
     /** Stencil compare function, applied to front & back faces. Default `"always"`. */
 

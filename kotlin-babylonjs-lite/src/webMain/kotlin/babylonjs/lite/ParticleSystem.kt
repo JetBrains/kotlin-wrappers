@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Pure-state data-oriented particle system. Behaviour is provided by the standalone functions below. */
 
+@JsPlainObject
 external interface ParticleSystem {
     /** Name of the NPE SystemBlock this system was built from, if any. */
 

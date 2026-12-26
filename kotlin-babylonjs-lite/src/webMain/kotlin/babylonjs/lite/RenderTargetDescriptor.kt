@@ -4,9 +4,12 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Describes a render target — what attachments to create, not the GPU objects
  *  themselves. GPU textures are allocated later by `buildRenderTarget`. */
 
+@JsPlainObject
 external interface RenderTargetDescriptor {
     /** Debug label applied to the allocated GPU color/depth textures. */
 

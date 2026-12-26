@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Per-node rest pose TRS + parent link for hierarchy traversal. */
 
+@JsPlainObject
 external interface NodeRest {
     val parentIdx: Double
     var tx: Double

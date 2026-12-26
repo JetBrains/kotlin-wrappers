@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Per-play overrides for {@link playSound}. */
 
+@JsPlainObject
 external interface StaticSoundPlayOptions {
     /** Play duration in seconds (`0` = full buffer). */
 

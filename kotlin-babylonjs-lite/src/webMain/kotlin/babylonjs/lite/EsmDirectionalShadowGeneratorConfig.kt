@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Configuration for a directional-light ESM shadow generator: map size, depth scale, blur kernel, darkness, and ortho projection bounds. */
 
+@JsPlainObject
 external interface EsmDirectionalShadowGeneratorConfig {
     var mapSize: Double?
     var depthScale: Double?

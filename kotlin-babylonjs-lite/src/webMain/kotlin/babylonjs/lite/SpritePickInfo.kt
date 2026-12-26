@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Result of a successful {@link pickSprite2D} hit. */
 
+@JsPlainObject
 external interface SpritePickInfo {
     /** The layer that owns the hit sprite. */
 

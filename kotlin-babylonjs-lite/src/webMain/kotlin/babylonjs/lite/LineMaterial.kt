@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Unlit ShaderMaterial configured for WebGPU line-list rendering. */
 
+@JsPlainObject
 external interface LineMaterial : ShaderMaterial {
     val useVertexColor: Boolean
     val useVertexAlpha: Boolean

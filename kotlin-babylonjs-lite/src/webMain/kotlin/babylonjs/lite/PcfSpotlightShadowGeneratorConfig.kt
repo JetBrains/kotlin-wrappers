@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Configuration for a spot-light PCF shadow generator: map size, depth bias, darkness, and projection near/far planes. */
 
+@JsPlainObject
 external interface PcfSpotlightShadowGeneratorConfig {
     var mapSize: Double?
     var bias: Double?

@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Configuration for {@link createRenderDrawTask}. */
 
+@JsPlainObject
 external interface RenderDrawTaskConfig {
     val name: String?
 

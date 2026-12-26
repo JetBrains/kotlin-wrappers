@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Configuration for {@link createShaderNormalMaterialView}. */
 
+@JsPlainObject
 external interface ShaderNormalViewConfig {
     /** Name of the world-position varying the source vertex stage emits. Default `"vWorldPos"`. */
 

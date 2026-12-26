@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** NavMesh build parameters (Recast solo / tiled / tile-cache navmesh config). */
 
+@JsPlainObject
 external interface NavMeshParameters {
     var cs: Double?
     var ch: Double?

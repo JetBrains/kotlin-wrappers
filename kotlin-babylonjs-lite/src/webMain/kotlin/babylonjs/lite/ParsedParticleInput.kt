@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** A parsed connection on a block input. `targetBlockId === null` means the input is unconnected. */
 
+@JsPlainObject
 external interface ParsedParticleInput {
     val name: String
     val targetBlockId: Double?

@@ -4,6 +4,9 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
+@JsPlainObject
 external interface DashedLinesUpdateOptions {
     val points: js.array.ReadonlyArray<Vec3>
 }

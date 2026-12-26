@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Surface raycast snapshot; fraction is 1 and normal is zero on a miss. */
 
+@JsPlainObject
 external interface NavcatRaycastResult {
     var hit: Boolean
     var fraction: Double

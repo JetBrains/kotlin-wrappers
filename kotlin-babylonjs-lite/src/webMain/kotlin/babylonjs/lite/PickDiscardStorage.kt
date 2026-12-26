@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Storage data for a pick discard/world-adjust rule. Lite injects the WGSL declaration and owns the GPU buffer upload. */
 
+@JsPlainObject
 external interface PickDiscardStorage {
     /** WGSL variable name declared at `@group(2) @binding(index)`; must be unique within the rule. */
 

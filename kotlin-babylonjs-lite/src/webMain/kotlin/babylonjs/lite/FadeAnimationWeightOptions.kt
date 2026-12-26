@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for {@link fadeAnimationWeight}. */
 
+@JsPlainObject
 external interface FadeAnimationWeightOptions {
     val to: Double
     val durationMs: Double

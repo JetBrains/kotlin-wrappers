@@ -4,6 +4,8 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /**
  * A fixed-capacity thin-instance pool for a transform-node hierarchy.
  *
@@ -16,6 +18,7 @@ package babylonjs.lite
  * matrix reproduces the template unchanged.
  */
 
+@JsPlainObject
 external interface HierarchyInstancePool {
     /** Template hierarchy root used to build the pool. */
 

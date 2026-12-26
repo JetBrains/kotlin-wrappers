@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** A streaming, media-element-backed sound. Pure state — drive it with the streaming-sound functions. */
 
+@JsPlainObject
 external interface StreamingSound {
     /** Optional name. */
 

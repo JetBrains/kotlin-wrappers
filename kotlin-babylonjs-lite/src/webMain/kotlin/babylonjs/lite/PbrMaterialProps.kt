@@ -4,11 +4,14 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** User-facing properties for a physically based (metallic-roughness) material.
  *  Create one manually via `createPbrMaterial()` or let `loadGltf()` build it.
  *  Optional sub-feature objects (clearcoat, sheen, anisotropy, subsurface) are
  *  only bundled when referenced. */
 
+@JsPlainObject
 external interface PbrMaterialProps : Material {
     /** Optional opt-in material plugins (custom WGSL + uniforms + samplers layered
      *  on top of the built-in PBR pipeline). Attach via `material.plugins = [plugin]`,

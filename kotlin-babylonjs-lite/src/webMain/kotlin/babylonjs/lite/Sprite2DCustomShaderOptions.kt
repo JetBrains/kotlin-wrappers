@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for {@link createSprite2DCustomShader}. */
 
+@JsPlainObject
 external interface Sprite2DCustomShaderOptions {
     /** WGSL fragment body. See the module docs for the in-scope identifiers. */
 

@@ -4,6 +4,8 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /**
  * Per-canvas rendering surface — owns the GPU canvas context, swapchain format, MSAA
  * configuration, and the list of `RenderingContext`s (scenes, effect renderers,
@@ -16,6 +18,7 @@ package babylonjs.lite
  * surfaces of the same engine — only the swapchain output is per-surface.
  */
 
+@JsPlainObject
 external interface SurfaceContext {
     /** Owning engine. For the engine's primary surface this points back to the engine
      *  itself (`engine.engine === engine`). */

@@ -4,12 +4,15 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** One source frame for `createSpriteAtlasFromFrames` / `appendSpriteAtlasFrames`. The packed
  *  region is `width × height` texels. By default the source is read as a tightly-packed RGBA8
  *  buffer of exactly that size starting at byte 0; the optional `srcX` / `srcY` / `srcStrideBytes`
  *  fields let the source describe a sub-rectangle of a larger buffer without forcing the caller
  *  to copy out the sub-rect first. */
 
+@JsPlainObject
 external interface SpriteAtlasFrameSource {
     /** RGBA8 bytes, row-major, top-to-bottom, straight alpha. When `srcX` / `srcY` /
      *  `srcStrideBytes` are all defaulted, this must be exactly `width * height * 4` bytes;

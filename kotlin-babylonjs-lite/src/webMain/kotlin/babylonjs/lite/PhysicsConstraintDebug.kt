@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Minimal constraint debug data consumed by the Lite PhysicsViewer. */
 
+@JsPlainObject
 external interface PhysicsConstraintDebug {
     val bodyA: PhysicsBody
     val bodyB: PhysicsBody

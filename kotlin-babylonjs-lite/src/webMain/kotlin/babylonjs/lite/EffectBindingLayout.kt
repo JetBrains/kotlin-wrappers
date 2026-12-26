@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Describes a single bind-group entry (binding slot, kind, and type details) for an effect wrapper. */
 
+@JsPlainObject
 external interface EffectBindingLayout {
     var name: String?
     var binding: Double

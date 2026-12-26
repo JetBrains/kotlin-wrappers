@@ -4,10 +4,13 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** A texture + sampler pair contributed by a plugin. `texture`/`sampler` are the
  *  WGSL variable names used by the plugin's custom code; the engine wires up the
  *  GPU bindings in declaration order from {@link MaterialPlugin.bindTextures}. */
 
+@JsPlainObject
 external interface PluginSamplerDecl {
     val texture: String
     val sampler: String

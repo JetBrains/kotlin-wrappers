@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Inputs matching Babylon.js FrameGraphGenerateMipMapsTask, using concrete textures. */
 
+@JsPlainObject
 external interface GenerateMipMapsTaskConfig<T : JsAny /* RenderTarget | Texture2D */> {
     var name: String?
     var targetTexture: T

@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for the display-only light gizmo. */
 
+@JsPlainObject
 external interface LightGizmoOptions {
     /** RGB color for the light gizmo body material.  Defaults to grey. */
 

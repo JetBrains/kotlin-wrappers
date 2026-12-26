@@ -4,12 +4,15 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /**
  * Options for {@link createGridMaterial}. Mirrors Babylon.js `GridMaterial`:
  * an unlit, procedural object-space grid. All fields are optional and fall back
  * to the Babylon defaults.
  */
 
+@JsPlainObject
 external interface GridMaterialOptions {
     val name: String?
 

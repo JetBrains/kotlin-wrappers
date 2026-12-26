@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for a compute storage-buffer declaration. */
 
+@JsPlainObject
 external interface ComputeStorageBufferBindingOptions {
     val group: Double
     val binding: Double

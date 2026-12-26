@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** A successful path may be partial; check complete before treating the destination as reachable. */
 
+@JsPlainObject
 external interface NavcatPathResult {
     var success: Boolean
     var complete: Boolean

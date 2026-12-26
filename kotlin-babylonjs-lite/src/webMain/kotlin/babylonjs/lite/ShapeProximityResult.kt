@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Result of a {@link shapeProximity} query. */
 
+@JsPlainObject
 external interface ShapeProximityResult {
     /** Whether a body was found within `maxDistance`. */
 

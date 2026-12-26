@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Optional callbacks and behaviour applied when starting a sprite frame animation. */
 
+@JsPlainObject
 external interface PlaySpriteAnimationOptions {
     /** Optional. Called once when a non-looping animation reaches its last frame. */
 

@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for {@link attachGeospatialControls}. */
 
+@JsPlainObject
 external interface GeospatialControlOptions {
     /** When true, zooming moves toward the point under the cursor; otherwise along the look vector. Default true. */
 

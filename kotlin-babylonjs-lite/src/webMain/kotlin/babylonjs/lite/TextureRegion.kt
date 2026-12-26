@@ -4,11 +4,14 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /**
  * Destination box and source layout of {@link updateTextureRegion}. Plain mutable state: keep one per call
  * site and update its fields, so a per-frame upload allocates nothing.
  */
 
+@JsPlainObject
 external interface TextureRegion {
     /** Destination origin in texels. Default 0. */
 

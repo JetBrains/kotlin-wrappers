@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** A single collision event reported by Havok after a physics step. */
 
+@JsPlainObject
 external interface PhysicsCollisionInfo {
     /** First participating body, corresponding to the reported contact point and normal. */
 

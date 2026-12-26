@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for the unlit material used by line-list meshes. */
 
+@JsPlainObject
 external interface LineMaterialOptions {
     val name: String?
     val color: Color4?

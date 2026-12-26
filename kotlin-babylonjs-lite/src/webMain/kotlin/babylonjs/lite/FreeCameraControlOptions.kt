@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Keyboard customization for {@link attachConfigurableFreeControl}. */
 
+@JsPlainObject
 external interface FreeCameraControlOptions {
     /** Vertical-up key codes. Defaults to Space and PageUp. */
 

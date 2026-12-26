@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Build state threaded through every emit call. */
 
+@JsPlainObject
 external interface NodeBuildState {
     val vertex: StageState
     val fragment: StageState

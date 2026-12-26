@@ -4,6 +4,8 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Live orthographic view-volume extents, in world units. Mutable and animatable:
  *  every setter invalidates the camera's projection cache, so assigning a field —
  *  by hand, from a render loop, or through a property animation targeting
@@ -15,6 +17,7 @@ package babylonjs.lite
  *  an off-center volume (Babylon's `orthoLeft` / `orthoRight` / `orthoBottom` /
  *  `orthoTop`); set it back to `null` to return to the derived extent. */
 
+@JsPlainObject
 external interface OrthographicBounds {
     /** Vertical half-extent of the view volume. Halving it doubles the zoom. */
 

@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Trigger event including the two participating bodies. */
 
+@JsPlainObject
 external interface PhysicsTriggerBodyInfo : PhysicsTriggerInfo {
     /** First body reported by Havok, or `null` if it is no longer tracked. */
 

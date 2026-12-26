@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for {@link enableCsmStaticCache}. */
 
+@JsPlainObject
 external interface CsmStaticCacheOptions {
     /** Accumulated sun-rotation angle (radians) since the last cascade refit that forces the next one. */
 

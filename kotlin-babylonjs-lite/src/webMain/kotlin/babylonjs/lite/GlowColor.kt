@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Reusable glow color; native callbacks mutate these fields rather than allocating colors. */
 
+@JsPlainObject
 external interface GlowColor {
     var r: Double
     var g: Double

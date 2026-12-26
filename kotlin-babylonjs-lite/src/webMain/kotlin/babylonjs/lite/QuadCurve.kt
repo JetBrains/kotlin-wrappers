@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Quadratic Bézier curve describing one segment of a glyph outline in font units. */
 
+@JsPlainObject
 external interface QuadCurve {
     val p0x: Double
     val p0y: Double

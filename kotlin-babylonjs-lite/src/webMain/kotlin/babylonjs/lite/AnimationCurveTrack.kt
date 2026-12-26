@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** A detached keyframe snapshot, aligned with an entry in `targetedAnimations`. */
 
+@JsPlainObject
 external interface AnimationCurveTrack {
     val target: TargetedAnimation
 

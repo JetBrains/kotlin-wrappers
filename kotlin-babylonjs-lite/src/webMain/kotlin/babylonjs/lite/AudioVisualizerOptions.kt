@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for {@link createAudioVisualizer}. */
 
+@JsPlainObject
 external interface AudioVisualizerOptions {
     /** FFT window size (a power of two). Defaults to `2048`. */
 

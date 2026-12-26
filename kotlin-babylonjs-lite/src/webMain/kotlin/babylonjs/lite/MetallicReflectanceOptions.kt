@@ -4,9 +4,12 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for {@link setPbrMetallicReflectance}. Mirrors the dielectric-reflectance
  *  fields of `PbrMaterialProps` (BJS metallicReflectance* / KHR_materials_specular). */
 
+@JsPlainObject
 external interface MetallicReflectanceOptions {
     /** Linear-RGB tint for dielectric reflectance (BJS metallicReflectanceColor). */
 

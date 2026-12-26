@@ -4,11 +4,14 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /**
  * A Babylon Lite audio engine. Pure state — operate on it with the audio
  * functions (`createSoundAsync`, `setMasterVolume`, `disposeAudioEngine`, …).
  */
 
+@JsPlainObject
 external interface AudioEngine {
     /** Current context state. Always `"running"` for an offline context. */
 

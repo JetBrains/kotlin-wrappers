@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Sheen layer properties. Maps to BJS PBRMaterial.sheen sub-object. */
 
+@JsPlainObject
 external interface SheenProps {
     /** Whether sheen is active. Default false. */
 

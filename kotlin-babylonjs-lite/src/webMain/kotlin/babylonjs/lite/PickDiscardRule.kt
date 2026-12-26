@@ -4,6 +4,8 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /**
  * Optional GPU-side discard rule for {@link pickAsync}.
  *
@@ -12,6 +14,7 @@ package babylonjs.lite
  * `fn shouldDiscardPick(input: PickDiscardInput) -> bool`.
  */
 
+@JsPlainObject
 external interface PickDiscardRule {
     /** Stable cache key for the generated picking pipeline set. Change it when the WGSL or layout changes. */
 

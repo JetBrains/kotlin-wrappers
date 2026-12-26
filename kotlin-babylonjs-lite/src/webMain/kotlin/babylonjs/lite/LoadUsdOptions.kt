@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Configuration for {@link loadUsd}. Paths in `files` share a virtual filesystem with `rootFileName`. */
 
+@JsPlainObject
 external interface LoadUsdOptions {
     /** Relative virtual path of the root layer. Inferred from the URL or File when omitted. */
 

@@ -4,6 +4,8 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /**
  * Handle to the WebGPU engine — pure state, no attached methods.
  *
@@ -15,6 +17,7 @@ package babylonjs.lite
  * context.
  */
 
+@JsPlainObject
 external interface EngineContext : SurfaceContext {
     /** Device owned by this engine and destroyed by `disposeEngine`, whether it was passed in
      *  from `createDevice` or acquired by `createEngine`. */

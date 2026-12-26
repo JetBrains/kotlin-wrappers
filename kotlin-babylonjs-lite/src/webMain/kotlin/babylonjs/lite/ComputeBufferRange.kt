@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Static range inside a compute buffer binding. */
 
+@JsPlainObject
 external interface ComputeBufferRange<T : JsAny?> {
     val buffer: T
     val offset: Double?

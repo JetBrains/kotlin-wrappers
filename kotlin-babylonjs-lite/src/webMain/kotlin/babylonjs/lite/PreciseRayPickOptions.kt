@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for the opt-in triangle-precise synchronous picker. */
 
+@JsPlainObject
 external interface PreciseRayPickOptions {
     /** Return `true` for a mesh instance that may be picked. `thinInstanceIndex` is
      *  `-1` for an ordinary mesh. */

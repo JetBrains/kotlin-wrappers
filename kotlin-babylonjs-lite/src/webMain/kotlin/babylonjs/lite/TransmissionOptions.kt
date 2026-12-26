@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options controlling how a render task exposes opaque scene color to transmissive materials. Use these to opt out of the linear offscreen path, control refresh frequency, and limit mipmap generation cost. */
 
+@JsPlainObject
 external interface TransmissionOptions {
     /** When true (the default), retarget the task's color buffer to a linear `rgba16float`
      *  offscreen and tone-map it in a trailing image-processing pass — the model PBR

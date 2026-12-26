@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Owns a set of {@link AnimationTask}s and ticks them, either manually or via its own requestAnimationFrame loop. */
 
+@JsPlainObject
 external interface AnimationManager {
     var animations: js.array.ReadonlyArray<AnimationTask>
     var fixedDeltaMs: Double

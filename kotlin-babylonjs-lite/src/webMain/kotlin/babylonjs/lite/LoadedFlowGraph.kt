@@ -4,11 +4,14 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** A flow graph loaded from a file (e.g. glTF KHR_interactivity), carried on the
  *  `AssetContainer` until `addToScene` wires it to the scene. Spec-agnostic: the
  *  graph + its JSON-pointer accessors are fully resolved at load time; animations
  *  and capabilities are bound at attach time from the scene/container. */
 
+@JsPlainObject
 external interface LoadedFlowGraph {
     val graph: FgGraph
 

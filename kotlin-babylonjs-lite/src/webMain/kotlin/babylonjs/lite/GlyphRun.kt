@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Batch of placed glyphs that all use the same curve set and font-unit-to-pixel scale. */
 
+@JsPlainObject
 external interface GlyphRun {
     /** Which curve set this run's glyph ids index into. */
 

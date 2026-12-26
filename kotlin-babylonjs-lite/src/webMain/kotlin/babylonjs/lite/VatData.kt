@@ -4,11 +4,14 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** VAT (Vertex Animation Texture) GPU data — BAKED skinning. Attached to `mesh.vat` by vat/vat-baker.ts.
  *  The skeletal animation is pre-evaluated into `texture` (one frame per row); the shader reads bone
  *  matrices from the current frame's row instead of a live per-frame upload, so the mesh thin-instances.
  *  Reuses the same joints/weights vertex-buffer field names as SkeletonData so the renderable binds either. */
 
+@JsPlainObject
 external interface VatData {
     val boneCount: Double
 

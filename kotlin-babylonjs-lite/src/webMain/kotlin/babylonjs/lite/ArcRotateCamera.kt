@@ -4,6 +4,8 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** ArcRotateCamera — orbits around a target point.
  *  Uses Babylon.js convention: left-handed, alpha=rotation around Y, beta=elevation.
  *  Plain data + methods. Does NOT know about the scene.
@@ -15,6 +17,7 @@ package babylonjs.lite
  *  offsets (inertialAlphaOffset, etc.) which are applied and exponentially
  *  decayed each frame by the controls module. */
 
+@JsPlainObject
 external interface ArcRotateCamera : Camera, IWorldMatrixProvider, IParentable {
     var alpha: Double
     var beta: Double

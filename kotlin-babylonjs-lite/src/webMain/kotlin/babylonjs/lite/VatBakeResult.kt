@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Result of baking — the GPU texture plus a per-clip row map for choosing playback params. */
 
+@JsPlainObject
 external interface VatBakeResult {
     val texture: web.gpu.GPUTexture
     val boneCount: Double

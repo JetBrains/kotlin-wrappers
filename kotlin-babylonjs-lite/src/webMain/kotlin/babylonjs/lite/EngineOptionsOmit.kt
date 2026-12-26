@@ -2,6 +2,9 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
+@JsPlainObject
 external interface EngineOptionsOmit {
     /**
      * Enable Float64 intermediate precision for world matrix computations. Defaults to false.

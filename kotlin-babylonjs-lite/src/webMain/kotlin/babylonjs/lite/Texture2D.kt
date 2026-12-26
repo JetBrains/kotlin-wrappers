@@ -4,10 +4,13 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** A loaded 2D texture: the GPU texture, its default view and sampler, pixel
  *  dimensions, and an optional per-texture UV transform. This is the public
  *  texture handle returned by `loadTexture2D()`, `createSolidTexture2D()`, etc. */
 
+@JsPlainObject
 external interface Texture2D {
     var texture: web.gpu.GPUTexture
     var view: web.gpu.GPUTextureView

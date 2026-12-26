@@ -4,6 +4,8 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Pitch/yaw/radius bounds for a {@link GeospatialCamera}.
  *
  *  Pure state, mirroring Babylon.js `GeospatialLimits`. Behaviour
@@ -13,6 +15,7 @@ package babylonjs.lite
  *  All angles are in radians. Pitch is measured from "looking straight down at
  *  the planet centre" (0) to "looking at the horizon" (π/2). */
 
+@JsPlainObject
 external interface GeospatialLimits {
     /** Radius of the planet — used for altitude/radius conversions. */
 

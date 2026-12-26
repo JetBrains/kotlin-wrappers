@@ -4,6 +4,8 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /**
  * Filter applied to an {@link AnimationGroup} (via `group.mask`) that restricts which
  * targets the group animates, matched by target name.
@@ -22,6 +24,7 @@ package babylonjs.lite
  * to apply such a change.
  */
 
+@JsPlainObject
 external interface AnimationGroupMask {
     /** How `names` is interpreted (Include vs Exclude). */
 

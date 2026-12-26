@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options used when creating a utility layer for gizmos and overlays. */
 
+@JsPlainObject
 external interface UtilityLayerOptions : OverlaySceneOptions {
     /** Add a built-in hemispheric light so gizmo materials are visible without
      *  the caller adding one. Defaults to true. */

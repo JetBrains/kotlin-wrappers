@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Event raised for each pointer move while a drag is active. */
 
+@JsPlainObject
 external interface PointerDragMoveEvent {
     /** World-space delta from the previous drag-plane point.  For axis-drag this
      *  is already projected onto the drag axis (parallel to axis). */

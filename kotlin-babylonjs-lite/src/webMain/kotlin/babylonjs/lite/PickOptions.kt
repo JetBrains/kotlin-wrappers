@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for {@link pickAsync}. */
 
+@JsPlainObject
 external interface PickOptions {
     /** Restrict the pick to a subset of the scene's meshes — return `true` for a mesh that may be picked,
      *  `false` to ignore it entirely (it neither occludes nor is returned). Lets a caller provide its

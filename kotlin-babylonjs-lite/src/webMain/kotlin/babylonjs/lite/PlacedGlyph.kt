@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Positioned glyph instance in pixel space, usually produced by layout before being packed into a `GlyphRun`. */
 
+@JsPlainObject
 external interface PlacedGlyph {
     val glyphId: Double
 

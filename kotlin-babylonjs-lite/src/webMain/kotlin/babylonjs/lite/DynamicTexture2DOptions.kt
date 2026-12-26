@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Sampler, format, and mipmap overrides for {@link createDynamicTexture}. */
 
+@JsPlainObject
 external interface DynamicTexture2DOptions {
     /** Address mode U. Default 'clamp-to-edge'. */
 

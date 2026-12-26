@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** The phases of a linear HDR scene render task, exposed as frame-graph tasks. */
 
+@JsPlainObject
 external interface LinearSceneTasks {
     /** Linear HDR target (`rgba16float`, at the surface's sample count) that the three scene tasks render into. */
 

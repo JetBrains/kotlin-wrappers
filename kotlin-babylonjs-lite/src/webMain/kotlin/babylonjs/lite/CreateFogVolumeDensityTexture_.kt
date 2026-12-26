@@ -2,6 +2,9 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
+@JsPlainObject
 external interface CreateFogVolumeDensityTexture {
     val width: Double
     val height: Double

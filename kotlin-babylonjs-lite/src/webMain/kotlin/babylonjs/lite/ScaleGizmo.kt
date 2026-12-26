@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Composite scale gizmo made from X/Y/Z axis handles and a central uniform handle. */
 
+@JsPlainObject
 external interface ScaleGizmo {
     val xGizmo: AxisScaleGizmo
     val yGizmo: AxisScaleGizmo

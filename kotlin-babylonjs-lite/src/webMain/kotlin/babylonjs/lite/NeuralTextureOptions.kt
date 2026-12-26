@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for the experimental glTF neural material texture codec. */
 
+@JsPlainObject
 external interface NeuralTextureOptions {
     var decodeInShader: Boolean?
     var bakeMips: (String /* "generate" | "neural" */)?

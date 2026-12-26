@@ -2,6 +2,9 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
+@JsPlainObject
 external interface HtmlTwinOptionsOmit {
     /** Accessible name of the generated region. */
 

@@ -4,6 +4,9 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
+@JsPlainObject
 external interface LoadBabylonOptions {
     /** Maximum number of meshes to load. Default: all. */
 

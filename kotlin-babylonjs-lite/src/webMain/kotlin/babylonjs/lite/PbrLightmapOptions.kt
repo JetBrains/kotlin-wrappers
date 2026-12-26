@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for {@link setPbrLightmap}. */
 
+@JsPlainObject
 external interface PbrLightmapOptions {
     /** Intensity multiplier applied to the sample (BJS `Texture.level`). Defaults to 1. */
 

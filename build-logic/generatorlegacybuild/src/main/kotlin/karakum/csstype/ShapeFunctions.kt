@@ -65,7 +65,7 @@ private val ROUND_PARAMETERS = listOf(
 )
 
 private fun insetFunctions(): Sequence<ConversionResult> {
-    val basicParameters = LAYOUT_PARAMETERS.drop(1)
+    val basicParameters = LAYOUT_PARAMETERS
         .map { it.map { it to LENGTH } }
 
     val roundParameters = LAYOUT_PARAMETERS

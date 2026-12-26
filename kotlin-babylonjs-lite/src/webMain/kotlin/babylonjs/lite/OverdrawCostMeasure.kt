@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Result of one overdraw-cost measurement. */
 
+@JsPlainObject
 external interface OverdrawCostMeasure {
     /** Probe target size in pixels (the task target's size). */
 

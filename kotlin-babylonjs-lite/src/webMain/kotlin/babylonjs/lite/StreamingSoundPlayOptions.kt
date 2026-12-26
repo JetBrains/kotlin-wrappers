@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Per-play overrides for {@link playStreamingSound}. */
 
+@JsPlainObject
 external interface StreamingSoundPlayOptions {
     /** Loop playback. */
 

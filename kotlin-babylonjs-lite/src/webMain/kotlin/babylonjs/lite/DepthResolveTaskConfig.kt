@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for a depth-resolve frame-graph task. */
 
+@JsPlainObject
 external interface DepthResolveTaskConfig {
     var name: String?
 

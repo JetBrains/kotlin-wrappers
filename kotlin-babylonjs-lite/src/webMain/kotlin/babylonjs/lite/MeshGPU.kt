@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Opaque GPU geometry handle (user never touches these). */
 
+@JsPlainObject
 external interface MeshGPU {
     val positionBuffer: web.gpu.GPUBuffer
     val normalBuffer: web.gpu.GPUBuffer

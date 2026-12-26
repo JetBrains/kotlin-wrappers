@@ -4,6 +4,8 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /**
  * A {@link Texture2D} created by {@link createDynamicTexture}: allocated blank
  * with `COPY_DST | RENDER_ATTACHMENT` usage so it can be written repeatedly from
@@ -14,4 +16,5 @@ package babylonjs.lite
  * compile time.
  */
 
+@JsPlainObject
 external interface DynamicTexture2D : Texture2D

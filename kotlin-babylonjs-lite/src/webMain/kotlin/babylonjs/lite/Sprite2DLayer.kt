@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** A `Sprite2DLayer` — pure data, no methods. */
 
+@JsPlainObject
 external interface Sprite2DLayer {
     val atlas: SpriteAtlas
     val depth: Sprite2DDepthMode

@@ -4,10 +4,13 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Pre-resolved inputs to `createFgEnv`. Everything scene-dependent is wired
  *  here by the loader; the runtime only resolves block defs from these + the
  *  registry. */
 
+@JsPlainObject
 external interface FgWiring {
     var accessors: (js.objects.Record<JsString, FgAccessor>)?
     var resolveAccessor: ((pointer: String) -> FgAccessor)?

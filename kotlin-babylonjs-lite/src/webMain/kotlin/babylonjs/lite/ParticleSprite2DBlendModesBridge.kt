@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** One logical exact-blend bridge. Mode 4 owns two ordered render-pass layers. */
 
+@JsPlainObject
 external interface ParticleSprite2DBlendModesBridge {
     val system: ParticleSystem
 

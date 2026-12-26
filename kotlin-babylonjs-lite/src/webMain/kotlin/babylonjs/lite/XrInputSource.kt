@@ -4,6 +4,8 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /**
  * XR input sources — controller / hand target-ray + grip poses and
  * select/squeeze events. Pure data + free functions (pillar 4b/4b′). No teleport,
@@ -11,6 +13,7 @@ package babylonjs.lite
  * /
 / ** Per-frame state for a single XR input source (controller, gaze, transient pointer). */
 
+@JsPlainObject
 external interface XrInputSource {
     /** The underlying WebXR input source. */
 

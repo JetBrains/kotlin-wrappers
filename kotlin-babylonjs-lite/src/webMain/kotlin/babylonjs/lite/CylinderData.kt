@@ -4,6 +4,8 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /**
  * CreateCylinder — matches Babylon.js MeshBuilder.CreateCylinder default options.
  *
@@ -18,6 +20,7 @@ package babylonjs.lite
  * `@babylonjs/core/Meshes/Builders/cylinderBuilder.js` to guarantee parity.
  */
 
+@JsPlainObject
 external interface CylinderData {
     var positions: js.typedarrays.Float32Array<js.buffer.ArrayBuffer>
     var normals: js.typedarrays.Float32Array<js.buffer.ArrayBuffer>

@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** A square planar gizmo that translates its attached node within a drag plane. */
 
+@JsPlainObject
 external interface PlaneDragGizmo {
     val root: SceneNode
     val drag: PointerDrag

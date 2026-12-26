@@ -2,6 +2,9 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
+@JsPlainObject
 external interface VolumetricFogShadowControlsPartial {
     /** Ambient shadowing strength in [0, 1]. Default 0 leaves ambient unshadowed. */
 

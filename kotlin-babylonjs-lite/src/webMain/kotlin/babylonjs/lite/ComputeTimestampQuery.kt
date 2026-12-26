@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** GPU timestamp storage shared by timestamp tasks. */
 
+@JsPlainObject
 external interface ComputeTimestampQuery {
     /** Maximum timestamps per resolved set. */
 

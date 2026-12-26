@@ -4,6 +4,8 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /**
  * Draft WebXR/WebGPU binding types
  * (https://github.com/immersive-web/WebXR-WebGPU-Binding).
@@ -23,6 +25,7 @@ package babylonjs.lite
  * /
 / ** Init dictionary for {@link XrGpuBinding.createProjectionLayer}. */
 
+@JsPlainObject
 external interface XrGpuProjectionLayerInit {
     /** Color format of the layer's per-view textures. */
 

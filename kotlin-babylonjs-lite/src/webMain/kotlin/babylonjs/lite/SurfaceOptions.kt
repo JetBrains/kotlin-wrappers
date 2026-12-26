@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for {@link createSurface}, and for the per-surface portion of `createEngine`. */
 
+@JsPlainObject
 external interface SurfaceOptions {
     /** MSAA sample count for the main render pass. WebGPU only permits `1` (no MSAA)
      *  or `4` (4x MSAA). Defaults to `4`. */

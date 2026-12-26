@@ -4,6 +4,8 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /**
  * Result returned by loadGltf / loadBabylon.
  * Pass directly to addToScene() — it handles all fields automatically.
@@ -12,6 +14,7 @@ package babylonjs.lite
  * - .babylon: entities = root SceneNodes (Mesh/TransformNode) + LightBase, clearColor from file
  */
 
+@JsPlainObject
 external interface AssetContainer {
     /** Scene entities. glTF: [root TransformNode]. .babylon: root nodes + lights. */
 

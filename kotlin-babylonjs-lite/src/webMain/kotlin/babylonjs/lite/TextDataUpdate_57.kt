@@ -2,6 +2,9 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
+@JsPlainObject
 external interface TextDataUpdate_57 {
     /** Append a new run to the live runs list, or insert it before the run currently at
      *  `insertBefore`. The run's `curveSet` must already exist in the bound storage. */

@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Errors raised by the GPU commands that {@link captureEngineGpuErrors} issued, plus the callback's result. */
 
+@JsPlainObject
 external interface EngineGpuErrorCapture<T : JsAny?> {
     /** Value returned by the captured callback. */
 

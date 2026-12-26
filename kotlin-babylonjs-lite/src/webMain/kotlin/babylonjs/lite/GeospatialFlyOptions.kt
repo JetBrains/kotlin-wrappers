@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for {@link flyGeospatialCameraToAsync}. Omitted target fields keep their current value. */
 
+@JsPlainObject
 external interface GeospatialFlyOptions {
     /** Target yaw (radians). Shortest angular path is taken. */
 

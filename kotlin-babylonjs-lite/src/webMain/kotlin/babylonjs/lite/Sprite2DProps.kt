@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Per-sprite init record passed to `addSprite2DIndex` / `updateSprite2DIndex`. */
 
+@JsPlainObject
 external interface Sprite2DProps {
     var positionPx: js.array.Tuple2<JsNumber, JsNumber>
     var sizePx: (js.array.Tuple2<JsNumber, JsNumber>)?

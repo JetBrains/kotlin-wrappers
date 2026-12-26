@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for {@link createTorusKnotData}. Subset of Babylon's CreateTorusKnot. */
 
+@JsPlainObject
 external interface TorusKnotOptions {
     /** Global radius of the torus knot. Default 2. */
 

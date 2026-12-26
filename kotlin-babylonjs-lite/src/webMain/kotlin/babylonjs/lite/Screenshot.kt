@@ -4,6 +4,8 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /**
  * A captured frame, read back from the canvas swapchain.
  *
@@ -22,6 +24,7 @@ package babylonjs.lite
  * values (BGRA swizzled to RGBA when the preferred canvas format is BGRA).
  */
 
+@JsPlainObject
 external interface Screenshot {
     val width: Double
     val height: Double

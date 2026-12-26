@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** A parsed graph block. The raw `serialized` object carries block-specific fields. */
 
+@JsPlainObject
 external interface ParsedParticleBlock {
     val id: Double
 

@@ -4,11 +4,14 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /**
  * Pure behaviour record for one block type. No classes, no `this`.
  * A def is stateless — all per-run state lives in `FgContext`, keyed by block id.
  */
 
+@JsPlainObject
 external interface FgBlockDef {
     val type: String
 

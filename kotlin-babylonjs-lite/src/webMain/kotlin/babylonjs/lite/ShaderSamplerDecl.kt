@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** A sampler declaration: WGSL identifier and the bound texture's sample type. */
 
+@JsPlainObject
 external interface ShaderSamplerDecl {
     val name: String
     val sampleType: (String /* "float" | "unfilterable-float" | "depth" */)?

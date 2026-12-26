@@ -4,6 +4,8 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** CSM static-cache refit gate.
  *
  *  Pure per-frame decision logic for the CSM static shadow cache: which casters are
@@ -28,6 +30,7 @@ package babylonjs.lite
  * /
 / ** Minimal caster shape the gate reads. Matches the fields `casterVersionSum` uses. */
 
+@JsPlainObject
 external interface CsmRefitCaster {
     val worldMatrixVersion: Double
     val thinInstances: CsmRefitCaster_12?

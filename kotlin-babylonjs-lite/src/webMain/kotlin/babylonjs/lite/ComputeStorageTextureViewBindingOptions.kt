@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Advanced storage-texture declaration options. */
 
+@JsPlainObject
 external interface ComputeStorageTextureViewBindingOptions {
     val group: Double
     val binding: Double

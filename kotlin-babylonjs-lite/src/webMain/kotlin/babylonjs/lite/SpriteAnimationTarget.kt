@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Abstracts the sprite a frame animation drives, decoupling the animation core from each sprite family. */
 
+@JsPlainObject
 external interface SpriteAnimationTarget {
     /** Sets the target's current atlas frame. */
 

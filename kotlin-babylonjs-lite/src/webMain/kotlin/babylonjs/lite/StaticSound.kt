@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** A buffer-backed sound. Pure state — drive it with the sound functions. */
 
+@JsPlainObject
 external interface StaticSound {
     /** Optional name. */
 

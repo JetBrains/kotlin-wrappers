@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Subsurface configuration. Nested sub-features — presence = enabled. */
 
+@JsPlainObject
 external interface SubSurfaceProps {
     /** Translucency: light passing through thin surfaces. */
 

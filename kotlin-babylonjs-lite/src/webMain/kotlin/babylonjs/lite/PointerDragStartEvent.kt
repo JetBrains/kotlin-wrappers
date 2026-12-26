@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Event raised when a pointer drag begins on one of the registered colliders. */
 
+@JsPlainObject
 external interface PointerDragStartEvent {
     /** World-space point where the ray intersected the drag plane on drag start. */
 

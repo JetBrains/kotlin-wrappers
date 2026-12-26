@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Sampler, format, and decode options for `loadTexture2D()`. */
 
+@JsPlainObject
 external interface Texture2DOptions {
     /** Generate mipmaps. Default true. */
 

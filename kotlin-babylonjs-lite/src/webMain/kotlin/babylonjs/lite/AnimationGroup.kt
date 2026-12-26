@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** User-facing animation group — one per animation clip. Pure state. */
 
+@JsPlainObject
 external interface AnimationGroup {
     /** Name of this animation. */
 

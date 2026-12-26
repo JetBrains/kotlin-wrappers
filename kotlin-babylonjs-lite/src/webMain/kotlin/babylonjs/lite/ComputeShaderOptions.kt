@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for {@link createComputeShader}. The source contains complete WGSL declarations. */
 
+@JsPlainObject
 external interface ComputeShaderOptions {
     val name: String?
     val computeSource: String

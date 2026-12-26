@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for building a single-axis or uniform scale gizmo handle. */
 
+@JsPlainObject
 external interface AxisScaleGizmoOptions {
     /** World-space drag axis (unit vector). Scaling is applied to the attached
      *  node's local `scaling` components proportional to each axis component. */

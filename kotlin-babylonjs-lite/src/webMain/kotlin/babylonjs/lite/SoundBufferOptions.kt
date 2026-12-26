@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for {@link createSoundBufferAsync}. */
 
+@JsPlainObject
 external interface SoundBufferOptions {
     /** Skip the browser codec check when selecting among multiple URLs. */
 

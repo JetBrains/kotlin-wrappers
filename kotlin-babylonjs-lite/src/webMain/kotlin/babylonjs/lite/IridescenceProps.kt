@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Iridescence thin-film properties. Maps to BJS PBRMaterial.iridescence and KHR_materials_iridescence. */
 
+@JsPlainObject
 external interface IridescenceProps {
     /** Whether iridescence is active. Default false. */
 

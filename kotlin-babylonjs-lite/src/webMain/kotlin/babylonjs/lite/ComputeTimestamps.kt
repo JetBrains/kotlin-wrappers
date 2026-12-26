@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Timestamps written into one command encoder and resolved there, in execution order. */
 
+@JsPlainObject
 external interface ComputeTimestamps {
     val marks: js.array.ReadonlyArray<ComputeTimestamp>
 

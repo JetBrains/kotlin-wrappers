@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for `createEffectRenderer`. */
 
+@JsPlainObject
 external interface EffectRendererOptions {
     /** Label for GPU resources. Defaults to the effect's own name. */
 

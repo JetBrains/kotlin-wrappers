@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options accepted by `createSpriteRenderer`. */
 
+@JsPlainObject
 external interface SpriteRendererOptions {
     /** Layers to draw, in registration order. The renderer also re-sorts internally each frame. */
 

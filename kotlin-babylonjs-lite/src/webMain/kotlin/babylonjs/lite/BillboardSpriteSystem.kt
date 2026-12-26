@@ -4,6 +4,9 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
+@JsPlainObject
 external interface BillboardSpriteSystem<TOrientation : BillboardOrientation> {
     val atlas: SpriteAtlas
     val blendMode: BillboardBlendMode

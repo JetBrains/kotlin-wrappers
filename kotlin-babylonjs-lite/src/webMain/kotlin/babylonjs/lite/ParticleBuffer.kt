@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Pure-state Struct-of-Arrays particle store. Behaviour is provided by the standalone functions below. */
 
+@JsPlainObject
 external interface ParticleBuffer {
     /** Maximum simultaneously-alive particles; every column is sized to this. */
 

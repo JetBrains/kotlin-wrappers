@@ -4,6 +4,9 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
+@JsPlainObject
 external interface TextureMetadata {
     val kind: String /* "2d" | "2d-array" | "3d" | "cube" */
     val name: String?

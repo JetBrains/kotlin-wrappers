@@ -4,6 +4,8 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** FreeCamera — positioned in world space, looking at a target point.
  *  Matches Babylon.js FreeCamera: position + target, left-handed.
  *  Plain data + methods. Does NOT know about the scene.
@@ -11,6 +13,7 @@ package babylonjs.lite
  *  Push-based dirty tracking: position and target use ObservableVec3,
  *  _yaw/_pitch use Object.defineProperty. */
 
+@JsPlainObject
 external interface FreeCamera : Camera, IWorldMatrixProvider, IParentable {
     val position: ObservableVec3
     val target: ObservableVec3

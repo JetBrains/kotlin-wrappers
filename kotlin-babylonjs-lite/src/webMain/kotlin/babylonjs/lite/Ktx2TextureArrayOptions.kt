@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for {@link createTexture2DArrayFromKtx2}. */
 
+@JsPlainObject
 external interface Ktx2TextureArrayOptions {
     /** Generate a full mip chain for each layer on upload. Default true. */
 

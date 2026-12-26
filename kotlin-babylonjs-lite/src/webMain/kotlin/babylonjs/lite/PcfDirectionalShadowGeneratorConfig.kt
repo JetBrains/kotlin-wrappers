@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Configuration for a directional-light PCF shadow generator: map size, depth bias, darkness, and ortho projection bounds. */
 
+@JsPlainObject
 external interface PcfDirectionalShadowGeneratorConfig {
     var mapSize: Double?
     var bias: Double?

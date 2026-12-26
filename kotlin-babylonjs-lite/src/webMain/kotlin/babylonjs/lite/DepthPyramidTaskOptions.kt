@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for `createDepthPyramidTask` reading a sampled depth texture. */
 
+@JsPlainObject
 external interface DepthPyramidTaskOptions {
     /** Frame-graph task name (shown in GPU timings). Default `"depth-pyramid"`. */
 

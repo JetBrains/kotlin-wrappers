@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for {@link createXrPointer}. */
 
+@JsPlainObject
 external interface XrPointerOptions {
     /** Maximum beam length in metres when nothing is hit. Default `10`. */
 

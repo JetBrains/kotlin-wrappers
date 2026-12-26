@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for {@link createParticleSprite2DBridge}. */
 
+@JsPlainObject
 external interface ParticleSprite2DBridgeOptions {
     /** Sprite pixels per NPE world unit. Default 1. */
 

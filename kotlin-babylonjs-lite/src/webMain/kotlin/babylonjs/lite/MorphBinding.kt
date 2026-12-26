@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Connects a morph-target mesh to its GPU weight buffer for per-frame updates. */
 
+@JsPlainObject
 external interface MorphBinding {
     /** Node index that owns the morph targets. */
 

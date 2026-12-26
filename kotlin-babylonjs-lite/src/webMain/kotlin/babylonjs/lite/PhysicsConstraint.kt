@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Opaque handle to a Havok constraint between two bodies. */
 
+@JsPlainObject
 external interface PhysicsConstraint {
     val bodyA: PhysicsBody
     val bodyB: PhysicsBody

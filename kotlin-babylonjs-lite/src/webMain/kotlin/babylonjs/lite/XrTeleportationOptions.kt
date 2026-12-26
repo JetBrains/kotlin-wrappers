@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for {@link teleportation} / {@link createXrTeleportation}. */
 
+@JsPlainObject
 external interface XrTeleportationOptions {
     /** Meshes that count as teleportable floor. A ray only teleports when it lands on
      *  one of these. Mutually exclusive with {@link floorPredicate}. */

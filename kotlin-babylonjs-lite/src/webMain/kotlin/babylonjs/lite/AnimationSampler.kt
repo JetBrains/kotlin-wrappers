@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Parsed keyframe sampler — times + values + interpolation. */
 
+@JsPlainObject
 external interface AnimationSampler {
     /** Keyframe timestamps in seconds (monotonically increasing). */
 

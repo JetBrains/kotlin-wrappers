@@ -4,6 +4,9 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
+@JsPlainObject
 external interface ParsedEditorFlowGraphs {
     val graphs: js.array.ReadonlyArray<FgGraph>
     val rightHanded: js.array.ReadonlyArray<JsBoolean>

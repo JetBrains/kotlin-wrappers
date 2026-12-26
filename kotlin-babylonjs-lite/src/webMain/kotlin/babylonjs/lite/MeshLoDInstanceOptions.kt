@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for {@link createMeshLoDInstance}. */
 
+@JsPlainObject
 external interface MeshLoDInstanceOptions {
     val name: String?
     val visible: Boolean?

@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Native source counts; material subsets can produce additional Lite meshes. */
 
+@JsPlainObject
 external interface UsdStatistics {
     var nodes: Double
     var meshes: Double

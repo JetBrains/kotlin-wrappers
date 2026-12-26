@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** RGB color */
 
+@JsPlainObject
 external interface Color3 {
     var r: Double
     var g: Double

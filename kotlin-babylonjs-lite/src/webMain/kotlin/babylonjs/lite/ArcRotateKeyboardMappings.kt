@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Keyboard direction mappings, matched against {@link KeyboardEvent.code}. */
 
+@JsPlainObject
 external interface ArcRotateKeyboardMappings {
     /** Rotate or pan left. Default: `["ArrowLeft"]`. */
 

@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Off-mesh connection (teleport segment) baked into the navmesh. */
 
+@JsPlainObject
 external interface OffMeshConnection {
     var startPosition: Vec3
     var endPosition: Vec3

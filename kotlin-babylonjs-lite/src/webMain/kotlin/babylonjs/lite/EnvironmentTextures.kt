@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** GPU-resident environment textures. */
 
+@JsPlainObject
 external interface EnvironmentTextures {
     var specularCube: web.gpu.GPUTexture
     var specularCubeView: web.gpu.GPUTextureView

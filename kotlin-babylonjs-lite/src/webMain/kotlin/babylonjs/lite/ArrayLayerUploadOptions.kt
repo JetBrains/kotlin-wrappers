@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Per-layer upload options for `uploadImageToArrayLayer()` / `loadImageToArrayLayer()`. */
 
+@JsPlainObject
 external interface ArrayLayerUploadOptions {
     /** Flip Y during upload. Default true (matches Babylon.js convention). */
 

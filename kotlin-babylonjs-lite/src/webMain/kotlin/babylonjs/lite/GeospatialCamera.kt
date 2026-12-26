@@ -4,6 +4,8 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Camera that orbits a spherical planet centred at the world origin (Babylon.js `GeospatialCamera`).
  *
  *  Orientation is fully described by `center` (the anchored point on the globe in
@@ -14,6 +16,7 @@ package babylonjs.lite
  *  ({@link setGeospatialOrientation}, `attachGeospatialControls`,
  *  `flyGeospatialCameraToAsync`). The camera never references the scene. */
 
+@JsPlainObject
 external interface GeospatialCamera : Camera, IWorldMatrixProvider, IParentable {
     /** The anchored point on the globe (ECEF). Assigning re-orbits around the new centre. */
 

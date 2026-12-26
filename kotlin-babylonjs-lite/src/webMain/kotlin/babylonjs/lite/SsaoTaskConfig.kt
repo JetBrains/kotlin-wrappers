@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Configuration for an AO-only, full-resolution frame-graph task. */
 
+@JsPlainObject
 external interface SsaoTaskConfig {
     var name: String?
 

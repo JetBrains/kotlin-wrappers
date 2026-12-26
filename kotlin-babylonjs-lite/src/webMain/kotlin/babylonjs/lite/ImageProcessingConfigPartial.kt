@@ -2,6 +2,9 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
+@JsPlainObject
 external interface ImageProcessingConfigPartial {
     val exposure: Double?
     val contrast: Double?

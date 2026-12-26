@@ -4,6 +4,8 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /**
  * Optional mappings for non-touch pointer buttons.
  *
@@ -11,6 +13,7 @@ package babylonjs.lite
  * secondary button pans by default. Touch input is intentionally unaffected.
  */
 
+@JsPlainObject
 external interface ArcRotatePointerMappings {
     /** Gesture for `PointerEvent.button === 0`. Default: `"rotate"`. */
 

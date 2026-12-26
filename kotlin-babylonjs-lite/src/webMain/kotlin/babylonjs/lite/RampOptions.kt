@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for ramping an audio parameter's value. */
 
+@JsPlainObject
 external interface RampOptions {
     /** Ramp time, in seconds. Clamped to at least the engine's `parameterRampDuration`. */
 

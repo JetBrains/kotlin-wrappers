@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Fog-only controls for a scene's existing unshadowed clustered lights. */
 
+@JsPlainObject
 external interface VolumetricFogClusteredLightOptions {
     /** Mutable incident-radiance multiplier; does not change surface lighting. Default 1. */
 

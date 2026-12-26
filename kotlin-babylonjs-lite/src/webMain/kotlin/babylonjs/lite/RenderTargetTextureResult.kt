@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Eager render-target allocation and sampled attachment facades. */
 
+@JsPlainObject
 external interface RenderTargetTextureResult {
     val rt: RenderTarget
 

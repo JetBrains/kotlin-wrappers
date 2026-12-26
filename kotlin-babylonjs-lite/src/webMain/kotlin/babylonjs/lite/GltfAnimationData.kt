@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Everything the animation system needs, parsed from a glTF file. */
 
+@JsPlainObject
 external interface GltfAnimationData {
     val clips: js.array.ReadonlyArray<AnimationClip>
     val nodes: js.array.ReadonlyArray<NodeRest>

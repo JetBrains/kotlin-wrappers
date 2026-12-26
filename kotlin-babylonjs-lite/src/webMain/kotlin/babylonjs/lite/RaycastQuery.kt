@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Query parameters for {@link physicsRaycast}. */
 
+@JsPlainObject
 external interface RaycastQuery {
     /** Bitmask describing which collision groups the ray belongs to. Default `~0` (all). */
 

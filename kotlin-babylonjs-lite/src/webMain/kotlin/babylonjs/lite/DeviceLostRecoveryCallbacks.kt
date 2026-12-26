@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Callback surface shared by public rendering-context device-recovery enablers. */
 
+@JsPlainObject
 external interface DeviceLostRecoveryCallbacks {
     /** Called immediately after loss is detected and before a replacement device is requested. */
 

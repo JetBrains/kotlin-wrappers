@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Settings returned by {@link enableScreenSpaceReflectionReducedResolution}. Mutable. */
 
+@JsPlainObject
 external interface ScreenSpaceReflectionReducedResolutionSettings {
     /** Whether rays and the roughness filter run at the reduced resolution; false traces every pixel again. */
 

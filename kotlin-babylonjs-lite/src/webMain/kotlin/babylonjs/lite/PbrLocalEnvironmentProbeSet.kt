@@ -4,6 +4,9 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
+@JsPlainObject
 external interface PbrLocalEnvironmentProbeSet {
     val probes: js.array.ReadonlyArray<PbrLocalEnvironmentProbe>
 }

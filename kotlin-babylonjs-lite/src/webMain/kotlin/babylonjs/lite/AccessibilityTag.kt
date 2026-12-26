@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Declarative descriptions, roles, and ARIA attributes for a scene object. */
 
+@JsPlainObject
 external interface AccessibilityTag {
     var name: String?
     var description: String?

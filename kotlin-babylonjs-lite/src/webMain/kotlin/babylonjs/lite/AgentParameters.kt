@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Crowd agent parameters. */
 
+@JsPlainObject
 external interface AgentParameters {
     var radius: Double
     var height: Double

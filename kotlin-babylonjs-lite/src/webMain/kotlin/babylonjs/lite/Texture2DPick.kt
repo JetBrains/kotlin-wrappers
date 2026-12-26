@@ -2,6 +2,9 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
+@JsPlainObject
 external interface Texture2DPick {
     /** Per-texture UV transform fields. All optional; defaults make identity.
      *  Match BJS Texture.uScale/vScale/uOffset/vOffset/uAng semantics. These

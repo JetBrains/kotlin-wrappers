@@ -4,6 +4,8 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /**
  * Optional hooks that let an {@link attachControl} caller defer pointer
  * gestures to an external interactor (typically a gizmo pointer-drag
@@ -12,6 +14,7 @@ package babylonjs.lite
  * the default behavior (the camera always handles its own pointer input).
  */
 
+@JsPlainObject
 external interface AttachControlOptions {
     /**
      * Independent primary/secondary mappings for mouse and pen drags.

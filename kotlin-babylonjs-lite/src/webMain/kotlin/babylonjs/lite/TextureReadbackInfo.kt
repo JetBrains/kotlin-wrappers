@@ -4,6 +4,8 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /**
  * Readback strategy: render the selected texels into a temporary RGBA8 texture,
  * then use the shared padded staging-buffer copy to return tightly packed bytes.
@@ -16,6 +18,7 @@ package babylonjs.lite
  * /
 / ** Allocation metadata for texture preview controls. Does not guarantee the texture is still live. */
 
+@JsPlainObject
 external interface TextureReadbackInfo {
     var kind: String /* "2d" | "cube" | "2d-array" | "3d" */
     var width: Double

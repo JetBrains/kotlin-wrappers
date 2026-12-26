@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** A control-flow (signal) port — plain data. Push model. */
 
+@JsPlainObject
 external interface FgSignalSocket {
     val name: String
 

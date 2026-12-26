@@ -4,8 +4,11 @@
 
 package babylonjs.lite
 
+import kotlinx.js.JsPlainObject
+
 /** Options for `createVolumetricFogDustTask`; every option is also an editable task field. */
 
+@JsPlainObject
 external interface VolumetricFogDustOptions {
     /** Task name. Default `"volumetric-fog-dust"`. */
 
