@@ -5,9 +5,9 @@ serialization = "1.13.0"
 seskar = "4.80.0"
 
 # https://npmx.dev/package/webpack
-webpack = "5.114.1"
+webpack = "5.114.4"
 # https://npmx.dev/package/webpack-cli
-webpack-cli = "7.3.3"
+webpack-cli = "8.0.0"
 # https://npmx.dev/package/webpack-dev-server
 webpack-dev-server = "6.4.1"
 # https://npmx.dev/package/mocha
