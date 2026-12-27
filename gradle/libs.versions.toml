@@ -5,7 +5,7 @@ karakum = "1.0.0-alpha.138"
 kfc = "19.26.0"
 kotlin = "2.5.0"
 serialization = "1.13.0"
-seskar = "4.70.0"
+seskar = "4.80.0"
 download = "5.7.0"
 
 # https://npmx.dev/package/webpack
