@@ -2,7 +2,7 @@
 coroutines = "1.11.0"
 dokka = "2.3.1"
 karakum = "1.0.0-alpha.138"
-kfc = "19.25.0"
+kfc = "19.26.0"
 kotlin = "2.5.0"
 serialization = "1.13.0"
 seskar = "4.70.0"
