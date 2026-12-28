@@ -10,7 +10,7 @@ import kotlinx.js.JsPlainObject
 @JsPlainObject
 external interface SerialOutputSignals {
     /**
-     * [MDN Reference](https://developer.mozilla.org/docs/Web/API/SerialPort/setSignals#`break`)
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/API/SerialPort/setSignals#break)
      */
     var `break`: Boolean?
 

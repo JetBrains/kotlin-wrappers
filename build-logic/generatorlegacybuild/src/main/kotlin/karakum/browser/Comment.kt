@@ -59,6 +59,7 @@ internal fun ConversionResult.withComment(
                         .takeIf { it.startsWith("val ") || it.startsWith("var ") }
                         ?.substringAfter(" ", "")
                         ?.substringBefore(":")
+                        ?.removeSurrounding("`")
                         ?: return@reduce acc + "\n" + line
 
                     val comment = linkData.copy(sectionName = memberName).toComment()

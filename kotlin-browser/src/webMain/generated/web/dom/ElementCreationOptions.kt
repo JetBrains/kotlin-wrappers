@@ -16,7 +16,7 @@ external interface ElementCreationOptions {
     var customElementRegistry: CustomElementRegistry?
 
     /**
-     * [MDN Reference](https://developer.mozilla.org/docs/Web/API/Document/createElement#`is`)
+     * [MDN Reference](https://developer.mozilla.org/docs/Web/API/Document/createElement#is)
      */
     var `is`: String?
 }
