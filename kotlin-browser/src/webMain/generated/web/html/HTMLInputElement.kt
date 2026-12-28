@@ -20,6 +20,7 @@ import web.fs.FileSystemEntry
 import web.popover.PopoverTargetAction
 import web.popover.PopoverTargetAttributes
 import web.selection.SelectionDirection
+import web.selection.SelectionMode
 import web.validation.ValidityState
 import web.window.WindowName
 

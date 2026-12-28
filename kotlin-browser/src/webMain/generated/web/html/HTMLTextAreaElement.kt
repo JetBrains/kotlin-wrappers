@@ -9,6 +9,7 @@ import web.events.Event
 import web.events.EventInstance
 import web.form.FormControl
 import web.selection.SelectionDirection
+import web.selection.SelectionMode
 import web.validation.ValidityState
 
 /**

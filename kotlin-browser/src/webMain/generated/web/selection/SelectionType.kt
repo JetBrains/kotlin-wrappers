@@ -6,14 +6,14 @@ import js.reflect.unsafeCast
 import js.union.JsUnion
 
 /**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/API/Selection/type)
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/API/Selection/type#value)
  */
 @JsUnion
 sealed /* union */
 external interface SelectionType
 
 /**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/API/Selection/type#range)
+ * [MDN Reference](https://developer.mozilla.org/docs/Web/API/Selection/type#none)
  */
 inline val SelectionType.Companion.None: SelectionType
     get() = unsafeCast("None")

@@ -41,10 +41,10 @@ private val PKG_MAP = mapOf(
     "GPUPipelineErrorReason" to "web.gpu",
 
     "CanPlayTypeResult" to "web.html",
-    "SelectionMode" to "web.html",
     "ShadowRootMode" to "web.components",
     "SlotAssignmentMode" to "web.components",
     "SelectionDirection" to "web.selection",
+    "SelectionMode" to "web.selection",
     "TouchType" to "web.touch",
     "DOMParserSupportedType" to "web.parsing",
     "CookieSameSite" to "web.cookie",

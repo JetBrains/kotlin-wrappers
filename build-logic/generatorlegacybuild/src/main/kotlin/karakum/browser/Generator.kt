@@ -345,6 +345,7 @@ private val DEFAULT_IMPORTS = Imports(
     "web.scroll.ScrollToOptions",
     "web.selection.Selection",
     "web.selection.SelectionDirection",
+    "web.selection.SelectionMode",
     "web.serial.Serial",
     "web.serialization.StructuredSerializeOptions",
     "web.serviceworker.ExtendableEvent",

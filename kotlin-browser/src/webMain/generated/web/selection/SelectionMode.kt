@@ -1,6 +1,6 @@
 // Automatically generated - do not modify!
 
-package web.html
+package web.selection
 
 import js.reflect.unsafeCast
 import js.union.JsUnion
