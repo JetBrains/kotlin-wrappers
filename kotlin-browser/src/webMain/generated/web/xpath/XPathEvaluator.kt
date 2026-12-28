@@ -23,7 +23,7 @@ open external class XPathEvaluator :
         expression: String,
         contextNode: Node,
         resolver: XPathNSResolver?,
-        type: Short,
+        type: XPathResult.ResultType,
         result: XPathResult?,
     ): XPathResult
 }

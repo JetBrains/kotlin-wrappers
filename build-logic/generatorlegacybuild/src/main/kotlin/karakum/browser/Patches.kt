@@ -625,6 +625,12 @@ private fun String.applyTransformStreamFixes(): String {
             "interface TransformStream<I = any, O = any> {",
             "interface TransformStream<I = any, O = any> extends TransformStreamLike<I, O> {",
         )
+        .patchInterface("XPathEvaluatorBase") {
+            it.replace(
+                ", type?: number, result?: XPathResult",
+                ", type?: XPathResult.ResultType, result?: XPathResult",
+            )
+        }
 }
 
 private fun String.applyPerformanceFixes(): String =
