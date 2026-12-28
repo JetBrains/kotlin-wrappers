@@ -38,6 +38,11 @@ internal fun String.applyPatches(): String {
         .patchInterface("HTMLElement") {
             it.replace("    popover: string | null;", "    popover: $POPOVER | null;")
         }
+        // TODO: report
+        .patchInterface("HTMLTemplateElement") {
+            it.replace("    shadowRootMode: string;", "    shadowRootMode: ShadowRootMode;")
+                .replace("    shadowRootSlotAssignment: string;", "    shadowRootSlotAssignment: SlotAssignmentMode;")
+        }
         .patchInterface("PopoverTargetAttributes") {
             it.replace(
                 "    popoverTargetAction: string;",

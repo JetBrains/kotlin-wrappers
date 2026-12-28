@@ -46,7 +46,7 @@ protected constructor() :
      *
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/HTMLTemplateElement/shadowRootMode)
      */
-    open var shadowRootMode: String
+    open var shadowRootMode: ShadowRootMode
 
     /**
      * The **`shadowRootSerializable`** property reflects the value of the shadowrootserializable attribute of the associated <template> element.
@@ -60,5 +60,5 @@ protected constructor() :
      *
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/HTMLTemplateElement/shadowRootSlotAssignment)
      */
-    open var shadowRootSlotAssignment: String
+    open var shadowRootSlotAssignment: SlotAssignmentMode
 }
