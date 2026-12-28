@@ -8,6 +8,7 @@ import karakum.common.unionConstant
 internal const val AUTO_CAPITALIZE = "AutoCapitalize"
 internal const val BLOCKING = "Blocking"
 internal const val PRELOAD = "Preload"
+internal const val SELECTION_TYPE = "SelectionType"
 internal const val FETCH_PRIORITY = "FetchPriority"
 internal const val FORM_ENCTYPE = "FormEncType"
 internal const val FORM_METHOD = "FormMethod"
@@ -113,6 +114,14 @@ internal fun htmlUnions(): Sequence<ConversionResult> =
                 ),
             ),
             pkg = "web.html",
+        ),
+        ConversionResult(
+            name = SELECTION_TYPE,
+            body = unionBody(
+                name = SELECTION_TYPE,
+                contentPath = "Selection/type",
+            ),
+            pkg = "web.selection",
         ),
         ConversionResult(
             name = FETCH_PRIORITY,

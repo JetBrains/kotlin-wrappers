@@ -70,7 +70,7 @@ private constructor() {
      *
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/Selection/type)
      */
-    open val type: String
+    open val type: SelectionType
 
     /**
      * The **`Selection.addRange()`** method adds a Range to a Selection.

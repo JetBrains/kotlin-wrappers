@@ -44,6 +44,9 @@ internal fun String.applyPatches(): String {
         .patchInterface("PublicKeyCredentialRequestOptionsJSON") {
             it.replace("userVerification?: string;", "userVerification?: UserVerificationRequirement;")
         }
+        .patchInterface("Selection") {
+            it.replace("readonly type: string;", "readonly type: $SELECTION_TYPE;")
+        }
         .patchInterface("HTMLElement") {
             it.replace("    popover: string | null;", "    popover: $POPOVER | null;")
         }
