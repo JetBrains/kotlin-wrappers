@@ -5,6 +5,7 @@ package web.html
 import web.events.Event
 import web.events.EventInstance
 import web.vtt.TextTrack
+import web.vtt.TextTrackKind
 
 /**
  * The **`HTMLTrackElement`** interface represents an HTML <track> element within the DOM. This element can be used as a child of either <audio> or <video> to specify a text track containing information such as closed captions or subtitles.
@@ -26,7 +27,7 @@ protected constructor() :
      *
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/HTMLTrackElement/kind)
      */
-    open var kind: String
+    open var kind: TextTrackKind
 
     /**
      * The **`label`** property of the HTMLTrackElement represents the user-readable title displayed when listing subtitle, caption, and audio descriptions for a track. It reflects the <track> element's label attribute.

@@ -43,6 +43,10 @@ internal fun String.applyPatches(): String {
             it.replace("    shadowRootMode: string;", "    shadowRootMode: ShadowRootMode;")
                 .replace("    shadowRootSlotAssignment: string;", "    shadowRootSlotAssignment: SlotAssignmentMode;")
         }
+        // TODO: report
+        .patchInterface("HTMLTrackElement") {
+            it.replace("    kind: string;", "    kind: TextTrackKind;")
+        }
         .patchInterface("PopoverTargetAttributes") {
             it.replace(
                 "    popoverTargetAction: string;",
