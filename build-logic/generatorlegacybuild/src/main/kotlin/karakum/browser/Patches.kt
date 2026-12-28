@@ -40,6 +40,10 @@ internal fun String.applyPatches(): String {
             it.replace("authenticatorAttachment: string", "authenticatorAttachment: AuthenticatorAttachment")
                 .replace("authenticatorAttachment?: string", "authenticatorAttachment?: AuthenticatorAttachment")
         }
+        // TODO: report
+        .patchInterface("PublicKeyCredentialRequestOptionsJSON") {
+            it.replace("userVerification?: string;", "userVerification?: UserVerificationRequirement;")
+        }
         .patchInterface("HTMLElement") {
             it.replace("    popover: string | null;", "    popover: $POPOVER | null;")
         }

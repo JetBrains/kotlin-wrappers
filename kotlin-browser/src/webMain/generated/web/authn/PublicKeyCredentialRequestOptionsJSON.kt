@@ -43,5 +43,5 @@ external interface PublicKeyCredentialRequestOptionsJSON {
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/PublicKeyCredential/parseRequestOptionsFromJSON_static#userverification)
      */
-    var userVerification: String?
+    var userVerification: UserVerificationRequirement?
 }
