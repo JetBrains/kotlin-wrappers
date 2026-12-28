@@ -25,7 +25,7 @@ private constructor() :
      *
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/PublicKeyCredential/authenticatorAttachment)
      */
-    open val authenticatorAttachment: String?
+    open val authenticatorAttachment: AuthenticatorAttachment?
 
     /**
      * The **`rawId`** read-only property of the PublicKeyCredential interface is an ArrayBuffer object containing the identifier of the credentials.

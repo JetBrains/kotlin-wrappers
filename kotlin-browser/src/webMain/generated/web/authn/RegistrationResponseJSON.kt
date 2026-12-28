@@ -6,7 +6,7 @@ import kotlinx.js.JsPlainObject
 
 @JsPlainObject
 external interface RegistrationResponseJSON {
-    var authenticatorAttachment: String?
+    var authenticatorAttachment: AuthenticatorAttachment?
     var clientExtensionResults: AuthenticationExtensionsClientOutputsJSON
     var id: String
     var rawId: Base64URLString

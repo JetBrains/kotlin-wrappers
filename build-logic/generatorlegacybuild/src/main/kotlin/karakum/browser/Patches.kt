@@ -35,6 +35,11 @@ internal fun String.applyPatches(): String {
         .patchInterfaces("Request", "RequestInit", "XMLHttpRequest") {
             it.replace(Regex("""([( ]method\??: )string([;,])"""), "$1$REQUEST_METHOD$2")
         }
+        // TODO: report
+        .patchInterfaces("PublicKeyCredential", "AuthenticationResponseJSON", "RegistrationResponseJSON") {
+            it.replace("authenticatorAttachment: string", "authenticatorAttachment: AuthenticatorAttachment")
+                .replace("authenticatorAttachment?: string", "authenticatorAttachment?: AuthenticatorAttachment")
+        }
         .patchInterface("HTMLElement") {
             it.replace("    popover: string | null;", "    popover: $POPOVER | null;")
         }
