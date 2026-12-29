@@ -155,6 +155,18 @@ internal fun unionConstant(
         originalValue = true,
     )
 
+private val KOTLIN_KEYWORDS = setOf(
+    "false",
+    "true",
+
+    "class",
+    "for",
+    "is",
+    "as",
+    "object",
+    "super",
+)
+
 internal fun unionName(
     value: String,
 ): String {
@@ -173,22 +185,9 @@ internal fun unionName(
     if (name == "")
         return "none"
 
-    val escape = when (name) {
-        "false",
-        "true",
-
-        "class",
-        "for",
-        "is",
-        "as",
-        "object",
-        "super",
-
-        "/",
-            -> true
-
-        else -> name.substring(0, 1) in "0123456789"
-    }
+    val escape = name in KOTLIN_KEYWORDS
+            || name[0] in "0123456789"
+            || '/' in name
 
     return if (escape) "`$name`" else name.kebabToCamel()
 }

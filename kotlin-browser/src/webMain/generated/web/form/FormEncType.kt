@@ -9,14 +9,14 @@ import js.union.JsUnion
 sealed /* union */
 external interface FormEncType
 
-inline val FormEncType.Companion.applicationXWwwFormUrlencoded: FormEncType
+inline val FormEncType.Companion.`application/x-www-form-urlencoded`: FormEncType
     get() = unsafeCast("application/x-www-form-urlencoded")
 
-inline val FormEncType.Companion.multipartFormData: FormEncType
+inline val FormEncType.Companion.`multipart/form-data`: FormEncType
     get() = unsafeCast("multipart/form-data")
 
-inline val FormEncType.Companion.applicationJson: FormEncType
+inline val FormEncType.Companion.`application/json`: FormEncType
     get() = unsafeCast("application/json")
 
-inline val FormEncType.Companion.textPlain: FormEncType
+inline val FormEncType.Companion.`text/plain`: FormEncType
     get() = unsafeCast("text/plain")
