@@ -47,7 +47,7 @@ external interface UseButtonParameters {
      * The HTML element, e.g.'button', 'a' etc
      * @default ''
      */
-    var rootElementName: TagName<HTMLElement>?
+    var rootElementName: TagName<out HTMLElement>?
 }
 
 external interface UseButtonRootSlotOwnProps : Props {
