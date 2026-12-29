@@ -50,6 +50,10 @@ internal fun String.applyPatches(): String {
         .patchInterface("InputEventInit") {
             it.replace("inputType?: string;", "inputType?: InputType;")
         }
+        // TODO: report
+        .patchInterface("PerformanceResourceTiming") {
+            it.replace("readonly initiatorType: string;", "readonly initiatorType: $INITIATOR_TYPE;")
+        }
         .patchInterface("Selection") {
             it.replace("readonly type: string;", "readonly type: $SELECTION_TYPE;")
         }

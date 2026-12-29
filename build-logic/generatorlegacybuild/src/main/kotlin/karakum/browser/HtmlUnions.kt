@@ -8,6 +8,7 @@ import karakum.common.unionConstant
 internal const val AUTO_CAPITALIZE = "AutoCapitalize"
 internal const val BLOCKING = "Blocking"
 internal const val PRELOAD = "Preload"
+internal const val INITIATOR_TYPE = "InitiatorType"
 internal const val SELECTION_TYPE = "SelectionType"
 internal const val FETCH_PRIORITY = "FetchPriority"
 internal const val FORM_ENCTYPE = "FormEncType"
@@ -114,6 +115,15 @@ internal fun htmlUnions(): Sequence<ConversionResult> =
                 ),
             ),
             pkg = "web.html",
+        ),
+        ConversionResult(
+            name = INITIATOR_TYPE,
+            body = unionBody(
+                name = INITIATOR_TYPE,
+                contentPath = "PerformanceResourceTiming/initiatorType",
+                additionalValues = listOf("other"),
+            ),
+            pkg = "web.performance",
         ),
         ConversionResult(
             name = SELECTION_TYPE,
@@ -290,6 +300,9 @@ private fun unionValues(
         .substringBefore("\n#")
         .splitToSequence("\n")
         .mapNotNull { line -> line.removePrefix("- ").takeIf { it != line } }
+        // PerformanceResourceTiming.initiatorType:
+        // `icon` {{non-standard_inline}}
+        .map { it.substringBefore(" {{") }
         .flatMap { it.splitToSequence(" or ") }
         .map { it.removeSurrounding("`") }
         .map { it.removeSurrounding("\"") }
@@ -325,13 +338,10 @@ private fun findUnionValues(
 private fun unionBody(
     name: String,
     contentPath: String,
+    additionalValues: List<String> = emptyList(),
 ): String {
-    var values = unionValues(contentPath)
-    var textFragment = false
-    if (values.isEmpty()) {
-        textFragment = true
-        values = findUnionValues(contentPath)
-    }
+    val listedValues = unionValues(contentPath)
+    val values = listedValues.ifEmpty { findUnionValues(contentPath) } + additionalValues
 
     val commentProvider = object : CommentProvider {
         override fun getComment(name: String): String =
@@ -342,7 +352,7 @@ private fun unionBody(
             """.trimIndent()
 
         override fun getComment(name: String, unionValue: String): String {
-            val hash = if (textFragment)
+            val hash = if (unionValue !in listedValues)
                 ":~:text=$unionValue"
             else
                 unionValue.lowercase()
