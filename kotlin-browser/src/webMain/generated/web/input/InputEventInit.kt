@@ -27,7 +27,7 @@ external interface InputEventInit :
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/InputEvent/InputEvent#inputType)
      */
-    var inputType: String?
+    var inputType: InputType?
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/InputEvent/InputEvent#isComposing)

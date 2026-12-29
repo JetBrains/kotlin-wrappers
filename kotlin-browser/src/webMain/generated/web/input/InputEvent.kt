@@ -36,7 +36,7 @@ open external class InputEvent(
      *
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/InputEvent/inputType)
      */
-    open val inputType: String
+    open val inputType: InputType
 
     /**
      * The **`InputEvent.isComposing`** read-only property returns a boolean value indicating if the event is fired after compositionstart and before compositionend.

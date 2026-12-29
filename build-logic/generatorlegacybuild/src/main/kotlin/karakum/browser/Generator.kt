@@ -493,6 +493,7 @@ fun generateKotlinDeclarations(
         .plus(browserFunctions(content))
         .plus(browserFunctionTypes(content))
         .plus(cssObject(content))
+        .plus(inputType())
         .plus(keyboardTypes())
         .plus(mouseButtonTypes())
         .plus(windowTypes())

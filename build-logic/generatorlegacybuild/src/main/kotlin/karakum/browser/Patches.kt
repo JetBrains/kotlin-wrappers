@@ -44,6 +44,12 @@ internal fun String.applyPatches(): String {
         .patchInterface("PublicKeyCredentialRequestOptionsJSON") {
             it.replace("userVerification?: string;", "userVerification?: UserVerificationRequirement;")
         }
+        .patchInterface("InputEvent") {
+            it.replace("readonly inputType: string;", "readonly inputType: InputType;")
+        }
+        .patchInterface("InputEventInit") {
+            it.replace("inputType?: string;", "inputType?: InputType;")
+        }
         .patchInterface("Selection") {
             it.replace("readonly type: string;", "readonly type: $SELECTION_TYPE;")
         }
