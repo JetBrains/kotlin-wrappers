@@ -51,7 +51,7 @@ external interface ButtonOwnProps :
      * The HTML element that is ultimately rendered, for example 'button' or 'a'
      * @default 'button'
      */
-    override var rootElementName: TagName<out HTMLElement>?
+    override var rootElementName: TagName<HTMLElement>?
 }
 
 external interface ButtonSlots {
