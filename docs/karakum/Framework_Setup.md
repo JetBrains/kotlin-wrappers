@@ -68,7 +68,7 @@ karakum {
 }
 ```
 
-If the library is not yet in `jspkg`, you may need to add it to `gradle/jspkg.versions.toml` or use a standard `npm()` dependency in the `dependencies` block.
+If the library is not yet in `jspkg`, add it to `gradle/jspkg.versions.toml`.
 
 ## 4. Generator Entry Point (`main.kt`)
 
