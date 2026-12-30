@@ -75,27 +75,26 @@ class InspectorSessionMethodPlugin : Plugin {
 
         val body = entries.joinToString("\n") { (key) -> "sealed interface $key : $name" }
 
-        val companionBody = entries.joinToString("\n") { (key, value) ->
+        val extensions = entries.joinToString("\n\n") { (key, value) ->
             """
-                @seskar.js.JsValue("$value")
-                val ${key}: $key
+            inline val $name.Companion.$key: $name.$key
+                get() = js.reflect.unsafeCast("$value")
             """.trimIndent()
         }
 
         val fileBody = """
-            sealed external interface $name {
+            @js.union.JsUnion
+            sealed /* union */
+            external interface $name {
             $body
-
-            companion object {
-            $companionBody
             }
-            }
+            $extensions
         """.trimIndent()
 
         val declaration = DerivedDeclaration(
             sourceFileName,
             namespace,
-            fileName = "${name}.kt",
+            fileName = "$name.kt",
             fileBody,
         )
 

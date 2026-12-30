@@ -2,7 +2,9 @@
 
 package node.dns
 
-sealed external interface ResourceRecordType {
+@js.union.JsUnion
+sealed /* union */
+external interface ResourceRecordType {
     sealed interface StringRecord : ResourceRecordType
 
     sealed interface A :
@@ -40,45 +42,43 @@ sealed external interface ResourceRecordType {
     sealed interface TLSA : ResourceRecordType
 
     sealed interface TXT : ResourceRecordType
-
-    companion object {
-        @seskar.js.JsValue("A")
-        val A: A
-
-        @seskar.js.JsValue("AAAA")
-        val AAAA: AAAA
-
-        @seskar.js.JsValue("CNAME")
-        val CNAME: CNAME
-
-        @seskar.js.JsValue("NS")
-        val NS: NS
-
-        @seskar.js.JsValue("PTR")
-        val PTR: PTR
-
-        @seskar.js.JsValue("ANY")
-        val ANY: ANY
-
-        @seskar.js.JsValue("CAA")
-        val CAA: CAA
-
-        @seskar.js.JsValue("MX")
-        val MX: MX
-
-        @seskar.js.JsValue("NAPTR")
-        val NAPTR: NAPTR
-
-        @seskar.js.JsValue("SOA")
-        val SOA: SOA
-
-        @seskar.js.JsValue("SRV")
-        val SRV: SRV
-
-        @seskar.js.JsValue("TLSA")
-        val TLSA: TLSA
-
-        @seskar.js.JsValue("TXT")
-        val TXT: TXT
-    }
 }
+
+inline val ResourceRecordType.Companion.A: ResourceRecordType.A
+    get() = js.reflect.unsafeCast("A")
+
+inline val ResourceRecordType.Companion.AAAA: ResourceRecordType.AAAA
+    get() = js.reflect.unsafeCast("AAAA")
+
+inline val ResourceRecordType.Companion.CNAME: ResourceRecordType.CNAME
+    get() = js.reflect.unsafeCast("CNAME")
+
+inline val ResourceRecordType.Companion.NS: ResourceRecordType.NS
+    get() = js.reflect.unsafeCast("NS")
+
+inline val ResourceRecordType.Companion.PTR: ResourceRecordType.PTR
+    get() = js.reflect.unsafeCast("PTR")
+
+inline val ResourceRecordType.Companion.ANY: ResourceRecordType.ANY
+    get() = js.reflect.unsafeCast("ANY")
+
+inline val ResourceRecordType.Companion.CAA: ResourceRecordType.CAA
+    get() = js.reflect.unsafeCast("CAA")
+
+inline val ResourceRecordType.Companion.MX: ResourceRecordType.MX
+    get() = js.reflect.unsafeCast("MX")
+
+inline val ResourceRecordType.Companion.NAPTR: ResourceRecordType.NAPTR
+    get() = js.reflect.unsafeCast("NAPTR")
+
+inline val ResourceRecordType.Companion.SOA: ResourceRecordType.SOA
+    get() = js.reflect.unsafeCast("SOA")
+
+inline val ResourceRecordType.Companion.SRV: ResourceRecordType.SRV
+    get() = js.reflect.unsafeCast("SRV")
+
+inline val ResourceRecordType.Companion.TLSA: ResourceRecordType.TLSA
+    get() = js.reflect.unsafeCast("TLSA")
+
+inline val ResourceRecordType.Companion.TXT: ResourceRecordType.TXT
+    get() = js.reflect.unsafeCast("TXT")

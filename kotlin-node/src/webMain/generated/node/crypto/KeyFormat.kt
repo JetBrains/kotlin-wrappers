@@ -2,7 +2,9 @@
 
 package node.crypto
 
-sealed external interface KeyFormat {
+@js.union.JsUnion
+sealed /* union */
+external interface KeyFormat {
     sealed interface mlDsa : KeyFormat
 
     sealed interface mlKem : KeyFormat
@@ -14,15 +16,13 @@ sealed external interface KeyFormat {
     sealed interface der : KeyFormat
 
     sealed interface jwk : KeyFormat
-
-    companion object {
-        @seskar.js.JsValue("pem")
-        val pem: pem
-
-        @seskar.js.JsValue("der")
-        val der: der
-
-        @seskar.js.JsValue("jwk")
-        val jwk: jwk
-    }
 }
+
+inline val KeyFormat.Companion.pem: KeyFormat.pem
+    get() = js.reflect.unsafeCast("pem")
+
+inline val KeyFormat.Companion.der: KeyFormat.der
+    get() = js.reflect.unsafeCast("der")
+
+inline val KeyFormat.Companion.jwk: KeyFormat.jwk
+    get() = js.reflect.unsafeCast("jwk")

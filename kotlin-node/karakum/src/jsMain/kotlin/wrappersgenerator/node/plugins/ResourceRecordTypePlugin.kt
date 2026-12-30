@@ -103,24 +103,24 @@ class ResourceRecordTypePlugin : Plugin {
             "sealed interface $it : $name${ifPresent(marker) { ", $marker"}}"
         }
 
-        val companionBody = rrtypes.joinToString("\n") {
+        val extensions = rrtypes.joinToString("\n\n") { value ->
             """
-                @seskar.js.JsValue("$it")
-                val ${it}: $it
+            inline val $name.Companion.$value: $name.$value
+                get() = js.reflect.unsafeCast("$value")
             """.trimIndent()
         }
 
         val fileBody = """
-            sealed external interface $name {
+            @js.union.JsUnion
+            sealed /* union */
+            external interface $name {
 
             sealed interface StringRecord : $name
 
             $body
+            }
 
-            companion object {
-            $companionBody
-            }
-            }
+            $extensions
         """.trimIndent()
 
         val declaration = DerivedDeclaration(

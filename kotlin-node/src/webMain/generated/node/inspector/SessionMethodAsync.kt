@@ -2,7 +2,9 @@
 
 package node.inspector
 
-sealed external interface SessionMethod {
+@js.union.JsUnion
+sealed /* union */
+external interface SessionMethod {
     sealed interface SCHEMA_GETDOMAINS : SessionMethod
 
     sealed interface RUNTIME_EVALUATE : SessionMethod
@@ -176,267 +178,265 @@ sealed external interface SessionMethod {
     sealed interface NODEWORKER_DETACH : SessionMethod
 
     sealed interface TARGET_SETAUTOATTACH : SessionMethod
-
-    companion object {
-        @seskar.js.JsValue("Schema.getDomains")
-        val SCHEMA_GETDOMAINS: SCHEMA_GETDOMAINS
-
-        @seskar.js.JsValue("Runtime.evaluate")
-        val RUNTIME_EVALUATE: RUNTIME_EVALUATE
-
-        @seskar.js.JsValue("Runtime.awaitPromise")
-        val RUNTIME_AWAITPROMISE: RUNTIME_AWAITPROMISE
-
-        @seskar.js.JsValue("Runtime.callFunctionOn")
-        val RUNTIME_CALLFUNCTIONON: RUNTIME_CALLFUNCTIONON
-
-        @seskar.js.JsValue("Runtime.getProperties")
-        val RUNTIME_GETPROPERTIES: RUNTIME_GETPROPERTIES
-
-        @seskar.js.JsValue("Runtime.releaseObject")
-        val RUNTIME_RELEASEOBJECT: RUNTIME_RELEASEOBJECT
-
-        @seskar.js.JsValue("Runtime.releaseObjectGroup")
-        val RUNTIME_RELEASEOBJECTGROUP: RUNTIME_RELEASEOBJECTGROUP
-
-        @seskar.js.JsValue("Runtime.runIfWaitingForDebugger")
-        val RUNTIME_RUNIFWAITINGFORDEBUGGER: RUNTIME_RUNIFWAITINGFORDEBUGGER
-
-        @seskar.js.JsValue("Runtime.enable")
-        val RUNTIME_ENABLE: RUNTIME_ENABLE
-
-        @seskar.js.JsValue("Runtime.disable")
-        val RUNTIME_DISABLE: RUNTIME_DISABLE
-
-        @seskar.js.JsValue("Runtime.discardConsoleEntries")
-        val RUNTIME_DISCARDCONSOLEENTRIES: RUNTIME_DISCARDCONSOLEENTRIES
-
-        @seskar.js.JsValue("Runtime.setCustomObjectFormatterEnabled")
-        val RUNTIME_SETCUSTOMOBJECTFORMATTERENABLED: RUNTIME_SETCUSTOMOBJECTFORMATTERENABLED
-
-        @seskar.js.JsValue("Runtime.compileScript")
-        val RUNTIME_COMPILESCRIPT: RUNTIME_COMPILESCRIPT
-
-        @seskar.js.JsValue("Runtime.runScript")
-        val RUNTIME_RUNSCRIPT: RUNTIME_RUNSCRIPT
-
-        @seskar.js.JsValue("Runtime.queryObjects")
-        val RUNTIME_QUERYOBJECTS: RUNTIME_QUERYOBJECTS
-
-        @seskar.js.JsValue("Runtime.globalLexicalScopeNames")
-        val RUNTIME_GLOBALLEXICALSCOPENAMES: RUNTIME_GLOBALLEXICALSCOPENAMES
-
-        @seskar.js.JsValue("Debugger.enable")
-        val DEBUGGER_ENABLE: DEBUGGER_ENABLE
-
-        @seskar.js.JsValue("Debugger.disable")
-        val DEBUGGER_DISABLE: DEBUGGER_DISABLE
-
-        @seskar.js.JsValue("Debugger.setBreakpointsActive")
-        val DEBUGGER_SETBREAKPOINTSACTIVE: DEBUGGER_SETBREAKPOINTSACTIVE
-
-        @seskar.js.JsValue("Debugger.setSkipAllPauses")
-        val DEBUGGER_SETSKIPALLPAUSES: DEBUGGER_SETSKIPALLPAUSES
-
-        @seskar.js.JsValue("Debugger.setBreakpointByUrl")
-        val DEBUGGER_SETBREAKPOINTBYURL: DEBUGGER_SETBREAKPOINTBYURL
-
-        @seskar.js.JsValue("Debugger.setBreakpoint")
-        val DEBUGGER_SETBREAKPOINT: DEBUGGER_SETBREAKPOINT
-
-        @seskar.js.JsValue("Debugger.removeBreakpoint")
-        val DEBUGGER_REMOVEBREAKPOINT: DEBUGGER_REMOVEBREAKPOINT
-
-        @seskar.js.JsValue("Debugger.getPossibleBreakpoints")
-        val DEBUGGER_GETPOSSIBLEBREAKPOINTS: DEBUGGER_GETPOSSIBLEBREAKPOINTS
-
-        @seskar.js.JsValue("Debugger.continueToLocation")
-        val DEBUGGER_CONTINUETOLOCATION: DEBUGGER_CONTINUETOLOCATION
-
-        @seskar.js.JsValue("Debugger.pauseOnAsyncCall")
-        val DEBUGGER_PAUSEONASYNCCALL: DEBUGGER_PAUSEONASYNCCALL
-
-        @seskar.js.JsValue("Debugger.stepOver")
-        val DEBUGGER_STEPOVER: DEBUGGER_STEPOVER
-
-        @seskar.js.JsValue("Debugger.stepInto")
-        val DEBUGGER_STEPINTO: DEBUGGER_STEPINTO
-
-        @seskar.js.JsValue("Debugger.stepOut")
-        val DEBUGGER_STEPOUT: DEBUGGER_STEPOUT
-
-        @seskar.js.JsValue("Debugger.pause")
-        val DEBUGGER_PAUSE: DEBUGGER_PAUSE
-
-        @seskar.js.JsValue("Debugger.scheduleStepIntoAsync")
-        val DEBUGGER_SCHEDULESTEPINTOASYNC: DEBUGGER_SCHEDULESTEPINTOASYNC
-
-        @seskar.js.JsValue("Debugger.resume")
-        val DEBUGGER_RESUME: DEBUGGER_RESUME
-
-        @seskar.js.JsValue("Debugger.getStackTrace")
-        val DEBUGGER_GETSTACKTRACE: DEBUGGER_GETSTACKTRACE
-
-        @seskar.js.JsValue("Debugger.searchInContent")
-        val DEBUGGER_SEARCHINCONTENT: DEBUGGER_SEARCHINCONTENT
-
-        @seskar.js.JsValue("Debugger.setScriptSource")
-        val DEBUGGER_SETSCRIPTSOURCE: DEBUGGER_SETSCRIPTSOURCE
-
-        @seskar.js.JsValue("Debugger.restartFrame")
-        val DEBUGGER_RESTARTFRAME: DEBUGGER_RESTARTFRAME
-
-        @seskar.js.JsValue("Debugger.getScriptSource")
-        val DEBUGGER_GETSCRIPTSOURCE: DEBUGGER_GETSCRIPTSOURCE
-
-        @seskar.js.JsValue("Debugger.setPauseOnExceptions")
-        val DEBUGGER_SETPAUSEONEXCEPTIONS: DEBUGGER_SETPAUSEONEXCEPTIONS
-
-        @seskar.js.JsValue("Debugger.evaluateOnCallFrame")
-        val DEBUGGER_EVALUATEONCALLFRAME: DEBUGGER_EVALUATEONCALLFRAME
-
-        @seskar.js.JsValue("Debugger.setVariableValue")
-        val DEBUGGER_SETVARIABLEVALUE: DEBUGGER_SETVARIABLEVALUE
-
-        @seskar.js.JsValue("Debugger.setReturnValue")
-        val DEBUGGER_SETRETURNVALUE: DEBUGGER_SETRETURNVALUE
-
-        @seskar.js.JsValue("Debugger.setAsyncCallStackDepth")
-        val DEBUGGER_SETASYNCCALLSTACKDEPTH: DEBUGGER_SETASYNCCALLSTACKDEPTH
-
-        @seskar.js.JsValue("Debugger.setBlackboxPatterns")
-        val DEBUGGER_SETBLACKBOXPATTERNS: DEBUGGER_SETBLACKBOXPATTERNS
-
-        @seskar.js.JsValue("Debugger.setBlackboxedRanges")
-        val DEBUGGER_SETBLACKBOXEDRANGES: DEBUGGER_SETBLACKBOXEDRANGES
-
-        @seskar.js.JsValue("Console.enable")
-        val CONSOLE_ENABLE: CONSOLE_ENABLE
-
-        @seskar.js.JsValue("Console.disable")
-        val CONSOLE_DISABLE: CONSOLE_DISABLE
-
-        @seskar.js.JsValue("Console.clearMessages")
-        val CONSOLE_CLEARMESSAGES: CONSOLE_CLEARMESSAGES
-
-        @seskar.js.JsValue("Profiler.enable")
-        val PROFILER_ENABLE: PROFILER_ENABLE
-
-        @seskar.js.JsValue("Profiler.disable")
-        val PROFILER_DISABLE: PROFILER_DISABLE
-
-        @seskar.js.JsValue("Profiler.setSamplingInterval")
-        val PROFILER_SETSAMPLINGINTERVAL: PROFILER_SETSAMPLINGINTERVAL
-
-        @seskar.js.JsValue("Profiler.start")
-        val PROFILER_START: PROFILER_START
-
-        @seskar.js.JsValue("Profiler.stop")
-        val PROFILER_STOP: PROFILER_STOP
-
-        @seskar.js.JsValue("Profiler.startPreciseCoverage")
-        val PROFILER_STARTPRECISECOVERAGE: PROFILER_STARTPRECISECOVERAGE
-
-        @seskar.js.JsValue("Profiler.stopPreciseCoverage")
-        val PROFILER_STOPPRECISECOVERAGE: PROFILER_STOPPRECISECOVERAGE
-
-        @seskar.js.JsValue("Profiler.takePreciseCoverage")
-        val PROFILER_TAKEPRECISECOVERAGE: PROFILER_TAKEPRECISECOVERAGE
-
-        @seskar.js.JsValue("Profiler.getBestEffortCoverage")
-        val PROFILER_GETBESTEFFORTCOVERAGE: PROFILER_GETBESTEFFORTCOVERAGE
-
-        @seskar.js.JsValue("HeapProfiler.enable")
-        val HEAPPROFILER_ENABLE: HEAPPROFILER_ENABLE
-
-        @seskar.js.JsValue("HeapProfiler.disable")
-        val HEAPPROFILER_DISABLE: HEAPPROFILER_DISABLE
-
-        @seskar.js.JsValue("HeapProfiler.startTrackingHeapObjects")
-        val HEAPPROFILER_STARTTRACKINGHEAPOBJECTS: HEAPPROFILER_STARTTRACKINGHEAPOBJECTS
-
-        @seskar.js.JsValue("HeapProfiler.stopTrackingHeapObjects")
-        val HEAPPROFILER_STOPTRACKINGHEAPOBJECTS: HEAPPROFILER_STOPTRACKINGHEAPOBJECTS
-
-        @seskar.js.JsValue("HeapProfiler.takeHeapSnapshot")
-        val HEAPPROFILER_TAKEHEAPSNAPSHOT: HEAPPROFILER_TAKEHEAPSNAPSHOT
-
-        @seskar.js.JsValue("HeapProfiler.collectGarbage")
-        val HEAPPROFILER_COLLECTGARBAGE: HEAPPROFILER_COLLECTGARBAGE
-
-        @seskar.js.JsValue("HeapProfiler.getObjectByHeapObjectId")
-        val HEAPPROFILER_GETOBJECTBYHEAPOBJECTID: HEAPPROFILER_GETOBJECTBYHEAPOBJECTID
-
-        @seskar.js.JsValue("HeapProfiler.addInspectedHeapObject")
-        val HEAPPROFILER_ADDINSPECTEDHEAPOBJECT: HEAPPROFILER_ADDINSPECTEDHEAPOBJECT
-
-        @seskar.js.JsValue("HeapProfiler.getHeapObjectId")
-        val HEAPPROFILER_GETHEAPOBJECTID: HEAPPROFILER_GETHEAPOBJECTID
-
-        @seskar.js.JsValue("HeapProfiler.startSampling")
-        val HEAPPROFILER_STARTSAMPLING: HEAPPROFILER_STARTSAMPLING
-
-        @seskar.js.JsValue("HeapProfiler.stopSampling")
-        val HEAPPROFILER_STOPSAMPLING: HEAPPROFILER_STOPSAMPLING
-
-        @seskar.js.JsValue("HeapProfiler.getSamplingProfile")
-        val HEAPPROFILER_GETSAMPLINGPROFILE: HEAPPROFILER_GETSAMPLINGPROFILE
-
-        @seskar.js.JsValue("IO.read")
-        val IO_READ: IO_READ
-
-        @seskar.js.JsValue("IO.close")
-        val IO_CLOSE: IO_CLOSE
-
-        @seskar.js.JsValue("Network.disable")
-        val NETWORK_DISABLE: NETWORK_DISABLE
-
-        @seskar.js.JsValue("Network.enable")
-        val NETWORK_ENABLE: NETWORK_ENABLE
-
-        @seskar.js.JsValue("Network.getRequestPostData")
-        val NETWORK_GETREQUESTPOSTDATA: NETWORK_GETREQUESTPOSTDATA
-
-        @seskar.js.JsValue("Network.getResponseBody")
-        val NETWORK_GETRESPONSEBODY: NETWORK_GETRESPONSEBODY
-
-        @seskar.js.JsValue("Network.streamResourceContent")
-        val NETWORK_STREAMRESOURCECONTENT: NETWORK_STREAMRESOURCECONTENT
-
-        @seskar.js.JsValue("Network.loadNetworkResource")
-        val NETWORK_LOADNETWORKRESOURCE: NETWORK_LOADNETWORKRESOURCE
-
-        @seskar.js.JsValue("NodeRuntime.enable")
-        val NODERUNTIME_ENABLE: NODERUNTIME_ENABLE
-
-        @seskar.js.JsValue("NodeRuntime.disable")
-        val NODERUNTIME_DISABLE: NODERUNTIME_DISABLE
-
-        @seskar.js.JsValue("NodeRuntime.notifyWhenWaitingForDisconnect")
-        val NODERUNTIME_NOTIFYWHENWAITINGFORDISCONNECT: NODERUNTIME_NOTIFYWHENWAITINGFORDISCONNECT
-
-        @seskar.js.JsValue("NodeTracing.getCategories")
-        val NODETRACING_GETCATEGORIES: NODETRACING_GETCATEGORIES
-
-        @seskar.js.JsValue("NodeTracing.start")
-        val NODETRACING_START: NODETRACING_START
-
-        @seskar.js.JsValue("NodeTracing.stop")
-        val NODETRACING_STOP: NODETRACING_STOP
-
-        @seskar.js.JsValue("NodeWorker.sendMessageToWorker")
-        val NODEWORKER_SENDMESSAGETOWORKER: NODEWORKER_SENDMESSAGETOWORKER
-
-        @seskar.js.JsValue("NodeWorker.enable")
-        val NODEWORKER_ENABLE: NODEWORKER_ENABLE
-
-        @seskar.js.JsValue("NodeWorker.disable")
-        val NODEWORKER_DISABLE: NODEWORKER_DISABLE
-
-        @seskar.js.JsValue("NodeWorker.detach")
-        val NODEWORKER_DETACH: NODEWORKER_DETACH
-
-        @seskar.js.JsValue("Target.setAutoAttach")
-        val TARGET_SETAUTOATTACH: TARGET_SETAUTOATTACH
-    }
 }
+
+inline val SessionMethod.Companion.SCHEMA_GETDOMAINS: SessionMethod.SCHEMA_GETDOMAINS
+    get() = js.reflect.unsafeCast("Schema.getDomains")
+
+inline val SessionMethod.Companion.RUNTIME_EVALUATE: SessionMethod.RUNTIME_EVALUATE
+    get() = js.reflect.unsafeCast("Runtime.evaluate")
+
+inline val SessionMethod.Companion.RUNTIME_AWAITPROMISE: SessionMethod.RUNTIME_AWAITPROMISE
+    get() = js.reflect.unsafeCast("Runtime.awaitPromise")
+
+inline val SessionMethod.Companion.RUNTIME_CALLFUNCTIONON: SessionMethod.RUNTIME_CALLFUNCTIONON
+    get() = js.reflect.unsafeCast("Runtime.callFunctionOn")
+
+inline val SessionMethod.Companion.RUNTIME_GETPROPERTIES: SessionMethod.RUNTIME_GETPROPERTIES
+    get() = js.reflect.unsafeCast("Runtime.getProperties")
+
+inline val SessionMethod.Companion.RUNTIME_RELEASEOBJECT: SessionMethod.RUNTIME_RELEASEOBJECT
+    get() = js.reflect.unsafeCast("Runtime.releaseObject")
+
+inline val SessionMethod.Companion.RUNTIME_RELEASEOBJECTGROUP: SessionMethod.RUNTIME_RELEASEOBJECTGROUP
+    get() = js.reflect.unsafeCast("Runtime.releaseObjectGroup")
+
+inline val SessionMethod.Companion.RUNTIME_RUNIFWAITINGFORDEBUGGER: SessionMethod.RUNTIME_RUNIFWAITINGFORDEBUGGER
+    get() = js.reflect.unsafeCast("Runtime.runIfWaitingForDebugger")
+
+inline val SessionMethod.Companion.RUNTIME_ENABLE: SessionMethod.RUNTIME_ENABLE
+    get() = js.reflect.unsafeCast("Runtime.enable")
+
+inline val SessionMethod.Companion.RUNTIME_DISABLE: SessionMethod.RUNTIME_DISABLE
+    get() = js.reflect.unsafeCast("Runtime.disable")
+
+inline val SessionMethod.Companion.RUNTIME_DISCARDCONSOLEENTRIES: SessionMethod.RUNTIME_DISCARDCONSOLEENTRIES
+    get() = js.reflect.unsafeCast("Runtime.discardConsoleEntries")
+
+inline val SessionMethod.Companion.RUNTIME_SETCUSTOMOBJECTFORMATTERENABLED: SessionMethod.RUNTIME_SETCUSTOMOBJECTFORMATTERENABLED
+    get() = js.reflect.unsafeCast("Runtime.setCustomObjectFormatterEnabled")
+
+inline val SessionMethod.Companion.RUNTIME_COMPILESCRIPT: SessionMethod.RUNTIME_COMPILESCRIPT
+    get() = js.reflect.unsafeCast("Runtime.compileScript")
+
+inline val SessionMethod.Companion.RUNTIME_RUNSCRIPT: SessionMethod.RUNTIME_RUNSCRIPT
+    get() = js.reflect.unsafeCast("Runtime.runScript")
+
+inline val SessionMethod.Companion.RUNTIME_QUERYOBJECTS: SessionMethod.RUNTIME_QUERYOBJECTS
+    get() = js.reflect.unsafeCast("Runtime.queryObjects")
+
+inline val SessionMethod.Companion.RUNTIME_GLOBALLEXICALSCOPENAMES: SessionMethod.RUNTIME_GLOBALLEXICALSCOPENAMES
+    get() = js.reflect.unsafeCast("Runtime.globalLexicalScopeNames")
+
+inline val SessionMethod.Companion.DEBUGGER_ENABLE: SessionMethod.DEBUGGER_ENABLE
+    get() = js.reflect.unsafeCast("Debugger.enable")
+
+inline val SessionMethod.Companion.DEBUGGER_DISABLE: SessionMethod.DEBUGGER_DISABLE
+    get() = js.reflect.unsafeCast("Debugger.disable")
+
+inline val SessionMethod.Companion.DEBUGGER_SETBREAKPOINTSACTIVE: SessionMethod.DEBUGGER_SETBREAKPOINTSACTIVE
+    get() = js.reflect.unsafeCast("Debugger.setBreakpointsActive")
+
+inline val SessionMethod.Companion.DEBUGGER_SETSKIPALLPAUSES: SessionMethod.DEBUGGER_SETSKIPALLPAUSES
+    get() = js.reflect.unsafeCast("Debugger.setSkipAllPauses")
+
+inline val SessionMethod.Companion.DEBUGGER_SETBREAKPOINTBYURL: SessionMethod.DEBUGGER_SETBREAKPOINTBYURL
+    get() = js.reflect.unsafeCast("Debugger.setBreakpointByUrl")
+
+inline val SessionMethod.Companion.DEBUGGER_SETBREAKPOINT: SessionMethod.DEBUGGER_SETBREAKPOINT
+    get() = js.reflect.unsafeCast("Debugger.setBreakpoint")
+
+inline val SessionMethod.Companion.DEBUGGER_REMOVEBREAKPOINT: SessionMethod.DEBUGGER_REMOVEBREAKPOINT
+    get() = js.reflect.unsafeCast("Debugger.removeBreakpoint")
+
+inline val SessionMethod.Companion.DEBUGGER_GETPOSSIBLEBREAKPOINTS: SessionMethod.DEBUGGER_GETPOSSIBLEBREAKPOINTS
+    get() = js.reflect.unsafeCast("Debugger.getPossibleBreakpoints")
+
+inline val SessionMethod.Companion.DEBUGGER_CONTINUETOLOCATION: SessionMethod.DEBUGGER_CONTINUETOLOCATION
+    get() = js.reflect.unsafeCast("Debugger.continueToLocation")
+
+inline val SessionMethod.Companion.DEBUGGER_PAUSEONASYNCCALL: SessionMethod.DEBUGGER_PAUSEONASYNCCALL
+    get() = js.reflect.unsafeCast("Debugger.pauseOnAsyncCall")
+
+inline val SessionMethod.Companion.DEBUGGER_STEPOVER: SessionMethod.DEBUGGER_STEPOVER
+    get() = js.reflect.unsafeCast("Debugger.stepOver")
+
+inline val SessionMethod.Companion.DEBUGGER_STEPINTO: SessionMethod.DEBUGGER_STEPINTO
+    get() = js.reflect.unsafeCast("Debugger.stepInto")
+
+inline val SessionMethod.Companion.DEBUGGER_STEPOUT: SessionMethod.DEBUGGER_STEPOUT
+    get() = js.reflect.unsafeCast("Debugger.stepOut")
+
+inline val SessionMethod.Companion.DEBUGGER_PAUSE: SessionMethod.DEBUGGER_PAUSE
+    get() = js.reflect.unsafeCast("Debugger.pause")
+
+inline val SessionMethod.Companion.DEBUGGER_SCHEDULESTEPINTOASYNC: SessionMethod.DEBUGGER_SCHEDULESTEPINTOASYNC
+    get() = js.reflect.unsafeCast("Debugger.scheduleStepIntoAsync")
+
+inline val SessionMethod.Companion.DEBUGGER_RESUME: SessionMethod.DEBUGGER_RESUME
+    get() = js.reflect.unsafeCast("Debugger.resume")
+
+inline val SessionMethod.Companion.DEBUGGER_GETSTACKTRACE: SessionMethod.DEBUGGER_GETSTACKTRACE
+    get() = js.reflect.unsafeCast("Debugger.getStackTrace")
+
+inline val SessionMethod.Companion.DEBUGGER_SEARCHINCONTENT: SessionMethod.DEBUGGER_SEARCHINCONTENT
+    get() = js.reflect.unsafeCast("Debugger.searchInContent")
+
+inline val SessionMethod.Companion.DEBUGGER_SETSCRIPTSOURCE: SessionMethod.DEBUGGER_SETSCRIPTSOURCE
+    get() = js.reflect.unsafeCast("Debugger.setScriptSource")
+
+inline val SessionMethod.Companion.DEBUGGER_RESTARTFRAME: SessionMethod.DEBUGGER_RESTARTFRAME
+    get() = js.reflect.unsafeCast("Debugger.restartFrame")
+
+inline val SessionMethod.Companion.DEBUGGER_GETSCRIPTSOURCE: SessionMethod.DEBUGGER_GETSCRIPTSOURCE
+    get() = js.reflect.unsafeCast("Debugger.getScriptSource")
+
+inline val SessionMethod.Companion.DEBUGGER_SETPAUSEONEXCEPTIONS: SessionMethod.DEBUGGER_SETPAUSEONEXCEPTIONS
+    get() = js.reflect.unsafeCast("Debugger.setPauseOnExceptions")
+
+inline val SessionMethod.Companion.DEBUGGER_EVALUATEONCALLFRAME: SessionMethod.DEBUGGER_EVALUATEONCALLFRAME
+    get() = js.reflect.unsafeCast("Debugger.evaluateOnCallFrame")
+
+inline val SessionMethod.Companion.DEBUGGER_SETVARIABLEVALUE: SessionMethod.DEBUGGER_SETVARIABLEVALUE
+    get() = js.reflect.unsafeCast("Debugger.setVariableValue")
+
+inline val SessionMethod.Companion.DEBUGGER_SETRETURNVALUE: SessionMethod.DEBUGGER_SETRETURNVALUE
+    get() = js.reflect.unsafeCast("Debugger.setReturnValue")
+
+inline val SessionMethod.Companion.DEBUGGER_SETASYNCCALLSTACKDEPTH: SessionMethod.DEBUGGER_SETASYNCCALLSTACKDEPTH
+    get() = js.reflect.unsafeCast("Debugger.setAsyncCallStackDepth")
+
+inline val SessionMethod.Companion.DEBUGGER_SETBLACKBOXPATTERNS: SessionMethod.DEBUGGER_SETBLACKBOXPATTERNS
+    get() = js.reflect.unsafeCast("Debugger.setBlackboxPatterns")
+
+inline val SessionMethod.Companion.DEBUGGER_SETBLACKBOXEDRANGES: SessionMethod.DEBUGGER_SETBLACKBOXEDRANGES
+    get() = js.reflect.unsafeCast("Debugger.setBlackboxedRanges")
+
+inline val SessionMethod.Companion.CONSOLE_ENABLE: SessionMethod.CONSOLE_ENABLE
+    get() = js.reflect.unsafeCast("Console.enable")
+
+inline val SessionMethod.Companion.CONSOLE_DISABLE: SessionMethod.CONSOLE_DISABLE
+    get() = js.reflect.unsafeCast("Console.disable")
+
+inline val SessionMethod.Companion.CONSOLE_CLEARMESSAGES: SessionMethod.CONSOLE_CLEARMESSAGES
+    get() = js.reflect.unsafeCast("Console.clearMessages")
+
+inline val SessionMethod.Companion.PROFILER_ENABLE: SessionMethod.PROFILER_ENABLE
+    get() = js.reflect.unsafeCast("Profiler.enable")
+
+inline val SessionMethod.Companion.PROFILER_DISABLE: SessionMethod.PROFILER_DISABLE
+    get() = js.reflect.unsafeCast("Profiler.disable")
+
+inline val SessionMethod.Companion.PROFILER_SETSAMPLINGINTERVAL: SessionMethod.PROFILER_SETSAMPLINGINTERVAL
+    get() = js.reflect.unsafeCast("Profiler.setSamplingInterval")
+
+inline val SessionMethod.Companion.PROFILER_START: SessionMethod.PROFILER_START
+    get() = js.reflect.unsafeCast("Profiler.start")
+
+inline val SessionMethod.Companion.PROFILER_STOP: SessionMethod.PROFILER_STOP
+    get() = js.reflect.unsafeCast("Profiler.stop")
+
+inline val SessionMethod.Companion.PROFILER_STARTPRECISECOVERAGE: SessionMethod.PROFILER_STARTPRECISECOVERAGE
+    get() = js.reflect.unsafeCast("Profiler.startPreciseCoverage")
+
+inline val SessionMethod.Companion.PROFILER_STOPPRECISECOVERAGE: SessionMethod.PROFILER_STOPPRECISECOVERAGE
+    get() = js.reflect.unsafeCast("Profiler.stopPreciseCoverage")
+
+inline val SessionMethod.Companion.PROFILER_TAKEPRECISECOVERAGE: SessionMethod.PROFILER_TAKEPRECISECOVERAGE
+    get() = js.reflect.unsafeCast("Profiler.takePreciseCoverage")
+
+inline val SessionMethod.Companion.PROFILER_GETBESTEFFORTCOVERAGE: SessionMethod.PROFILER_GETBESTEFFORTCOVERAGE
+    get() = js.reflect.unsafeCast("Profiler.getBestEffortCoverage")
+
+inline val SessionMethod.Companion.HEAPPROFILER_ENABLE: SessionMethod.HEAPPROFILER_ENABLE
+    get() = js.reflect.unsafeCast("HeapProfiler.enable")
+
+inline val SessionMethod.Companion.HEAPPROFILER_DISABLE: SessionMethod.HEAPPROFILER_DISABLE
+    get() = js.reflect.unsafeCast("HeapProfiler.disable")
+
+inline val SessionMethod.Companion.HEAPPROFILER_STARTTRACKINGHEAPOBJECTS: SessionMethod.HEAPPROFILER_STARTTRACKINGHEAPOBJECTS
+    get() = js.reflect.unsafeCast("HeapProfiler.startTrackingHeapObjects")
+
+inline val SessionMethod.Companion.HEAPPROFILER_STOPTRACKINGHEAPOBJECTS: SessionMethod.HEAPPROFILER_STOPTRACKINGHEAPOBJECTS
+    get() = js.reflect.unsafeCast("HeapProfiler.stopTrackingHeapObjects")
+
+inline val SessionMethod.Companion.HEAPPROFILER_TAKEHEAPSNAPSHOT: SessionMethod.HEAPPROFILER_TAKEHEAPSNAPSHOT
+    get() = js.reflect.unsafeCast("HeapProfiler.takeHeapSnapshot")
+
+inline val SessionMethod.Companion.HEAPPROFILER_COLLECTGARBAGE: SessionMethod.HEAPPROFILER_COLLECTGARBAGE
+    get() = js.reflect.unsafeCast("HeapProfiler.collectGarbage")
+
+inline val SessionMethod.Companion.HEAPPROFILER_GETOBJECTBYHEAPOBJECTID: SessionMethod.HEAPPROFILER_GETOBJECTBYHEAPOBJECTID
+    get() = js.reflect.unsafeCast("HeapProfiler.getObjectByHeapObjectId")
+
+inline val SessionMethod.Companion.HEAPPROFILER_ADDINSPECTEDHEAPOBJECT: SessionMethod.HEAPPROFILER_ADDINSPECTEDHEAPOBJECT
+    get() = js.reflect.unsafeCast("HeapProfiler.addInspectedHeapObject")
+
+inline val SessionMethod.Companion.HEAPPROFILER_GETHEAPOBJECTID: SessionMethod.HEAPPROFILER_GETHEAPOBJECTID
+    get() = js.reflect.unsafeCast("HeapProfiler.getHeapObjectId")
+
+inline val SessionMethod.Companion.HEAPPROFILER_STARTSAMPLING: SessionMethod.HEAPPROFILER_STARTSAMPLING
+    get() = js.reflect.unsafeCast("HeapProfiler.startSampling")
+
+inline val SessionMethod.Companion.HEAPPROFILER_STOPSAMPLING: SessionMethod.HEAPPROFILER_STOPSAMPLING
+    get() = js.reflect.unsafeCast("HeapProfiler.stopSampling")
+
+inline val SessionMethod.Companion.HEAPPROFILER_GETSAMPLINGPROFILE: SessionMethod.HEAPPROFILER_GETSAMPLINGPROFILE
+    get() = js.reflect.unsafeCast("HeapProfiler.getSamplingProfile")
+
+inline val SessionMethod.Companion.IO_READ: SessionMethod.IO_READ
+    get() = js.reflect.unsafeCast("IO.read")
+
+inline val SessionMethod.Companion.IO_CLOSE: SessionMethod.IO_CLOSE
+    get() = js.reflect.unsafeCast("IO.close")
+
+inline val SessionMethod.Companion.NETWORK_DISABLE: SessionMethod.NETWORK_DISABLE
+    get() = js.reflect.unsafeCast("Network.disable")
+
+inline val SessionMethod.Companion.NETWORK_ENABLE: SessionMethod.NETWORK_ENABLE
+    get() = js.reflect.unsafeCast("Network.enable")
+
+inline val SessionMethod.Companion.NETWORK_GETREQUESTPOSTDATA: SessionMethod.NETWORK_GETREQUESTPOSTDATA
+    get() = js.reflect.unsafeCast("Network.getRequestPostData")
+
+inline val SessionMethod.Companion.NETWORK_GETRESPONSEBODY: SessionMethod.NETWORK_GETRESPONSEBODY
+    get() = js.reflect.unsafeCast("Network.getResponseBody")
+
+inline val SessionMethod.Companion.NETWORK_STREAMRESOURCECONTENT: SessionMethod.NETWORK_STREAMRESOURCECONTENT
+    get() = js.reflect.unsafeCast("Network.streamResourceContent")
+
+inline val SessionMethod.Companion.NETWORK_LOADNETWORKRESOURCE: SessionMethod.NETWORK_LOADNETWORKRESOURCE
+    get() = js.reflect.unsafeCast("Network.loadNetworkResource")
+
+inline val SessionMethod.Companion.NODERUNTIME_ENABLE: SessionMethod.NODERUNTIME_ENABLE
+    get() = js.reflect.unsafeCast("NodeRuntime.enable")
+
+inline val SessionMethod.Companion.NODERUNTIME_DISABLE: SessionMethod.NODERUNTIME_DISABLE
+    get() = js.reflect.unsafeCast("NodeRuntime.disable")
+
+inline val SessionMethod.Companion.NODERUNTIME_NOTIFYWHENWAITINGFORDISCONNECT: SessionMethod.NODERUNTIME_NOTIFYWHENWAITINGFORDISCONNECT
+    get() = js.reflect.unsafeCast("NodeRuntime.notifyWhenWaitingForDisconnect")
+
+inline val SessionMethod.Companion.NODETRACING_GETCATEGORIES: SessionMethod.NODETRACING_GETCATEGORIES
+    get() = js.reflect.unsafeCast("NodeTracing.getCategories")
+
+inline val SessionMethod.Companion.NODETRACING_START: SessionMethod.NODETRACING_START
+    get() = js.reflect.unsafeCast("NodeTracing.start")
+
+inline val SessionMethod.Companion.NODETRACING_STOP: SessionMethod.NODETRACING_STOP
+    get() = js.reflect.unsafeCast("NodeTracing.stop")
+
+inline val SessionMethod.Companion.NODEWORKER_SENDMESSAGETOWORKER: SessionMethod.NODEWORKER_SENDMESSAGETOWORKER
+    get() = js.reflect.unsafeCast("NodeWorker.sendMessageToWorker")
+
+inline val SessionMethod.Companion.NODEWORKER_ENABLE: SessionMethod.NODEWORKER_ENABLE
+    get() = js.reflect.unsafeCast("NodeWorker.enable")
+
+inline val SessionMethod.Companion.NODEWORKER_DISABLE: SessionMethod.NODEWORKER_DISABLE
+    get() = js.reflect.unsafeCast("NodeWorker.disable")
+
+inline val SessionMethod.Companion.NODEWORKER_DETACH: SessionMethod.NODEWORKER_DETACH
+    get() = js.reflect.unsafeCast("NodeWorker.detach")
+
+inline val SessionMethod.Companion.TARGET_SETAUTOATTACH: SessionMethod.TARGET_SETAUTOATTACH
+    get() = js.reflect.unsafeCast("Target.setAutoAttach")

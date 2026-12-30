@@ -59,22 +59,22 @@ val convertKeyUnions = createPlugin { node, _, render ->
             "sealed interface $key : $name${ifPresent(group) { ", $group" }}"
         }
 
-        val companionBody = entries.joinToString("\n") { (key, value) ->
+        val extensions = entries.joinToString("\n\n") { (key, value) ->
             """
-                @seskar.js.JsValue("$value")
-                val $key: $key
+            inline val $name.Companion.$key: $name.$key
+                get() = js.reflect.unsafeCast("$value")
             """.trimIndent()
         }
 
         """
-            sealed external interface $name {
-            $typeGroups
-            $types
+        @js.union.JsUnion
+        sealed /* union */
+        external interface $name {
+        $typeGroups
+        $types
+        }
 
-            companion object {
-            $companionBody
-            }
-            }
+        $extensions
         """.trimIndent()
     }
 }
