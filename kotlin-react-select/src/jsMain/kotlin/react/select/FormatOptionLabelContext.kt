@@ -1,13 +1,14 @@
 package react.select
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface FormatOptionLabelContext {
-    companion object {
-        @JsValue("menu")
-        val menu: FormatOptionLabelContext
+@JsUnion
+sealed /* union */
+external interface FormatOptionLabelContext
 
-        @JsValue("value")
-        val value: FormatOptionLabelContext
-    }
-}
+inline val FormatOptionLabelContext.Companion.menu: FormatOptionLabelContext
+    get() = unsafeCast("menu")
+
+inline val FormatOptionLabelContext.Companion.value: FormatOptionLabelContext
+    get() = unsafeCast("value")

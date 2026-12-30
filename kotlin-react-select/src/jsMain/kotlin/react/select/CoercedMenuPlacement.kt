@@ -1,13 +1,14 @@
 package react.select
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface CoercedMenuPlacement {
-    companion object {
-        @JsValue("bottom")
-        val bottom: CoercedMenuPlacement
+@JsUnion
+sealed /* union */
+external interface CoercedMenuPlacement
 
-        @JsValue("top")
-        val top: CoercedMenuPlacement
-    }
-}
+inline val CoercedMenuPlacement.Companion.bottom: CoercedMenuPlacement
+    get() = unsafeCast("bottom")
+
+inline val CoercedMenuPlacement.Companion.top: CoercedMenuPlacement
+    get() = unsafeCast("top")

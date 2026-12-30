@@ -1,13 +1,14 @@
 package react.select
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface MenuPosition {
-    companion object {
-        @JsValue("absolute")
-        val absolute: MenuPosition
+@JsUnion
+sealed /* union */
+external interface MenuPosition
 
-        @JsValue("fixed")
-        val fixed: MenuPosition
-    }
-}
+inline val MenuPosition.Companion.absolute: MenuPosition
+    get() = unsafeCast("absolute")
+
+inline val MenuPosition.Companion.fixed: MenuPosition
+    get() = unsafeCast("fixed")

@@ -1,16 +1,17 @@
 package react.select
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface MenuPlacement {
-    companion object {
-        @JsValue("auto")
-        val auto: MenuPlacement
+@JsUnion
+sealed /* union */
+external interface MenuPlacement
 
-        @JsValue("bottom")
-        val bottom: MenuPlacement
+inline val MenuPlacement.Companion.auto: MenuPlacement
+    get() = unsafeCast("auto")
 
-        @JsValue("top")
-        val top: MenuPlacement
-    }
-}
+inline val MenuPlacement.Companion.bottom: MenuPlacement
+    get() = unsafeCast("bottom")
+
+inline val MenuPlacement.Companion.top: MenuPlacement
+    get() = unsafeCast("top")

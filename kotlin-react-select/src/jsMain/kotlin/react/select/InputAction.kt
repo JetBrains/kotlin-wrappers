@@ -1,19 +1,20 @@
 package react.select
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface InputAction {
-    companion object {
-        @JsValue("set-value")
-        val setValue: InputAction
+@JsUnion
+sealed /* union */
+external interface InputAction
 
-        @JsValue("input-change")
-        val inputChange: InputAction
+inline val InputAction.Companion.setValue: InputAction
+    get() = unsafeCast("set-value")
 
-        @JsValue("input-blur")
-        val inputBlur: InputAction
+inline val InputAction.Companion.inputChange: InputAction
+    get() = unsafeCast("input-change")
 
-        @JsValue("menu-close")
-        val menuClose: InputAction
-    }
-}
+inline val InputAction.Companion.inputBlur: InputAction
+    get() = unsafeCast("input-blur")
+
+inline val InputAction.Companion.menuClose: InputAction
+    get() = unsafeCast("menu-close")

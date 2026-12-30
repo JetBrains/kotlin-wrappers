@@ -1,13 +1,14 @@
 package react.select
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface CreateOptionPosition {
-    companion object {
-        @JsValue("first")
-        val first: CreateOptionPosition
+@JsUnion
+sealed /* union */
+external interface CreateOptionPosition
 
-        @JsValue("last")
-        val last: CreateOptionPosition
-    }
-}
+inline val CreateOptionPosition.Companion.first: CreateOptionPosition
+    get() = unsafeCast("first")
+
+inline val CreateOptionPosition.Companion.last: CreateOptionPosition
+    get() = unsafeCast("last")
