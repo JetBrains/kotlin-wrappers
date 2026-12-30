@@ -3,14 +3,14 @@
 package react
 
 import js.reflect.unsafeCast
-import seskar.js.JsValue
+import js.union.JsUnion
 
-sealed external interface ViewTransitionName {
-    companion object {
-        @JsValue("auto")
-        val auto: ViewTransitionName
-    }
-}
+@JsUnion
+sealed /* union */
+external interface ViewTransitionName
+
+inline val ViewTransitionName.Companion.auto: ViewTransitionName
+    get() = unsafeCast("auto")
 
 inline fun ViewTransitionName(
     value: String,

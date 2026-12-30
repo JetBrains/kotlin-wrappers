@@ -2,21 +2,21 @@ package react
 
 import js.objects.recordOf
 import js.reflect.unsafeCast
-import seskar.js.JsValue
+import js.union.JsUnion
 import web.cssom.ClassName
 
 // type ViewTransitionClassPerType = Record<"default" | (string & {}), "none" | "auto" | (string & {})>;
 // type ViewTransitionClass = ViewTransitionClassPerType | ViewTransitionClassPerType[string];
 
-sealed external interface ViewTransitionClass {
-    companion object {
-        @JsValue("auto")
-        val auto: ViewTransitionClass
+@JsUnion
+sealed /* union */
+external interface ViewTransitionClass
 
-        @JsValue("none")
-        val none: ViewTransitionClass
-    }
-}
+inline val ViewTransitionClass.Companion.auto: ViewTransitionClass
+    get() = unsafeCast("auto")
+
+inline val ViewTransitionClass.Companion.none: ViewTransitionClass
+    get() = unsafeCast("none")
 
 inline fun ViewTransitionClass(
     value: ClassName,
