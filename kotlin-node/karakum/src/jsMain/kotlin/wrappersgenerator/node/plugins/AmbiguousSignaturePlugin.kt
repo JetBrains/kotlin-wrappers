@@ -256,7 +256,7 @@ class AmbiguousSignaturePlugin : Plugin {
 
         ensure(getAmbiguousDeclarations(context).contains(node))
 
-        val (body, suspendBody) = renderAmbiguousDeclaration(node, "", context, next)
+        val [body, suspendBody] = renderAmbiguousDeclaration(node, "", context, next)
 
         """
             ${body}${ifPresent(suspendBody) { "\n\n${suspendBody}" }}
@@ -284,7 +284,7 @@ class AmbiguousSignaturePlugin : Plugin {
                 }
 
                 buildList {
-                    val (body, suspendBody) = renderAmbiguousDeclaration(declaration, "external ", context, render)
+                    val [body, suspendBody] = renderAmbiguousDeclaration(declaration, "external ", context, render)
                     add(
                         DerivedDeclaration(
                             sourceFileName,

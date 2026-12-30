@@ -180,9 +180,9 @@ val convertOmittedTypeAlias = createPlugin { node, context, render ->
         val heritageInjections = injectionService?.resolveInjections(node, InjectionType.HERITAGE_CLAUSE, context, render)
         val injections = injectionService?.resolveInjections(node, InjectionType.MEMBER, context, render)
 
-        val (members, heritageTypes) = type.types
+        val [members, heritageTypes] = type.types
             .fold(emptyList<String>() to emptySet<String>()) { acc, type ->
-                val (members, heritageTypes) = extractMembersAndHeritageTypes(type, context, render, null, emptySet())
+                val [members, heritageTypes] = extractMembersAndHeritageTypes(type, context, render, null, emptySet())
                 (acc.first + members) to (acc.second + heritageTypes)
             }
             .let { acc ->

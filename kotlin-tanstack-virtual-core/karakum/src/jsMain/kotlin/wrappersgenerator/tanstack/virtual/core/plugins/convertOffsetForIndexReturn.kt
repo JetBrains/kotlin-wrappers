@@ -14,7 +14,7 @@ val convertOffsetForIndexReturn = createPlugin { node, _, _ ->
     nullable {
         ensure(isUnionTypeNode(node))
 
-        val (tuples, others) = node.types.partition(::isOffsetTuple)
+        val [tuples, others] = node.types.partition(::isOffsetTuple)
 
         ensure(tuples.size == 2)
         ensure(others.size <= 1)

@@ -77,7 +77,7 @@ class ContractFunctionApiPlugin : Plugin {
 
             val parameterNames = signature
                 .withIndex()
-                .mapNotNull { (index, it) ->
+                .mapNotNull { [index, it] ->
                     nullable {
                         val parameterName = it.parameter.name
 

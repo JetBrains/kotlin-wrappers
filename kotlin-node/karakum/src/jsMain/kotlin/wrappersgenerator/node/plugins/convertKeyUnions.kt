@@ -47,7 +47,7 @@ val convertKeyUnions = createPlugin { node, _, render ->
                 }
             }
 
-        val keys = entries.map { (key) -> key }
+        val keys = entries.map { [key] -> key }
 
         val typeGroups = keyGroups.joinToString("\n") {
             "sealed interface $it : $name"
@@ -59,7 +59,7 @@ val convertKeyUnions = createPlugin { node, _, render ->
             "sealed interface $key : $name${ifPresent(group) { ", $group" }}"
         }
 
-        val extensions = entries.joinToString("\n\n") { (key, value) ->
+        val extensions = entries.joinToString("\n\n") { [key, value] ->
             """
             inline val $name.Companion.$key: $name.$key
                 get() = js.reflect.unsafeCast("$value")

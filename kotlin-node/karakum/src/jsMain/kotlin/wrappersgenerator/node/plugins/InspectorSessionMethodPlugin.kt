@@ -73,9 +73,9 @@ class InspectorSessionMethodPlugin : Plugin {
             key to eventName
         }
 
-        val body = entries.joinToString("\n") { (key) -> "sealed interface $key : $name" }
+        val body = entries.joinToString("\n") { [key] -> "sealed interface $key : $name" }
 
-        val extensions = entries.joinToString("\n\n") { (key, value) ->
+        val extensions = entries.joinToString("\n\n") { [key, value] ->
             """
             inline val $name.Companion.$key: $name.$key
                 get() = js.reflect.unsafeCast("$value")

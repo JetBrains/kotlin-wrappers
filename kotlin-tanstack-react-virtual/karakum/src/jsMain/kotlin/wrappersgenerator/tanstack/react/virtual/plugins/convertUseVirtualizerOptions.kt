@@ -92,6 +92,6 @@ private suspend fun typeArgumentSubstitutions(
         .zip(typeArguments) { typeParameter, typeArgument ->
             typeParameter.name.text to render(typeArgument)
         }
-        .filter { (from, to) -> from != to }
+        .filter { [from, to] -> from != to }
         .toMap()
 }
