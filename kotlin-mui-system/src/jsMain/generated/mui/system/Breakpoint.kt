@@ -2,24 +2,24 @@
 
 package mui.system
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface Breakpoint {
-    companion object {
-        @JsValue("xs")
-        val xs: Breakpoint
+external interface Breakpoint
 
-        @JsValue("sm")
-        val sm: Breakpoint
+inline val Breakpoint.Companion.xs: Breakpoint
+    get() = unsafeCast("xs")
 
-        @JsValue("md")
-        val md: Breakpoint
+inline val Breakpoint.Companion.sm: Breakpoint
+    get() = unsafeCast("sm")
 
-        @JsValue("lg")
-        val lg: Breakpoint
+inline val Breakpoint.Companion.md: Breakpoint
+    get() = unsafeCast("md")
 
-        @JsValue("xl")
-        val xl: Breakpoint
-    }
-}
+inline val Breakpoint.Companion.lg: Breakpoint
+    get() = unsafeCast("lg")
+
+inline val Breakpoint.Companion.xl: Breakpoint
+    get() = unsafeCast("xl")

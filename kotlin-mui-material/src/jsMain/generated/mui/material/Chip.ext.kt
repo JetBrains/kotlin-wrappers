@@ -2,41 +2,40 @@
 
 package mui.material
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface ChipColor {
-    companion object {
-        @JsValue("default")
-        val default: ChipColor
+external interface ChipColor
 
-        @JsValue("primary")
-        val primary: ChipColor
+inline val ChipColor.Companion.default: ChipColor
+    get() = unsafeCast("default")
 
-        @JsValue("secondary")
-        val secondary: ChipColor
+inline val ChipColor.Companion.primary: ChipColor
+    get() = unsafeCast("primary")
 
-        @JsValue("error")
-        val error: ChipColor
+inline val ChipColor.Companion.secondary: ChipColor
+    get() = unsafeCast("secondary")
 
-        @JsValue("info")
-        val info: ChipColor
+inline val ChipColor.Companion.error: ChipColor
+    get() = unsafeCast("error")
 
-        @JsValue("success")
-        val success: ChipColor
+inline val ChipColor.Companion.info: ChipColor
+    get() = unsafeCast("info")
 
-        @JsValue("warning")
-        val warning: ChipColor
-    }
-}
+inline val ChipColor.Companion.success: ChipColor
+    get() = unsafeCast("success")
 
+inline val ChipColor.Companion.warning: ChipColor
+    get() = unsafeCast("warning")
+
+@JsUnion
 sealed /* union */
-external interface ChipVariant {
-    companion object {
-        @JsValue("filled")
-        val filled: ChipVariant
+external interface ChipVariant
 
-        @JsValue("outlined")
-        val outlined: ChipVariant
-    }
-}
+inline val ChipVariant.Companion.filled: ChipVariant
+    get() = unsafeCast("filled")
+
+inline val ChipVariant.Companion.outlined: ChipVariant
+    get() = unsafeCast("outlined")

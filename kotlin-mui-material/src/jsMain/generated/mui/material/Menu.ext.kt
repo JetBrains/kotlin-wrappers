@@ -2,15 +2,15 @@
 
 package mui.material
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface MenuVariant {
-    companion object {
-        @JsValue("menu")
-        val menu: MenuVariant
+external interface MenuVariant
 
-        @JsValue("selectedMenu")
-        val selectedMenu: MenuVariant
-    }
-}
+inline val MenuVariant.Companion.menu: MenuVariant
+    get() = unsafeCast("menu")
+
+inline val MenuVariant.Companion.selectedMenu: MenuVariant
+    get() = unsafeCast("selectedMenu")

@@ -2,18 +2,18 @@
 
 package mui.material
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface PopoverReference {
-    companion object {
-        @JsValue("anchorEl")
-        val anchorEl: PopoverReference
+external interface PopoverReference
 
-        @JsValue("anchorPosition")
-        val anchorPosition: PopoverReference
+inline val PopoverReference.Companion.anchorEl: PopoverReference
+    get() = unsafeCast("anchorEl")
 
-        @JsValue("none")
-        val none: PopoverReference
-    }
-}
+inline val PopoverReference.Companion.anchorPosition: PopoverReference
+    get() = unsafeCast("anchorPosition")
+
+inline val PopoverReference.Companion.none: PopoverReference
+    get() = unsafeCast("none")

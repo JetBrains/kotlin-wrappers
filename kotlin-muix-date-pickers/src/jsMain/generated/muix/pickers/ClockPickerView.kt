@@ -2,18 +2,18 @@
 
 package muix.pickers
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface ClockPickerView {
-    companion object {
-        @JsValue("hours")
-        val hours: ClockPickerView
+external interface ClockPickerView
 
-        @JsValue("minutes")
-        val minutes: ClockPickerView
+inline val ClockPickerView.Companion.hours: ClockPickerView
+    get() = unsafeCast("hours")
 
-        @JsValue("seconds")
-        val seconds: ClockPickerView
-    }
-}
+inline val ClockPickerView.Companion.minutes: ClockPickerView
+    get() = unsafeCast("minutes")
+
+inline val ClockPickerView.Companion.seconds: ClockPickerView
+    get() = unsafeCast("seconds")

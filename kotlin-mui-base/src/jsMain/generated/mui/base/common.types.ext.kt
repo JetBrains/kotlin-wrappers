@@ -2,21 +2,21 @@
 
 package mui.base
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface ItemAriaLabelType {
-    companion object {
-        @JsValue("first")
-        val first: ItemAriaLabelType
+external interface ItemAriaLabelType
 
-        @JsValue("last")
-        val last: ItemAriaLabelType
+inline val ItemAriaLabelType.Companion.first: ItemAriaLabelType
+    get() = unsafeCast("first")
 
-        @JsValue("next")
-        val next: ItemAriaLabelType
+inline val ItemAriaLabelType.Companion.last: ItemAriaLabelType
+    get() = unsafeCast("last")
 
-        @JsValue("previous")
-        val previous: ItemAriaLabelType
-    }
-}
+inline val ItemAriaLabelType.Companion.next: ItemAriaLabelType
+    get() = unsafeCast("next")
+
+inline val ItemAriaLabelType.Companion.previous: ItemAriaLabelType
+    get() = unsafeCast("previous")

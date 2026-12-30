@@ -2,15 +2,15 @@
 
 package mui.material
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface TabScrollButtonDirection {
-    companion object {
-        @JsValue("left")
-        val left: TabScrollButtonDirection
+external interface TabScrollButtonDirection
 
-        @JsValue("right")
-        val right: TabScrollButtonDirection
-    }
-}
+inline val TabScrollButtonDirection.Companion.left: TabScrollButtonDirection
+    get() = unsafeCast("left")
+
+inline val TabScrollButtonDirection.Companion.right: TabScrollButtonDirection
+    get() = unsafeCast("right")

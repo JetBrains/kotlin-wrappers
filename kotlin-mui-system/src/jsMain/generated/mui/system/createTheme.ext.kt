@@ -2,15 +2,15 @@
 
 package mui.system
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface Direction {
-    companion object {
-        @JsValue("ltr")
-        val ltr: Direction
+external interface Direction
 
-        @JsValue("rtl")
-        val rtl: Direction
-    }
-}
+inline val Direction.Companion.ltr: Direction
+    get() = unsafeCast("ltr")
+
+inline val Direction.Companion.rtl: Direction
+    get() = unsafeCast("rtl")

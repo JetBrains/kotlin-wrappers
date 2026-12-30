@@ -2,15 +2,15 @@
 
 package mui.base
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface Orientation {
-    companion object {
-        @JsValue("horizontal")
-        val horizontal: Orientation
+external interface Orientation
 
-        @JsValue("vertical")
-        val vertical: Orientation
-    }
-}
+inline val Orientation.Companion.horizontal: Orientation
+    get() = unsafeCast("horizontal")
+
+inline val Orientation.Companion.vertical: Orientation
+    get() = unsafeCast("vertical")

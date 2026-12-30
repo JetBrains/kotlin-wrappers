@@ -2,52 +2,50 @@
 
 package mui.material
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface CloseReason {
-    companion object {
-        @JsValue("toggle")
-        val toggle: CloseReason
+external interface CloseReason
 
-        @JsValue("blur")
-        val blur: CloseReason
+inline val CloseReason.Companion.toggle: CloseReason
+    get() = unsafeCast("toggle")
 
-        @JsValue("mouseLeave")
-        val mouseLeave: CloseReason
+inline val CloseReason.Companion.blur: CloseReason
+    get() = unsafeCast("blur")
 
-        @JsValue("escapeKeyDown")
-        val escapeKeyDown: CloseReason
-    }
-}
+inline val CloseReason.Companion.mouseLeave: CloseReason
+    get() = unsafeCast("mouseLeave")
 
+inline val CloseReason.Companion.escapeKeyDown: CloseReason
+    get() = unsafeCast("escapeKeyDown")
+
+@JsUnion
 sealed /* union */
-external interface OpenReason {
-    companion object {
-        @JsValue("toggle")
-        val toggle: OpenReason
+external interface OpenReason
 
-        @JsValue("focus")
-        val focus: OpenReason
+inline val OpenReason.Companion.toggle: OpenReason
+    get() = unsafeCast("toggle")
 
-        @JsValue("mouseEnter")
-        val mouseEnter: OpenReason
-    }
-}
+inline val OpenReason.Companion.focus: OpenReason
+    get() = unsafeCast("focus")
 
+inline val OpenReason.Companion.mouseEnter: OpenReason
+    get() = unsafeCast("mouseEnter")
+
+@JsUnion
 sealed /* union */
-external interface SpeedDialDirection {
-    companion object {
-        @JsValue("up")
-        val up: SpeedDialDirection
+external interface SpeedDialDirection
 
-        @JsValue("down")
-        val down: SpeedDialDirection
+inline val SpeedDialDirection.Companion.up: SpeedDialDirection
+    get() = unsafeCast("up")
 
-        @JsValue("left")
-        val left: SpeedDialDirection
+inline val SpeedDialDirection.Companion.down: SpeedDialDirection
+    get() = unsafeCast("down")
 
-        @JsValue("right")
-        val right: SpeedDialDirection
-    }
-}
+inline val SpeedDialDirection.Companion.left: SpeedDialDirection
+    get() = unsafeCast("left")
+
+inline val SpeedDialDirection.Companion.right: SpeedDialDirection
+    get() = unsafeCast("right")

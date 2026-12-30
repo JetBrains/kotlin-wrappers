@@ -2,43 +2,41 @@
 
 package mui.material
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface SnackbarCloseReason {
-    companion object {
-        @JsValue("timeout")
-        val timeout: SnackbarCloseReason
+external interface SnackbarCloseReason
 
-        @JsValue("clickaway")
-        val clickaway: SnackbarCloseReason
+inline val SnackbarCloseReason.Companion.timeout: SnackbarCloseReason
+    get() = unsafeCast("timeout")
 
-        @JsValue("escapeKeyDown")
-        val escapeKeyDown: SnackbarCloseReason
-    }
-}
+inline val SnackbarCloseReason.Companion.clickaway: SnackbarCloseReason
+    get() = unsafeCast("clickaway")
 
+inline val SnackbarCloseReason.Companion.escapeKeyDown: SnackbarCloseReason
+    get() = unsafeCast("escapeKeyDown")
+
+@JsUnion
 sealed /* union */
-external interface SnackbarOriginVertical {
-    companion object {
-        @JsValue("top")
-        val top: SnackbarOriginVertical
+external interface SnackbarOriginVertical
 
-        @JsValue("bottom")
-        val bottom: SnackbarOriginVertical
-    }
-}
+inline val SnackbarOriginVertical.Companion.top: SnackbarOriginVertical
+    get() = unsafeCast("top")
 
+inline val SnackbarOriginVertical.Companion.bottom: SnackbarOriginVertical
+    get() = unsafeCast("bottom")
+
+@JsUnion
 sealed /* union */
-external interface SnackbarOriginHorizontal {
-    companion object {
-        @JsValue("left")
-        val left: SnackbarOriginHorizontal
+external interface SnackbarOriginHorizontal
 
-        @JsValue("center")
-        val center: SnackbarOriginHorizontal
+inline val SnackbarOriginHorizontal.Companion.left: SnackbarOriginHorizontal
+    get() = unsafeCast("left")
 
-        @JsValue("right")
-        val right: SnackbarOriginHorizontal
-    }
-}
+inline val SnackbarOriginHorizontal.Companion.center: SnackbarOriginHorizontal
+    get() = unsafeCast("center")
+
+inline val SnackbarOriginHorizontal.Companion.right: SnackbarOriginHorizontal
+    get() = unsafeCast("right")

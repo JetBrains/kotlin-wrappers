@@ -2,15 +2,15 @@
 
 package mui.material
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface ListItemButtonAlignItems {
-    companion object {
-        @JsValue("flex-start")
-        val flexStart: ListItemButtonAlignItems
+external interface ListItemButtonAlignItems
 
-        @JsValue("center")
-        val center: ListItemButtonAlignItems
-    }
-}
+inline val ListItemButtonAlignItems.Companion.flexStart: ListItemButtonAlignItems
+    get() = unsafeCast("flex-start")
+
+inline val ListItemButtonAlignItems.Companion.center: ListItemButtonAlignItems
+    get() = unsafeCast("center")

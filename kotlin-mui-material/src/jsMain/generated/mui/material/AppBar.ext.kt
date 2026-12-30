@@ -2,56 +2,55 @@
 
 package mui.material
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface AppBarColor {
-    companion object {
-        @JsValue("inherit")
-        val inherit: AppBarColor
+external interface AppBarColor
 
-        @JsValue("primary")
-        val primary: AppBarColor
+inline val AppBarColor.Companion.inherit: AppBarColor
+    get() = unsafeCast("inherit")
 
-        @JsValue("secondary")
-        val secondary: AppBarColor
+inline val AppBarColor.Companion.primary: AppBarColor
+    get() = unsafeCast("primary")
 
-        @JsValue("default")
-        val default: AppBarColor
+inline val AppBarColor.Companion.secondary: AppBarColor
+    get() = unsafeCast("secondary")
 
-        @JsValue("transparent")
-        val transparent: AppBarColor
+inline val AppBarColor.Companion.default: AppBarColor
+    get() = unsafeCast("default")
 
-        @JsValue("error")
-        val error: AppBarColor
+inline val AppBarColor.Companion.transparent: AppBarColor
+    get() = unsafeCast("transparent")
 
-        @JsValue("info")
-        val info: AppBarColor
+inline val AppBarColor.Companion.error: AppBarColor
+    get() = unsafeCast("error")
 
-        @JsValue("success")
-        val success: AppBarColor
+inline val AppBarColor.Companion.info: AppBarColor
+    get() = unsafeCast("info")
 
-        @JsValue("warning")
-        val warning: AppBarColor
-    }
-}
+inline val AppBarColor.Companion.success: AppBarColor
+    get() = unsafeCast("success")
 
+inline val AppBarColor.Companion.warning: AppBarColor
+    get() = unsafeCast("warning")
+
+@JsUnion
 sealed /* union */
-external interface AppBarPosition {
-    companion object {
-        @JsValue("fixed")
-        val fixed: AppBarPosition
+external interface AppBarPosition
 
-        @JsValue("absolute")
-        val absolute: AppBarPosition
+inline val AppBarPosition.Companion.fixed: AppBarPosition
+    get() = unsafeCast("fixed")
 
-        @JsValue("sticky")
-        val sticky: AppBarPosition
+inline val AppBarPosition.Companion.absolute: AppBarPosition
+    get() = unsafeCast("absolute")
 
-        @JsValue("static")
-        val static: AppBarPosition
+inline val AppBarPosition.Companion.sticky: AppBarPosition
+    get() = unsafeCast("sticky")
 
-        @JsValue("relative")
-        val relative: AppBarPosition
-    }
-}
+inline val AppBarPosition.Companion.static: AppBarPosition
+    get() = unsafeCast("static")
+
+inline val AppBarPosition.Companion.relative: AppBarPosition
+    get() = unsafeCast("relative")

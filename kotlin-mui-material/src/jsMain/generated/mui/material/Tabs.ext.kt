@@ -2,58 +2,54 @@
 
 package mui.material
 
-import seskar.js.JsRawValue
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface TabsVariant {
-    companion object {
-        @JsValue("standard")
-        val standard: TabsVariant
+external interface TabsVariant
 
-        @JsValue("scrollable")
-        val scrollable: TabsVariant
+inline val TabsVariant.Companion.standard: TabsVariant
+    get() = unsafeCast("standard")
 
-        @JsValue("fullWidth")
-        val fullWidth: TabsVariant
-    }
-}
+inline val TabsVariant.Companion.scrollable: TabsVariant
+    get() = unsafeCast("scrollable")
 
+inline val TabsVariant.Companion.fullWidth: TabsVariant
+    get() = unsafeCast("fullWidth")
+
+@JsUnion
 sealed /* union */
-external interface TabsIndicatorColor {
-    companion object {
-        @JsValue("secondary")
-        val secondary: TabsIndicatorColor
+external interface TabsIndicatorColor
 
-        @JsValue("primary")
-        val primary: TabsIndicatorColor
-    }
-}
+inline val TabsIndicatorColor.Companion.secondary: TabsIndicatorColor
+    get() = unsafeCast("secondary")
 
+inline val TabsIndicatorColor.Companion.primary: TabsIndicatorColor
+    get() = unsafeCast("primary")
+
+@JsUnion
 sealed /* union */
-external interface TabsTextColor {
-    companion object {
-        @JsValue("secondary")
-        val secondary: TabsTextColor
+external interface TabsTextColor
 
-        @JsValue("primary")
-        val primary: TabsTextColor
+inline val TabsTextColor.Companion.secondary: TabsTextColor
+    get() = unsafeCast("secondary")
 
-        @JsValue("inherit")
-        val inherit: TabsTextColor
-    }
-}
+inline val TabsTextColor.Companion.primary: TabsTextColor
+    get() = unsafeCast("primary")
 
+inline val TabsTextColor.Companion.inherit: TabsTextColor
+    get() = unsafeCast("inherit")
+
+@JsUnion
 sealed /* union */
-external interface TabsScrollButtons {
-    companion object {
-        @JsValue("auto")
-        val auto: TabsScrollButtons
+external interface TabsScrollButtons
 
-        @JsRawValue("true")
-        val `true`: TabsScrollButtons
+inline val TabsScrollButtons.Companion.auto: TabsScrollButtons
+    get() = unsafeCast("auto")
 
-        @JsRawValue("false")
-        val `false`: TabsScrollButtons
-    }
-}
+inline val TabsScrollButtons.Companion.`true`: TabsScrollButtons
+    get() = unsafeCast(true)
+
+inline val TabsScrollButtons.Companion.`false`: TabsScrollButtons
+    get() = unsafeCast(false)

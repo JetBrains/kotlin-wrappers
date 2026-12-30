@@ -2,18 +2,18 @@
 
 package mui.base
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface Axis {
-    companion object {
-        @JsValue("horizontal")
-        val horizontal: Axis
+external interface Axis
 
-        @JsValue("vertical")
-        val vertical: Axis
+inline val Axis.Companion.horizontal: Axis
+    get() = unsafeCast("horizontal")
 
-        @JsValue("horizontal-reverse")
-        val horizontalReverse: Axis
-    }
-}
+inline val Axis.Companion.vertical: Axis
+    get() = unsafeCast("vertical")
+
+inline val Axis.Companion.horizontalReverse: Axis
+    get() = unsafeCast("horizontal-reverse")

@@ -2,74 +2,70 @@
 
 package mui.material
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface BadgeColor {
-    companion object {
-        @JsValue("primary")
-        val primary: BadgeColor
+external interface BadgeColor
 
-        @JsValue("secondary")
-        val secondary: BadgeColor
+inline val BadgeColor.Companion.primary: BadgeColor
+    get() = unsafeCast("primary")
 
-        @JsValue("default")
-        val default: BadgeColor
+inline val BadgeColor.Companion.secondary: BadgeColor
+    get() = unsafeCast("secondary")
 
-        @JsValue("error")
-        val error: BadgeColor
+inline val BadgeColor.Companion.default: BadgeColor
+    get() = unsafeCast("default")
 
-        @JsValue("info")
-        val info: BadgeColor
+inline val BadgeColor.Companion.error: BadgeColor
+    get() = unsafeCast("error")
 
-        @JsValue("success")
-        val success: BadgeColor
+inline val BadgeColor.Companion.info: BadgeColor
+    get() = unsafeCast("info")
 
-        @JsValue("warning")
-        val warning: BadgeColor
-    }
-}
+inline val BadgeColor.Companion.success: BadgeColor
+    get() = unsafeCast("success")
 
+inline val BadgeColor.Companion.warning: BadgeColor
+    get() = unsafeCast("warning")
+
+@JsUnion
 sealed /* union */
-external interface BadgeVariant {
-    companion object {
-        @JsValue("standard")
-        val standard: BadgeVariant
+external interface BadgeVariant
 
-        @JsValue("dot")
-        val dot: BadgeVariant
-    }
-}
+inline val BadgeVariant.Companion.standard: BadgeVariant
+    get() = unsafeCast("standard")
 
+inline val BadgeVariant.Companion.dot: BadgeVariant
+    get() = unsafeCast("dot")
+
+@JsUnion
 sealed /* union */
-external interface BadgeOverlap {
-    companion object {
-        @JsValue("rectangular")
-        val rectangular: BadgeOverlap
+external interface BadgeOverlap
 
-        @JsValue("circular")
-        val circular: BadgeOverlap
-    }
-}
+inline val BadgeOverlap.Companion.rectangular: BadgeOverlap
+    get() = unsafeCast("rectangular")
 
+inline val BadgeOverlap.Companion.circular: BadgeOverlap
+    get() = unsafeCast("circular")
+
+@JsUnion
 sealed /* union */
-external interface BadgeOriginVertical {
-    companion object {
-        @JsValue("top")
-        val top: BadgeOriginVertical
+external interface BadgeOriginVertical
 
-        @JsValue("bottom")
-        val bottom: BadgeOriginVertical
-    }
-}
+inline val BadgeOriginVertical.Companion.top: BadgeOriginVertical
+    get() = unsafeCast("top")
 
+inline val BadgeOriginVertical.Companion.bottom: BadgeOriginVertical
+    get() = unsafeCast("bottom")
+
+@JsUnion
 sealed /* union */
-external interface BadgeOriginHorizontal {
-    companion object {
-        @JsValue("left")
-        val left: BadgeOriginHorizontal
+external interface BadgeOriginHorizontal
 
-        @JsValue("right")
-        val right: BadgeOriginHorizontal
-    }
-}
+inline val BadgeOriginHorizontal.Companion.left: BadgeOriginHorizontal
+    get() = unsafeCast("left")
+
+inline val BadgeOriginHorizontal.Companion.right: BadgeOriginHorizontal
+    get() = unsafeCast("right")

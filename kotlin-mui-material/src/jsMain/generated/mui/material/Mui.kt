@@ -2,40 +2,40 @@
 
 package mui.material
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 import web.cssom.ClassName
 
+@JsUnion
 sealed /* union */
-external interface Mui {
-    companion object {
-        @JsValue("Mui-active")
-        val active: ClassName
+external interface Mui
 
-        @JsValue("Mui-checked")
-        val checked: ClassName
+inline val Mui.Companion.active: ClassName
+    get() = unsafeCast("Mui-active")
 
-        @JsValue("Mui-completed")
-        val completed: ClassName
+inline val Mui.Companion.checked: ClassName
+    get() = unsafeCast("Mui-checked")
 
-        @JsValue("Mui-disabled")
-        val disabled: ClassName
+inline val Mui.Companion.completed: ClassName
+    get() = unsafeCast("Mui-completed")
 
-        @JsValue("Mui-error")
-        val error: ClassName
+inline val Mui.Companion.disabled: ClassName
+    get() = unsafeCast("Mui-disabled")
 
-        @JsValue("Mui-expanded")
-        val expanded: ClassName
+inline val Mui.Companion.error: ClassName
+    get() = unsafeCast("Mui-error")
 
-        @JsValue("Mui-focusVisible")
-        val focusVisible: ClassName
+inline val Mui.Companion.expanded: ClassName
+    get() = unsafeCast("Mui-expanded")
 
-        @JsValue("Mui-focused")
-        val focused: ClassName
+inline val Mui.Companion.focusVisible: ClassName
+    get() = unsafeCast("Mui-focusVisible")
 
-        @JsValue("Mui-required")
-        val required: ClassName
+inline val Mui.Companion.focused: ClassName
+    get() = unsafeCast("Mui-focused")
 
-        @JsValue("Mui-selected")
-        val selected: ClassName
-    }
-}
+inline val Mui.Companion.required: ClassName
+    get() = unsafeCast("Mui-required")
+
+inline val Mui.Companion.selected: ClassName
+    get() = unsafeCast("Mui-selected")

@@ -2,44 +2,43 @@
 
 package mui.lab
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface TimelineDotColor {
-    companion object {
-        @JsValue("inherit")
-        val inherit: TimelineDotColor
+external interface TimelineDotColor
 
-        @JsValue("grey")
-        val grey: TimelineDotColor
+inline val TimelineDotColor.Companion.inherit: TimelineDotColor
+    get() = unsafeCast("inherit")
 
-        @JsValue("primary")
-        val primary: TimelineDotColor
+inline val TimelineDotColor.Companion.grey: TimelineDotColor
+    get() = unsafeCast("grey")
 
-        @JsValue("secondary")
-        val secondary: TimelineDotColor
+inline val TimelineDotColor.Companion.primary: TimelineDotColor
+    get() = unsafeCast("primary")
 
-        @JsValue("error")
-        val error: TimelineDotColor
+inline val TimelineDotColor.Companion.secondary: TimelineDotColor
+    get() = unsafeCast("secondary")
 
-        @JsValue("info")
-        val info: TimelineDotColor
+inline val TimelineDotColor.Companion.error: TimelineDotColor
+    get() = unsafeCast("error")
 
-        @JsValue("success")
-        val success: TimelineDotColor
+inline val TimelineDotColor.Companion.info: TimelineDotColor
+    get() = unsafeCast("info")
 
-        @JsValue("warning")
-        val warning: TimelineDotColor
-    }
-}
+inline val TimelineDotColor.Companion.success: TimelineDotColor
+    get() = unsafeCast("success")
 
+inline val TimelineDotColor.Companion.warning: TimelineDotColor
+    get() = unsafeCast("warning")
+
+@JsUnion
 sealed /* union */
-external interface TimelineDotVariant {
-    companion object {
-        @JsValue("filled")
-        val filled: TimelineDotVariant
+external interface TimelineDotVariant
 
-        @JsValue("outlined")
-        val outlined: TimelineDotVariant
-    }
-}
+inline val TimelineDotVariant.Companion.filled: TimelineDotVariant
+    get() = unsafeCast("filled")
+
+inline val TimelineDotVariant.Companion.outlined: TimelineDotVariant
+    get() = unsafeCast("outlined")

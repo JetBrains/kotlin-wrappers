@@ -2,15 +2,15 @@
 
 package mui.material
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface ToolbarVariant {
-    companion object {
-        @JsValue("regular")
-        val regular: ToolbarVariant
+external interface ToolbarVariant
 
-        @JsValue("dense")
-        val dense: ToolbarVariant
-    }
-}
+inline val ToolbarVariant.Companion.regular: ToolbarVariant
+    get() = unsafeCast("regular")
+
+inline val ToolbarVariant.Companion.dense: ToolbarVariant
+    get() = unsafeCast("dense")

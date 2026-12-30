@@ -2,24 +2,24 @@
 
 package mui.material
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface TypographyAlign {
-    companion object {
-        @JsValue("inherit")
-        val inherit: TypographyAlign
+external interface TypographyAlign
 
-        @JsValue("left")
-        val left: TypographyAlign
+inline val TypographyAlign.Companion.inherit: TypographyAlign
+    get() = unsafeCast("inherit")
 
-        @JsValue("center")
-        val center: TypographyAlign
+inline val TypographyAlign.Companion.left: TypographyAlign
+    get() = unsafeCast("left")
 
-        @JsValue("right")
-        val right: TypographyAlign
+inline val TypographyAlign.Companion.center: TypographyAlign
+    get() = unsafeCast("center")
 
-        @JsValue("justify")
-        val justify: TypographyAlign
-    }
-}
+inline val TypographyAlign.Companion.right: TypographyAlign
+    get() = unsafeCast("right")
+
+inline val TypographyAlign.Companion.justify: TypographyAlign
+    get() = unsafeCast("justify")

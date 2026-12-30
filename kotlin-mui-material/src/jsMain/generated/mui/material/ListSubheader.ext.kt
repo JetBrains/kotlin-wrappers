@@ -2,18 +2,18 @@
 
 package mui.material
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface ListSubheaderColor {
-    companion object {
-        @JsValue("default")
-        val default: ListSubheaderColor
+external interface ListSubheaderColor
 
-        @JsValue("primary")
-        val primary: ListSubheaderColor
+inline val ListSubheaderColor.Companion.default: ListSubheaderColor
+    get() = unsafeCast("default")
 
-        @JsValue("inherit")
-        val inherit: ListSubheaderColor
-    }
-}
+inline val ListSubheaderColor.Companion.primary: ListSubheaderColor
+    get() = unsafeCast("primary")
+
+inline val ListSubheaderColor.Companion.inherit: ListSubheaderColor
+    get() = unsafeCast("inherit")

@@ -2,15 +2,15 @@
 
 package mui.material.styles
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface PaletteMode {
-    companion object {
-        @JsValue("light")
-        val light: PaletteMode
+external interface PaletteMode
 
-        @JsValue("dark")
-        val dark: PaletteMode
-    }
-}
+inline val PaletteMode.Companion.light: PaletteMode
+    get() = unsafeCast("light")
+
+inline val PaletteMode.Companion.dark: PaletteMode
+    get() = unsafeCast("dark")

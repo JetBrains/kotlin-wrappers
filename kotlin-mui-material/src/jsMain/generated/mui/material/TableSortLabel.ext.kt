@@ -2,15 +2,15 @@
 
 package mui.material
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface TableSortLabelDirection {
-    companion object {
-        @JsValue("asc")
-        val asc: TableSortLabelDirection
+external interface TableSortLabelDirection
 
-        @JsValue("desc")
-        val desc: TableSortLabelDirection
-    }
-}
+inline val TableSortLabelDirection.Companion.asc: TableSortLabelDirection
+    get() = unsafeCast("asc")
+
+inline val TableSortLabelDirection.Companion.desc: TableSortLabelDirection
+    get() = unsafeCast("desc")

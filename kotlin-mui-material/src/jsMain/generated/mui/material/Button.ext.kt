@@ -2,58 +2,56 @@
 
 package mui.material
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface ButtonColor {
-    companion object {
-        @JsValue("inherit")
-        val inherit: ButtonColor
+external interface ButtonColor
 
-        @JsValue("primary")
-        val primary: ButtonColor
+inline val ButtonColor.Companion.inherit: ButtonColor
+    get() = unsafeCast("inherit")
 
-        @JsValue("secondary")
-        val secondary: ButtonColor
+inline val ButtonColor.Companion.primary: ButtonColor
+    get() = unsafeCast("primary")
 
-        @JsValue("success")
-        val success: ButtonColor
+inline val ButtonColor.Companion.secondary: ButtonColor
+    get() = unsafeCast("secondary")
 
-        @JsValue("error")
-        val error: ButtonColor
+inline val ButtonColor.Companion.success: ButtonColor
+    get() = unsafeCast("success")
 
-        @JsValue("info")
-        val info: ButtonColor
+inline val ButtonColor.Companion.error: ButtonColor
+    get() = unsafeCast("error")
 
-        @JsValue("warning")
-        val warning: ButtonColor
-    }
-}
+inline val ButtonColor.Companion.info: ButtonColor
+    get() = unsafeCast("info")
 
+inline val ButtonColor.Companion.warning: ButtonColor
+    get() = unsafeCast("warning")
+
+@JsUnion
 sealed /* union */
-external interface ButtonVariant {
-    companion object {
-        @JsValue("text")
-        val text: ButtonVariant
+external interface ButtonVariant
 
-        @JsValue("outlined")
-        val outlined: ButtonVariant
+inline val ButtonVariant.Companion.text: ButtonVariant
+    get() = unsafeCast("text")
 
-        @JsValue("contained")
-        val contained: ButtonVariant
-    }
-}
+inline val ButtonVariant.Companion.outlined: ButtonVariant
+    get() = unsafeCast("outlined")
 
+inline val ButtonVariant.Companion.contained: ButtonVariant
+    get() = unsafeCast("contained")
+
+@JsUnion
 sealed /* union */
-external interface LoadingPosition {
-    companion object {
-        @JsValue("start")
-        val start: LoadingPosition
+external interface LoadingPosition
 
-        @JsValue("end")
-        val end: LoadingPosition
+inline val LoadingPosition.Companion.start: LoadingPosition
+    get() = unsafeCast("start")
 
-        @JsValue("center")
-        val center: LoadingPosition
-    }
-}
+inline val LoadingPosition.Companion.end: LoadingPosition
+    get() = unsafeCast("end")
+
+inline val LoadingPosition.Companion.center: LoadingPosition
+    get() = unsafeCast("center")

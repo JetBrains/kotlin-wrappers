@@ -2,32 +2,31 @@
 
 package mui.material
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface MobileStepperVariant {
-    companion object {
-        @JsValue("text")
-        val text: MobileStepperVariant
+external interface MobileStepperVariant
 
-        @JsValue("dots")
-        val dots: MobileStepperVariant
+inline val MobileStepperVariant.Companion.text: MobileStepperVariant
+    get() = unsafeCast("text")
 
-        @JsValue("progress")
-        val progress: MobileStepperVariant
-    }
-}
+inline val MobileStepperVariant.Companion.dots: MobileStepperVariant
+    get() = unsafeCast("dots")
 
+inline val MobileStepperVariant.Companion.progress: MobileStepperVariant
+    get() = unsafeCast("progress")
+
+@JsUnion
 sealed /* union */
-external interface MobileStepperPosition {
-    companion object {
-        @JsValue("bottom")
-        val bottom: MobileStepperPosition
+external interface MobileStepperPosition
 
-        @JsValue("top")
-        val top: MobileStepperPosition
+inline val MobileStepperPosition.Companion.bottom: MobileStepperPosition
+    get() = unsafeCast("bottom")
 
-        @JsValue("static")
-        val static: MobileStepperPosition
-    }
-}
+inline val MobileStepperPosition.Companion.top: MobileStepperPosition
+    get() = unsafeCast("top")
+
+inline val MobileStepperPosition.Companion.static: MobileStepperPosition
+    get() = unsafeCast("static")

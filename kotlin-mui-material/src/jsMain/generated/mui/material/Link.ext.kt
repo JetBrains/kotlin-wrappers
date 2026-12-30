@@ -2,18 +2,18 @@
 
 package mui.material
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface LinkUnderline {
-    companion object {
-        @JsValue("none")
-        val none: LinkUnderline
+external interface LinkUnderline
 
-        @JsValue("hover")
-        val hover: LinkUnderline
+inline val LinkUnderline.Companion.none: LinkUnderline
+    get() = unsafeCast("none")
 
-        @JsValue("always")
-        val always: LinkUnderline
-    }
-}
+inline val LinkUnderline.Companion.hover: LinkUnderline
+    get() = unsafeCast("hover")
+
+inline val LinkUnderline.Companion.always: LinkUnderline
+    get() = unsafeCast("always")

@@ -2,21 +2,21 @@
 
 package mui.material
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface IconPosition {
-    companion object {
-        @JsValue("top")
-        val top: IconPosition
+external interface IconPosition
 
-        @JsValue("bottom")
-        val bottom: IconPosition
+inline val IconPosition.Companion.top: IconPosition
+    get() = unsafeCast("top")
 
-        @JsValue("start")
-        val start: IconPosition
+inline val IconPosition.Companion.bottom: IconPosition
+    get() = unsafeCast("bottom")
 
-        @JsValue("end")
-        val end: IconPosition
-    }
-}
+inline val IconPosition.Companion.start: IconPosition
+    get() = unsafeCast("start")
+
+inline val IconPosition.Companion.end: IconPosition
+    get() = unsafeCast("end")

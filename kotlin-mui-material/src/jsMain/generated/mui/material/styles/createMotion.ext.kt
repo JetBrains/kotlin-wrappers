@@ -2,18 +2,18 @@
 
 package mui.material.styles
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface ReducedMotionMode {
-    companion object {
-        @JsValue("never")
-        val never: ReducedMotionMode
+external interface ReducedMotionMode
 
-        @JsValue("system")
-        val system: ReducedMotionMode
+inline val ReducedMotionMode.Companion.never: ReducedMotionMode
+    get() = unsafeCast("never")
 
-        @JsValue("always")
-        val always: ReducedMotionMode
-    }
-}
+inline val ReducedMotionMode.Companion.system: ReducedMotionMode
+    get() = unsafeCast("system")
+
+inline val ReducedMotionMode.Companion.always: ReducedMotionMode
+    get() = unsafeCast("always")

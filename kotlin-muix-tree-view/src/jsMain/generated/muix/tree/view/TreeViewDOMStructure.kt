@@ -2,15 +2,15 @@
 
 package muix.tree.view
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface TreeViewDOMStructure {
-    companion object {
-        @JsValue("flat")
-        val flat: TreeViewDOMStructure
+external interface TreeViewDOMStructure
 
-        @JsValue("nested")
-        val nested: TreeViewDOMStructure
-    }
-}
+inline val TreeViewDOMStructure.Companion.flat: TreeViewDOMStructure
+    get() = unsafeCast("flat")
+
+inline val TreeViewDOMStructure.Companion.nested: TreeViewDOMStructure
+    get() = unsafeCast("nested")

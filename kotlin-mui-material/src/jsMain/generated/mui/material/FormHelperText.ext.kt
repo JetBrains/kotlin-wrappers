@@ -2,26 +2,25 @@
 
 package mui.material
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface FormHelperTextVariant {
-    companion object {
-        @JsValue("standard")
-        val standard: FormHelperTextVariant
+external interface FormHelperTextVariant
 
-        @JsValue("outlined")
-        val outlined: FormHelperTextVariant
+inline val FormHelperTextVariant.Companion.standard: FormHelperTextVariant
+    get() = unsafeCast("standard")
 
-        @JsValue("filled")
-        val filled: FormHelperTextVariant
-    }
-}
+inline val FormHelperTextVariant.Companion.outlined: FormHelperTextVariant
+    get() = unsafeCast("outlined")
 
+inline val FormHelperTextVariant.Companion.filled: FormHelperTextVariant
+    get() = unsafeCast("filled")
+
+@JsUnion
 sealed /* union */
-external interface FormHelperTextMargin {
-    companion object {
-        @JsValue("dense")
-        val dense: FormHelperTextMargin
-    }
-}
+external interface FormHelperTextMargin
+
+inline val FormHelperTextMargin.Companion.dense: FormHelperTextMargin
+    get() = unsafeCast("dense")

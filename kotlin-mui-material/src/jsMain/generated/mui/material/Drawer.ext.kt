@@ -2,35 +2,34 @@
 
 package mui.material
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface DrawerVariant {
-    companion object {
-        @JsValue("permanent")
-        val permanent: DrawerVariant
+external interface DrawerVariant
 
-        @JsValue("persistent")
-        val persistent: DrawerVariant
+inline val DrawerVariant.Companion.permanent: DrawerVariant
+    get() = unsafeCast("permanent")
 
-        @JsValue("temporary")
-        val temporary: DrawerVariant
-    }
-}
+inline val DrawerVariant.Companion.persistent: DrawerVariant
+    get() = unsafeCast("persistent")
 
+inline val DrawerVariant.Companion.temporary: DrawerVariant
+    get() = unsafeCast("temporary")
+
+@JsUnion
 sealed /* union */
-external interface DrawerAnchor {
-    companion object {
-        @JsValue("left")
-        val left: DrawerAnchor
+external interface DrawerAnchor
 
-        @JsValue("top")
-        val top: DrawerAnchor
+inline val DrawerAnchor.Companion.left: DrawerAnchor
+    get() = unsafeCast("left")
 
-        @JsValue("right")
-        val right: DrawerAnchor
+inline val DrawerAnchor.Companion.top: DrawerAnchor
+    get() = unsafeCast("top")
 
-        @JsValue("bottom")
-        val bottom: DrawerAnchor
-    }
-}
+inline val DrawerAnchor.Companion.right: DrawerAnchor
+    get() = unsafeCast("right")
+
+inline val DrawerAnchor.Companion.bottom: DrawerAnchor
+    get() = unsafeCast("bottom")

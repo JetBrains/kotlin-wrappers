@@ -2,19 +2,18 @@
 
 package mui.material
 
-import seskar.js.JsRawValue
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface SwitchBaseEdge {
-    companion object {
-        @JsValue("start")
-        val start: SwitchBaseEdge
+external interface SwitchBaseEdge
 
-        @JsValue("end")
-        val end: SwitchBaseEdge
+inline val SwitchBaseEdge.Companion.start: SwitchBaseEdge
+    get() = unsafeCast("start")
 
-        @JsRawValue("false")
-        val `false`: SwitchBaseEdge
-    }
-}
+inline val SwitchBaseEdge.Companion.end: SwitchBaseEdge
+    get() = unsafeCast("end")
+
+inline val SwitchBaseEdge.Companion.`false`: SwitchBaseEdge
+    get() = unsafeCast(false)

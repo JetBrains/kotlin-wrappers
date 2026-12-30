@@ -2,15 +2,15 @@
 
 package muix.tree.view
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface TreeViewExpansionTrigger {
-    companion object {
-        @JsValue("content")
-        val content: TreeViewExpansionTrigger
+external interface TreeViewExpansionTrigger
 
-        @JsValue("iconContainer")
-        val iconContainer: TreeViewExpansionTrigger
-    }
-}
+inline val TreeViewExpansionTrigger.Companion.content: TreeViewExpansionTrigger
+    get() = unsafeCast("content")
+
+inline val TreeViewExpansionTrigger.Companion.iconContainer: TreeViewExpansionTrigger
+    get() = unsafeCast("iconContainer")

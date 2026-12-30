@@ -2,18 +2,18 @@
 
 package muix.pickers
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface CalendarPickerView {
-    companion object {
-        @JsValue("year")
-        val year: CalendarPickerView
+external interface CalendarPickerView
 
-        @JsValue("day")
-        val day: CalendarPickerView
+inline val CalendarPickerView.Companion.year: CalendarPickerView
+    get() = unsafeCast("year")
 
-        @JsValue("month")
-        val month: CalendarPickerView
-    }
-}
+inline val CalendarPickerView.Companion.day: CalendarPickerView
+    get() = unsafeCast("day")
+
+inline val CalendarPickerView.Companion.month: CalendarPickerView
+    get() = unsafeCast("month")

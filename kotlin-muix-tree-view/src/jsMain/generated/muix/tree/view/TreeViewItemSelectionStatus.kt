@@ -2,18 +2,18 @@
 
 package muix.tree.view
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface TreeViewItemSelectionStatus {
-    companion object {
-        @JsValue("selected")
-        val selected: TreeViewItemSelectionStatus
+external interface TreeViewItemSelectionStatus
 
-        @JsValue("indeterminate")
-        val indeterminate: TreeViewItemSelectionStatus
+inline val TreeViewItemSelectionStatus.Companion.selected: TreeViewItemSelectionStatus
+    get() = unsafeCast("selected")
 
-        @JsValue("unselected")
-        val unselected: TreeViewItemSelectionStatus
-    }
-}
+inline val TreeViewItemSelectionStatus.Companion.indeterminate: TreeViewItemSelectionStatus
+    get() = unsafeCast("indeterminate")
+
+inline val TreeViewItemSelectionStatus.Companion.unselected: TreeViewItemSelectionStatus
+    get() = unsafeCast("unselected")

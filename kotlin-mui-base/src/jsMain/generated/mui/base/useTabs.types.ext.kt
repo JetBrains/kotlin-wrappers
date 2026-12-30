@@ -2,15 +2,15 @@
 
 package mui.base
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface useTabsDirection {
-    companion object {
-        @JsValue("ltr")
-        val ltr: useTabsDirection
+external interface useTabsDirection
 
-        @JsValue("rtl")
-        val rtl: useTabsDirection
-    }
-}
+inline val useTabsDirection.Companion.ltr: useTabsDirection
+    get() = unsafeCast("ltr")
+
+inline val useTabsDirection.Companion.rtl: useTabsDirection
+    get() = unsafeCast("rtl")

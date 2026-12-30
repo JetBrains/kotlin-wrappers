@@ -3,50 +3,46 @@
 package mui.material
 
 import js.reflect.unsafeCast
-import seskar.js.JsRawValue
-import seskar.js.JsValue
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface GridDirection {
-    companion object {
-        @JsValue("row")
-        val row: GridDirection
+external interface GridDirection
 
-        @JsValue("row-reverse")
-        val rowReverse: GridDirection
-    }
-}
+inline val GridDirection.Companion.row: GridDirection
+    get() = unsafeCast("row")
 
+inline val GridDirection.Companion.rowReverse: GridDirection
+    get() = unsafeCast("row-reverse")
+
+@JsUnion
 sealed /* union */
-external interface GridWrap {
-    companion object {
-        @JsValue("nowrap")
-        val nowrap: GridWrap
+external interface GridWrap
 
-        @JsValue("wrap")
-        val wrap: GridWrap
+inline val GridWrap.Companion.nowrap: GridWrap
+    get() = unsafeCast("nowrap")
 
-        @JsValue("wrap-reverse")
-        val wrapReverse: GridWrap
-    }
-}
+inline val GridWrap.Companion.wrap: GridWrap
+    get() = unsafeCast("wrap")
+
+inline val GridWrap.Companion.wrapReverse: GridWrap
+    get() = unsafeCast("wrap-reverse")
 
 /**
  * Lost from union: number
  */
+@JsUnion
 sealed /* union */
-external interface GridSize {
-    companion object {
-        @JsValue("auto")
-        val auto: GridSize
+external interface GridSize
 
-        @JsValue("grow")
-        val grow: GridSize
+inline val GridSize.Companion.auto: GridSize
+    get() = unsafeCast("auto")
 
-        @JsRawValue("false")
-        val `false`: GridSize
-    }
-}
+inline val GridSize.Companion.grow: GridSize
+    get() = unsafeCast("grow")
+
+inline val GridSize.Companion.`false`: GridSize
+    get() = unsafeCast(false)
 
 inline fun GridSize(
     value: Int,
@@ -56,13 +52,12 @@ inline fun GridSize(
 /**
  * Lost from union: number
  */
+@JsUnion
 sealed /* union */
-external interface GridOffset {
-    companion object {
-        @JsValue("auto")
-        val auto: GridOffset
-    }
-}
+external interface GridOffset
+
+inline val GridOffset.Companion.auto: GridOffset
+    get() = unsafeCast("auto")
 
 inline fun GridOffset(
     value: Int,

@@ -2,41 +2,40 @@
 
 package mui.material
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface CircularProgressColor {
-    companion object {
-        @JsValue("primary")
-        val primary: CircularProgressColor
+external interface CircularProgressColor
 
-        @JsValue("secondary")
-        val secondary: CircularProgressColor
+inline val CircularProgressColor.Companion.primary: CircularProgressColor
+    get() = unsafeCast("primary")
 
-        @JsValue("error")
-        val error: CircularProgressColor
+inline val CircularProgressColor.Companion.secondary: CircularProgressColor
+    get() = unsafeCast("secondary")
 
-        @JsValue("info")
-        val info: CircularProgressColor
+inline val CircularProgressColor.Companion.error: CircularProgressColor
+    get() = unsafeCast("error")
 
-        @JsValue("success")
-        val success: CircularProgressColor
+inline val CircularProgressColor.Companion.info: CircularProgressColor
+    get() = unsafeCast("info")
 
-        @JsValue("warning")
-        val warning: CircularProgressColor
+inline val CircularProgressColor.Companion.success: CircularProgressColor
+    get() = unsafeCast("success")
 
-        @JsValue("inherit")
-        val inherit: CircularProgressColor
-    }
-}
+inline val CircularProgressColor.Companion.warning: CircularProgressColor
+    get() = unsafeCast("warning")
 
+inline val CircularProgressColor.Companion.inherit: CircularProgressColor
+    get() = unsafeCast("inherit")
+
+@JsUnion
 sealed /* union */
-external interface CircularProgressVariant {
-    companion object {
-        @JsValue("determinate")
-        val determinate: CircularProgressVariant
+external interface CircularProgressVariant
 
-        @JsValue("indeterminate")
-        val indeterminate: CircularProgressVariant
-    }
-}
+inline val CircularProgressVariant.Companion.determinate: CircularProgressVariant
+    get() = unsafeCast("determinate")
+
+inline val CircularProgressVariant.Companion.indeterminate: CircularProgressVariant
+    get() = unsafeCast("indeterminate")

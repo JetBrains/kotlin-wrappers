@@ -2,18 +2,18 @@
 
 package mui.base
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface SnackbarCloseReason {
-    companion object {
-        @JsValue("timeout")
-        val timeout: SnackbarCloseReason
+external interface SnackbarCloseReason
 
-        @JsValue("clickaway")
-        val clickaway: SnackbarCloseReason
+inline val SnackbarCloseReason.Companion.timeout: SnackbarCloseReason
+    get() = unsafeCast("timeout")
 
-        @JsValue("escapeKeyDown")
-        val escapeKeyDown: SnackbarCloseReason
-    }
-}
+inline val SnackbarCloseReason.Companion.clickaway: SnackbarCloseReason
+    get() = unsafeCast("clickaway")
+
+inline val SnackbarCloseReason.Companion.escapeKeyDown: SnackbarCloseReason
+    get() = unsafeCast("escapeKeyDown")

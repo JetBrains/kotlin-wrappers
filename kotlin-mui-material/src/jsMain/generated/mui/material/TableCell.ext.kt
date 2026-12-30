@@ -2,54 +2,51 @@
 
 package mui.material
 
+import js.reflect.unsafeCast
+import js.union.JsUnion
 import react.dom.html.TdAlign
 import react.dom.html.TdHTMLAttributes
-import seskar.js.JsRawValue
-import seskar.js.JsValue
 import web.html.HTMLTableCellElement
 
 typealias TableCellBaseProps = TdHTMLAttributes<HTMLTableCellElement>
 
+@JsUnion
 sealed /* union */
-external interface SortDirection {
-    companion object {
-        @JsValue("asc")
-        val asc: SortDirection
+external interface SortDirection
 
-        @JsValue("desc")
-        val desc: SortDirection
+inline val SortDirection.Companion.asc: SortDirection
+    get() = unsafeCast("asc")
 
-        @JsRawValue("false")
-        val `false`: SortDirection
-    }
-}
+inline val SortDirection.Companion.desc: SortDirection
+    get() = unsafeCast("desc")
 
+inline val SortDirection.Companion.`false`: SortDirection
+    get() = unsafeCast(false)
+
+@JsUnion
 sealed /* union */
-external interface TableCellVariant {
-    companion object {
-        @JsValue("head")
-        val head: TableCellVariant
+external interface TableCellVariant
 
-        @JsValue("body")
-        val body: TableCellVariant
+inline val TableCellVariant.Companion.head: TableCellVariant
+    get() = unsafeCast("head")
 
-        @JsValue("footer")
-        val footer: TableCellVariant
-    }
-}
+inline val TableCellVariant.Companion.body: TableCellVariant
+    get() = unsafeCast("body")
+
+inline val TableCellVariant.Companion.footer: TableCellVariant
+    get() = unsafeCast("footer")
 
 typealias TableCellAlign = TdAlign /* 'inherit' | 'left' | 'center' | 'right' | 'justify' */
 
+@JsUnion
 sealed /* union */
-external interface TableCellPadding {
-    companion object {
-        @JsValue("normal")
-        val normal: TableCellPadding
+external interface TableCellPadding
 
-        @JsValue("checkbox")
-        val checkbox: TableCellPadding
+inline val TableCellPadding.Companion.normal: TableCellPadding
+    get() = unsafeCast("normal")
 
-        @JsValue("none")
-        val none: TableCellPadding
-    }
-}
+inline val TableCellPadding.Companion.checkbox: TableCellPadding
+    get() = unsafeCast("checkbox")
+
+inline val TableCellPadding.Companion.none: TableCellPadding
+    get() = unsafeCast("none")

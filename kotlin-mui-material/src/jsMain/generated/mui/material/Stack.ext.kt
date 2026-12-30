@@ -2,21 +2,21 @@
 
 package mui.material
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface StackDirection {
-    companion object {
-        @JsValue("row")
-        val row: StackDirection
+external interface StackDirection
 
-        @JsValue("row-reverse")
-        val rowReverse: StackDirection
+inline val StackDirection.Companion.row: StackDirection
+    get() = unsafeCast("row")
 
-        @JsValue("column")
-        val column: StackDirection
+inline val StackDirection.Companion.rowReverse: StackDirection
+    get() = unsafeCast("row-reverse")
 
-        @JsValue("column-reverse")
-        val columnReverse: StackDirection
-    }
-}
+inline val StackDirection.Companion.column: StackDirection
+    get() = unsafeCast("column")
+
+inline val StackDirection.Companion.columnReverse: StackDirection
+    get() = unsafeCast("column-reverse")

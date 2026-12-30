@@ -2,42 +2,40 @@
 
 package mui.base
 
-import seskar.js.JsRawValue
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface ClickAwayListenerMouseEvent {
-    companion object {
-        @JsValue("onClick")
-        val onClick: ClickAwayListenerMouseEvent
+external interface ClickAwayListenerMouseEvent
 
-        @JsValue("onMouseDown")
-        val onMouseDown: ClickAwayListenerMouseEvent
+inline val ClickAwayListenerMouseEvent.Companion.onClick: ClickAwayListenerMouseEvent
+    get() = unsafeCast("onClick")
 
-        @JsValue("onMouseUp")
-        val onMouseUp: ClickAwayListenerMouseEvent
+inline val ClickAwayListenerMouseEvent.Companion.onMouseDown: ClickAwayListenerMouseEvent
+    get() = unsafeCast("onMouseDown")
 
-        @JsValue("onPointerDown")
-        val onPointerDown: ClickAwayListenerMouseEvent
+inline val ClickAwayListenerMouseEvent.Companion.onMouseUp: ClickAwayListenerMouseEvent
+    get() = unsafeCast("onMouseUp")
 
-        @JsValue("onPointerUp")
-        val onPointerUp: ClickAwayListenerMouseEvent
+inline val ClickAwayListenerMouseEvent.Companion.onPointerDown: ClickAwayListenerMouseEvent
+    get() = unsafeCast("onPointerDown")
 
-        @JsRawValue("false")
-        val `false`: ClickAwayListenerMouseEvent
-    }
-}
+inline val ClickAwayListenerMouseEvent.Companion.onPointerUp: ClickAwayListenerMouseEvent
+    get() = unsafeCast("onPointerUp")
 
+inline val ClickAwayListenerMouseEvent.Companion.`false`: ClickAwayListenerMouseEvent
+    get() = unsafeCast(false)
+
+@JsUnion
 sealed /* union */
-external interface ClickAwayListenerTouchEvent {
-    companion object {
-        @JsValue("onTouchStart")
-        val onTouchStart: ClickAwayListenerTouchEvent
+external interface ClickAwayListenerTouchEvent
 
-        @JsValue("onTouchEnd")
-        val onTouchEnd: ClickAwayListenerTouchEvent
+inline val ClickAwayListenerTouchEvent.Companion.onTouchStart: ClickAwayListenerTouchEvent
+    get() = unsafeCast("onTouchStart")
 
-        @JsRawValue("false")
-        val `false`: ClickAwayListenerTouchEvent
-    }
-}
+inline val ClickAwayListenerTouchEvent.Companion.onTouchEnd: ClickAwayListenerTouchEvent
+    get() = unsafeCast("onTouchEnd")
+
+inline val ClickAwayListenerTouchEvent.Companion.`false`: ClickAwayListenerTouchEvent
+    get() = unsafeCast(false)

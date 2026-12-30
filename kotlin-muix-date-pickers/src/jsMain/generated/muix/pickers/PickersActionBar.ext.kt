@@ -2,27 +2,27 @@
 
 package muix.pickers
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface PickersActionBarAction {
-    companion object {
-        @JsValue("clear")
-        val clear: PickersActionBarAction
+external interface PickersActionBarAction
 
-        @JsValue("cancel")
-        val cancel: PickersActionBarAction
+inline val PickersActionBarAction.Companion.clear: PickersActionBarAction
+    get() = unsafeCast("clear")
 
-        @JsValue("accept")
-        val accept: PickersActionBarAction
+inline val PickersActionBarAction.Companion.cancel: PickersActionBarAction
+    get() = unsafeCast("cancel")
 
-        @JsValue("today")
-        val today: PickersActionBarAction
+inline val PickersActionBarAction.Companion.accept: PickersActionBarAction
+    get() = unsafeCast("accept")
 
-        @JsValue("next")
-        val next: PickersActionBarAction
+inline val PickersActionBarAction.Companion.today: PickersActionBarAction
+    get() = unsafeCast("today")
 
-        @JsValue("nextOrAccept")
-        val nextOrAccept: PickersActionBarAction
-    }
-}
+inline val PickersActionBarAction.Companion.next: PickersActionBarAction
+    get() = unsafeCast("next")
+
+inline val PickersActionBarAction.Companion.nextOrAccept: PickersActionBarAction
+    get() = unsafeCast("nextOrAccept")

@@ -2,27 +2,27 @@
 
 package mui.material
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface SliderColor {
-    companion object {
-        @JsValue("primary")
-        val primary: SliderColor
+external interface SliderColor
 
-        @JsValue("secondary")
-        val secondary: SliderColor
+inline val SliderColor.Companion.primary: SliderColor
+    get() = unsafeCast("primary")
 
-        @JsValue("error")
-        val error: SliderColor
+inline val SliderColor.Companion.secondary: SliderColor
+    get() = unsafeCast("secondary")
 
-        @JsValue("info")
-        val info: SliderColor
+inline val SliderColor.Companion.error: SliderColor
+    get() = unsafeCast("error")
 
-        @JsValue("success")
-        val success: SliderColor
+inline val SliderColor.Companion.info: SliderColor
+    get() = unsafeCast("info")
 
-        @JsValue("warning")
-        val warning: SliderColor
-    }
-}
+inline val SliderColor.Companion.success: SliderColor
+    get() = unsafeCast("success")
+
+inline val SliderColor.Companion.warning: SliderColor
+    get() = unsafeCast("warning")

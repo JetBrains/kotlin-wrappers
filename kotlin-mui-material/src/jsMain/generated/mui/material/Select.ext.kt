@@ -2,18 +2,18 @@
 
 package mui.material
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface SelectVariant {
-    companion object {
-        @JsValue("outlined")
-        val outlined: SelectVariant
+external interface SelectVariant
 
-        @JsValue("standard")
-        val standard: SelectVariant
+inline val SelectVariant.Companion.outlined: SelectVariant
+    get() = unsafeCast("outlined")
 
-        @JsValue("filled")
-        val filled: SelectVariant
-    }
-}
+inline val SelectVariant.Companion.standard: SelectVariant
+    get() = unsafeCast("standard")
+
+inline val SelectVariant.Companion.filled: SelectVariant
+    get() = unsafeCast("filled")

@@ -2,18 +2,18 @@
 
 package mui.material
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface TablePadding {
-    companion object {
-        @JsValue("normal")
-        val normal: TablePadding
+external interface TablePadding
 
-        @JsValue("checkbox")
-        val checkbox: TablePadding
+inline val TablePadding.Companion.normal: TablePadding
+    get() = unsafeCast("normal")
 
-        @JsValue("none")
-        val none: TablePadding
-    }
-}
+inline val TablePadding.Companion.checkbox: TablePadding
+    get() = unsafeCast("checkbox")
+
+inline val TablePadding.Companion.none: TablePadding
+    get() = unsafeCast("none")

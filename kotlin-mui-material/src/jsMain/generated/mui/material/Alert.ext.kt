@@ -2,35 +2,34 @@
 
 package mui.material
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface AlertColor {
-    companion object {
-        @JsValue("success")
-        val success: AlertColor
+external interface AlertColor
 
-        @JsValue("info")
-        val info: AlertColor
+inline val AlertColor.Companion.success: AlertColor
+    get() = unsafeCast("success")
 
-        @JsValue("warning")
-        val warning: AlertColor
+inline val AlertColor.Companion.info: AlertColor
+    get() = unsafeCast("info")
 
-        @JsValue("error")
-        val error: AlertColor
-    }
-}
+inline val AlertColor.Companion.warning: AlertColor
+    get() = unsafeCast("warning")
 
+inline val AlertColor.Companion.error: AlertColor
+    get() = unsafeCast("error")
+
+@JsUnion
 sealed /* union */
-external interface AlertVariant {
-    companion object {
-        @JsValue("standard")
-        val standard: AlertVariant
+external interface AlertVariant
 
-        @JsValue("filled")
-        val filled: AlertVariant
+inline val AlertVariant.Companion.standard: AlertVariant
+    get() = unsafeCast("standard")
 
-        @JsValue("outlined")
-        val outlined: AlertVariant
-    }
-}
+inline val AlertVariant.Companion.filled: AlertVariant
+    get() = unsafeCast("filled")
+
+inline val AlertVariant.Companion.outlined: AlertVariant
+    get() = unsafeCast("outlined")

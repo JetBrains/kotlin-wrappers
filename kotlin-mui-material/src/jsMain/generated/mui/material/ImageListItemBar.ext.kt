@@ -2,29 +2,28 @@
 
 package mui.material
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface ActionPosition {
-    companion object {
-        @JsValue("left")
-        val left: ActionPosition
+external interface ActionPosition
 
-        @JsValue("right")
-        val right: ActionPosition
-    }
-}
+inline val ActionPosition.Companion.left: ActionPosition
+    get() = unsafeCast("left")
 
+inline val ActionPosition.Companion.right: ActionPosition
+    get() = unsafeCast("right")
+
+@JsUnion
 sealed /* union */
-external interface ImageListItemBarPosition {
-    companion object {
-        @JsValue("below")
-        val below: ImageListItemBarPosition
+external interface ImageListItemBarPosition
 
-        @JsValue("top")
-        val top: ImageListItemBarPosition
+inline val ImageListItemBarPosition.Companion.below: ImageListItemBarPosition
+    get() = unsafeCast("below")
 
-        @JsValue("bottom")
-        val bottom: ImageListItemBarPosition
-    }
-}
+inline val ImageListItemBarPosition.Companion.top: ImageListItemBarPosition
+    get() = unsafeCast("top")
+
+inline val ImageListItemBarPosition.Companion.bottom: ImageListItemBarPosition
+    get() = unsafeCast("bottom")

@@ -2,30 +2,30 @@
 
 package mui.material
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface UsePaginationItemType {
-    companion object {
-        @JsValue("page")
-        val page: UsePaginationItemType
+external interface UsePaginationItemType
 
-        @JsValue("first")
-        val first: UsePaginationItemType
+inline val UsePaginationItemType.Companion.page: UsePaginationItemType
+    get() = unsafeCast("page")
 
-        @JsValue("last")
-        val last: UsePaginationItemType
+inline val UsePaginationItemType.Companion.first: UsePaginationItemType
+    get() = unsafeCast("first")
 
-        @JsValue("next")
-        val next: UsePaginationItemType
+inline val UsePaginationItemType.Companion.last: UsePaginationItemType
+    get() = unsafeCast("last")
 
-        @JsValue("previous")
-        val previous: UsePaginationItemType
+inline val UsePaginationItemType.Companion.next: UsePaginationItemType
+    get() = unsafeCast("next")
 
-        @JsValue("start-ellipsis")
-        val startEllipsis: UsePaginationItemType
+inline val UsePaginationItemType.Companion.previous: UsePaginationItemType
+    get() = unsafeCast("previous")
 
-        @JsValue("end-ellipsis")
-        val endEllipsis: UsePaginationItemType
-    }
-}
+inline val UsePaginationItemType.Companion.startEllipsis: UsePaginationItemType
+    get() = unsafeCast("start-ellipsis")
+
+inline val UsePaginationItemType.Companion.endEllipsis: UsePaginationItemType
+    get() = unsafeCast("end-ellipsis")

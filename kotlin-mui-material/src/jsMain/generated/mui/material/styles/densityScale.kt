@@ -3,45 +3,44 @@
 package mui.material.styles
 
 import js.objects.ReadonlyRecord
+import js.reflect.unsafeCast
+import js.union.JsUnion
 import kotlinx.js.JsPlainObject
-import seskar.js.JsValue
 
+@JsUnion
 sealed /* union */
-external interface DensityKey {
-    companion object {
-        @JsValue("xxSmall")
-        val xxSmall: DensityKey
+external interface DensityKey
 
-        @JsValue("xSmall")
-        val xSmall: DensityKey
+inline val DensityKey.Companion.xxSmall: DensityKey
+    get() = unsafeCast("xxSmall")
 
-        @JsValue("small")
-        val small: DensityKey
+inline val DensityKey.Companion.xSmall: DensityKey
+    get() = unsafeCast("xSmall")
 
-        @JsValue("medium")
-        val medium: DensityKey
+inline val DensityKey.Companion.small: DensityKey
+    get() = unsafeCast("small")
 
-        @JsValue("large")
-        val large: DensityKey
+inline val DensityKey.Companion.medium: DensityKey
+    get() = unsafeCast("medium")
 
-        @JsValue("xLarge")
-        val xLarge: DensityKey
+inline val DensityKey.Companion.large: DensityKey
+    get() = unsafeCast("large")
 
-        @JsValue("xxLarge")
-        val xxLarge: DensityKey
-    }
-}
+inline val DensityKey.Companion.xLarge: DensityKey
+    get() = unsafeCast("xLarge")
 
+inline val DensityKey.Companion.xxLarge: DensityKey
+    get() = unsafeCast("xxLarge")
+
+@JsUnion
 sealed /* union */
-external interface DensitySizingKey {
-    companion object {
-        @JsValue("touchTarget")
-        val touchTarget: DensitySizingKey
+external interface DensitySizingKey
 
-        @JsValue("iconSize")
-        val iconSize: DensitySizingKey
-    }
-}
+inline val DensitySizingKey.Companion.touchTarget: DensitySizingKey
+    get() = unsafeCast("touchTarget")
+
+inline val DensitySizingKey.Companion.iconSize: DensitySizingKey
+    get() = unsafeCast("iconSize")
 
 /**
  * The scale a theme ended up with, in px numbers, for code that needs the

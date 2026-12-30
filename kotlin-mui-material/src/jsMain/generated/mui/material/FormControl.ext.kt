@@ -2,55 +2,53 @@
 
 package mui.material
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface FormControlColor {
-    companion object {
-        @JsValue("primary")
-        val primary: FormControlColor
+external interface FormControlColor
 
-        @JsValue("secondary")
-        val secondary: FormControlColor
+inline val FormControlColor.Companion.primary: FormControlColor
+    get() = unsafeCast("primary")
 
-        @JsValue("error")
-        val error: FormControlColor
+inline val FormControlColor.Companion.secondary: FormControlColor
+    get() = unsafeCast("secondary")
 
-        @JsValue("info")
-        val info: FormControlColor
+inline val FormControlColor.Companion.error: FormControlColor
+    get() = unsafeCast("error")
 
-        @JsValue("success")
-        val success: FormControlColor
+inline val FormControlColor.Companion.info: FormControlColor
+    get() = unsafeCast("info")
 
-        @JsValue("warning")
-        val warning: FormControlColor
-    }
-}
+inline val FormControlColor.Companion.success: FormControlColor
+    get() = unsafeCast("success")
 
+inline val FormControlColor.Companion.warning: FormControlColor
+    get() = unsafeCast("warning")
+
+@JsUnion
 sealed /* union */
-external interface FormControlVariant {
-    companion object {
-        @JsValue("standard")
-        val standard: FormControlVariant
+external interface FormControlVariant
 
-        @JsValue("outlined")
-        val outlined: FormControlVariant
+inline val FormControlVariant.Companion.standard: FormControlVariant
+    get() = unsafeCast("standard")
 
-        @JsValue("filled")
-        val filled: FormControlVariant
-    }
-}
+inline val FormControlVariant.Companion.outlined: FormControlVariant
+    get() = unsafeCast("outlined")
 
+inline val FormControlVariant.Companion.filled: FormControlVariant
+    get() = unsafeCast("filled")
+
+@JsUnion
 sealed /* union */
-external interface FormControlMargin {
-    companion object {
-        @JsValue("dense")
-        val dense: FormControlMargin
+external interface FormControlMargin
 
-        @JsValue("normal")
-        val normal: FormControlMargin
+inline val FormControlMargin.Companion.dense: FormControlMargin
+    get() = unsafeCast("dense")
 
-        @JsValue("none")
-        val none: FormControlMargin
-    }
-}
+inline val FormControlMargin.Companion.normal: FormControlMargin
+    get() = unsafeCast("normal")
+
+inline val FormControlMargin.Companion.none: FormControlMargin
+    get() = unsafeCast("none")

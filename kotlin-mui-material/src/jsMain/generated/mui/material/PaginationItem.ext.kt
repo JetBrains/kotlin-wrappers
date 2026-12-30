@@ -2,40 +2,38 @@
 
 package mui.material
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface PaginationItemColor {
-    companion object {
-        @JsValue("standard")
-        val standard: PaginationItemColor
+external interface PaginationItemColor
 
-        @JsValue("primary")
-        val primary: PaginationItemColor
+inline val PaginationItemColor.Companion.standard: PaginationItemColor
+    get() = unsafeCast("standard")
 
-        @JsValue("secondary")
-        val secondary: PaginationItemColor
-    }
-}
+inline val PaginationItemColor.Companion.primary: PaginationItemColor
+    get() = unsafeCast("primary")
 
+inline val PaginationItemColor.Companion.secondary: PaginationItemColor
+    get() = unsafeCast("secondary")
+
+@JsUnion
 sealed /* union */
-external interface PaginationItemVariant {
-    companion object {
-        @JsValue("text")
-        val text: PaginationItemVariant
+external interface PaginationItemVariant
 
-        @JsValue("outlined")
-        val outlined: PaginationItemVariant
-    }
-}
+inline val PaginationItemVariant.Companion.text: PaginationItemVariant
+    get() = unsafeCast("text")
 
+inline val PaginationItemVariant.Companion.outlined: PaginationItemVariant
+    get() = unsafeCast("outlined")
+
+@JsUnion
 sealed /* union */
-external interface PaginationItemShape {
-    companion object {
-        @JsValue("circular")
-        val circular: PaginationItemShape
+external interface PaginationItemShape
 
-        @JsValue("rounded")
-        val rounded: PaginationItemShape
-    }
-}
+inline val PaginationItemShape.Companion.circular: PaginationItemShape
+    get() = unsafeCast("circular")
+
+inline val PaginationItemShape.Companion.rounded: PaginationItemShape
+    get() = unsafeCast("rounded")

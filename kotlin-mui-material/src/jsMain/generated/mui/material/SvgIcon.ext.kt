@@ -2,53 +2,52 @@
 
 package mui.material
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface SvgIconColor {
-    companion object {
-        @JsValue("inherit")
-        val inherit: SvgIconColor
+external interface SvgIconColor
 
-        @JsValue("action")
-        val action: SvgIconColor
+inline val SvgIconColor.Companion.inherit: SvgIconColor
+    get() = unsafeCast("inherit")
 
-        @JsValue("disabled")
-        val disabled: SvgIconColor
+inline val SvgIconColor.Companion.action: SvgIconColor
+    get() = unsafeCast("action")
 
-        @JsValue("primary")
-        val primary: SvgIconColor
+inline val SvgIconColor.Companion.disabled: SvgIconColor
+    get() = unsafeCast("disabled")
 
-        @JsValue("secondary")
-        val secondary: SvgIconColor
+inline val SvgIconColor.Companion.primary: SvgIconColor
+    get() = unsafeCast("primary")
 
-        @JsValue("error")
-        val error: SvgIconColor
+inline val SvgIconColor.Companion.secondary: SvgIconColor
+    get() = unsafeCast("secondary")
 
-        @JsValue("info")
-        val info: SvgIconColor
+inline val SvgIconColor.Companion.error: SvgIconColor
+    get() = unsafeCast("error")
 
-        @JsValue("success")
-        val success: SvgIconColor
+inline val SvgIconColor.Companion.info: SvgIconColor
+    get() = unsafeCast("info")
 
-        @JsValue("warning")
-        val warning: SvgIconColor
-    }
-}
+inline val SvgIconColor.Companion.success: SvgIconColor
+    get() = unsafeCast("success")
 
+inline val SvgIconColor.Companion.warning: SvgIconColor
+    get() = unsafeCast("warning")
+
+@JsUnion
 sealed /* union */
-external interface SvgIconSize {
-    companion object {
-        @JsValue("inherit")
-        val inherit: SvgIconSize
+external interface SvgIconSize
 
-        @JsValue("large")
-        val large: SvgIconSize
+inline val SvgIconSize.Companion.inherit: SvgIconSize
+    get() = unsafeCast("inherit")
 
-        @JsValue("medium")
-        val medium: SvgIconSize
+inline val SvgIconSize.Companion.large: SvgIconSize
+    get() = unsafeCast("large")
 
-        @JsValue("small")
-        val small: SvgIconSize
-    }
-}
+inline val SvgIconSize.Companion.medium: SvgIconSize
+    get() = unsafeCast("medium")
+
+inline val SvgIconSize.Companion.small: SvgIconSize
+    get() = unsafeCast("small")

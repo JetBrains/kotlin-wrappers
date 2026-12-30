@@ -2,48 +2,46 @@
 
 package mui.material
 
-import seskar.js.JsRawValue
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface IconButtonColor {
-    companion object {
-        @JsValue("inherit")
-        val inherit: IconButtonColor
+external interface IconButtonColor
 
-        @JsValue("default")
-        val default: IconButtonColor
+inline val IconButtonColor.Companion.inherit: IconButtonColor
+    get() = unsafeCast("inherit")
 
-        @JsValue("primary")
-        val primary: IconButtonColor
+inline val IconButtonColor.Companion.default: IconButtonColor
+    get() = unsafeCast("default")
 
-        @JsValue("secondary")
-        val secondary: IconButtonColor
+inline val IconButtonColor.Companion.primary: IconButtonColor
+    get() = unsafeCast("primary")
 
-        @JsValue("error")
-        val error: IconButtonColor
+inline val IconButtonColor.Companion.secondary: IconButtonColor
+    get() = unsafeCast("secondary")
 
-        @JsValue("info")
-        val info: IconButtonColor
+inline val IconButtonColor.Companion.error: IconButtonColor
+    get() = unsafeCast("error")
 
-        @JsValue("success")
-        val success: IconButtonColor
+inline val IconButtonColor.Companion.info: IconButtonColor
+    get() = unsafeCast("info")
 
-        @JsValue("warning")
-        val warning: IconButtonColor
-    }
-}
+inline val IconButtonColor.Companion.success: IconButtonColor
+    get() = unsafeCast("success")
 
+inline val IconButtonColor.Companion.warning: IconButtonColor
+    get() = unsafeCast("warning")
+
+@JsUnion
 sealed /* union */
-external interface IconButtonEdge {
-    companion object {
-        @JsValue("start")
-        val start: IconButtonEdge
+external interface IconButtonEdge
 
-        @JsValue("end")
-        val end: IconButtonEdge
+inline val IconButtonEdge.Companion.start: IconButtonEdge
+    get() = unsafeCast("start")
 
-        @JsRawValue("false")
-        val `false`: IconButtonEdge
-    }
-}
+inline val IconButtonEdge.Companion.end: IconButtonEdge
+    get() = unsafeCast("end")
+
+inline val IconButtonEdge.Companion.`false`: IconButtonEdge
+    get() = unsafeCast(false)

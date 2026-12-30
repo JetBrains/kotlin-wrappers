@@ -2,21 +2,21 @@
 
 package mui.material
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface SlideDirection {
-    companion object {
-        @JsValue("left")
-        val left: SlideDirection
+external interface SlideDirection
 
-        @JsValue("right")
-        val right: SlideDirection
+inline val SlideDirection.Companion.left: SlideDirection
+    get() = unsafeCast("left")
 
-        @JsValue("up")
-        val up: SlideDirection
+inline val SlideDirection.Companion.right: SlideDirection
+    get() = unsafeCast("right")
 
-        @JsValue("down")
-        val down: SlideDirection
-    }
-}
+inline val SlideDirection.Companion.up: SlideDirection
+    get() = unsafeCast("up")
+
+inline val SlideDirection.Companion.down: SlideDirection
+    get() = unsafeCast("down")

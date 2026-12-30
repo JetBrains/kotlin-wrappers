@@ -2,29 +2,28 @@
 
 package mui.material
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface InputAdornmentVariant {
-    companion object {
-        @JsValue("standard")
-        val standard: InputAdornmentVariant
+external interface InputAdornmentVariant
 
-        @JsValue("outlined")
-        val outlined: InputAdornmentVariant
+inline val InputAdornmentVariant.Companion.standard: InputAdornmentVariant
+    get() = unsafeCast("standard")
 
-        @JsValue("filled")
-        val filled: InputAdornmentVariant
-    }
-}
+inline val InputAdornmentVariant.Companion.outlined: InputAdornmentVariant
+    get() = unsafeCast("outlined")
 
+inline val InputAdornmentVariant.Companion.filled: InputAdornmentVariant
+    get() = unsafeCast("filled")
+
+@JsUnion
 sealed /* union */
-external interface InputAdornmentPosition {
-    companion object {
-        @JsValue("start")
-        val start: InputAdornmentPosition
+external interface InputAdornmentPosition
 
-        @JsValue("end")
-        val end: InputAdornmentPosition
-    }
-}
+inline val InputAdornmentPosition.Companion.start: InputAdornmentPosition
+    get() = unsafeCast("start")
+
+inline val InputAdornmentPosition.Companion.end: InputAdornmentPosition
+    get() = unsafeCast("end")

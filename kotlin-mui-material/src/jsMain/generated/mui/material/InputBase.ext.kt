@@ -2,38 +2,37 @@
 
 package mui.material
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface InputBaseColor {
-    companion object {
-        @JsValue("primary")
-        val primary: InputBaseColor
+external interface InputBaseColor
 
-        @JsValue("secondary")
-        val secondary: InputBaseColor
+inline val InputBaseColor.Companion.primary: InputBaseColor
+    get() = unsafeCast("primary")
 
-        @JsValue("error")
-        val error: InputBaseColor
+inline val InputBaseColor.Companion.secondary: InputBaseColor
+    get() = unsafeCast("secondary")
 
-        @JsValue("info")
-        val info: InputBaseColor
+inline val InputBaseColor.Companion.error: InputBaseColor
+    get() = unsafeCast("error")
 
-        @JsValue("success")
-        val success: InputBaseColor
+inline val InputBaseColor.Companion.info: InputBaseColor
+    get() = unsafeCast("info")
 
-        @JsValue("warning")
-        val warning: InputBaseColor
-    }
-}
+inline val InputBaseColor.Companion.success: InputBaseColor
+    get() = unsafeCast("success")
 
+inline val InputBaseColor.Companion.warning: InputBaseColor
+    get() = unsafeCast("warning")
+
+@JsUnion
 sealed /* union */
-external interface InputBaseMargin {
-    companion object {
-        @JsValue("dense")
-        val dense: InputBaseMargin
+external interface InputBaseMargin
 
-        @JsValue("none")
-        val none: InputBaseMargin
-    }
-}
+inline val InputBaseMargin.Companion.dense: InputBaseMargin
+    get() = unsafeCast("dense")
+
+inline val InputBaseMargin.Companion.none: InputBaseMargin
+    get() = unsafeCast("none")

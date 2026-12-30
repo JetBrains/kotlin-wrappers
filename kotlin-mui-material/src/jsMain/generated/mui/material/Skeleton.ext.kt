@@ -2,36 +2,34 @@
 
 package mui.material
 
-import seskar.js.JsRawValue
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface SkeletonAnimation {
-    companion object {
-        @JsValue("pulse")
-        val pulse: SkeletonAnimation
+external interface SkeletonAnimation
 
-        @JsValue("wave")
-        val wave: SkeletonAnimation
+inline val SkeletonAnimation.Companion.pulse: SkeletonAnimation
+    get() = unsafeCast("pulse")
 
-        @JsRawValue("false")
-        val `false`: SkeletonAnimation
-    }
-}
+inline val SkeletonAnimation.Companion.wave: SkeletonAnimation
+    get() = unsafeCast("wave")
 
+inline val SkeletonAnimation.Companion.`false`: SkeletonAnimation
+    get() = unsafeCast(false)
+
+@JsUnion
 sealed /* union */
-external interface SkeletonVariant {
-    companion object {
-        @JsValue("text")
-        val text: SkeletonVariant
+external interface SkeletonVariant
 
-        @JsValue("rectangular")
-        val rectangular: SkeletonVariant
+inline val SkeletonVariant.Companion.text: SkeletonVariant
+    get() = unsafeCast("text")
 
-        @JsValue("rounded")
-        val rounded: SkeletonVariant
+inline val SkeletonVariant.Companion.rectangular: SkeletonVariant
+    get() = unsafeCast("rectangular")
 
-        @JsValue("circular")
-        val circular: SkeletonVariant
-    }
-}
+inline val SkeletonVariant.Companion.rounded: SkeletonVariant
+    get() = unsafeCast("rounded")
+
+inline val SkeletonVariant.Companion.circular: SkeletonVariant
+    get() = unsafeCast("circular")

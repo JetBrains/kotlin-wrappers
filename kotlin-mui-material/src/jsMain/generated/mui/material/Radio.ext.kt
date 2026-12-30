@@ -2,30 +2,30 @@
 
 package mui.material
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface RadioColor {
-    companion object {
-        @JsValue("primary")
-        val primary: RadioColor
+external interface RadioColor
 
-        @JsValue("secondary")
-        val secondary: RadioColor
+inline val RadioColor.Companion.primary: RadioColor
+    get() = unsafeCast("primary")
 
-        @JsValue("error")
-        val error: RadioColor
+inline val RadioColor.Companion.secondary: RadioColor
+    get() = unsafeCast("secondary")
 
-        @JsValue("info")
-        val info: RadioColor
+inline val RadioColor.Companion.error: RadioColor
+    get() = unsafeCast("error")
 
-        @JsValue("success")
-        val success: RadioColor
+inline val RadioColor.Companion.info: RadioColor
+    get() = unsafeCast("info")
 
-        @JsValue("warning")
-        val warning: RadioColor
+inline val RadioColor.Companion.success: RadioColor
+    get() = unsafeCast("success")
 
-        @JsValue("default")
-        val default: RadioColor
-    }
-}
+inline val RadioColor.Companion.warning: RadioColor
+    get() = unsafeCast("warning")
+
+inline val RadioColor.Companion.default: RadioColor
+    get() = unsafeCast("default")

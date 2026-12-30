@@ -2,21 +2,21 @@
 
 package muix.tree.view
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface TreeViewItemsReorderingAction {
-    companion object {
-        @JsValue("reorder-above")
-        val reorderAbove: TreeViewItemsReorderingAction
+external interface TreeViewItemsReorderingAction
 
-        @JsValue("reorder-below")
-        val reorderBelow: TreeViewItemsReorderingAction
+inline val TreeViewItemsReorderingAction.Companion.reorderAbove: TreeViewItemsReorderingAction
+    get() = unsafeCast("reorder-above")
 
-        @JsValue("make-child")
-        val makeChild: TreeViewItemsReorderingAction
+inline val TreeViewItemsReorderingAction.Companion.reorderBelow: TreeViewItemsReorderingAction
+    get() = unsafeCast("reorder-below")
 
-        @JsValue("move-to-parent")
-        val moveToParent: TreeViewItemsReorderingAction
-    }
-}
+inline val TreeViewItemsReorderingAction.Companion.makeChild: TreeViewItemsReorderingAction
+    get() = unsafeCast("make-child")
+
+inline val TreeViewItemsReorderingAction.Companion.moveToParent: TreeViewItemsReorderingAction
+    get() = unsafeCast("move-to-parent")

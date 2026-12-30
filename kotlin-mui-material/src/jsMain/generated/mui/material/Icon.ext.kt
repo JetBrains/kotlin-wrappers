@@ -2,53 +2,52 @@
 
 package mui.material
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface IconColor {
-    companion object {
-        @JsValue("inherit")
-        val inherit: IconColor
+external interface IconColor
 
-        @JsValue("action")
-        val action: IconColor
+inline val IconColor.Companion.inherit: IconColor
+    get() = unsafeCast("inherit")
 
-        @JsValue("disabled")
-        val disabled: IconColor
+inline val IconColor.Companion.action: IconColor
+    get() = unsafeCast("action")
 
-        @JsValue("primary")
-        val primary: IconColor
+inline val IconColor.Companion.disabled: IconColor
+    get() = unsafeCast("disabled")
 
-        @JsValue("secondary")
-        val secondary: IconColor
+inline val IconColor.Companion.primary: IconColor
+    get() = unsafeCast("primary")
 
-        @JsValue("error")
-        val error: IconColor
+inline val IconColor.Companion.secondary: IconColor
+    get() = unsafeCast("secondary")
 
-        @JsValue("info")
-        val info: IconColor
+inline val IconColor.Companion.error: IconColor
+    get() = unsafeCast("error")
 
-        @JsValue("success")
-        val success: IconColor
+inline val IconColor.Companion.info: IconColor
+    get() = unsafeCast("info")
 
-        @JsValue("warning")
-        val warning: IconColor
-    }
-}
+inline val IconColor.Companion.success: IconColor
+    get() = unsafeCast("success")
 
+inline val IconColor.Companion.warning: IconColor
+    get() = unsafeCast("warning")
+
+@JsUnion
 sealed /* union */
-external interface IconSize {
-    companion object {
-        @JsValue("inherit")
-        val inherit: IconSize
+external interface IconSize
 
-        @JsValue("large")
-        val large: IconSize
+inline val IconSize.Companion.inherit: IconSize
+    get() = unsafeCast("inherit")
 
-        @JsValue("medium")
-        val medium: IconSize
+inline val IconSize.Companion.large: IconSize
+    get() = unsafeCast("large")
 
-        @JsValue("small")
-        val small: IconSize
-    }
-}
+inline val IconSize.Companion.medium: IconSize
+    get() = unsafeCast("medium")
+
+inline val IconSize.Companion.small: IconSize
+    get() = unsafeCast("small")

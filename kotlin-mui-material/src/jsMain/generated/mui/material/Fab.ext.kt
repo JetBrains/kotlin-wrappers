@@ -2,44 +2,43 @@
 
 package mui.material
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface FabColor {
-    companion object {
-        @JsValue("inherit")
-        val inherit: FabColor
+external interface FabColor
 
-        @JsValue("primary")
-        val primary: FabColor
+inline val FabColor.Companion.inherit: FabColor
+    get() = unsafeCast("inherit")
 
-        @JsValue("secondary")
-        val secondary: FabColor
+inline val FabColor.Companion.primary: FabColor
+    get() = unsafeCast("primary")
 
-        @JsValue("default")
-        val default: FabColor
+inline val FabColor.Companion.secondary: FabColor
+    get() = unsafeCast("secondary")
 
-        @JsValue("success")
-        val success: FabColor
+inline val FabColor.Companion.default: FabColor
+    get() = unsafeCast("default")
 
-        @JsValue("error")
-        val error: FabColor
+inline val FabColor.Companion.success: FabColor
+    get() = unsafeCast("success")
 
-        @JsValue("info")
-        val info: FabColor
+inline val FabColor.Companion.error: FabColor
+    get() = unsafeCast("error")
 
-        @JsValue("warning")
-        val warning: FabColor
-    }
-}
+inline val FabColor.Companion.info: FabColor
+    get() = unsafeCast("info")
 
+inline val FabColor.Companion.warning: FabColor
+    get() = unsafeCast("warning")
+
+@JsUnion
 sealed /* union */
-external interface FabVariant {
-    companion object {
-        @JsValue("circular")
-        val circular: FabVariant
+external interface FabVariant
 
-        @JsValue("extended")
-        val extended: FabVariant
-    }
-}
+inline val FabVariant.Companion.circular: FabVariant
+    get() = unsafeCast("circular")
+
+inline val FabVariant.Companion.extended: FabVariant
+    get() = unsafeCast("extended")

@@ -2,29 +2,28 @@
 
 package mui.base
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface FocusManagementType {
-    companion object {
-        @JsValue("DOM")
-        val DOM: FocusManagementType
+external interface FocusManagementType
 
-        @JsValue("activeDescendant")
-        val activeDescendant: FocusManagementType
-    }
-}
+inline val FocusManagementType.Companion.DOM: FocusManagementType
+    get() = unsafeCast("DOM")
 
+inline val FocusManagementType.Companion.activeDescendant: FocusManagementType
+    get() = unsafeCast("activeDescendant")
+
+@JsUnion
 sealed /* union */
-external interface SelectionMode {
-    companion object {
-        @JsValue("none")
-        val none: SelectionMode
+external interface SelectionMode
 
-        @JsValue("single")
-        val single: SelectionMode
+inline val SelectionMode.Companion.none: SelectionMode
+    get() = unsafeCast("none")
 
-        @JsValue("multiple")
-        val multiple: SelectionMode
-    }
-}
+inline val SelectionMode.Companion.single: SelectionMode
+    get() = unsafeCast("single")
+
+inline val SelectionMode.Companion.multiple: SelectionMode
+    get() = unsafeCast("multiple")

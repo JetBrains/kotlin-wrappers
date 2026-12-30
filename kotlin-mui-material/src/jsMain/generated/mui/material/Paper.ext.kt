@@ -2,15 +2,15 @@
 
 package mui.material
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface PaperVariant {
-    companion object {
-        @JsValue("elevation")
-        val elevation: PaperVariant
+external interface PaperVariant
 
-        @JsValue("outlined")
-        val outlined: PaperVariant
-    }
-}
+inline val PaperVariant.Companion.elevation: PaperVariant
+    get() = unsafeCast("elevation")
+
+inline val PaperVariant.Companion.outlined: PaperVariant
+    get() = unsafeCast("outlined")

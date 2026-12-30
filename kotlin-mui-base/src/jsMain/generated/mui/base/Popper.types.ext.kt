@@ -2,15 +2,15 @@
 
 package mui.base
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface PopperDirection {
-    companion object {
-        @JsValue("ltr")
-        val ltr: PopperDirection
+external interface PopperDirection
 
-        @JsValue("rtl")
-        val rtl: PopperDirection
-    }
-}
+inline val PopperDirection.Companion.ltr: PopperDirection
+    get() = unsafeCast("ltr")
+
+inline val PopperDirection.Companion.rtl: PopperDirection
+    get() = unsafeCast("rtl")

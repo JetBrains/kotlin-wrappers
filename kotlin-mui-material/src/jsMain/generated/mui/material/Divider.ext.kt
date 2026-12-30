@@ -2,32 +2,31 @@
 
 package mui.material
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface DividerVariant {
-    companion object {
-        @JsValue("fullWidth")
-        val fullWidth: DividerVariant
+external interface DividerVariant
 
-        @JsValue("inset")
-        val inset: DividerVariant
+inline val DividerVariant.Companion.fullWidth: DividerVariant
+    get() = unsafeCast("fullWidth")
 
-        @JsValue("middle")
-        val middle: DividerVariant
-    }
-}
+inline val DividerVariant.Companion.inset: DividerVariant
+    get() = unsafeCast("inset")
 
+inline val DividerVariant.Companion.middle: DividerVariant
+    get() = unsafeCast("middle")
+
+@JsUnion
 sealed /* union */
-external interface DividerTextAlign {
-    companion object {
-        @JsValue("center")
-        val center: DividerTextAlign
+external interface DividerTextAlign
 
-        @JsValue("right")
-        val right: DividerTextAlign
+inline val DividerTextAlign.Companion.center: DividerTextAlign
+    get() = unsafeCast("center")
 
-        @JsValue("left")
-        val left: DividerTextAlign
-    }
-}
+inline val DividerTextAlign.Companion.right: DividerTextAlign
+    get() = unsafeCast("right")
+
+inline val DividerTextAlign.Companion.left: DividerTextAlign
+    get() = unsafeCast("left")

@@ -2,26 +2,25 @@
 
 package mui.material
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface InputLabelVariant {
-    companion object {
-        @JsValue("standard")
-        val standard: InputLabelVariant
+external interface InputLabelVariant
 
-        @JsValue("outlined")
-        val outlined: InputLabelVariant
+inline val InputLabelVariant.Companion.standard: InputLabelVariant
+    get() = unsafeCast("standard")
 
-        @JsValue("filled")
-        val filled: InputLabelVariant
-    }
-}
+inline val InputLabelVariant.Companion.outlined: InputLabelVariant
+    get() = unsafeCast("outlined")
 
+inline val InputLabelVariant.Companion.filled: InputLabelVariant
+    get() = unsafeCast("filled")
+
+@JsUnion
 sealed /* union */
-external interface InputLabelMargin {
-    companion object {
-        @JsValue("dense")
-        val dense: InputLabelMargin
-    }
-}
+external interface InputLabelMargin
+
+inline val InputLabelMargin.Companion.dense: InputLabelMargin
+    get() = unsafeCast("dense")

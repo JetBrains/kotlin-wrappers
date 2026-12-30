@@ -2,48 +2,48 @@
 
 package mui.material.styles
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface TypographyVariant {
-    companion object {
-        @JsValue("h1")
-        val h1: TypographyVariant
+external interface TypographyVariant
 
-        @JsValue("h2")
-        val h2: TypographyVariant
+inline val TypographyVariant.Companion.h1: TypographyVariant
+    get() = unsafeCast("h1")
 
-        @JsValue("h3")
-        val h3: TypographyVariant
+inline val TypographyVariant.Companion.h2: TypographyVariant
+    get() = unsafeCast("h2")
 
-        @JsValue("h4")
-        val h4: TypographyVariant
+inline val TypographyVariant.Companion.h3: TypographyVariant
+    get() = unsafeCast("h3")
 
-        @JsValue("h5")
-        val h5: TypographyVariant
+inline val TypographyVariant.Companion.h4: TypographyVariant
+    get() = unsafeCast("h4")
 
-        @JsValue("h6")
-        val h6: TypographyVariant
+inline val TypographyVariant.Companion.h5: TypographyVariant
+    get() = unsafeCast("h5")
 
-        @JsValue("subtitle1")
-        val subtitle1: TypographyVariant
+inline val TypographyVariant.Companion.h6: TypographyVariant
+    get() = unsafeCast("h6")
 
-        @JsValue("subtitle2")
-        val subtitle2: TypographyVariant
+inline val TypographyVariant.Companion.subtitle1: TypographyVariant
+    get() = unsafeCast("subtitle1")
 
-        @JsValue("body1")
-        val body1: TypographyVariant
+inline val TypographyVariant.Companion.subtitle2: TypographyVariant
+    get() = unsafeCast("subtitle2")
 
-        @JsValue("body2")
-        val body2: TypographyVariant
+inline val TypographyVariant.Companion.body1: TypographyVariant
+    get() = unsafeCast("body1")
 
-        @JsValue("caption")
-        val caption: TypographyVariant
+inline val TypographyVariant.Companion.body2: TypographyVariant
+    get() = unsafeCast("body2")
 
-        @JsValue("button")
-        val button: TypographyVariant
+inline val TypographyVariant.Companion.caption: TypographyVariant
+    get() = unsafeCast("caption")
 
-        @JsValue("overline")
-        val overline: TypographyVariant
-    }
-}
+inline val TypographyVariant.Companion.button: TypographyVariant
+    get() = unsafeCast("button")
+
+inline val TypographyVariant.Companion.overline: TypographyVariant
+    get() = unsafeCast("overline")

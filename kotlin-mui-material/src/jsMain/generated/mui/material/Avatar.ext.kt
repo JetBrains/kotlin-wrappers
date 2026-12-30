@@ -2,18 +2,18 @@
 
 package mui.material
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface AvatarVariant {
-    companion object {
-        @JsValue("circular")
-        val circular: AvatarVariant
+external interface AvatarVariant
 
-        @JsValue("rounded")
-        val rounded: AvatarVariant
+inline val AvatarVariant.Companion.circular: AvatarVariant
+    get() = unsafeCast("circular")
 
-        @JsValue("square")
-        val square: AvatarVariant
-    }
-}
+inline val AvatarVariant.Companion.rounded: AvatarVariant
+    get() = unsafeCast("rounded")
+
+inline val AvatarVariant.Companion.square: AvatarVariant
+    get() = unsafeCast("square")

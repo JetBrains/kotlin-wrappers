@@ -2,15 +2,15 @@
 
 package mui.material.styles
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface DefaultColorScheme {
-    companion object {
-        @JsValue("light")
-        val light: DefaultColorScheme
+external interface DefaultColorScheme
 
-        @JsValue("dark")
-        val dark: DefaultColorScheme
-    }
-}
+inline val DefaultColorScheme.Companion.light: DefaultColorScheme
+    get() = unsafeCast("light")
+
+inline val DefaultColorScheme.Companion.dark: DefaultColorScheme
+    get() = unsafeCast("dark")

@@ -2,21 +2,21 @@
 
 package mui.material
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface ImageListVariant {
-    companion object {
-        @JsValue("masonry")
-        val masonry: ImageListVariant
+external interface ImageListVariant
 
-        @JsValue("quilted")
-        val quilted: ImageListVariant
+inline val ImageListVariant.Companion.masonry: ImageListVariant
+    get() = unsafeCast("masonry")
 
-        @JsValue("standard")
-        val standard: ImageListVariant
+inline val ImageListVariant.Companion.quilted: ImageListVariant
+    get() = unsafeCast("quilted")
 
-        @JsValue("woven")
-        val woven: ImageListVariant
-    }
-}
+inline val ImageListVariant.Companion.standard: ImageListVariant
+    get() = unsafeCast("standard")
+
+inline val ImageListVariant.Companion.woven: ImageListVariant
+    get() = unsafeCast("woven")

@@ -2,21 +2,21 @@
 
 package mui.lab
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface TimelineItemPosition {
-    companion object {
-        @JsValue("left")
-        val left: TimelineItemPosition
+external interface TimelineItemPosition
 
-        @JsValue("right")
-        val right: TimelineItemPosition
+inline val TimelineItemPosition.Companion.left: TimelineItemPosition
+    get() = unsafeCast("left")
 
-        @JsValue("alternate")
-        val alternate: TimelineItemPosition
+inline val TimelineItemPosition.Companion.right: TimelineItemPosition
+    get() = unsafeCast("right")
 
-        @JsValue("alternate-reverse")
-        val alternateReverse: TimelineItemPosition
-    }
-}
+inline val TimelineItemPosition.Companion.alternate: TimelineItemPosition
+    get() = unsafeCast("alternate")
+
+inline val TimelineItemPosition.Companion.alternateReverse: TimelineItemPosition
+    get() = unsafeCast("alternate-reverse")

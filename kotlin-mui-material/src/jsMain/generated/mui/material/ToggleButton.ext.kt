@@ -2,30 +2,30 @@
 
 package mui.material
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface ToggleButtonColor {
-    companion object {
-        @JsValue("standard")
-        val standard: ToggleButtonColor
+external interface ToggleButtonColor
 
-        @JsValue("primary")
-        val primary: ToggleButtonColor
+inline val ToggleButtonColor.Companion.standard: ToggleButtonColor
+    get() = unsafeCast("standard")
 
-        @JsValue("secondary")
-        val secondary: ToggleButtonColor
+inline val ToggleButtonColor.Companion.primary: ToggleButtonColor
+    get() = unsafeCast("primary")
 
-        @JsValue("error")
-        val error: ToggleButtonColor
+inline val ToggleButtonColor.Companion.secondary: ToggleButtonColor
+    get() = unsafeCast("secondary")
 
-        @JsValue("info")
-        val info: ToggleButtonColor
+inline val ToggleButtonColor.Companion.error: ToggleButtonColor
+    get() = unsafeCast("error")
 
-        @JsValue("success")
-        val success: ToggleButtonColor
+inline val ToggleButtonColor.Companion.info: ToggleButtonColor
+    get() = unsafeCast("info")
 
-        @JsValue("warning")
-        val warning: ToggleButtonColor
-    }
-}
+inline val ToggleButtonColor.Companion.success: ToggleButtonColor
+    get() = unsafeCast("success")
+
+inline val ToggleButtonColor.Companion.warning: ToggleButtonColor
+    get() = unsafeCast("warning")

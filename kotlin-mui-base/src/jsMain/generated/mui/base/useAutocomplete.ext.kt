@@ -2,116 +2,110 @@
 
 package mui.base
 
-import seskar.js.JsRawValue
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface AutocompleteHighlightChangeReason {
-    companion object {
-        @JsValue("keyboard")
-        val keyboard: AutocompleteHighlightChangeReason
+external interface AutocompleteHighlightChangeReason
 
-        @JsValue("mouse")
-        val mouse: AutocompleteHighlightChangeReason
+inline val AutocompleteHighlightChangeReason.Companion.keyboard: AutocompleteHighlightChangeReason
+    get() = unsafeCast("keyboard")
 
-        @JsValue("auto")
-        val auto: AutocompleteHighlightChangeReason
+inline val AutocompleteHighlightChangeReason.Companion.mouse: AutocompleteHighlightChangeReason
+    get() = unsafeCast("mouse")
 
-        @JsValue("touch")
-        val touch: AutocompleteHighlightChangeReason
-    }
-}
+inline val AutocompleteHighlightChangeReason.Companion.auto: AutocompleteHighlightChangeReason
+    get() = unsafeCast("auto")
 
+inline val AutocompleteHighlightChangeReason.Companion.touch: AutocompleteHighlightChangeReason
+    get() = unsafeCast("touch")
+
+@JsUnion
 sealed /* union */
-external interface AutocompleteChangeReason {
-    companion object {
-        @JsValue("createOption")
-        val createOption: AutocompleteChangeReason
+external interface AutocompleteChangeReason
 
-        @JsValue("selectOption")
-        val selectOption: AutocompleteChangeReason
+inline val AutocompleteChangeReason.Companion.createOption: AutocompleteChangeReason
+    get() = unsafeCast("createOption")
 
-        @JsValue("removeOption")
-        val removeOption: AutocompleteChangeReason
+inline val AutocompleteChangeReason.Companion.selectOption: AutocompleteChangeReason
+    get() = unsafeCast("selectOption")
 
-        @JsValue("clear")
-        val clear: AutocompleteChangeReason
+inline val AutocompleteChangeReason.Companion.removeOption: AutocompleteChangeReason
+    get() = unsafeCast("removeOption")
 
-        @JsValue("blur")
-        val blur: AutocompleteChangeReason
-    }
-}
+inline val AutocompleteChangeReason.Companion.clear: AutocompleteChangeReason
+    get() = unsafeCast("clear")
 
+inline val AutocompleteChangeReason.Companion.blur: AutocompleteChangeReason
+    get() = unsafeCast("blur")
+
+@JsUnion
 sealed /* union */
-external interface AutocompleteCloseReason {
-    companion object {
-        @JsValue("createOption")
-        val createOption: AutocompleteCloseReason
+external interface AutocompleteCloseReason
 
-        @JsValue("toggleInput")
-        val toggleInput: AutocompleteCloseReason
+inline val AutocompleteCloseReason.Companion.createOption: AutocompleteCloseReason
+    get() = unsafeCast("createOption")
 
-        @JsValue("escape")
-        val escape: AutocompleteCloseReason
+inline val AutocompleteCloseReason.Companion.toggleInput: AutocompleteCloseReason
+    get() = unsafeCast("toggleInput")
 
-        @JsValue("selectOption")
-        val selectOption: AutocompleteCloseReason
+inline val AutocompleteCloseReason.Companion.escape: AutocompleteCloseReason
+    get() = unsafeCast("escape")
 
-        @JsValue("removeOption")
-        val removeOption: AutocompleteCloseReason
+inline val AutocompleteCloseReason.Companion.selectOption: AutocompleteCloseReason
+    get() = unsafeCast("selectOption")
 
-        @JsValue("blur")
-        val blur: AutocompleteCloseReason
-    }
-}
+inline val AutocompleteCloseReason.Companion.removeOption: AutocompleteCloseReason
+    get() = unsafeCast("removeOption")
 
+inline val AutocompleteCloseReason.Companion.blur: AutocompleteCloseReason
+    get() = unsafeCast("blur")
+
+@JsUnion
 sealed /* union */
-external interface AutocompleteInputChangeReason {
-    companion object {
-        @JsValue("input")
-        val input: AutocompleteInputChangeReason
+external interface AutocompleteInputChangeReason
 
-        @JsValue("reset")
-        val reset: AutocompleteInputChangeReason
+inline val AutocompleteInputChangeReason.Companion.input: AutocompleteInputChangeReason
+    get() = unsafeCast("input")
 
-        @JsValue("clear")
-        val clear: AutocompleteInputChangeReason
+inline val AutocompleteInputChangeReason.Companion.reset: AutocompleteInputChangeReason
+    get() = unsafeCast("reset")
 
-        @JsValue("blur")
-        val blur: AutocompleteInputChangeReason
+inline val AutocompleteInputChangeReason.Companion.clear: AutocompleteInputChangeReason
+    get() = unsafeCast("clear")
 
-        @JsValue("selectOption")
-        val selectOption: AutocompleteInputChangeReason
+inline val AutocompleteInputChangeReason.Companion.blur: AutocompleteInputChangeReason
+    get() = unsafeCast("blur")
 
-        @JsValue("removeOption")
-        val removeOption: AutocompleteInputChangeReason
-    }
-}
+inline val AutocompleteInputChangeReason.Companion.selectOption: AutocompleteInputChangeReason
+    get() = unsafeCast("selectOption")
 
+inline val AutocompleteInputChangeReason.Companion.removeOption: AutocompleteInputChangeReason
+    get() = unsafeCast("removeOption")
+
+@JsUnion
 sealed /* union */
-external interface MatchFrom {
-    companion object {
-        @JsValue("any")
-        val any: MatchFrom
+external interface MatchFrom
 
-        @JsValue("start")
-        val start: MatchFrom
-    }
-}
+inline val MatchFrom.Companion.any: MatchFrom
+    get() = unsafeCast("any")
 
+inline val MatchFrom.Companion.start: MatchFrom
+    get() = unsafeCast("start")
+
+@JsUnion
 sealed /* union */
-external interface BlurOnSelect {
-    companion object {
-        @JsValue("touch")
-        val touch: BlurOnSelect
+external interface BlurOnSelect
 
-        @JsValue("mouse")
-        val mouse: BlurOnSelect
+inline val BlurOnSelect.Companion.touch: BlurOnSelect
+    get() = unsafeCast("touch")
 
-        @JsRawValue("true")
-        val `true`: BlurOnSelect
+inline val BlurOnSelect.Companion.mouse: BlurOnSelect
+    get() = unsafeCast("mouse")
 
-        @JsRawValue("false")
-        val `false`: BlurOnSelect
-    }
-}
+inline val BlurOnSelect.Companion.`true`: BlurOnSelect
+    get() = unsafeCast(true)
+
+inline val BlurOnSelect.Companion.`false`: BlurOnSelect
+    get() = unsafeCast(false)

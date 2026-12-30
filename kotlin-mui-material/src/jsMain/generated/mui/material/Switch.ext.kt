@@ -2,30 +2,30 @@
 
 package mui.material
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface SwitchColor {
-    companion object {
-        @JsValue("primary")
-        val primary: SwitchColor
+external interface SwitchColor
 
-        @JsValue("secondary")
-        val secondary: SwitchColor
+inline val SwitchColor.Companion.primary: SwitchColor
+    get() = unsafeCast("primary")
 
-        @JsValue("error")
-        val error: SwitchColor
+inline val SwitchColor.Companion.secondary: SwitchColor
+    get() = unsafeCast("secondary")
 
-        @JsValue("info")
-        val info: SwitchColor
+inline val SwitchColor.Companion.error: SwitchColor
+    get() = unsafeCast("error")
 
-        @JsValue("success")
-        val success: SwitchColor
+inline val SwitchColor.Companion.info: SwitchColor
+    get() = unsafeCast("info")
 
-        @JsValue("warning")
-        val warning: SwitchColor
+inline val SwitchColor.Companion.success: SwitchColor
+    get() = unsafeCast("success")
 
-        @JsValue("default")
-        val default: SwitchColor
-    }
-}
+inline val SwitchColor.Companion.warning: SwitchColor
+    get() = unsafeCast("warning")
+
+inline val SwitchColor.Companion.default: SwitchColor
+    get() = unsafeCast("default")

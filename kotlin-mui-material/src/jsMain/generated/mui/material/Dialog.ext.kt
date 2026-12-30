@@ -2,15 +2,15 @@
 
 package mui.material
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface DialogScroll {
-    companion object {
-        @JsValue("body")
-        val body: DialogScroll
+external interface DialogScroll
 
-        @JsValue("paper")
-        val paper: DialogScroll
-    }
-}
+inline val DialogScroll.Companion.body: DialogScroll
+    get() = unsafeCast("body")
+
+inline val DialogScroll.Companion.paper: DialogScroll
+    get() = unsafeCast("paper")

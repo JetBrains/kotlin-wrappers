@@ -2,44 +2,43 @@
 
 package mui.material
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface ButtonGroupColor {
-    companion object {
-        @JsValue("inherit")
-        val inherit: ButtonGroupColor
+external interface ButtonGroupColor
 
-        @JsValue("primary")
-        val primary: ButtonGroupColor
+inline val ButtonGroupColor.Companion.inherit: ButtonGroupColor
+    get() = unsafeCast("inherit")
 
-        @JsValue("secondary")
-        val secondary: ButtonGroupColor
+inline val ButtonGroupColor.Companion.primary: ButtonGroupColor
+    get() = unsafeCast("primary")
 
-        @JsValue("error")
-        val error: ButtonGroupColor
+inline val ButtonGroupColor.Companion.secondary: ButtonGroupColor
+    get() = unsafeCast("secondary")
 
-        @JsValue("info")
-        val info: ButtonGroupColor
+inline val ButtonGroupColor.Companion.error: ButtonGroupColor
+    get() = unsafeCast("error")
 
-        @JsValue("success")
-        val success: ButtonGroupColor
+inline val ButtonGroupColor.Companion.info: ButtonGroupColor
+    get() = unsafeCast("info")
 
-        @JsValue("warning")
-        val warning: ButtonGroupColor
-    }
-}
+inline val ButtonGroupColor.Companion.success: ButtonGroupColor
+    get() = unsafeCast("success")
 
+inline val ButtonGroupColor.Companion.warning: ButtonGroupColor
+    get() = unsafeCast("warning")
+
+@JsUnion
 sealed /* union */
-external interface ButtonGroupVariant {
-    companion object {
-        @JsValue("text")
-        val text: ButtonGroupVariant
+external interface ButtonGroupVariant
 
-        @JsValue("outlined")
-        val outlined: ButtonGroupVariant
+inline val ButtonGroupVariant.Companion.text: ButtonGroupVariant
+    get() = unsafeCast("text")
 
-        @JsValue("contained")
-        val contained: ButtonGroupVariant
-    }
-}
+inline val ButtonGroupVariant.Companion.outlined: ButtonGroupVariant
+    get() = unsafeCast("outlined")
+
+inline val ButtonGroupVariant.Companion.contained: ButtonGroupVariant
+    get() = unsafeCast("contained")

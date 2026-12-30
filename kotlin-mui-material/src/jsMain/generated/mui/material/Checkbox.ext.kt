@@ -2,30 +2,30 @@
 
 package mui.material
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface CheckboxColor {
-    companion object {
-        @JsValue("primary")
-        val primary: CheckboxColor
+external interface CheckboxColor
 
-        @JsValue("secondary")
-        val secondary: CheckboxColor
+inline val CheckboxColor.Companion.primary: CheckboxColor
+    get() = unsafeCast("primary")
 
-        @JsValue("error")
-        val error: CheckboxColor
+inline val CheckboxColor.Companion.secondary: CheckboxColor
+    get() = unsafeCast("secondary")
 
-        @JsValue("info")
-        val info: CheckboxColor
+inline val CheckboxColor.Companion.error: CheckboxColor
+    get() = unsafeCast("error")
 
-        @JsValue("success")
-        val success: CheckboxColor
+inline val CheckboxColor.Companion.info: CheckboxColor
+    get() = unsafeCast("info")
 
-        @JsValue("warning")
-        val warning: CheckboxColor
+inline val CheckboxColor.Companion.success: CheckboxColor
+    get() = unsafeCast("success")
 
-        @JsValue("default")
-        val default: CheckboxColor
-    }
-}
+inline val CheckboxColor.Companion.warning: CheckboxColor
+    get() = unsafeCast("warning")
+
+inline val CheckboxColor.Companion.default: CheckboxColor
+    get() = unsafeCast("default")

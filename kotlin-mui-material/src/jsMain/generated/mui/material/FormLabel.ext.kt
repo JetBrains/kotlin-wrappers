@@ -2,31 +2,31 @@
 
 package mui.material
 
+import js.reflect.unsafeCast
+import js.union.JsUnion
 import react.dom.html.LabelHTMLAttributes
-import seskar.js.JsValue
 import web.html.HTMLLabelElement
 
 typealias FormLabelBaseProps = LabelHTMLAttributes<HTMLLabelElement>
 
+@JsUnion
 sealed /* union */
-external interface FormLabelColor {
-    companion object {
-        @JsValue("primary")
-        val primary: FormLabelColor
+external interface FormLabelColor
 
-        @JsValue("secondary")
-        val secondary: FormLabelColor
+inline val FormLabelColor.Companion.primary: FormLabelColor
+    get() = unsafeCast("primary")
 
-        @JsValue("error")
-        val error: FormLabelColor
+inline val FormLabelColor.Companion.secondary: FormLabelColor
+    get() = unsafeCast("secondary")
 
-        @JsValue("info")
-        val info: FormLabelColor
+inline val FormLabelColor.Companion.error: FormLabelColor
+    get() = unsafeCast("error")
 
-        @JsValue("success")
-        val success: FormLabelColor
+inline val FormLabelColor.Companion.info: FormLabelColor
+    get() = unsafeCast("info")
 
-        @JsValue("warning")
-        val warning: FormLabelColor
-    }
-}
+inline val FormLabelColor.Companion.success: FormLabelColor
+    get() = unsafeCast("success")
+
+inline val FormLabelColor.Companion.warning: FormLabelColor
+    get() = unsafeCast("warning")
