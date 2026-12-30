@@ -1,32 +1,32 @@
 package floating.ui.utils
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface AlignedPlacement {
-    companion object {
-        @JsValue("top-start")
-        val topStart: AlignedPlacement
+external interface AlignedPlacement
 
-        @JsValue("top-end")
-        val topEnd: AlignedPlacement
+inline val AlignedPlacement.Companion.topStart: AlignedPlacement
+    get() = unsafeCast("top-start")
 
-        @JsValue("right-start")
-        val rightStart: AlignedPlacement
+inline val AlignedPlacement.Companion.topEnd: AlignedPlacement
+    get() = unsafeCast("top-end")
 
-        @JsValue("right-end")
-        val rightEnd: AlignedPlacement
+inline val AlignedPlacement.Companion.rightStart: AlignedPlacement
+    get() = unsafeCast("right-start")
 
-        @JsValue("bottom-start")
-        val bottomStart: AlignedPlacement
+inline val AlignedPlacement.Companion.rightEnd: AlignedPlacement
+    get() = unsafeCast("right-end")
 
-        @JsValue("bottom-end")
-        val bottomEnd: AlignedPlacement
+inline val AlignedPlacement.Companion.bottomStart: AlignedPlacement
+    get() = unsafeCast("bottom-start")
 
-        @JsValue("left-start")
-        val leftStart: AlignedPlacement
+inline val AlignedPlacement.Companion.bottomEnd: AlignedPlacement
+    get() = unsafeCast("bottom-end")
 
-        @JsValue("left-end")
-        val leftEnd: AlignedPlacement
-    }
-}
+inline val AlignedPlacement.Companion.leftStart: AlignedPlacement
+    get() = unsafeCast("left-start")
+
+inline val AlignedPlacement.Companion.leftEnd: AlignedPlacement
+    get() = unsafeCast("left-end")

@@ -1,44 +1,44 @@
 package floating.ui.utils
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface Placement {
-    companion object {
-        @JsValue("top")
-        val top: Placement
+external interface Placement
 
-        @JsValue("top-start")
-        val topStart: Placement
+inline val Placement.Companion.top: Placement
+    get() = unsafeCast("top")
 
-        @JsValue("top-end")
-        val topEnd: Placement
+inline val Placement.Companion.topStart: Placement
+    get() = unsafeCast("top-start")
 
-        @JsValue("right")
-        val right: Placement
+inline val Placement.Companion.topEnd: Placement
+    get() = unsafeCast("top-end")
 
-        @JsValue("right-start")
-        val rightStart: Placement
+inline val Placement.Companion.right: Placement
+    get() = unsafeCast("right")
 
-        @JsValue("right-end")
-        val rightEnd: Placement
+inline val Placement.Companion.rightStart: Placement
+    get() = unsafeCast("right-start")
 
-        @JsValue("bottom")
-        val bottom: Placement
+inline val Placement.Companion.rightEnd: Placement
+    get() = unsafeCast("right-end")
 
-        @JsValue("bottom-start")
-        val bottomStart: Placement
+inline val Placement.Companion.bottom: Placement
+    get() = unsafeCast("bottom")
 
-        @JsValue("bottom-end")
-        val bottomEnd: Placement
+inline val Placement.Companion.bottomStart: Placement
+    get() = unsafeCast("bottom-start")
 
-        @JsValue("left")
-        val left: Placement
+inline val Placement.Companion.bottomEnd: Placement
+    get() = unsafeCast("bottom-end")
 
-        @JsValue("left-start")
-        val leftStart: Placement
+inline val Placement.Companion.left: Placement
+    get() = unsafeCast("left")
 
-        @JsValue("left-end")
-        val leftEnd: Placement
-    }
-}
+inline val Placement.Companion.leftStart: Placement
+    get() = unsafeCast("left-start")
+
+inline val Placement.Companion.leftEnd: Placement
+    get() = unsafeCast("left-end")

@@ -1,14 +1,14 @@
 package floating.ui.utils
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface Alignment {
-    companion object {
-        @JsValue("start")
-        val start: Alignment
+external interface Alignment
 
-        @JsValue("end")
-        val end: Alignment
-    }
-}
+inline val Alignment.Companion.start: Alignment
+    get() = unsafeCast("start")
+
+inline val Alignment.Companion.end: Alignment
+    get() = unsafeCast("end")

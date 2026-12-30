@@ -1,20 +1,20 @@
 package floating.ui.utils
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface Side {
-    companion object {
-        @JsValue("top")
-        val top: Side
+external interface Side
 
-        @JsValue("right")
-        val right: Side
+inline val Side.Companion.top: Side
+    get() = unsafeCast("top")
 
-        @JsValue("bottom")
-        val bottom: Side
+inline val Side.Companion.right: Side
+    get() = unsafeCast("right")
 
-        @JsValue("left")
-        val left: Side
-    }
-}
+inline val Side.Companion.bottom: Side
+    get() = unsafeCast("bottom")
+
+inline val Side.Companion.left: Side
+    get() = unsafeCast("left")

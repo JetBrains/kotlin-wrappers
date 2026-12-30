@@ -2,18 +2,17 @@ package floating.ui.core
 
 import floating.ui.utils.Rect
 import js.reflect.unsafeCast
-import seskar.js.JsValue
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface RootBoundary {
-    companion object {
-        @JsValue("viewport")
-        val viewport: RootBoundary
+external interface RootBoundary
 
-        @JsValue("document")
-        val document: RootBoundary
-    }
-}
+inline val RootBoundary.Companion.viewport: RootBoundary
+    get() = unsafeCast("viewport")
+
+inline val RootBoundary.Companion.document: RootBoundary
+    get() = unsafeCast("document")
 
 inline fun RootBoundary(
     value: Rect,

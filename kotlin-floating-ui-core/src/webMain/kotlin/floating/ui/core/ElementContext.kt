@@ -1,14 +1,14 @@
 package floating.ui.core
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface ElementContext {
-    companion object {
-        @JsValue("reference")
-        val reference: RootBoundary
+external interface ElementContext
 
-        @JsValue("floating")
-        val floating: RootBoundary
-    }
-}
+inline val ElementContext.Companion.reference: ElementContext
+    get() = unsafeCast("reference")
+
+inline val ElementContext.Companion.floating: ElementContext
+    get() = unsafeCast("floating")

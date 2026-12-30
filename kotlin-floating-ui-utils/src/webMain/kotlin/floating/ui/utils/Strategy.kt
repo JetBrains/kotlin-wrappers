@@ -1,14 +1,14 @@
 package floating.ui.utils
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface Strategy {
-    companion object {
-        @JsValue("absolute")
-        val absolute: Strategy
+external interface Strategy
 
-        @JsValue("fixed")
-        val fixed: Strategy
-    }
-}
+inline val Strategy.Companion.absolute: Strategy
+    get() = unsafeCast("absolute")
+
+inline val Strategy.Companion.fixed: Strategy
+    get() = unsafeCast("fixed")
