@@ -2,7 +2,7 @@ package example.mui
 
 import mui.material.Box
 import mui.material.Typography
-import mui.material.styles.TypographyVariant
+import mui.material.styles.*
 import mui.system.sx
 import react.FC
 import react.PropsWithValue

@@ -3,6 +3,7 @@ package example.mui
 import mui.material.Box
 import mui.material.Divider
 import mui.material.DividerVariant
+import mui.material.middle
 import mui.system.sx
 import react.FC
 import web.cssom.*
