@@ -1,7 +1,5 @@
 package karakum.browser
 
-// Remaining interfaces annotated with @JsValue
-
 private val UNION_TYPES = listOf(
     UnionData(
         name = "LastChunkHandling",
