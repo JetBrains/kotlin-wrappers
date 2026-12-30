@@ -115,24 +115,6 @@ internal data class UnionConstant(
     val jsValue: String
         get() = if (originalValue) value else """"$value""""
 
-    val jsValueAnnotation: String
-        get() {
-            val annotation = if (originalValue) {
-                if (value.startsWith("\"")) {
-                    "@JsValue(\"${value.removeSurrounding("\"")}\")"
-                } else "@JsRawValue(\"$value\")"
-            } else {
-                val escapedValue = when (value) {
-                    "\"" -> """\""""
-                    else -> value
-                }
-
-                """@JsValue("$escapedValue")"""
-            }
-
-            return withComment(annotation)
-        }
-
     fun withComment(valueExpression: String): String =
         listOfNotNull(comment, valueExpression.trimIndent())
             .joinToString("\n")
