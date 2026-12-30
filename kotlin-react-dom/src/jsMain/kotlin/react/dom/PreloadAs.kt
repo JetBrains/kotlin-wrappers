@@ -1,43 +1,44 @@
 package react.dom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface PreloadAs {
-    companion object {
-        @JsValue("audio")
-        val audio: PreloadAs
+@JsUnion
+sealed /* union */
+external interface PreloadAs
 
-        @JsValue("document")
-        val document: PreloadAs
+inline val PreloadAs.Companion.audio: PreloadAs
+    get() = unsafeCast("audio")
 
-        @JsValue("embed")
-        val embed: PreloadAs
+inline val PreloadAs.Companion.document: PreloadAs
+    get() = unsafeCast("document")
 
-        @JsValue("fetch")
-        val fetch: PreloadAs
+inline val PreloadAs.Companion.embed: PreloadAs
+    get() = unsafeCast("embed")
 
-        @JsValue("font")
-        val font: PreloadAs
+inline val PreloadAs.Companion.fetch: PreloadAs
+    get() = unsafeCast("fetch")
 
-        @JsValue("image")
-        val image: PreloadAs
+inline val PreloadAs.Companion.font: PreloadAs
+    get() = unsafeCast("font")
 
-        @JsValue("object")
-        val `object`: PreloadAs
+inline val PreloadAs.Companion.image: PreloadAs
+    get() = unsafeCast("image")
 
-        @JsValue("track")
-        val track: PreloadAs
+inline val PreloadAs.Companion.`object`: PreloadAs
+    get() = unsafeCast("object")
 
-        @JsValue("script")
-        val script: PreloadAs
+inline val PreloadAs.Companion.track: PreloadAs
+    get() = unsafeCast("track")
 
-        @JsValue("style")
-        val style: PreloadAs
+inline val PreloadAs.Companion.script: PreloadAs
+    get() = unsafeCast("script")
 
-        @JsValue("video")
-        val video: PreloadAs
+inline val PreloadAs.Companion.style: PreloadAs
+    get() = unsafeCast("style")
 
-        @JsValue("worker")
-        val worker: PreloadAs
-    }
-}
+inline val PreloadAs.Companion.video: PreloadAs
+    get() = unsafeCast("video")
+
+inline val PreloadAs.Companion.worker: PreloadAs
+    get() = unsafeCast("worker")

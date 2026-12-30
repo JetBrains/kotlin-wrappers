@@ -1,13 +1,14 @@
 package react.dom
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface PreinitAs {
-    companion object {
-        @JsValue("script")
-        val script: PreinitAs
+@JsUnion
+sealed /* union */
+external interface PreinitAs
 
-        @JsValue("style")
-        val style: PreinitAs
-    }
-}
+inline val PreinitAs.Companion.script: PreinitAs
+    get() = unsafeCast("script")
+
+inline val PreinitAs.Companion.style: PreinitAs
+    get() = unsafeCast("style")
