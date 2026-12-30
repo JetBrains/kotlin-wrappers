@@ -2,7 +2,6 @@ package react.jsx.runtime
 
 import js.objects.unsafeJso
 import js.reflect.Reflect.deleteProperty
-import js.reflect.unsafeCast
 import react.*
 import web.errors.reportError
 
@@ -19,18 +18,39 @@ internal fun <P : Props> ElementData(
     block: P.() -> Unit,
 ): ElementData<P> {
     val props = unsafeJso(block)
-
     val key = props.key ?: defaultKey
+
     if (props.key !== undefined) {
         deleteProperty(props, Props::key.name)
     }
 
-    val builderChildren = props.buildChildren()
+    return ElementData(
+        props = props,
+        key = key,
+        jsxMode = true,
+    )
+}
+
+internal fun <P : PropsWithChildren> ElementDataWithBuilder(
+    defaultKey: Key?,
+    block: context(ChildrenBuilder) P.() -> Unit,
+): ElementData<P> {
+    val builder = ChildrenBuilder()
+    val props = unsafeJso<P>()
+
+    block(builder, props)
+
+    val key = props.key ?: defaultKey
+
+    if (props.key !== undefined) {
+        deleteProperty(props, Props::key.name)
+    }
+
+    val builderChildren = builder.build()
     var jsxMode = true
 
     if (builderChildren != null) {
-        val container = unsafeCast<PropsWithChildren>(props)
-        if (container.children != null) {
+        if (props.children != null) {
             reportError(IllegalStateException("Both `children` source options used. Prop `children` will be ignored."))
         }
 
@@ -40,7 +60,7 @@ internal fun <P : Props> ElementData(
 
         jsxMode = singleBuilderChild != null
 
-        container.children = singleBuilderChild ?: builderChildren
+        props.children = singleBuilderChild ?: builderChildren
     }
 
     return ElementData(

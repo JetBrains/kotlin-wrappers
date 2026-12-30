@@ -1,147 +1,114 @@
-@file:Suppress(
-    "WRONG_BODY_OF_EXTERNAL_DECLARATION",
-    "WRONG_EXTERNAL_DECLARATION",
-    "EXTENSION_FUNCTION_IN_EXTERNAL_DECLARATION",
-    "INLINE_EXTERNAL_DECLARATION",
-    "NON_ABSTRACT_MEMBER_OF_EXTERNAL_INTERFACE",
-    "DECLARATION_CANT_BE_INLINED",
-)
-
 package react
 
-import js.reflect.Reflect.deleteProperty
-import js.symbol.Symbol
 import react.jsx.runtime.ElementData
+import react.jsx.runtime.ElementDataWithBuilder
 import react.jsx.runtime.jsx
-
-// builder children
-private val BUILDER_CHILDREN: Symbol = Symbol("@@builder-children")
-
-private inline var ChildrenBuilder.builderChildren: ReactNodeArray?
-    get() = asDynamic()[BUILDER_CHILDREN]
-    set(value) {
-        asDynamic()[BUILDER_CHILDREN] = value
-    }
-
-private fun buildChildren(builder: Any): ReactNode? {
-    val children: ReactNode? = builder.asDynamic()[BUILDER_CHILDREN]
-    deleteProperty(builder, BUILDER_CHILDREN)
-    return children
-}
-
-internal fun Props.buildChildren(): ReactNode? =
-    buildChildren(this)
-
-// default key
-private val DEFAULT_KEY: Symbol = Symbol("@@default-key")
-
-private fun ChildrenBuilder.getDefaultKey(): Key? {
-    val key: Key? = asDynamic()[DEFAULT_KEY]
-    deleteProperty(this, DEFAULT_KEY)
-    return key
-}
 
 // for compiler plugins
 internal fun setDefaultKey(
     builder: ChildrenBuilder,
     key: Key,
 ) {
-    builder.asDynamic()[DEFAULT_KEY] = key
+    builder.setDefaultKey(key)
 }
 
-@ReactDsl
-sealed external interface ChildrenBuilder {
-    inline operator fun ReactNode?.unaryPlus() {
-        addChildNode(this)
+// TEMP
+// @ReactDsl
+class ChildrenBuilder {
+    private var _defaultKey: Key? = null
+    private var _children: ReactNodeArray? = null
+
+    internal fun getDefaultKey(): Key? {
+        val key: Key? = _defaultKey
+        _defaultKey = null
+        return key
     }
 
-    inline operator fun String?.unaryPlus() {
-        addChildNode(ReactNode(this))
-    }
-
-    inline operator fun Char.unaryPlus() {
-        addChildNode(ReactNode(this))
-    }
-
-    @ElementBuilder
-    inline operator fun <P : Props> ElementType<P>.invoke() {
-        addChild(this)
-    }
-
-    @ElementBuilder
-    inline operator fun <P : Props> ElementType<P>.invoke(
-        noinline block: P.() -> Unit,
+    internal fun setDefaultKey(
+        key: Key,
     ) {
-        addChild(
-            type = this,
-            block = block,
-        )
+        _defaultKey = key
     }
 
-    @ElementBuilder
-    inline operator fun <T> Provider<T>.invoke(
-        value: T,
-        noinline block: ChildrenBuilder.() -> Unit,
+    internal fun build(): ReactNodeArray? {
+        // TODO: cleanup?
+        return _children
+    }
+
+    internal fun add(
+        node: ReactNode?,
     ) {
-        addChild(
-            provider = this,
-            value = value,
-            block = block,
-        )
+        val children = _children
+        if (children != null) {
+            children.push(node)
+        } else {
+            _children = ReactNodeArray(node)
+        }
+    }
+
+    internal fun <P : Props> add(
+        type: ElementType<P>,
+        data: ElementData<P>,
+    ) {
+        add(jsx(type, data))
     }
 }
 
-@PublishedApi
-internal fun ChildrenBuilder.addChildNode(
-    node: ReactNode?,
-) {
-    val children = builderChildren
-    if (children != null) {
-        children.push(node)
-    } else {
-        builderChildren = ReactNodeArray(node)
-    }
+context(builder: ChildrenBuilder)
+operator fun String?.unaryPlus() {
+    builder.add(ReactNode(this))
 }
 
-private fun <P : Props> ChildrenBuilder.addChildElement(
-    type: ElementType<P>,
-    data: ElementData<P>,
-) {
-    addChildNode(jsx(type, data))
+context(builder: ChildrenBuilder)
+operator fun Char.unaryPlus() {
+    builder.add(ReactNode(this))
 }
 
-@PublishedApi
-internal fun <P : Props> ChildrenBuilder.addChild(
-    type: ElementType<P>,
-) {
-    addChildElement(
-        type = type,
-        data = ElementData(key = getDefaultKey(), jsxMode = true),
+@ElementBuilder
+context(builder: ChildrenBuilder)
+operator fun <P : Props> ElementType<P>.invoke() {
+    builder.add(
+        type = this,
+        data = ElementData(key = builder.getDefaultKey(), jsxMode = true),
     )
 }
 
-@PublishedApi
-internal fun <P : Props> ChildrenBuilder.addChild(
-    type: ElementType<P>,
+@ElementBuilder
+@Suppress("INVISIBLE_REFERENCE")
+@kotlin.internal.LowPriorityInOverloadResolution
+context(builder: ChildrenBuilder)
+operator fun <P : Props> ElementType<P>.invoke(
     block: P.() -> Unit,
 ) {
-    addChildElement(
-        type = type,
-        data = ElementData(getDefaultKey(), block),
+    builder.add(
+        type = this,
+        data = ElementData(builder.getDefaultKey(), block),
     )
 }
 
-@PublishedApi
-internal fun <T> ChildrenBuilder.addChild(
-    provider: Provider<T>,
-    value: T,
-    block: ChildrenBuilder.() -> Unit,
+@ElementBuilder
+context(builder: ChildrenBuilder)
+operator fun <P : PropsWithChildren> ElementType<P>.invoke(
+    block: context(ChildrenBuilder) P.() -> Unit,
 ) {
-    addChild(
-        type = provider,
-        block = {
+    builder.add(
+        type = this,
+        data = ElementDataWithBuilder(builder.getDefaultKey(), block),
+    )
+}
+
+@ElementBuilder
+context(builder: ChildrenBuilder)
+operator fun <T> Provider<T>.invoke(
+    value: T,
+    block: context(ChildrenBuilder) () -> Unit,
+) {
+    builder.add(
+        type = this,
+        data = ElementDataWithBuilder(builder.getDefaultKey()) {
             this.value = value
-            block()
+            // TEMP
+            // block()
         },
     )
 }

@@ -7,26 +7,26 @@ external interface FC<in P : Props> :
     HasDisplayName
 
 fun FC(
-    block: ChildrenBuilder.() -> Unit,
+    block: context(ChildrenBuilder) ComponentContext.() -> Unit,
 ): FC<Props> =
     unsafeCast(
         provider = { ->
-            createElementOrNull(block)
+            createElementOrNull { block(ComponentContext) }
         },
     )
 
 fun <P : Props> FC(
-    block: ChildrenBuilder.(props: P) -> Unit,
+    block: context(ChildrenBuilder) ComponentContext.(props: P) -> Unit,
 ): FC<P> =
     unsafeCast(
         provider = { props: P ->
-            createElementOrNull { block(props) }
+            createElementOrNull { block(ComponentContext, props) }
         },
     )
 
 fun FC(
     displayName: String,
-    block: ChildrenBuilder.() -> Unit,
+    block: context(ChildrenBuilder) ComponentContext.() -> Unit,
 ): FC<Props> {
     val component = FC(block)
     component.displayName = displayName
@@ -35,7 +35,7 @@ fun FC(
 
 fun <P : Props> FC(
     displayName: String,
-    block: ChildrenBuilder.(props: P) -> Unit,
+    block: context(ChildrenBuilder) ComponentContext.(props: P) -> Unit,
 ): FC<P> {
     val component = FC(block)
     component.displayName = displayName
