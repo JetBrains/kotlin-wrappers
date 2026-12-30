@@ -1,40 +1,41 @@
 package vercel.ncc
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface Target {
-    companion object {
-        @JsValue("es2015")
-        val es2015: Target
+@JsUnion
+sealed /* union */
+external interface Target
 
-        @JsValue("es2016")
-        val es2016: Target
+inline val Target.Companion.es2015: Target
+    get() = unsafeCast("es2015")
 
-        @JsValue("es2017")
-        val es2017: Target
+inline val Target.Companion.es2016: Target
+    get() = unsafeCast("es2016")
 
-        @JsValue("es2018")
-        val es2018: Target
+inline val Target.Companion.es2017: Target
+    get() = unsafeCast("es2017")
 
-        @JsValue("es2019")
-        val es2019: Target
+inline val Target.Companion.es2018: Target
+    get() = unsafeCast("es2018")
 
-        @JsValue("es2020")
-        val es2020: Target
+inline val Target.Companion.es2019: Target
+    get() = unsafeCast("es2019")
 
-        @JsValue("es2021")
-        val es2021: Target
+inline val Target.Companion.es2020: Target
+    get() = unsafeCast("es2020")
 
-        @JsValue("es2022")
-        val es2022: Target
+inline val Target.Companion.es2021: Target
+    get() = unsafeCast("es2021")
 
-        @JsValue("es2023")
-        val es2023: Target
+inline val Target.Companion.es2022: Target
+    get() = unsafeCast("es2022")
 
-        @JsValue("es2024")
-        val es2024: Target
+inline val Target.Companion.es2023: Target
+    get() = unsafeCast("es2023")
 
-        @JsValue("esnext")
-        val esnext: Target
-    }
-}
+inline val Target.Companion.es2024: Target
+    get() = unsafeCast("es2024")
+
+inline val Target.Companion.esnext: Target
+    get() = unsafeCast("esnext")
