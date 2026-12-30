@@ -5,7 +5,6 @@ package web.idb
 import js.array.ReadonlyArray
 import js.numbers.UInt53
 import js.promise.Promise
-import js.promise.await
 import web.errors.DOMExceptionType.*
 import web.errors.JsThrows
 
@@ -53,15 +52,4 @@ private constructor() {
         name: String,
         version: UInt53 = definedExternally,
     ): IDBOpenDBRequest
-}
-
-/**
- * The **`databases`** method of the IDBFactory interface returns a Promise that fulfills with an array of objects containing the name and version of all the available databases.
- *
- * [MDN Reference](https://developer.mozilla.org/docs/Web/API/IDBFactory/databases)
- */
-@JsThrows(SecurityError::class)
-@JsThrows(UnknownError::class)
-suspend inline fun IDBFactory.databases(): ReadonlyArray<IDBDatabaseInfo> {
-    return databasesAsync().await()
 }

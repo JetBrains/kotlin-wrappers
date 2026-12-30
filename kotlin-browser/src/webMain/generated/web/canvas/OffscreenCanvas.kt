@@ -4,7 +4,6 @@ package web.canvas
 
 import js.numbers.UInt53
 import js.promise.Promise
-import js.promise.await
 import js.serialization.Transferable
 import web.blob.Blob
 import web.errors.DOMExceptionType.*
@@ -82,34 +81,6 @@ open external class OffscreenCanvas(
      */
     @JsThrows(InvalidStateError::class)
     open fun transferToImageBitmap(): ImageBitmap
-}
-
-/**
- * The **`OffscreenCanvas.convertToBlob()`** method creates a Blob object representing the image contained in the canvas.
- *
- * [MDN Reference](https://developer.mozilla.org/docs/Web/API/OffscreenCanvas/convertToBlob)
- */
-@JsThrows(EncodingError::class)
-@JsThrows(IndexSizeError::class)
-@JsThrows(InvalidStateError::class)
-@JsThrows(SecurityError::class)
-suspend inline fun OffscreenCanvas.convertToBlob(): Blob {
-    return convertToBlobAsync().await()
-}
-
-/**
- * The **`OffscreenCanvas.convertToBlob()`** method creates a Blob object representing the image contained in the canvas.
- *
- * [MDN Reference](https://developer.mozilla.org/docs/Web/API/OffscreenCanvas/convertToBlob)
- */
-@JsThrows(EncodingError::class)
-@JsThrows(IndexSizeError::class)
-@JsThrows(InvalidStateError::class)
-@JsThrows(SecurityError::class)
-suspend inline fun OffscreenCanvas.convertToBlob(options: ImageEncodeOptions): Blob {
-    return convertToBlobAsync(
-        options = options,
-    ).await()
 }
 
 /**

@@ -1651,8 +1651,10 @@ internal fun convertInterface(
         additionalAliases,
         "}",
         extensions,
-        extensionsCollector.getResult(),
-        companionExtensionsCollector.getResult(),
+        suspendBlocks(
+            extensionsCollector.getResult(),
+            companionExtensionsCollector.getResult(),
+        ),
     ).filter { it.isNotEmpty() }
         .joinToString("\n")
 

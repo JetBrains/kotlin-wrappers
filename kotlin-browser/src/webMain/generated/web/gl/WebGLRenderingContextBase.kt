@@ -5,7 +5,6 @@ package web.gl
 import js.array.ReadonlyArray
 import js.internal.InternalApi
 import js.promise.Promise
-import js.promise.await
 import js.void.Void
 import web.events.EventTarget
 import web.images.PredefinedColorSpace
@@ -916,10 +915,6 @@ external interface WebGLRenderingContextBase {
 
     @JsName("makeXRCompatible")
     fun makeXRCompatibleAsync(): Promise<Void>
-}
-
-suspend inline fun WebGLRenderingContextBase.makeXRCompatible() {
-    makeXRCompatibleAsync().await()
 }
 
 private fun <T : Any> WebGLRenderingContextBase.getExtensionUnsafe(

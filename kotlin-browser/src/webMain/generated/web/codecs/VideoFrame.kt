@@ -8,7 +8,6 @@ import js.closeable.JsCloseable
 import js.numbers.Int53
 import js.numbers.UInt53
 import js.promise.Promise
-import js.promise.await
 import js.serialization.Serializable
 import js.serialization.Transferable
 import web.canvas.CanvasImageSource
@@ -139,32 +138,4 @@ open external class VideoFrame(
         destination: AllowSharedBufferSource,
         options: VideoFrameCopyToOptions = definedExternally,
     ): Promise<ReadonlyArray<PlaneLayout>>
-}
-
-/**
- * The **`copyTo()`** method of the VideoFrame interface copies the contents of the VideoFrame to an ArrayBuffer.
- *
- * [MDN Reference](https://developer.mozilla.org/docs/Web/API/VideoFrame/copyTo)
- */
-suspend inline fun VideoFrame.copyTo(
-    destination: AllowSharedBufferSource,
-): ReadonlyArray<PlaneLayout> {
-    return copyToAsync(
-        destination = destination,
-    ).await()
-}
-
-/**
- * The **`copyTo()`** method of the VideoFrame interface copies the contents of the VideoFrame to an ArrayBuffer.
- *
- * [MDN Reference](https://developer.mozilla.org/docs/Web/API/VideoFrame/copyTo)
- */
-suspend inline fun VideoFrame.copyTo(
-    destination: AllowSharedBufferSource,
-    options: VideoFrameCopyToOptions,
-): ReadonlyArray<PlaneLayout> {
-    return copyToAsync(
-        destination = destination,
-        options = options,
-    ).await()
 }

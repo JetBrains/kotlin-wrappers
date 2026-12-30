@@ -3,7 +3,6 @@
 package web.html
 
 import js.promise.Promise
-import js.promise.await
 import js.void.Void
 import web.dom.HTMLOrSVGImageElement
 import web.errors.DOMExceptionType.EncodingError
@@ -166,14 +165,4 @@ protected constructor() :
     @JsThrows(EncodingError::class)
     @JsName("decode")
     open fun decodeAsync(): Promise<Void>
-}
-
-/**
- * The **`decode()`** method of the HTMLImageElement interface returns a Promise that resolves once the image is decoded and is safe to be appended to the DOM.
- *
- * [MDN Reference](https://developer.mozilla.org/docs/Web/API/HTMLImageElement/decode)
- */
-@JsThrows(EncodingError::class)
-suspend inline fun HTMLImageElement.decode() {
-    decodeAsync().await()
 }

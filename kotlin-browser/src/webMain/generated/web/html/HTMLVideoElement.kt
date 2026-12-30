@@ -3,7 +3,6 @@
 package web.html
 
 import js.promise.Promise
-import js.promise.await
 import web.canvas.CanvasImageSource
 import web.dom.Node
 import web.errors.DOMExceptionType.*
@@ -111,19 +110,6 @@ protected constructor() :
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/HTMLVideoElement/requestVideoFrameCallback)
      */
     open fun requestVideoFrameCallback(callback: VideoFrameRequestCallback): VideoFrameRequestId
-}
-
-/**
- * The **`requestPictureInPicture()`** method of the HTMLVideoElement interface issues an asynchronous request to display the video in picture-in-picture mode.
- *
- * [MDN Reference](https://developer.mozilla.org/docs/Web/API/HTMLVideoElement/requestPictureInPicture)
- */
-@JsThrows(InvalidStateError::class)
-@JsThrows(NotAllowedError::class)
-@JsThrows(NotSupportedError::class)
-@JsThrows(SecurityError::class)
-suspend inline fun HTMLVideoElement.requestPictureInPicture(): PictureInPictureWindow {
-    return requestPictureInPictureAsync().await()
 }
 
 /**

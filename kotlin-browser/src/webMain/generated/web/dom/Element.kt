@@ -4,7 +4,6 @@ package web.dom
 
 import js.array.ReadonlyArray
 import js.promise.Promise
-import js.promise.await
 import js.void.Void
 import web.animations.*
 import web.aria.ARIAMixin
@@ -686,48 +685,6 @@ private constructor() :
     override fun replaceChildren(vararg nodes: Node)
     override fun replaceChildren(vararg nodes: String)
     override fun replaceChildren()
-}
-
-/**
- * The **`requestFullscreen()`** method of the Element interface issues an asynchronous request to display the element in fullscreen mode.
- *
- * [MDN Reference](https://developer.mozilla.org/docs/Web/API/Element/requestFullscreen)
- */
-@JsThrows(NotSupportedError::class)
-suspend inline fun Element.requestFullscreen() {
-    requestFullscreenAsync().await()
-}
-
-/**
- * The **`requestFullscreen()`** method of the Element interface issues an asynchronous request to display the element in fullscreen mode.
- *
- * [MDN Reference](https://developer.mozilla.org/docs/Web/API/Element/requestFullscreen)
- */
-@JsThrows(NotSupportedError::class)
-suspend inline fun Element.requestFullscreen(options: FullscreenOptions) {
-    requestFullscreenAsync(
-        options = options,
-    ).await()
-}
-
-/**
- * The **`requestPointerLock()`** method of the Element interface lets you asynchronously ask for the pointer to be locked on the given element.
- *
- * [MDN Reference](https://developer.mozilla.org/docs/Web/API/Element/requestPointerLock)
- */
-suspend inline fun Element.requestPointerLock() {
-    requestPointerLockAsync().await()
-}
-
-/**
- * The **`requestPointerLock()`** method of the Element interface lets you asynchronously ask for the pointer to be locked on the given element.
- *
- * [MDN Reference](https://developer.mozilla.org/docs/Web/API/Element/requestPointerLock)
- */
-suspend inline fun Element.requestPointerLock(options: PointerLockOptions) {
-    requestPointerLockAsync(
-        options = options,
-    ).await()
 }
 
 /**

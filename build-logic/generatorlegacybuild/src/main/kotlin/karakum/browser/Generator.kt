@@ -120,6 +120,7 @@ private val DEFAULT_IMPORTS = Imports(
     "web.canvas.CanvasToneMapping",
     "web.canvas.OffscreenCanvas",
     "web.canvas.OffscreenCanvasRenderingContext2D",
+    "web.clipboard.Clipboard",
     "web.codecs.EncodedVideoChunkType",
     "web.codecs.VideoFrame",
     "web.command.Command",
@@ -137,6 +138,7 @@ private val DEFAULT_IMPORTS = Imports(
     "web.cookie.ExtendableCookieChangeEvent",
     "web.coroutines.await",
     "web.credentials.Credential",
+    "web.credentials.CredentialsContainer",
     "web.crypto.Algorithm",
     "web.csp.SecurityPolicyViolationEventDisposition",
     "web.cssom.CSSAnimation",
@@ -231,6 +233,7 @@ private val DEFAULT_IMPORTS = Imports(
     "web.fullscreen.FullscreenOptions",
     "web.function.VoidFunction",
     "web.gamepad.Gamepad",
+    "web.geolocation.Geolocation",
     "web.geometry.DOMMatrix",
     "web.geometry.DOMMatrixReadOnly",
     "web.geometry.DOMPoint",
@@ -293,8 +296,10 @@ private val DEFAULT_IMPORTS = Imports(
     "web.mathml.MathMLElement",
     "web.mcp.ModelContext",
     "web.mediacapabilities.MediaCapabilities",
+    "web.mediadevices.MediaDevices",
     "web.mediaencrypted.MediaEncryptedEvent",
     "web.mediaencrypted.MediaKeySystemAccess",
+    "web.mediaencrypted.MediaKeySystemConfiguration",
     "web.mediaencrypted.MediaKeys",
     "web.mediaencrypted.MediaKeysRequirement",
     "web.mediasession.MediaSession",
@@ -310,6 +315,8 @@ private val DEFAULT_IMPORTS = Imports(
     "web.messaging.MessageEventSource",
     "web.messaging.MessageEventTarget",
     "web.messaging.MessagePort",
+    "web.midi.MIDIAccess",
+    "web.midi.MIDIOptions",
     "web.mouse.MouseEvent",
     "web.mouse.MouseEventInit",
     "web.mouse.WheelEvent",
@@ -374,6 +381,7 @@ private val DEFAULT_IMPORTS = Imports(
     "web.url.URLSearchParams",
     "web.url.URLSource",
     "web.usb.USB",
+    "web.useractivation.UserActivation",
     "web.validation.ValidationTarget",
     "web.validation.ValidityState",
     "web.validation.ValidityStateFlags",
@@ -386,6 +394,7 @@ private val DEFAULT_IMPORTS = Imports(
     "web.vtt.TextTrack",
     "web.vtt.TextTrackKind",
     "web.vtt.TextTrackList",
+    "web.wakelock.WakeLock",
     "web.window.Window",
     "web.window.WindowEventHandlers",
     "web.window.WindowName",
@@ -465,6 +474,7 @@ fun generateKotlinDeclarations(
         .withFinalSecurityMembers()
         .plus(webWorkersEventDeclarations(webWorkerContent))
         .plus(serviceWorkersEventDeclarations(content, serviceWorkerContent))
+        .flatMap { it.extractSuspendMembers() }
         .toList()
 
     for ((name, body, optPkg) in eventDeclarations) {
@@ -512,6 +522,7 @@ fun generateKotlinDeclarations(
         .plus(webglDeclarations(content))
         .withEventInstances(knownEventTypes)
         .withMixinOverrides()
+        .flatMap { it.extractSuspendMembers() }
 
     for ((name, body, pkg) in aliases) {
         pkg!!
@@ -535,20 +546,6 @@ fun generateKotlinDeclarations(
                 -> """
             import kotlin.time.Duration
             import kotlin.time.DurationUnit.MILLISECONDS
-            """.trimIndent()
-
-            "Navigator" -> """
-            import web.mediadevices.MediaDevices
-            import web.mediaencrypted.MediaKeySystemAccess
-            import web.mediaencrypted.MediaKeySystemConfiguration
-            import web.clipboard.Clipboard
-            import web.credentials.CredentialsContainer
-            import web.geolocation.Geolocation
-            import web.gamepad.Gamepad
-            import web.midi.MIDIOptions
-            import web.midi.MIDIAccess
-            import web.useractivation.UserActivation
-            import web.wakelock.WakeLock
             """.trimIndent()
 
             "CredentialCreationOptions",

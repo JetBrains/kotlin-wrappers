@@ -162,7 +162,7 @@ private fun event(
             "external interface $declaration {",
             members,
             "}",
-        ).joinToString("\n") + initExtensionsCollector.getResult()
+        ).joinToString("\n") + suspendBlocks(initExtensionsCollector.getResult())
     } else ""
 
     val eventSource = source
@@ -291,8 +291,10 @@ private fun event(
         $body
     }
     """.trimIndent() +
-            eventExtensionsCollector.getResult() +
-            companionExtensionsCollector.getResult()
+            suspendBlocks(
+                eventExtensionsCollector.getResult(),
+                companionExtensionsCollector.getResult(),
+            )
 
     eventBody = eventBody
         .withComment(

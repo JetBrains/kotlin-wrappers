@@ -4,7 +4,6 @@ package web.notifications
 
 import js.array.ReadonlyArray
 import js.promise.Promise
-import js.promise.await
 import web.events.Event
 import web.events.EventHandler
 import web.events.EventInstance
@@ -144,26 +143,6 @@ open external class Notification(
         @JsName("requestPermission")
         fun requestPermissionAsync(deprecatedCallback: NotificationPermissionCallback = definedExternally): Promise<NotificationPermission>
     }
-}
-
-/**
- * The **`requestPermission()`** static method of the Notification interface requests permission from the user for the current origin to display notifications.
- *
- * [MDN Reference](https://developer.mozilla.org/docs/Web/API/Notification/requestPermission_static)
- */
-suspend inline fun Notification.Companion.requestPermission(): NotificationPermission {
-    return requestPermissionAsync().await()
-}
-
-/**
- * The **`requestPermission()`** static method of the Notification interface requests permission from the user for the current origin to display notifications.
- *
- * [MDN Reference](https://developer.mozilla.org/docs/Web/API/Notification/requestPermission_static)
- */
-suspend inline fun Notification.Companion.requestPermission(noinline deprecatedCallback: NotificationPermissionCallback): NotificationPermission {
-    return requestPermissionAsync(
-        deprecatedCallback = deprecatedCallback,
-    ).await()
 }
 
 /**

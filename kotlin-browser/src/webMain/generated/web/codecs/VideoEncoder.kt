@@ -4,7 +4,6 @@ package web.codecs
 
 import js.closeable.JsCloseable
 import js.promise.Promise
-import js.promise.await
 import js.void.Void
 import web.errors.DOMExceptionType.*
 import web.errors.JsThrows
@@ -96,27 +95,6 @@ open external class VideoEncoder(
         @JsName("isConfigSupported")
         fun isConfigSupportedAsync(config: VideoEncoderConfig): Promise<VideoEncoderSupport>
     }
-}
-
-/**
- * The **`flush()`** method of the VideoEncoder interface forces all pending encodes to complete.
- *
- * [MDN Reference](https://developer.mozilla.org/docs/Web/API/VideoEncoder/flush)
- */
-@JsThrows(InvalidStateError::class)
-suspend inline fun VideoEncoder.flush() {
-    flushAsync().await()
-}
-
-/**
- * The **`isConfigSupported()`** static method of the VideoEncoder interface checks if VideoEncoder can be successfully configured with the given config.
- *
- * [MDN Reference](https://developer.mozilla.org/docs/Web/API/VideoEncoder/isConfigSupported_static)
- */
-suspend inline fun VideoEncoder.Companion.isConfigSupported(config: VideoEncoderConfig): VideoEncoderSupport {
-    return isConfigSupportedAsync(
-        config = config,
-    ).await()
 }
 
 /**

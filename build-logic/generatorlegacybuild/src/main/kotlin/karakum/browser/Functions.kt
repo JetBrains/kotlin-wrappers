@@ -234,7 +234,7 @@ private fun convertFunctionResult(
     } else {
         withSuspendExtensions(declaration, null, suspendFunctionsCollector)
             .map { it.replaceFirst("fun ", "external fun ") }
-            .joinToString("\n\n") + suspendFunctionsCollector.getResult()
+            .joinToString("\n\n") + suspendBlocks(suspendFunctionsCollector.getResult())
     }
 
     if (name in TIMERS && name.startsWith("set")) {

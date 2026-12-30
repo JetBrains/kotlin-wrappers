@@ -3,7 +3,6 @@
 package web.components
 
 import js.promise.Promise
-import js.promise.await
 import web.dom.Node
 import web.dom.TagName
 import web.errors.DOMExceptionType.NotSupportedError
@@ -67,16 +66,4 @@ open external class CustomElementRegistry {
     @JsThrows(SyntaxError::class)
     @JsName("whenDefined")
     open fun <T : HTMLElement> whenDefinedAsync(name: TagName<T>): Promise<CustomElementConstructor<T>>
-}
-
-/**
- * The **`whenDefined()`** method of the CustomElementRegistry interface returns a Promise that resolves when the named element is defined.
- *
- * [MDN Reference](https://developer.mozilla.org/docs/Web/API/CustomElementRegistry/whenDefined)
- */
-@JsThrows(SyntaxError::class)
-suspend inline fun <T : HTMLElement> CustomElementRegistry.whenDefined(name: TagName<T>): CustomElementConstructor<T> {
-    return whenDefinedAsync(
-        name = name,
-    ).await()
 }

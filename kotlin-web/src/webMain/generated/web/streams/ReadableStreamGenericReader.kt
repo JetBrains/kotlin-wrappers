@@ -5,7 +5,6 @@ package web.streams
 import js.errors.JsError
 import js.internal.InternalApi
 import js.promise.Promise
-import js.promise.await
 import js.void.Void
 
 /* mixin */
@@ -21,20 +20,4 @@ external interface ReadableStreamGenericReader {
      */
     @JsName("cancel")
     fun cancelAsync(reason: JsError? = definedExternally): Promise<Void>
-}
-
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/API/ReadableStreamBYOBReader/cancel)
- */
-suspend inline fun ReadableStreamGenericReader.cancel() {
-    cancelAsync().await()
-}
-
-/**
- * [MDN Reference](https://developer.mozilla.org/docs/Web/API/ReadableStreamBYOBReader/cancel)
- */
-suspend inline fun ReadableStreamGenericReader.cancel(reason: JsError?) {
-    cancelAsync(
-        reason = reason,
-    ).await()
 }

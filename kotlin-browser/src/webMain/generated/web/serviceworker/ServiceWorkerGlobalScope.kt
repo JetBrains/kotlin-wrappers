@@ -3,7 +3,6 @@
 package web.serviceworker
 
 import js.promise.Promise
-import js.promise.await
 import js.void.Void
 import web.cookie.CookieStore
 import web.cookie.ExtendableCookieChangeEvent
@@ -107,15 +106,6 @@ private constructor() :
      */
     @JsName("skipWaiting")
     open fun skipWaitingAsync(): Promise<Void>
-}
-
-/**
- * The **`skipWaiting()`** method of the ServiceWorkerGlobalScope interface forces the waiting service worker to become the active service worker.
- *
- * [MDN Reference](https://developer.mozilla.org/docs/Web/API/ServiceWorkerGlobalScope/skipWaiting)
- */
-suspend inline fun ServiceWorkerGlobalScope.skipWaiting() {
-    skipWaitingAsync().await()
 }
 
 /**

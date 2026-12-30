@@ -7,7 +7,6 @@ import js.array.Tuple2
 import js.collections.MutableSetLike
 import js.iterable.JsIterator
 import js.promise.Promise
-import js.promise.await
 import js.symbol.NoSymbolSupportOnWasm
 import web.events.EventHandler
 import web.events.EventInstance
@@ -86,34 +85,6 @@ private constructor() :
 
     @NoSymbolSupportOnWasm
     override fun `[@@iterator]`(): JsIterator<FontFace>
-}
-
-/**
- * The **`load()`** method of the FontFaceSet forces all the fonts given in parameters to be loaded.
- *
- * [MDN Reference](https://developer.mozilla.org/docs/Web/API/FontFaceSet/load)
- */
-suspend inline fun FontFaceSet.load(
-    font: String,
-): ReadonlyArray<FontFace> {
-    return loadAsync(
-        font = font,
-    ).await()
-}
-
-/**
- * The **`load()`** method of the FontFaceSet forces all the fonts given in parameters to be loaded.
- *
- * [MDN Reference](https://developer.mozilla.org/docs/Web/API/FontFaceSet/load)
- */
-suspend inline fun FontFaceSet.load(
-    font: String,
-    text: String,
-): ReadonlyArray<FontFace> {
-    return loadAsync(
-        font = font,
-        text = text,
-    ).await()
 }
 
 /**

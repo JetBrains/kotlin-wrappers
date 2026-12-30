@@ -3,7 +3,6 @@
 package web.credentials
 
 import js.promise.Promise
-import js.promise.await
 
 /**
  * The **`Credential`** interface of the Credential Management API provides information about an entity (usually a user) normally as a prerequisite to a trust decision.
@@ -36,13 +35,4 @@ private constructor() {
         @JsName("isConditionalMediationAvailable")
         fun isConditionalMediationAvailableAsync(): Promise<JsBoolean>
     }
-}
-
-/**
- * The **`isConditionalMediationAvailable()`** static method of the Credential interface returns a Promise which resolves to false.
- *
- * [MDN Reference](https://developer.mozilla.org/docs/Web/API/Credential/isConditionalMediationAvailable_static)
- */
-suspend inline fun Credential.Companion.isConditionalMediationAvailable(): Boolean {
-    return isConditionalMediationAvailableAsync().await().toBoolean()
 }
