@@ -1,10 +1,11 @@
 package tanstack.react.router.devtools
 
 import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface Position {
-    companion object
-}
+@JsUnion
+sealed /* union */
+external interface Position
 
 inline val Position.Companion.topLeft: Position
     get() = unsafeCast("top-left")

@@ -1,11 +1,11 @@
 package tanstack.router.core
 
 import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface TrailingSlash {
-    companion object
-}
+external interface TrailingSlash
 
 inline val TrailingSlash.Companion.always: TrailingSlash
     get() = unsafeCast("always")

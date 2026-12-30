@@ -1,11 +1,11 @@
 package tanstack.router.core
 
 import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface LoaderStaleReloadMode {
-    companion object
-}
+external interface LoaderStaleReloadMode
 
 inline val LoaderStaleReloadMode.Companion.background: LoaderStaleReloadMode
     get() = unsafeCast("background")

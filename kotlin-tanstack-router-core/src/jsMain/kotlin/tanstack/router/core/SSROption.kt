@@ -1,11 +1,11 @@
 package tanstack.router.core
 
 import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface SSROption {
-    companion object
-}
+external interface SSROption
 
 inline val SSROption.Companion.`false`: SSROption
     get() = unsafeCast(false)

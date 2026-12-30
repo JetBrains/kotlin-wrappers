@@ -1,14 +1,14 @@
 package tanstack.react.router
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface BlockerResolverStatus {
-    companion object {
-        @JsValue("blocked")
-        val blocked: BlockerResolverStatus
+external interface BlockerResolverStatus
 
-        @JsValue("idle")
-        val idle: BlockerResolverStatus
-    }
-}
+inline val BlockerResolverStatus.Companion.blocked: BlockerResolverStatus
+    get() = unsafeCast("blocked")
+
+inline val BlockerResolverStatus.Companion.idle: BlockerResolverStatus
+    get() = unsafeCast("idle")

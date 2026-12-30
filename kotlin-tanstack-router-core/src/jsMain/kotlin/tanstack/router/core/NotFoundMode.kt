@@ -1,11 +1,11 @@
 package tanstack.router.core
 
 import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface NotFoundMode {
-    companion object
-}
+external interface NotFoundMode
 
 inline val NotFoundMode.Companion.root: NotFoundMode
     get() = unsafeCast("root")

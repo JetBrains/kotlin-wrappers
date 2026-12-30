@@ -1,11 +1,11 @@
 package tanstack.router.core
 
 import js.reflect.unsafeCast
+import js.union.JsUnion
 
+@JsUnion
 sealed /* union */
-external interface Cause {
-    companion object
-}
+external interface Cause
 
 inline val Cause.Companion.preload: Cause
     get() = unsafeCast("preload")
