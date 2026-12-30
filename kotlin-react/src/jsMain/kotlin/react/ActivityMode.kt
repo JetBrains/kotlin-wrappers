@@ -1,13 +1,14 @@
 package react
 
-import seskar.js.JsValue
+import js.reflect.unsafeCast
+import js.union.JsUnion
 
-sealed external interface ActivityMode {
-    companion object {
-        @JsValue("hidden")
-        val hidden: ActivityMode
+@JsUnion
+sealed /* union */
+external interface ActivityMode
 
-        @JsValue("visible")
-        val visible: ActivityMode
-    }
-}
+inline val ActivityMode.Companion.hidden: ActivityMode
+    get() = unsafeCast("hidden")
+
+inline val ActivityMode.Companion.visible: ActivityMode
+    get() = unsafeCast("visible")
