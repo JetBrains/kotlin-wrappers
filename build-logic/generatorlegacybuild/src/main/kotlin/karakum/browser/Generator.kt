@@ -496,6 +496,7 @@ fun generateKotlinDeclarations(
         .plus(htmlDeclarations(content))
         .plus(domExceptionTypes())
         .plus(htmlUnions())
+        .plus(mimeType())
         .plus(performanceEntryTypes())
         .plus(jsUnions())
         .plus(browserConstants(content))

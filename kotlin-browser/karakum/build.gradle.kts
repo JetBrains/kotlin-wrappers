@@ -43,6 +43,7 @@ object Includes {
         "web/images",
         "web/locks",
         "web/messaging",
+        "web/mime",
         "web/navigator/NavigatorConcurrentHardware.kt",
         "web/navigator/NavigatorID.kt",
         "web/navigator/NavigatorLanguage.kt",

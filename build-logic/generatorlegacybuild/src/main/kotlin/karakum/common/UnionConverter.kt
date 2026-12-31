@@ -171,5 +171,8 @@ internal fun unionName(
             || name[0] in "0123456789"
             || '/' in name
 
-    return if (escape) "`$name`" else name.kebabToCamel()
+    return if (escape)
+        "`${name.replace('.', '_')}`"
+    else
+        name.kebabToCamel()
 }
