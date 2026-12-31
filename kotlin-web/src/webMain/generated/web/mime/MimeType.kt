@@ -8,7 +8,7 @@ import js.union.JsUnion
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/HTTP/Guides/MIME_types/Common_types)
  *
- * [IANA Reference](https://www.iana.org/assignments/media-types/media-types.xhtml)
+ * [IANA Reference](https://www.iana.org/assignments/media-types)
  */
 @JsUnion
 sealed /* union */
