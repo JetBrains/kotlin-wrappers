@@ -10,6 +10,7 @@ import web.events.EventHandler
 import web.events.EventInstance
 import web.events.EventTarget
 import web.html.MediaProvider
+import web.mime.MimeType
 import web.url.URLSource
 
 /**
@@ -73,7 +74,7 @@ open external class MediaSource :
     @JsThrows(InvalidStateError::class)
     @JsThrows(NotSupportedError::class)
     @JsThrows.Typed(QuotaExceededError::class)
-    open fun addSourceBuffer(type: String): SourceBuffer
+    open fun addSourceBuffer(type: MimeType): SourceBuffer
 
     /**
      * The **`clearLiveSeekableRange()`** method of the MediaSource interface clears a seekable range previously set with a call to setLiveSeekableRange().
@@ -121,7 +122,7 @@ open external class MediaSource :
          *
          * [MDN Reference](https://developer.mozilla.org/docs/Web/API/MediaSource/isTypeSupported_static)
          */
-        fun isTypeSupported(type: String): Boolean
+        fun isTypeSupported(type: MimeType): Boolean
     }
 }
 

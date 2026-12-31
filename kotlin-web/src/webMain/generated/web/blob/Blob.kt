@@ -11,6 +11,7 @@ import js.serialization.Serializable
 import js.typedarrays.Uint8Array
 import web.http.BodyInit
 import web.images.ImageBitmapSource
+import web.mime.MimeType
 import web.streams.ReadableStream
 import web.url.URLSource
 
@@ -38,7 +39,7 @@ open external class Blob(
      *
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/Blob/type)
      */
-    open val type: String
+    open val type: MimeType
 
     /**
      * The **`arrayBuffer()`** method of the Blob interface returns a Promise that resolves with the contents of the blob as binary data contained in an ArrayBuffer.
@@ -64,7 +65,7 @@ open external class Blob(
     open fun slice(
         start: Int53 = definedExternally,
         end: Int53 = definedExternally,
-        contentType: String = definedExternally,
+        contentType: MimeType = definedExternally,
     ): Blob
 
     /**

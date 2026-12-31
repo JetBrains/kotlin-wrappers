@@ -4,6 +4,7 @@ package web.html
 
 import web.dom.DOMTokenList
 import web.http.ReferrerPolicy
+import web.mime.MimeType
 import web.window.WindowTarget
 
 /**
@@ -75,6 +76,6 @@ protected constructor() :
     override var port: String
     override var protocol: String
     override var search: String
-    override var type: String
+    override var type: MimeType
     override var username: String
 }

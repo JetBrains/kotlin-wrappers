@@ -3,6 +3,7 @@ package web.mcp
 import js.internal.InternalApi
 import kotlinx.js.JsPlainObject
 import web.experimental.ExperimentalWebApi
+import web.mime.MimeType
 
 /**
  * Resource contents returned by resource reads.
@@ -19,5 +20,5 @@ external interface ResourceContents {
     /**
      * Optional MIME type.
      */
-    var mimeType: String?
+    var mimeType: MimeType?
 }

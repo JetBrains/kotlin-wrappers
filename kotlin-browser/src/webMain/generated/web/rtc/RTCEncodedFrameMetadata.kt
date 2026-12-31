@@ -5,11 +5,12 @@ package web.rtc
 import js.array.ReadonlyArray
 import js.numbers.JsUInt
 import kotlinx.js.JsPlainObject
+import web.mime.MimeType
 
 @JsPlainObject
 external interface RTCEncodedFrameMetadata {
     var contributingSources: ReadonlyArray<JsUInt>?
-    var mimeType: String?
+    var mimeType: MimeType?
     var payloadType: Short /* unsigned byte */?
     var rtpTimestamp: Int?
     var synchronizationSource: Int?

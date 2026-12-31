@@ -2,6 +2,8 @@
 
 package web.cssom
 
+import web.mime.MimeType
+
 /**
  * An object implementing the **`StyleSheet`** interface represents a single style sheet. CSS style sheets will further implement the more specialized CSSStyleSheet interface.
  *
@@ -56,5 +58,5 @@ private constructor() {
      *
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/StyleSheet/type)
      */
-    open val type: String
+    open val type: MimeType
 }

@@ -7,6 +7,7 @@ import js.promise.Promise
 import js.void.Void
 import web.errors.DOMExceptionType.InvalidStateError
 import web.errors.JsThrows
+import web.mime.MimeType
 
 /**
  * The **`ImageDecoder`** interface of the WebCodecs API provides a way to unpack and decode encoded image data.
@@ -43,7 +44,7 @@ open external class ImageDecoder(
      *
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/ImageDecoder/type)
      */
-    open val type: String
+    open val type: MimeType
 
     /**
      * The **`close()`** method of the ImageDecoder interface ends all pending work and releases system resources.
@@ -75,6 +76,6 @@ open external class ImageDecoder(
          * [MDN Reference](https://developer.mozilla.org/docs/Web/API/ImageDecoder/isTypeSupported_static)
          */
         @JsName("isTypeSupported")
-        fun isTypeSupportedAsync(type: String): Promise<JsBoolean>
+        fun isTypeSupportedAsync(type: MimeType): Promise<JsBoolean>
     }
 }

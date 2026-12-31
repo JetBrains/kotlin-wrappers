@@ -3,6 +3,7 @@
 package web.html
 
 import js.internal.InternalApi
+import web.mime.MimeType
 
 /* mixin */
 @SubclassOptInRequired(InternalApi::class)
@@ -82,7 +83,7 @@ external interface HyperlinkElementUtils {
      *
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/HTMLAnchorElement/type)
      */
-    var type: String
+    var type: MimeType
 
     /**
      * The **`username`** property of the HTMLAnchorElement interface is a string containing the username component of the <a> element's href. If the URL does not have a username, this property contains an empty string, "".

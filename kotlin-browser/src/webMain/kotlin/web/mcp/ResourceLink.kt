@@ -2,6 +2,7 @@ package web.mcp
 
 import kotlinx.js.JsPlainObject
 import web.experimental.ExperimentalWebApi
+import web.mime.MimeType
 
 /**
  * Link to an externally retrievable resource.
@@ -33,5 +34,5 @@ external interface ResourceLink :
     /**
      * Optional MIME type hint.
      */
-    var mimeType: String?
+    var mimeType: MimeType?
 }

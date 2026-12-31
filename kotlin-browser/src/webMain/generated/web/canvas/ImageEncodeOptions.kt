@@ -3,6 +3,7 @@
 package web.canvas
 
 import kotlinx.js.JsPlainObject
+import web.mime.MimeType
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/API/OffscreenCanvas/convertToBlob#options)
@@ -17,5 +18,5 @@ external interface ImageEncodeOptions {
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/OffscreenCanvas/convertToBlob#type)
      */
-    var type: String?
+    var type: MimeType?
 }

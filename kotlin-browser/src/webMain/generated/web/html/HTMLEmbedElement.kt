@@ -3,6 +3,7 @@
 package web.html
 
 import web.dom.Document
+import web.mime.MimeType
 
 /**
  * The **`HTMLEmbedElement`** interface provides special properties (beyond the regular HTMLElement interface it also has available to it by inheritance) for manipulating <embed> elements.
@@ -31,7 +32,7 @@ protected constructor() :
      *
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/HTMLEmbedElement/type)
      */
-    open var type: String
+    open var type: MimeType
 
     /**
      * The **`width`** property of the HTMLEmbedElement interface returns a string that reflects the width attribute of the <embed> element, indicating the displayed width of the resource in CSS pixels.

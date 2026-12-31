@@ -10,6 +10,7 @@ import web.events.EventHandler
 import web.events.EventInstance
 import web.events.EventTarget
 import web.mediastreams.MediaStream
+import web.mime.MimeType
 
 /**
  * The **`MediaRecorder`** interface of the MediaStream Recording API provides functionality to easily record media. It is created using the MediaRecorder() constructor.
@@ -37,7 +38,7 @@ open external class MediaRecorder(
      *
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/MediaRecorder/mimeType)
      */
-    open val mimeType: String
+    open val mimeType: MimeType
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/MediaRecorder/dataavailable_event)
@@ -131,7 +132,7 @@ open external class MediaRecorder(
          *
          * [MDN Reference](https://developer.mozilla.org/docs/Web/API/MediaRecorder/isTypeSupported_static)
          */
-        fun isTypeSupported(type: String): Boolean
+        fun isTypeSupported(type: MimeType): Boolean
     }
 }
 

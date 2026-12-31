@@ -14,6 +14,7 @@ import web.events.EventInstance
 import web.events.ProgressEvent
 import web.form.FormData
 import web.http.RequestMethod
+import web.mime.MimeType
 import web.url.URLLike
 import web.url.URLSearchParams
 
@@ -168,7 +169,7 @@ open external class XMLHttpRequest :
      *
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/XMLHttpRequest/overrideMimeType)
      */
-    open fun overrideMimeType(mime: String)
+    open fun overrideMimeType(mime: MimeType)
 
     /**
      * The XMLHttpRequest method **`send()`** sends the request to the server.

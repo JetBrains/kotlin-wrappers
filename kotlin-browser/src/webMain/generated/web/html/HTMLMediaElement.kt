@@ -15,6 +15,7 @@ import web.mediaencrypted.MediaEncryptedEvent
 import web.mediaencrypted.MediaKeys
 import web.mediasource.TimeRanges
 import web.mediastreams.MediaStream
+import web.mime.MimeType
 import web.remoteplayback.RemotePlayback
 import web.vtt.TextTrack
 import web.vtt.TextTrackKind
@@ -266,7 +267,7 @@ private constructor() :
      *
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/HTMLMediaElement/canPlayType)
      */
-    open fun canPlayType(type: String): CanPlayTypeResult
+    open fun canPlayType(type: MimeType): CanPlayTypeResult
 
     /**
      * The **`captureStream()`** method of the HTMLMediaElement interface returns a MediaStream object that streams a real-time capture of the content being rendered in the media element.

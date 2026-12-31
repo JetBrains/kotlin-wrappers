@@ -315,6 +315,7 @@ private val DEFAULT_IMPORTS = Imports(
     "web.messaging.MessageEventSource",
     "web.messaging.MessageEventTarget",
     "web.messaging.MessagePort",
+    "web.mime.MimeType",
     "web.midi.MIDIAccess",
     "web.midi.MIDIOptions",
     "web.mouse.MouseEvent",

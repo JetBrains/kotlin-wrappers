@@ -4,6 +4,7 @@ package web.performance
 
 import js.array.ReadonlyArray
 import js.numbers.UInt53
+import web.mime.MimeType
 import web.time.DOMHighResTimeStamp
 
 /**
@@ -33,7 +34,7 @@ private constructor() :
      *
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/PerformanceResourceTiming/contentType)
      */
-    open val contentType: String
+    open val contentType: MimeType
 
     /**
      * The **`decodedBodySize`** read-only property returns the size (in octets) received from the fetch (HTTP or cache) of the message body after removing any applied content encoding (like gzip or Brotli).

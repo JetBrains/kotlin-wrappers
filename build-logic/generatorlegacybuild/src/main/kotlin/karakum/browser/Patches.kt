@@ -8,6 +8,7 @@ internal fun String.applyPatches(): String {
         .removeDuplicatedInstanceConstants()
         .applyReadyStatePatches()
         .applyEnumPatches()
+        .patchMimeTypes()
         // TODO: report nullability problem
         .replace("  toJSON(): any;", "  toJSON(): object;")
         .replace(" extends NodeListOf<", " extends NodeList<")
@@ -574,6 +575,31 @@ internal fun String.applyPatches(): String {
         .plus("\ntype RTCEncodedFrame = RTCEncodedAudioFrame | RTCEncodedVideoFrame")
         .applyTransformStreamFixes()
 }
+
+private fun String.patchMimeTypes(): String =
+    replace(Regex("""\b((?:mimeType|contentType)\??: )string\b"""), "$1$MIME_TYPE")
+        .replace("overrideMimeType(mime: string)", "overrideMimeType(mime: $MIME_TYPE)")
+        .replace("isTypeSupported(type: string)", "isTypeSupported(type: $MIME_TYPE)")
+        .patchInterfaces(
+            "Blob",
+            "BlobPropertyBag",
+            "HTMLCanvasElement",
+            "HTMLEmbedElement",
+            "HTMLLinkElement",
+            "HTMLMediaElement",
+            "HTMLObjectElement",
+            "HTMLSourceElement",
+            "HyperlinkElementUtils",
+            "ImageDecoder",
+            "ImageDecoderInit",
+            "ImageEncodeOptions",
+            "MediaImage",
+            "MediaSource",
+            "SourceBuffer",
+            "StyleSheet",
+        ) {
+            it.replace(Regex("""\b(type\??: )string\b"""), "$1$MIME_TYPE")
+        }
 
 private fun String.applyTransformStreamFixes(): String {
     val delimiter = "Stream extends GenericTransformStream"

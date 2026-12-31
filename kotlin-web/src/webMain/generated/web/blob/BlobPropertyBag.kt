@@ -3,6 +3,7 @@
 package web.blob
 
 import kotlinx.js.JsPlainObject
+import web.mime.MimeType
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/API/Blob/Blob#options)
@@ -17,5 +18,5 @@ external interface BlobPropertyBag {
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/Blob/Blob#type)
      */
-    var type: String?
+    var type: MimeType?
 }

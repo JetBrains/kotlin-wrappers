@@ -6,6 +6,7 @@ import web.blob.Blob
 import web.errors.DOMException
 import web.errors.DOMExceptionName
 import web.errors.OperationError
+import web.mime.MimeType
 import kotlin.coroutines.Continuation
 import kotlin.coroutines.resume
 
@@ -42,7 +43,7 @@ suspend fun HTMLCanvasElement.toBlob(): Blob =
  * [MDN Reference](https://developer.mozilla.org/docs/Web/API/HTMLCanvasElement/toBlob)
  */
 suspend fun HTMLCanvasElement.toBlob(
-    type: String,
+    type: MimeType,
 ): Blob =
     suspendCancellableCoroutine { continuation ->
         toBlobWithCallback(
@@ -57,7 +58,7 @@ suspend fun HTMLCanvasElement.toBlob(
  * [MDN Reference](https://developer.mozilla.org/docs/Web/API/HTMLCanvasElement/toBlob)
  */
 suspend fun HTMLCanvasElement.toBlob(
-    type: String,
+    type: MimeType,
     quality: Double,
 ): Blob =
     suspendCancellableCoroutine { continuation ->

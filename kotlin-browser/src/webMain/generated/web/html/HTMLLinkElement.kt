@@ -8,6 +8,7 @@ import web.dom.DOMTokenList
 import web.http.CrossOrigin
 import web.http.FetchPriority
 import web.http.ReferrerPolicy
+import web.mime.MimeType
 
 /**
  * The **`HTMLLinkElement`** interface represents reference information for external resources and the relationship of those resources to a document and vice versa (corresponds to <link> element; not to be confused with <a>, which is represented by HTMLAnchorElement). This object inherits all of the properties and methods of the HTMLElement interface.
@@ -128,5 +129,5 @@ protected constructor() :
      *
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/HTMLLinkElement/type)
      */
-    open var type: String
+    open var type: MimeType
 }

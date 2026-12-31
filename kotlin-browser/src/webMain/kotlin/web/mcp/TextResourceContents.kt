@@ -2,6 +2,7 @@ package web.mcp
 
 import kotlinx.js.JsPlainObject
 import web.experimental.ExperimentalWebApi
+import web.mime.MimeType
 
 /**
  * Text resource contents.
@@ -18,7 +19,7 @@ external interface TextResourceContents :
     /**
      * Optional MIME type.
      */
-    override var mimeType: String?
+    override var mimeType: MimeType?
 
     /**
      * UTF-8 resource payload.

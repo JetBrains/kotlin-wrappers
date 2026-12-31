@@ -2,6 +2,7 @@ package web.mcp
 
 import kotlinx.js.JsPlainObject
 import web.experimental.ExperimentalWebApi
+import web.mime.MimeType
 
 /**
  * Base64-encoded image content.
@@ -23,5 +24,5 @@ external interface ImageContent :
     /**
      * MIME type for the encoded image.
      */
-    var mimeType: String
+    var mimeType: MimeType
 }

@@ -12,6 +12,7 @@ import web.gl.TexImageSource
 import web.gl.WebGLContextEvent
 import web.gpu.GPUCopyExternalImageSource
 import web.mediastreams.MediaStream
+import web.mime.MimeType
 import web.rendering.RenderingContext
 import web.rendering.RenderingContextId
 
@@ -68,7 +69,7 @@ protected constructor() :
     @JsName("toBlob")
     open fun toBlobWithCallback(
         callback: BlobCallback,
-        type: String = definedExternally,
+        type: MimeType = definedExternally,
         quality: Double = definedExternally,
     )
 
@@ -79,7 +80,7 @@ protected constructor() :
      */
     @JsThrows(SecurityError::class)
     open fun toDataURL(
-        type: String = definedExternally,
+        type: MimeType = definedExternally,
         quality: Double = definedExternally,
     ): String
 

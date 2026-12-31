@@ -5,6 +5,7 @@ package web.html
 import web.cssom.MediaQuery
 import web.events.Event
 import web.events.EventInstance
+import web.mime.MimeType
 
 /**
  * The **`HTMLSourceElement`** interface provides special properties (beyond the regular HTMLElement object interface it also has available to it by inheritance) for manipulating <source> elements.
@@ -54,7 +55,7 @@ protected constructor() :
      *
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/HTMLSourceElement/type)
      */
-    open var type: String
+    open var type: MimeType
 
     /**
      * The **`width`** property of the HTMLSourceElement interface is a non-negative number indicating the width of the image resource in CSS pixels.

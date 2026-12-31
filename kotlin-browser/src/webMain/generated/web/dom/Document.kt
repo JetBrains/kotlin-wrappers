@@ -36,6 +36,7 @@ import web.input.InputEvent
 import web.keyboard.KeyboardEvent
 import web.location.Location
 import web.mcp.ModelContext
+import web.mime.MimeType
 import web.mouse.MouseEvent
 import web.mouse.WheelEvent
 import web.pip.PictureInPictureEvent
@@ -111,7 +112,7 @@ open external class Document :
      *
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/Document/contentType)
      */
-    open val contentType: String
+    open val contentType: MimeType
 
     /**
      * The Document property **`cookie`** lets you read and write cookies associated with the document. It serves as a getter and setter for the actual values of the cookies.

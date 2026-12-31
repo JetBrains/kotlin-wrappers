@@ -2,6 +2,7 @@ package web.mcp
 
 import kotlinx.js.JsPlainObject
 import web.experimental.ExperimentalWebApi
+import web.mime.MimeType
 
 /**
  * Binary resource contents encoded as base64.
@@ -18,7 +19,7 @@ external interface BlobResourceContents :
     /**
      * Optional MIME type.
      */
-    override var mimeType: String?
+    override var mimeType: MimeType?
 
     /**
      * Base64-encoded binary payload.

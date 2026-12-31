@@ -5,6 +5,7 @@ package web.svg
 import web.dom.DOMTokenList
 import web.html.HyperlinkElementUtils
 import web.http.ReferrerPolicy
+import web.mime.MimeType
 
 /**
  * The **`SVGAElement`** interface provides access to the properties of an <a> element, as well as methods to manipulate them.
@@ -70,7 +71,7 @@ private constructor() :
     override var port: String
     override var protocol: String
     override var search: String
-    override var type: String
+    override var type: MimeType
     override var username: String
 
     /* `SVGURIReference` overrides */

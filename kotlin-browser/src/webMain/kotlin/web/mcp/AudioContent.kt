@@ -2,6 +2,7 @@ package web.mcp
 
 import kotlinx.js.JsPlainObject
 import web.experimental.ExperimentalWebApi
+import web.mime.MimeType
 
 /**
  * Base64-encoded audio content.
@@ -23,5 +24,5 @@ external interface AudioContent :
     /**
      * MIME type for the encoded audio.
      */
-    var mimeType: String
+    var mimeType: MimeType
 }

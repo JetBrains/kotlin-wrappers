@@ -3,6 +3,7 @@
 package web.mediarecorder
 
 import kotlinx.js.JsPlainObject
+import web.mime.MimeType
 
 /**
  * [MDN Reference](https://developer.mozilla.org/docs/Web/API/MediaRecorder/MediaRecorder#options)
@@ -22,7 +23,7 @@ external interface MediaRecorderOptions {
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/MediaRecorder/MediaRecorder#mimetype)
      */
-    var mimeType: String?
+    var mimeType: MimeType?
 
     /**
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/MediaRecorder/MediaRecorder#videobitspersecond)

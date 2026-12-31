@@ -4,6 +4,7 @@ package web.html
 
 import web.dom.Document
 import web.form.FormControl
+import web.mime.MimeType
 import web.validation.ValidityState
 import web.window.WindowProxy
 
@@ -63,7 +64,7 @@ protected constructor() :
      *
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/HTMLObjectElement/type)
      */
-    open var type: String
+    open var type: MimeType
 
     /**
      * The **`validationMessage`** read-only property of the HTMLObjectElement interface returns a string representing a localized message that describes the validation constraints that the control does not satisfy (if any). This is the empty string if the control is not a candidate for constraint validation (willValidate is false), or it satisfies its constraints.

@@ -5,6 +5,7 @@ package web.codecs
 import js.promise.await
 import web.errors.DOMExceptionType.InvalidStateError
 import web.errors.JsThrows
+import web.mime.MimeType
 
 /**
  * The **`decode()`** method of the ImageDecoder interface enqueues a control message to decode the frame of an image.
@@ -33,7 +34,7 @@ suspend inline fun ImageDecoder.decode(options: ImageDecodeOptions): ImageDecode
  *
  * [MDN Reference](https://developer.mozilla.org/docs/Web/API/ImageDecoder/isTypeSupported_static)
  */
-suspend inline fun ImageDecoder.Companion.isTypeSupported(type: String): Boolean {
+suspend inline fun ImageDecoder.Companion.isTypeSupported(type: MimeType): Boolean {
     return isTypeSupportedAsync(
         type = type,
     ).await().toBoolean()

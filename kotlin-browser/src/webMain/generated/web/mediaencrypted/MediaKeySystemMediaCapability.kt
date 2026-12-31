@@ -3,10 +3,11 @@
 package web.mediaencrypted
 
 import kotlinx.js.JsPlainObject
+import web.mime.MimeType
 
 @JsPlainObject
 external interface MediaKeySystemMediaCapability {
-    var contentType: String?
+    var contentType: MimeType?
     var encryptionScheme: String?
     var robustness: String?
 }
