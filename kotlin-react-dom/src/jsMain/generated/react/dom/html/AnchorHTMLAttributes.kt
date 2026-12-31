@@ -4,6 +4,7 @@ package react.dom.html
 
 import web.dom.Element
 import web.http.ReferrerPolicy
+import web.mime.MimeType
 import web.window.WindowTarget
 
 external interface AnchorHTMLAttributes<T : Element> : HTMLAttributes<T> {
@@ -13,6 +14,6 @@ external interface AnchorHTMLAttributes<T : Element> : HTMLAttributes<T> {
     var media: String?
     var ping: String?
     var target: WindowTarget?
-    var type: String?
+    var type: MimeType?
     var referrerPolicy: ReferrerPolicy?
 }

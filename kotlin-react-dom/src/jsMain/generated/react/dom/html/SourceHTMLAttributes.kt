@@ -3,6 +3,7 @@
 package react.dom.html
 
 import web.dom.Element
+import web.mime.MimeType
 
 external interface SourceHTMLAttributes<T : Element> : HTMLAttributes<T> {
     var height: Double?
@@ -10,6 +11,6 @@ external interface SourceHTMLAttributes<T : Element> : HTMLAttributes<T> {
     var sizes: String?
     var src: String?
     var srcSet: String?
-    var type: String?
+    var type: MimeType?
     var width: Double?
 }

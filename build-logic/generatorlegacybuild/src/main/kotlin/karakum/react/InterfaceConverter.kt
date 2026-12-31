@@ -109,6 +109,14 @@ private fun convertAttributesInterface(
             .replaceFirst("children?: ReactNode | undefined;\n", "")
             .replaceFirst(ORIGINAL_DANGEROUSLY_SET_INNER_HTML_BODY, "DangerouslySetInnerHTML")
 
+        "AnchorHTMLAttributes",
+        "EmbedHTMLAttributes",
+        "LinkHTMLAttributes",
+        "ObjectHTMLAttributes",
+        "SourceHTMLAttributes",
+        "StyleHTMLAttributes",
+            -> source.replaceFirst("    type?: string | undefined;", "    type?: MimeType | undefined;")
+
         "FormHTMLAttributes" -> source
             .replaceFirst("    method?: string | undefined;", "    method?: FormMethod | undefined;")
 

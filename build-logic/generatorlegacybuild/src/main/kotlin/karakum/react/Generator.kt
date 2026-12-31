@@ -34,6 +34,7 @@ import web.html.EnterKeyHint
 import web.html.InputType
 import web.html.Loading
 import web.http.ReferrerPolicy
+import web.mime.MimeType
 import web.window.WindowTarget
 import web.window.WindowName
 import web.html.ImageDecoding

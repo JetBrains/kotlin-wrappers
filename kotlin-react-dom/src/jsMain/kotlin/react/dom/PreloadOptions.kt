@@ -4,6 +4,7 @@ import kotlinx.js.JsPlainObject
 import web.http.CrossOrigin
 import web.http.FetchPriority
 import web.http.ReferrerPolicy
+import web.mime.MimeType
 
 @JsPlainObject
 external interface PreloadOptions {
@@ -15,7 +16,7 @@ external interface PreloadOptions {
     val imageSizes: String?
     val imageSrcSet: String?
     val integrity: String?
-    val type: String?
+    val type: MimeType?
     val nonce: String?
     val referrerPolicy: ReferrerPolicy?
 }

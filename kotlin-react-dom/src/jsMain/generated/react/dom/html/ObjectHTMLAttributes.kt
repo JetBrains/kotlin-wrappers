@@ -3,6 +3,7 @@
 package react.dom.html
 
 import web.dom.Element
+import web.mime.MimeType
 
 external interface ObjectHTMLAttributes<T : Element> : HTMLAttributes<T> {
     var classID: String?
@@ -10,7 +11,7 @@ external interface ObjectHTMLAttributes<T : Element> : HTMLAttributes<T> {
     var form: String?
     var height: Double?
     var name: String?
-    var type: String?
+    var type: MimeType?
     var useMap: String?
     var width: Double?
     var wmode: String?
