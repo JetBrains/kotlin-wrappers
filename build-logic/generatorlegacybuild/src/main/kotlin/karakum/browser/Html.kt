@@ -2678,7 +2678,7 @@ private fun getFunctionParameters(
 
         "items: Record<string, string | Blob | PromiseLike<string | Blob>>, options?: ClipboardItemOptions",
             -> listOf(
-            "items: ReadonlyRecord<String, JsAny /* String | Blob | PromiseLike<String | Blob> */>",
+            "items: ReadonlyRecord<$MIME_TYPE, JsAny /* String | Blob | PromiseLike<String | Blob> */>",
             "options: ClipboardItemOptions = definedExternally",
         )
 

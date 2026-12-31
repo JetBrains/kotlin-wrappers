@@ -8,6 +8,7 @@ import js.promise.Promise
 import web.blob.Blob
 import web.errors.DOMExceptionType.NotFoundError
 import web.errors.JsThrows
+import web.mime.MimeType
 
 /**
  * The **`ClipboardItem`** interface of the Clipboard API represents a single item of data copied to, or read from, the clipboard, used with Clipboard.write() and Clipboard.read() respectively.
@@ -16,7 +17,7 @@ import web.errors.JsThrows
  * [MDN Reference](https://developer.mozilla.org/docs/Web/API/ClipboardItem)
  */
 open external class ClipboardItem(
-    items: ReadonlyRecord<JsString, JsAny /* String | Blob | PromiseLike<String | Blob> */>,
+    items: ReadonlyRecord<MimeType, JsAny /* String | Blob | PromiseLike<String | Blob> */>,
     options: ClipboardItemOptions = definedExternally,
 ) {
     /**
@@ -31,7 +32,7 @@ open external class ClipboardItem(
      *
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/ClipboardItem/types)
      */
-    open val types: ReadonlyArray<JsString>
+    open val types: ReadonlyArray<MimeType>
 
     /**
      * The **`getType()`** method of the ClipboardItem interface returns a Promise that resolves with a Blob of the requested MIME type or an error if the MIME type is not found.
@@ -40,7 +41,7 @@ open external class ClipboardItem(
      */
     @JsThrows(NotFoundError::class)
     @JsName("getType")
-    open fun getTypeAsync(type: String): Promise<Blob>
+    open fun getTypeAsync(type: MimeType): Promise<Blob>
 
     companion object {
         /**
@@ -48,6 +49,6 @@ open external class ClipboardItem(
          *
          * [MDN Reference](https://developer.mozilla.org/docs/Web/API/ClipboardItem/supports_static)
          */
-        fun supports(type: String): Boolean
+        fun supports(type: MimeType): Boolean
     }
 }

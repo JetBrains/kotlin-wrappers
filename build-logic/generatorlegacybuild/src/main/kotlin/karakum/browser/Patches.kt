@@ -580,6 +580,13 @@ private fun String.patchMimeTypes(): String =
     replace(Regex("""\b((?:mimeType|contentType)\??: )string\b"""), "$1$MIME_TYPE")
         .replace("overrideMimeType(mime: string)", "overrideMimeType(mime: $MIME_TYPE)")
         .replace("isTypeSupported(type: string)", "isTypeSupported(type: $MIME_TYPE)")
+        .patchInterface("ClipboardItem") {
+            it.replace("types: ReadonlyArray<string>", "types: ReadonlyArray<$MIME_TYPE>")
+                .replace("getType(type: string)", "getType(type: $MIME_TYPE)")
+        }
+        .patchVar("ClipboardItem") {
+            it.replace("supports(type: string)", "supports(type: $MIME_TYPE)")
+        }
         .patchInterfaces(
             "Blob",
             "BlobPropertyBag",
@@ -863,6 +870,18 @@ internal fun String.patchInterface(
         .substringBefore("\n${space}}", "")
 
     return replaceFirst(oldBody, transform(oldBody))
+}
+
+internal fun String.patchVar(
+    name: String,
+    transform: (String) -> String,
+): String {
+    val declarationStart = "declare var $name: {\n"
+    val oldBody = substringAfter(declarationStart, "")
+        .substringBefore("\n};", "")
+        .ifEmpty { return this }
+
+    return replaceFirst(declarationStart + oldBody, declarationStart + transform(oldBody))
 }
 
 private fun String.patchQuerySelectors(): String =
