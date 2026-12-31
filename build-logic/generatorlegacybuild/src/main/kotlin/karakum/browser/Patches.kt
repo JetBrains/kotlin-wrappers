@@ -182,10 +182,12 @@ internal fun String.applyPatches(): String {
             "register(scriptURL: string | URL,",
             "register(scriptURL: TrustedScriptURL | string | URL,",
         )
-        .replace(
-            "new(scriptURL: string | URL,",
-            "new(scriptURL: TrustedScriptURL | string | URL,",
-        )
+        .patchVars("SharedWorker", "Worker") {
+            it.replace(
+                "new(scriptURL: string | URL,",
+                "new(scriptURL: TrustedScriptURL | string | URL,",
+            )
+        }
         .splitUnion("TrustedHTML | string")
         .splitUnion("TrustedScriptURL | string | URL")
         .splitUnion("(TrustedHTML | string)[]", "TrustedHTML[] | string[]")
@@ -246,9 +248,13 @@ internal fun String.applyPatches(): String {
         .splitUnion("RequestInfo", "Request | string")
         .splitUnion("URLPatternInput", "string | URLPatternInit")
         .replace("(requests: string[])", "(urls: string[])")
-        .replace(", protocols?: string)", ", protocol?: string)")
+        .patchVar("WebSocket") {
+            it.replace(", protocols?: string)", ", protocol?: string)")
+        }
         .splitTypealias("HeadersInit", safeMode = true)
-        .replaceFirst("new(init: Headers)", "new(init: HeadersInit)")
+        .patchVar("Headers") {
+            it.replaceFirst("new(init: Headers)", "new(init: HeadersInit)")
+        }
         .splitUnion("[string, string][] | Record<string, string> | Headers")
         .splitUnion("MediaStreamTrack | string")
         .splitUnion("Path2D | string")
@@ -284,7 +290,7 @@ internal fun String.applyPatches(): String {
                 """    setFormValue(value: FormData | null, state?: FormData | null): void;""",
             ).joinToString("\n"),
         )
-        .let {
+        .patchVar("CSSRotate") {
             val lines = listOf(
                 """new(angle: CSSNumericValue): CSSRotate;""",
                 """new(x: CSSNumberish, y: CSSNumberish, z: CSSNumberish, angle: CSSNumericValue): CSSRotate;""",
@@ -416,10 +422,12 @@ internal fun String.applyPatches(): String {
                 .joinToString("\n")
         }
         .addStrictPostMessageSupport()
-        .replace(
-            "new(context: BaseAudioContext, name: string, options?: AudioWorkletNodeOptions): AudioWorkletNode;",
-            "new(context: BaseAudioContext, name: AudioWorkletProcessorName, options?: AudioWorkletNodeOptions): AudioWorkletNode;",
-        )
+        .patchVar("AudioWorkletNode") {
+            it.replace(
+                "new(context: BaseAudioContext, name: string, options?: AudioWorkletNodeOptions): AudioWorkletNode;",
+                "new(context: BaseAudioContext, name: AudioWorkletProcessorName, options?: AudioWorkletNodeOptions): AudioWorkletNode;",
+            )
+        }
         .patchInterface("Document") {
             it.replace(
                 "(unused1?: string, unused2?: string): ",
@@ -447,12 +455,16 @@ internal fun String.applyPatches(): String {
             "$it\n    makeXRCompatible(): Promise<void>;"
         }
         // WebAssembly.Memory
-        .replace("\n        new(descriptor: MemoryDescriptor & { shared?: false }): Memory<ArrayBuffer>;", "")
+        .patchVar("Memory", inNamespace = true) {
+            it.replace("\n        new(descriptor: MemoryDescriptor & { shared?: false }): Memory<ArrayBuffer>;", "")
+        }
         .replace("TArrayBuffer", "B")
-        .replace(
-            "\n    from(value: any): Origin;",
-            "\n    from(value: OriginSource): Origin;\n    from(value: string): Origin;",
-        )
+        .patchVar("Origin") {
+            it.replace(
+                "\n    from(value: any): Origin;",
+                "\n    from(value: OriginSource): Origin;\n    from(value: string): Origin;",
+            )
+        }
         .plus(
             "\n\ntype OriginSource = URL | Origin | ExtendableMessageEvent | HTMLHyperlinkElementUtils | Location | Window | WorkerGlobalScope | WorkerLocation | MessageEvent;\n",
         )
@@ -507,10 +519,12 @@ internal fun String.applyPatches(): String {
             |    textStream(): ReadableStream<string>;
             """.trimMargin()
         }
-        .replace(
-            "from(asyncIterable: AsyncIterable<any> | Iterable<any>): ReadableStream;",
-            "from<R>(source: AsyncIterable<R> | Iterable<R> | Iterable<PromiseLike<R>>): ReadableStream<R>;",
-        )
+        .patchVar("ReadableStream") {
+            it.replace(
+                "from(asyncIterable: AsyncIterable<any> | Iterable<any>): ReadableStream;",
+                "from<R>(source: AsyncIterable<R> | Iterable<R> | Iterable<PromiseLike<R>>): ReadableStream<R>;",
+            )
+        }
         .splitUnion(
             "AsyncIterable<R> | Iterable<R> | Iterable<PromiseLike<R>>",
             "AsyncIterable<R> | JsIterable<R> | JsIterable<PromiseLike<R>> | ReadonlyArray<R> | ReadonlyArray<PromiseLike<R>>",
@@ -579,7 +593,9 @@ internal fun String.applyPatches(): String {
 private fun String.patchMimeTypes(): String =
     replace(Regex("""\b((?:mimeType|contentType)\??: )string\b"""), "$1$MIME_TYPE")
         .replace("overrideMimeType(mime: string)", "overrideMimeType(mime: $MIME_TYPE)")
-        .replace("isTypeSupported(type: string)", "isTypeSupported(type: $MIME_TYPE)")
+        .patchVars("ImageDecoder", "MediaRecorder", "MediaSource") {
+            it.replace("isTypeSupported(type: string)", "isTypeSupported(type: $MIME_TYPE)")
+        }
         .patchInterface("ClipboardItem") {
             it.replace("types: ReadonlyArray<string>", "types: ReadonlyArray<$MIME_TYPE>")
                 .replace("getType(type: string)", "getType(type: $MIME_TYPE)")
@@ -759,18 +775,9 @@ internal val DOM_GEOMETRY_ALIASES = listOf(
 )
 
 private fun String.extractUrlLike(): String =
-    let { source ->
-        val urlBody = source
-            .substringAfter("\ndeclare var URL: {\n", "")
-            .substringBefore("\n};\n", "")
-            .also { require(it.isNotEmpty()) }
-
-        source.replace(
-            urlBody,
-            urlBody
-                .replace(": string | URL,", ": string | URLLike,")
-                .replace(": string | URL)", ": string | URLLike)"),
-        )
+    patchVar("URL") {
+        it.replace(": string | URL,", ": string | URLLike,")
+            .replace(": string | URL)", ": string | URLLike)")
     }
         .patchInterface("XMLHttpRequest") {
             it.replace(": string | URL,", ": string | URLLike,")
@@ -784,10 +791,9 @@ private fun String.extractUrlSource(): String {
     val value = substringAfter("createObjectURL(obj: ")
         .substringBefore(")")
 
-    return replace(
-        "createObjectURL(obj: $value)",
-        "createObjectURL(obj: URLSource)",
-    ) + "\n" +
+    return patchVar("URL") {
+        it.replace("createObjectURL(obj: $value)", "createObjectURL(obj: URLSource)")
+    } + "\n" +
             "type URLSource = $value;" +
             "\n"
 }
@@ -872,13 +878,24 @@ internal fun String.patchInterface(
     return replaceFirst(oldBody, transform(oldBody))
 }
 
+internal fun String.patchVars(
+    vararg names: String,
+    transform: (String) -> String,
+): String =
+    names.fold(this) { acc, name ->
+        acc.patchVar(name, transform = transform)
+    }
+
 internal fun String.patchVar(
     name: String,
+    inNamespace: Boolean = false,
     transform: (String) -> String,
 ): String {
-    val declarationStart = "declare var $name: {\n"
+    val prefix = if (inNamespace) "    " else "declare "
+    val declarationStart = "${prefix}var $name: {\n"
+    val declarationEnd = if (inNamespace) "\n    };" else "\n};"
     val oldBody = substringAfter(declarationStart, "")
-        .substringBefore("\n};", "")
+        .substringBefore(declarationEnd, "")
         .ifEmpty { return this }
 
     return replaceFirst(declarationStart + oldBody, declarationStart + transform(oldBody))
