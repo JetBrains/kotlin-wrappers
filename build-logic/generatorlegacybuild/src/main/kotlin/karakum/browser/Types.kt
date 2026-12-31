@@ -1,8 +1,8 @@
 package karakum.browser
 
+import karakum.common.CommentProvider
 import karakum.common.objectUnionBody
 import karakum.common.sealedUnionBody
-import karakum.common.CommentProvider
 import karakum.common.unionConstant
 
 private val PKG_MAP = mapOf(
@@ -270,11 +270,14 @@ private class CommentProviderImpl(
                 .substringBefore(" ")
                 .substringBefore("<")
 
-            val propertyName = source
+            val memberName = source
+                .substringAfterLast("\n")
+                // method with return type
+                .substringBefore("(")
                 .substringAfterLast(" ")
                 .removeSuffix("?")
 
-            put(type, "$name/$propertyName")
+            put(type, "$name/$memberName")
         }
     }
 
