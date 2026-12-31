@@ -4,6 +4,7 @@ package web.data
 
 import web.file.File
 import web.fs.FileSystemEntry
+import web.mime.MimeType
 
 /**
  * The **`DataTransferItem`** object represents one drag data item. During a drag operation, each DragEvent has a dataTransfer property which contains a list of drag data items. Each item in the list is a DataTransferItem object.
@@ -24,7 +25,7 @@ private constructor() {
      *
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/DataTransferItem/type)
      */
-    open val type: String
+    open val type: MimeType
 
     /**
      * The **`getAsFile()`** method of the DataTransferItem interface returns the drag data item's File object if the item is a file. If the item is not a file, this method returns null.

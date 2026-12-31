@@ -596,9 +596,15 @@ private fun String.patchMimeTypes(): String =
         .patchVars("ImageDecoder", "MediaRecorder", "MediaSource") {
             it.replace("isTypeSupported(type: string)", "isTypeSupported(type: $MIME_TYPE)")
         }
-        .patchInterface("ClipboardItem") {
+        .patchInterfaces("ClipboardItem", "DataTransfer") {
             it.replace("types: ReadonlyArray<string>", "types: ReadonlyArray<$MIME_TYPE>")
-                .replace("getType(type: string)", "getType(type: $MIME_TYPE)")
+        }
+        .patchInterface("DataTransfer") {
+            it.replace("format: string", "format: $MIME_TYPE")
+                .replace("format?: string", "format?: $MIME_TYPE")
+        }
+        .patchInterface("ClipboardItem") {
+            it.replace("getType(type: string)", "getType(type: $MIME_TYPE)")
         }
         .patchVar("ClipboardItem") {
             it.replace("supports(type: string)", "supports(type: $MIME_TYPE)")
@@ -606,6 +612,8 @@ private fun String.patchMimeTypes(): String =
         .patchInterfaces(
             "Blob",
             "BlobPropertyBag",
+            "DataTransferItem",
+            "DataTransferItemList",
             "HTMLCanvasElement",
             "HTMLEmbedElement",
             "HTMLLinkElement",

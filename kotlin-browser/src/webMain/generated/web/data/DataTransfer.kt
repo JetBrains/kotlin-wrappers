@@ -5,6 +5,7 @@ package web.data
 import js.array.ReadonlyArray
 import web.dom.Element
 import web.file.FileList
+import web.mime.MimeType
 
 /**
  * The **`DataTransfer`** object is used to hold any data transferred between contexts, such as a drag and drop operation, or clipboard read/write. It may hold one or more data items, each of one or more data types.
@@ -45,21 +46,21 @@ open external class DataTransfer {
      *
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/DataTransfer/types)
      */
-    open val types: ReadonlyArray<JsString>
+    open val types: ReadonlyArray<MimeType>
 
     /**
      * The **`clearData()`** method of the DataTransfer interface removes the drag operation's drag data for the given type. If data for the given type does not exist, this method does nothing.
      *
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/DataTransfer/clearData)
      */
-    open fun clearData(format: String = definedExternally)
+    open fun clearData(format: MimeType = definedExternally)
 
     /**
      * The **`getData()`** method of the DataTransfer interface retrieves drag data (as a string) for the specified type. If the drag operation does not include data, this method returns an empty string.
      *
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/DataTransfer/getData)
      */
-    open fun getData(format: String): String
+    open fun getData(format: MimeType): String
 
     /**
      * The **`setData()`** method of the DataTransfer interface sets the drag operation's drag data to the specified data and type. If data for the given type does not exist, it is added at the end of the drag data store, such that the last item in the types list will be the new type. If data for the given type already exists, the existing data is replaced in the same position. That is, the order of the types list is not changed when replacing data of the same type.
@@ -67,7 +68,7 @@ open external class DataTransfer {
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/DataTransfer/setData)
      */
     open fun setData(
-        format: String,
+        format: MimeType,
         data: String,
     )
 

@@ -10,6 +10,7 @@ import web.errors.DOMExceptionType.InvalidStateError
 import web.errors.DOMExceptionType.NotSupportedError
 import web.errors.JsThrows
 import web.file.File
+import web.mime.MimeType
 
 /**
  * The **`DataTransferItemList`** object is a list of DataTransferItem objects representing items being dragged. During a drag operation, each DragEvent has a dataTransfer property and that property is a DataTransferItemList.
@@ -35,7 +36,7 @@ private constructor() :
     @JsThrows(NotSupportedError::class)
     open fun add(
         data: String,
-        type: String,
+        type: MimeType,
     ): DataTransferItem?
 
     @JsThrows(NotSupportedError::class)
