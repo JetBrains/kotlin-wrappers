@@ -1,6 +1,7 @@
 package jszip
 
 import kotlinx.js.JsPlainObject
+import web.mime.MimeType
 
 @JsPlainObject
 external interface JSZipGeneratorOptions<T : JsAny> {
@@ -21,7 +22,7 @@ external interface JSZipGeneratorOptions<T : JsAny> {
      * Useful when you need to generate a file with a different extension, ie: “.ods”.
      * @default 'application/zip'
      */
-    var mimeType: String?
+    var mimeType: MimeType?
     var encodeFileName: ((filename: String) -> String)?
 
     /** Stream the files and create file descriptors */
