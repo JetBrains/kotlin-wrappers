@@ -2,7 +2,6 @@ package web.fs
 
 import js.coroutines.resumeWithError
 import js.objects.unsafeJso
-import js.undefined.undefinedOrNull
 import kotlin.coroutines.resume
 import kotlin.coroutines.suspendCoroutine
 
@@ -12,7 +11,7 @@ import kotlin.coroutines.suspendCoroutine
  * [MDN Reference](https://developer.mozilla.org/docs/Web/API/FileSystemDirectoryEntry/getDirectory)
  */
 suspend fun FileSystemDirectoryEntry.getDirectory(
-    path: String? = undefinedOrNull,
+    path: String? = null, /* undefined */
     options: FileSystemFlags = unsafeJso(),
 ): FileSystemEntry =
     suspendCoroutine { continuation ->
@@ -30,7 +29,7 @@ suspend fun FileSystemDirectoryEntry.getDirectory(
  * [MDN Reference](https://developer.mozilla.org/docs/Web/API/FileSystemDirectoryEntry/getFile)
  */
 suspend fun FileSystemDirectoryEntry.getFile(
-    path: String? = undefinedOrNull,
+    path: String? = null, /* undefined */
     options: FileSystemFlags = unsafeJso(),
 ): FileSystemEntry =
     suspendCoroutine { continuation ->
