@@ -2,7 +2,6 @@ package web.serviceworker
 
 import js.coroutines.internal.IsolatedCoroutineScope
 import js.coroutines.internal.safePromise
-import js.undefined.undefinedOrNull
 import kotlinx.coroutines.CoroutineScope
 
 /**
@@ -14,7 +13,10 @@ fun ExtendableEvent.waitUntil(
     block: suspend CoroutineScope.() -> Unit,
 ) {
     val promise = IsolatedCoroutineScope()
-        .safePromise { block(); undefinedOrNull }
+        .safePromise {
+            block()
+            null /* undefined */
+        }
 
     waitUntil(promise)
 }
