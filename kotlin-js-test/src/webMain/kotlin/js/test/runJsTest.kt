@@ -2,7 +2,6 @@ package js.test
 
 import js.coroutines.internal.IsolatedCoroutineScope
 import js.coroutines.promise
-import js.undefined.undefinedOrNull
 import kotlinx.coroutines.CoroutineScope
 
 fun runJsTest(
@@ -11,5 +10,5 @@ fun runJsTest(
     IsolatedCoroutineScope()
         .promise {
             block()
-            undefinedOrNull
+            null /* undefined */
         }
