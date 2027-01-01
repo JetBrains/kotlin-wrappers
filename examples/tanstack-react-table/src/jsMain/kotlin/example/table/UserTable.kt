@@ -12,7 +12,9 @@ internal val UserTable = FC {
 
     val clickHandler = useUserClickHandler()
 
-    SelectionContext(table.meta.selection) {
+    SelectionContext {
+        value = table.meta.selection
+
         SimpleTable<SimpleTableProps<User>> {
             value = table
             onRowClick = clickHandler

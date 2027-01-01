@@ -21,7 +21,9 @@ import web.cssom.constants.normal
 internal val PhotoTable = FC {
     val table = usePhotoTable()
 
-    SelectionContext(table.meta.selection) {
+    SelectionContext {
+        value = table.meta.selection
+
         Table<TableBaseProps<Photo>> {
             headerGroups = table.headerGroups
             rows = table.rows

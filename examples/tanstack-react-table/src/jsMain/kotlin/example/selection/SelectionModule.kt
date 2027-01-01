@@ -18,8 +18,12 @@ fun useSetSelectedUser(): StateSetter<User?> =
 val SelectionModule = FC<PropsWithChildren> { props ->
     val [user, setUser] = useState<User>()
 
-    SelectedUserContext(user) {
-        SetSelectedUserContext(setUser) {
+    SelectedUserContext {
+        value = user
+
+        SetSelectedUserContext {
+            value = setUser
+
             +props.children
         }
     }

@@ -77,18 +77,6 @@ sealed external interface ChildrenBuilder {
             block = block,
         )
     }
-
-    @ElementBuilder
-    inline operator fun <T> Provider<T>.invoke(
-        value: T,
-        noinline block: ChildrenBuilder.() -> Unit,
-    ) {
-        addChild(
-            provider = this,
-            value = value,
-            block = block,
-        )
-    }
 }
 
 @PublishedApi
@@ -128,20 +116,5 @@ internal fun <P : Props> ChildrenBuilder.addChild(
     addChildElement(
         type = type,
         data = ElementData(getDefaultKey(), block),
-    )
-}
-
-@PublishedApi
-internal fun <T> ChildrenBuilder.addChild(
-    provider: Provider<T>,
-    value: T,
-    block: ChildrenBuilder.() -> Unit,
-) {
-    addChild(
-        type = provider,
-        block = {
-            this.value = value
-            block()
-        },
     )
 }
