@@ -2,7 +2,7 @@
 coroutines = "1.11.0"
 kotlin = "2.5.0"
 serialization = "1.13.0"
-seskar = "5.0.0"
+seskar = "5.1.0"
 
 # https://npmx.dev/package/webpack
 webpack = "5.114.4"
