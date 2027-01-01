@@ -87,6 +87,14 @@ internal val UNION_DATA_LIST = listOf(
 internal fun htmlUnions(): Sequence<ConversionResult> =
     sequenceOf(
         ConversionResult(
+            name = "DataTransferItemKind",
+            body = unionBody(
+                name = "DataTransferItemKind",
+                contentPath = "DataTransferItem/kind",
+            ),
+            pkg = "web.data",
+        ),
+        ConversionResult(
             name = AUTO_CAPITALIZE,
             body = unionBody(
                 name = AUTO_CAPITALIZE,
@@ -306,6 +314,7 @@ private fun unionValues(
         .flatMap { it.splitToSequence(" or ") }
         .map { it.removeSurrounding("`") }
         .map { it.removeSurrounding("\"") }
+        .map { it.removeSurrounding("'") }
         .toList()
 
 private fun findUnionValues(

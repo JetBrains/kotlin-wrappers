@@ -70,6 +70,9 @@ internal fun String.applyPatches(): String {
         .patchInterface("HTMLTrackElement") {
             it.replace("    kind: string;", "    kind: TextTrackKind;")
         }
+        .patchInterface("DataTransferItem") {
+            it.replace("kind: string;", "kind: DataTransferItemKind;")
+        }
         .patchInterface("PopoverTargetAttributes") {
             it.replace(
                 "    popoverTargetAction: string;",
