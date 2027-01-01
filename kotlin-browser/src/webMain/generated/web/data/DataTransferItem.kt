@@ -39,7 +39,8 @@ private constructor() {
      *
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/DataTransferItem/getAsString)
      */
-    open fun getAsString(callback: FunctionStringCallback?)
+    @JsName("getAsString")
+    open fun getAsStringWithCallback(callback: FunctionStringCallback?)
 
     /**
      * The **`webkitGetAsEntry()`** method of the DataTransferItem interface returns a FileSystemFileEntry or FileSystemDirectoryEntry representing the item if it is a file. If the item isn't a file, null is returned.

@@ -2619,7 +2619,8 @@ private fun convertFunction(
             safeName = "${name}WithCallbacks"
         }
 
-        "callback: BlobCallback" in parameters -> {
+        "callback: BlobCallback" in parameters
+                || "callback: FunctionStringCallback" in parameters -> {
             jsName = """@JsName("$name")"""
             safeName = "${name}WithCallback"
         }
