@@ -3,8 +3,7 @@ package react
 import js.reflect.unsafeCast
 
 external interface FC<in P : Props> :
-    ComponentType<P>,
-    HasDisplayName
+    ComponentType<P>
 
 fun FC(
     block: ChildrenBuilder.() -> Unit,
@@ -23,21 +22,3 @@ fun <P : Props> FC(
             createElementOrNull { block(props) }
         },
     )
-
-fun FC(
-    displayName: String,
-    block: ChildrenBuilder.() -> Unit,
-): FC<Props> {
-    val component = FC(block)
-    component.displayName = displayName
-    return component
-}
-
-fun <P : Props> FC(
-    displayName: String,
-    block: ChildrenBuilder.(props: P) -> Unit,
-): FC<P> {
-    val component = FC(block)
-    component.displayName = displayName
-    return component
-}

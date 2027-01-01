@@ -1,7 +1,6 @@
 package react
 
 sealed external interface ContextType<T> :
-    Provider<T>,
-    HasDisplayName {
+    Provider<T> {
     val Provider: Provider<T>
 }
