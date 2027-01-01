@@ -36,6 +36,10 @@ internal fun convertDefinitions(
             """fetchPriority?: FetchPriority;""",
         )
         .replace(
+            """type?: "1" | "a" | "A" | "i" | "I" | undefined;""",
+            """type?: OListType | undefined;""",
+        )
+        .replace(
             """closedby?: "any" | "closerequest" | "none" | undefined;""",
             """closedby?: ClosedBy | undefined;""",
         )

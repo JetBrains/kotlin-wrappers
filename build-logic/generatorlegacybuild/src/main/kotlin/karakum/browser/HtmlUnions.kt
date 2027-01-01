@@ -103,6 +103,11 @@ internal fun htmlUnions(): Sequence<ConversionResult> =
             pkg = "web.html",
         ),
         ConversionResult(
+            name = "OListType",
+            body = olistTypeBody("OListType"),
+            pkg = "web.html",
+        ),
+        ConversionResult(
             name = BLOCKING,
             body = sealedUnionBody(
                 name = BLOCKING,
@@ -233,6 +238,40 @@ internal fun htmlUnions(): Sequence<ConversionResult> =
             pkg = "web.pointer",
         ),
     ).plus(UNION_DATA_LIST.map { it.toConversionResult() })
+
+private fun olistTypeBody(name: String): String {
+    val commentProvider = object : CommentProvider {
+        override fun getComment(name: String): String =
+            """
+            /**
+             * [MDN Reference](https://developer.mozilla.org/docs/Web/HTML/Reference/Elements/ol#type)
+             */
+            """.trimIndent()
+
+        override fun getComment(name: String, unionValue: String): String =
+            getComment(name)
+    }
+
+    val values = MDN.root.resolve("html/reference/elements/ol/index.md")
+        .readText()
+        .substringAfter("\n  - : Sets the numbering type:\n", "")
+        .lineSequence()
+        .map { line -> line.removePrefix("    - ").takeIf { it != line } ?: "" }
+        .takeWhile { it.isNotEmpty() }
+        .map { it.substringBefore(" ") }
+        .map { it.removeSurrounding("`") }
+        .toList()
+
+    require(values.isNotEmpty()) {
+        "Missing ordered list types in MDN"
+    }
+
+    return sealedUnionBody(
+        name = name,
+        values = values,
+        commentProvider = commentProvider,
+    )
+}
 
 private fun inputTypeBody(name: String): String {
     val commentProvider = object : CommentProvider {

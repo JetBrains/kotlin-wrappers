@@ -29,5 +29,5 @@ protected constructor() :
      *
      * [MDN Reference](https://developer.mozilla.org/docs/Web/API/HTMLOListElement/type)
      */
-    open var type: String
+    open var type: OListType
 }

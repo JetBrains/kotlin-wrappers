@@ -42,6 +42,7 @@ import web.keyboard.KeyCode
 import web.html.AutoCapitalize
 import web.html.InputMode
 import web.html.ButtonType
+import web.html.OListType
 import web.autofill.AutoFill
 import web.popover.Popover
 import web.popover.PopoverTargetAction
