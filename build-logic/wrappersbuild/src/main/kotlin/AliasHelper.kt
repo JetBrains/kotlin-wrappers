@@ -20,15 +20,30 @@ internal constructor(
     fun getAlias(
         libraryName: String,
     ): String {
-        var name = libraryName.removePrefix("kotlin-")
-        val group = name.substringBefore("-", "")
-            .takeIf { it in npmScopes }
+        val nameSource: String
+        val group: String?
 
-        if (group != null) {
-            name = name.substringAfter("-")
+        when {
+            libraryName.startsWith("kotlin-") -> {
+                val source = libraryName.removePrefix("kotlin-")
+                group = source
+                    .substringBefore("-", "")
+                    .takeIf { it in npmScopes }
+
+                nameSource = if (group != null) {
+                    source.substringAfter("-")
+                } else source
+            }
+
+            libraryName.startsWith("ksp-") -> {
+                group = "ksp"
+                nameSource = libraryName.removePrefix("ksp-")
+            }
+
+            else -> error("Unsupported library name: $libraryName")
         }
 
-        name = name.replace(
+        val name = nameSource.replace(
             regex = Regex("""-(\w)"""),
             transform = { it.groupValues[1].uppercase() },
         )
