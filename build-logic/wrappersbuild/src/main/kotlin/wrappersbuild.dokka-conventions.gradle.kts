@@ -25,6 +25,7 @@ dokka {
         addSourceLink("src/commonMain/kotlin")
         addSourceLink("src/jsMain/generated")
         addSourceLink("src/jsMain/kotlin")
+        addSourceLink("src/main/kotlin")
         addSourceLink("src/wasmJsMain/generated")
         addSourceLink("src/wasmJsMain/kotlin")
         addSourceLink("src/webMain/generated")

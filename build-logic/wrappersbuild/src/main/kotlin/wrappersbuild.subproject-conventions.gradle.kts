@@ -14,6 +14,7 @@ subprojectService.data.add(
 
 fun getSubprojectType() = when {
     pluginManager.hasPlugin("org.jetbrains.kotlin.multiplatform") -> SubprojectType.LIBRARY
+    project.path.startsWith(":ksp-") -> SubprojectType.LIBRARY
     pluginManager.hasPlugin("java-platform") -> SubprojectType.BOM
     pluginManager.hasPlugin("version-catalog") -> SubprojectType.VERSION_CATALOG
     project.path == ":docs" -> SubprojectType.DOCS

@@ -40,6 +40,13 @@ pluginManager.withPlugin("org.jetbrains.kotlin.multiplatform") {
     }
 }
 
+pluginManager.withPlugin("org.jetbrains.kotlin.jvm") {
+    publishing.publications.register<MavenPublication>("maven") {
+        from(components["java"])
+        artifact(emptyJavadocJar)
+    }
+}
+
 pluginManager.withPlugin("java-platform") {
     publishing.publications.register<MavenPublication>("maven") {
         from(components["javaPlatform"])
