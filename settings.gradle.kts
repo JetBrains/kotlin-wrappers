@@ -302,3 +302,5 @@ include("kotlin-yaml")
 include("kotlin-wrappers-bom")
 
 include("kotlin-wrappers-catalog")
+
+include("ksp-jso-factory")

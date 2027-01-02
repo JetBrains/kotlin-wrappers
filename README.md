@@ -94,6 +94,12 @@ This repository hosts a number of [Kotlin](https://kotlinlang.org) wrappers for 
 
 Artifacts are published to Maven Central.
 
+## KSP Processors
+
+| Processor         | Description                                                                        | README                              | Version                                                                                                                                                                                       |
+|:------------------|:-----------------------------------------------------------------------------------|:------------------------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `ksp-jso-factory` | Temporary workaround for [KT-76286](https://youtrack.jetbrains.com/issue/KT-76286) | [README](ksp-jso-factory/README.md) | [![Maven Central](https://img.shields.io/maven-central/v/org.jetbrains.kotlin-wrappers/ksp-jso-factory)](https://central.sonatype.com/artifact/org.jetbrains.kotlin-wrappers/ksp-jso-factory) |
+
 ## Using In Your Projects
 
 Use Kotlin Wrappers' version catalog.
