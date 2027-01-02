@@ -1681,6 +1681,10 @@ val BROWSER_TYPES: List<BrowserType> = listOf(
         kotlinFqn = "web.data.DataTransferItem",
     ),
     BrowserType(
+        jsName = "DataTransferItemKind",
+        kotlinFqn = "web.data.DataTransferItemKind",
+    ),
+    BrowserType(
         jsName = "DataTransferItemList",
         kotlinFqn = "web.data.DataTransferItemList",
     ),
@@ -3881,6 +3885,10 @@ val BROWSER_TYPES: List<BrowserType> = listOf(
         kotlinFqn = "web.dom.ImportNodeOptions",
     ),
     BrowserType(
+        jsName = "InitiatorType",
+        kotlinFqn = "web.performance.InitiatorType",
+    ),
+    BrowserType(
         jsName = "InputDeviceInfo",
         kotlinFqn = "web.mediadevices.InputDeviceInfo",
     ),
@@ -3903,6 +3911,10 @@ val BROWSER_TYPES: List<BrowserType> = listOf(
     BrowserType(
         jsName = "InputSchemaProperty",
         kotlinFqn = "web.mcp.InputSchemaProperty",
+    ),
+    BrowserType(
+        jsName = "InputType",
+        kotlinFqn = "web.input.InputType",
     ),
     BrowserType(
         jsName = "InputType",
@@ -4965,6 +4977,10 @@ val BROWSER_TYPES: List<BrowserType> = listOf(
         kotlinFqn = "web.messaging.MessagePort",
     ),
     BrowserType(
+        jsName = "MimeType",
+        kotlinFqn = "web.mime.MimeType",
+    ),
+    BrowserType(
         jsName = "ModelContext",
         kotlinFqn = "web.mcp.ModelContext",
     ),
@@ -5299,6 +5315,10 @@ val BROWSER_TYPES: List<BrowserType> = listOf(
     BrowserType(
         jsName = "OES_vertex_array_object",
         kotlinFqn = "web.gl.OES_vertex_array_object",
+    ),
+    BrowserType(
+        jsName = "OListType",
+        kotlinFqn = "web.html.OListType",
     ),
     BrowserType(
         jsName = "OVR_multiview2",
@@ -7374,7 +7394,11 @@ val BROWSER_TYPES: List<BrowserType> = listOf(
     ),
     BrowserType(
         jsName = "SelectionMode",
-        kotlinFqn = "web.html.SelectionMode",
+        kotlinFqn = "web.selection.SelectionMode",
+    ),
+    BrowserType(
+        jsName = "SelectionType",
+        kotlinFqn = "web.selection.SelectionType",
     ),
     BrowserType(
         jsName = "Serial",
