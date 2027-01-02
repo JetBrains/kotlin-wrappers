@@ -1,78 +1,151 @@
 [versions]
+# https://npmx.dev/package/@actions/artifact
 actions-artifact = "^6.3.1"
+# https://npmx.dev/package/@actions/cache
 actions-cache = "^6.3.0"
+# https://npmx.dev/package/@actions/core
 actions-core = "^3.0.1"
+# https://npmx.dev/package/@actions/exec
 actions-exec = "^3.0.0"
+# https://npmx.dev/package/@actions/github
 actions-github = "^9.1.1"
+# https://npmx.dev/package/@actions/glob
 actions-glob = "^0.7.0"
+# https://npmx.dev/package/@actions/http-client
 actions-http-client = "^4.0.1"
+# https://npmx.dev/package/@actions/io
 actions-io = "^3.0.2"
+# https://npmx.dev/package/@actions/tool-cache
 actions-tool-cache = "^4.0.0"
+# https://npmx.dev/package/ajv
 ajv = "^8.20.0"
+# https://npmx.dev/package/@babylonjs/lite
 babylonjs-lite = "^1.48.0"
+# https://npmx.dev/package/@cesium/core
 cesium-core = "^0.1.0"
+# https://npmx.dev/package/@cesium/engine
 cesium-engine = "^26.4.0"
+# https://npmx.dev/package/@cesium/widgets
 cesium-widgets = "^16.3.0"
+# https://npmx.dev/package/csstype
 csstype = "^3.2.4"
+# https://npmx.dev/package/electron
 electron = "^45.8.3"
+# https://npmx.dev/package/@emotion/cache
 emotion-cache = "^11.14.0"
+# https://npmx.dev/package/@emotion/css
 emotion-css = "^11.13.5"
+# https://npmx.dev/package/@emotion/react
 emotion-react = "^11.14.0"
+# https://npmx.dev/package/@emotion/styled
 emotion-styled = "^11.14.1"
+# https://npmx.dev/package/@emotion/serialize
 emotion-serialize = "^1.3.3"
+# https://npmx.dev/package/@emotion/utils
 emotion-utils = "^1.4.2"
+# https://npmx.dev/package/@floating-ui/core
 floating-ui-core = "^1.7.5"
+# https://npmx.dev/package/@floating-ui/dom
 floating-ui-dom = "^1.7.6"
+# https://npmx.dev/package/@floating-ui/react-dom
 floating-ui-react-dom = "^2.1.8"
+# https://npmx.dev/package/@floating-ui/utils
 floating-ui-utils = "^0.2.11"
+# https://npmx.dev/package/jszip
 jszip = "3.10.2"
+# https://npmx.dev/package/@mui/base
 mui-base = "5.0.0-beta.70"
+# https://npmx.dev/package/@mui/icons-material
 mui-icons-material = "9.6.0"
+# https://npmx.dev/package/@mui/lab
 mui-lab = "9.0.0-beta.11"
+# https://npmx.dev/package/@mui/material
 mui-material = "9.6.0"
+# https://npmx.dev/package/@mui/system
 mui-system = "9.6.0"
+# https://npmx.dev/package/@mui/x-date-pickers
 muix-date-pickers = "9.18.0"
+# https://npmx.dev/package/@mui/x-tree-view
 muix-tree-view = "9.18.0"
+# https://npmx.dev/package/@types/node
 node = "^24.13.6"
+# https://npmx.dev/package/pako
 pako = "^2.2.0"
+# https://npmx.dev/package/@popperjs/core
 popperjs-core = "^2.11.8"
+# https://npmx.dev/package/@prantlf/jsonlint
 prantlf-jsonlint = "^17.0.1"
+# https://npmx.dev/package/@preact/signals-core
 preact-signals-core = "^1.14.3"
+# https://npmx.dev/package/@preact/signals-react
 preact-signals-react = "^3.10.2"
+# https://npmx.dev/package/react
 react = "^19.3.1"
+# https://npmx.dev/package/react-dom
 react-dom = "^19.3.1"
+# https://npmx.dev/package/react-select
 react-select = "^5.10.2"
+# https://npmx.dev/package/semver
 semver = "^7.7.4"
+# https://npmx.dev/package/@tanstack/history
 tanstack-history = "^1.162.0"
+# https://npmx.dev/package/@tanstack/query-core
 tanstack-query-core = "^5.101.4"
+# https://npmx.dev/package/@tanstack/react-query
 tanstack-react-query = "^5.101.4"
+# https://npmx.dev/package/@tanstack/react-query-devtools
 tanstack-react-query-devtools = "^5.101.4"
+# https://npmx.dev/package/@tanstack/react-router
 tanstack-react-router = "^1.170.17"
+# https://npmx.dev/package/@tanstack/react-router-devtools
 tanstack-react-router-devtools = "^1.167.0"
+# https://npmx.dev/package/@tanstack/react-table
 tanstack-react-table = "^8.21.3"
+# https://npmx.dev/package/@tanstack/react-virtual
 tanstack-react-virtual = "^3.14.28"
+# https://npmx.dev/package/@tanstack/router-core
 tanstack-router-core = "^1.171.14"
+# https://npmx.dev/package/@tanstack/table-core
 tanstack-table-core = "^8.21.3"
+# https://npmx.dev/package/@tanstack/virtual-core
 tanstack-virtual-core = "^3.19.13"
+# https://npmx.dev/package/@tauri-apps/api
 tauri-apps-api = "^2.13.0"
+# https://npmx.dev/package/@testing-library/dom
 testing-library-dom = "^10.4.1"
+# https://npmx.dev/package/@testing-library/react
 testing-library-react = "^16.3.2"
+# https://npmx.dev/package/@testing-library/user-event
 testing-library-user-event = "^14.6.1"
+# https://npmx.dev/package/typescript
 typescript = "^6.0.3"
+# https://npmx.dev/package/@vercel/ncc
 vercel-ncc = "^0.44.1"
+# https://npmx.dev/package/@types/vscode
 vscode = "^1.150.0"
+# https://npmx.dev/package/yaml
 yaml = "^2.8.3"
 
+# https://npmx.dev/package/typescript
 types-ecma = "7.1.2"
+# https://npmx.dev/package/@types/web
 types-web = "0.0.369"
+# https://npmx.dev/package/@types/webworker
 types-webworker = "0.0.90"
+# https://npmx.dev/package/@types/serviceworker
 types-serviceworker = "0.0.211"
+# https://npmx.dev/package/@types/audioworklet
 types-audioworklet = "0.0.103"
+# https://npmx.dev/package/@types/webxr
 types-webxr = "0.5.24"
+# https://npmx.dev/package/@webref/events
 webref-events = "1.30.1"
+# https://npmx.dev/package/@webref/idl
 webref-idl = "3.88.3"
 
+# https://npmx.dev/package/@types/react
 types-react = "19.3.4"
+# https://npmx.dev/package/@types/semver
 types-semver = "7.7.1"
 
 [libraries]
