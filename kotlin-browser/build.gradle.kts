@@ -1,5 +1,6 @@
 plugins {
     id("wrappersbuild.kotlin-library-conventions")
+    id("wrappersbuild.jso-factory")
 }
 
 kotlin {

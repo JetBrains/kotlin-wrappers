@@ -2,6 +2,7 @@ import org.jetbrains.kotlin.gradle.tasks.KotlinCompilationTask
 
 plugins {
     id("wrappersbuild.kotlin-library-conventions")
+    id("wrappersbuild.jso-factory")
 }
 
 kotlin {
